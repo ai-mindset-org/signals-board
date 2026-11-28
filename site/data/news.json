@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T17:35:42.304Z",
+ "generated_at": "2026-11-28T18:49:44.200Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: ai-led kpmg analytics risk-based",
+   "ok": true
+  },
+  {
+   "source": "tiktok: ai-led kpmg analytics risk-based",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-11-28T02:49:14.421Z",
@@ -1135,6 +1144,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-27T12:39:40.332Z"
+  },
+  {
+   "first_seen": "2026-11-28T18:49:44.200Z",
+   "id": "40088202",
+   "ids": [
+    "40088202",
+    "40094277"
+   ],
+   "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
+   "url": "https://www.thehindubusinessline.com/info-tech/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/article71753908.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-11-28 08:05:25",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "gdelt-ai-global",
+     "title": "AI - led analytics , risk - based screening to shape future of employee verification : KPMG",
+     "url": "https://aninews.in/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg20261128120726/"
+    }
+   ],
+   "queries": [
+    "ai-led kpmg analytics risk-based"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-11-28T18:49:48.575Z"
   },
   {
    "first_seen": "2026-11-27T15:36:40.619Z",
