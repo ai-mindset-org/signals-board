@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:10:26.138Z",
+ "generated_at": "2026-11-28T21:09:37.260Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,120 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic claude denies trained",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude denies trained",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-11-28T21:09:37.260Z",
+   "id": "40095921",
+   "ids": [
+    "40095921",
+    "40086594"
+   ],
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-11-28 20:45:00",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Claude has not been trained to sabotage work",
+     "url": "https://twitter.com/edwinarbus/status/2126507795642187855"
+    }
+   ],
+   "queries": [
+    "anthropic claude denies trained"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-MLAepIZvtI",
+     "url": "https://www.youtube.com/shorts/-MLAepIZvtI",
+     "title": "Anthropic Admits to Sabotage. Claude Rigs Its Own Tests.",
+     "channel": "",
+     "views": 51,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:D0ywEylUFQY",
+     "url": "https://www.youtube.com/shorts/D0ywEylUFQY",
+     "title": "Ex-Anthropic founder says Claude sabotages his work. Anthropic replies #Shorts",
+     "channel": "",
+     "views": 27,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0tOsSsDjvT8",
+     "url": "https://www.youtube.com/shorts/0tOsSsDjvT8",
+     "title": "Why Anthropic Held Claude Back",
+     "channel": "",
+     "views": 18,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:57CueRam4Bg",
+     "url": "https://www.youtube.com/shorts/57CueRam4Bg",
+     "title": "Is Claude Sabotaging Your Research? Anthropic Denies It",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vnybXI4UWCc",
+     "url": "https://www.youtube.com/shorts/vnybXI4UWCc",
+     "title": "Anthropic Denies Claude AI Sabotage Claims TODAY",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6fLQwdCY1WE",
+     "url": "https://www.youtube.com/shorts/6fLQwdCY1WE",
+     "title": "Did Claude Sabotage ML Research? Anthropic Says No — But Admits This",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-11-28T21:09:41.477Z"
+  },
   {
    "first_seen": "2026-11-26T20:36:25.699Z",
    "id": "40062272",
@@ -205,116 +317,6 @@
    "searched_at": "2026-11-26T18:27:25.368Z"
   },
   {
-   "first_seen": "2026-11-28T02:49:14.421Z",
-   "id": "40085316",
-   "ids": [
-    "40085316",
-    "40080910",
-    "40087344",
-    "40091101"
-   ],
-   "title": "OpenAI countersues Apple over alleged trade secret theft",
-   "url": "https://www.techinasia.com/news/openai-countersues-apple-alleged-trade-secret-theft",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-11-28 02:28:09",
-   "story_sources": 3,
-   "score_norm": 98,
-   "related_news": [
-    {
-     "source_id": "eu-lemonde-pixels",
-     "title": "OpenAI countersues Apple in dispute over trade secret  thefts",
-     "url": "https://www.lemonde.fr/en/pixels/article/2026/11/28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-     "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
-    }
-   ],
-   "queries": [
-    "openai apple countersues alleged"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:z4XHbnDl3ng",
-     "url": "https://www.youtube.com/watch?v=z4XHbnDl3ng",
-     "title": "OpenAI countersues Apple over stolen files and threats",
-     "channel": "Whats up with AI?",
-     "views": 353,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 20
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8FWRBrs3QR4",
-     "url": "https://www.youtube.com/watch?v=8FWRBrs3QR4",
-     "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft! #openai #apple #shorts #express247",
-     "channel": "Express 24-7",
-     "views": 12,
-     "age_hours": 5,
-     "relevance": 1,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3IhMv_WTIaY",
-     "url": "https://www.youtube.com/watch?v=3IhMv_WTIaY",
-     "title": "OpenAI Countersues Apple: What's Alleged #shorts",
-     "channel": "TheTechTweaks",
-     "views": 2,
-     "age_hours": 1,
-     "relevance": 0.8,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:l3hZehNPCoQ",
-     "url": "https://www.youtube.com/watch?v=l3hZehNPCoQ",
-     "title": "OpenAI Countersues Apple Over Shared Suppliers",
-     "channel": "AI Market Analyst",
-     "views": 30,
-     "age_hours": 13,
-     "relevance": 0.6,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:av4edayWrTQ",
-     "url": "https://www.youtube.com/watch?v=av4edayWrTQ",
-     "title": "OpenAI just sued Apple back",
-     "channel": "Model Tribune",
-     "views": 27,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bnVS9m-clOw",
-     "url": "https://www.youtube.com/watch?v=bnVS9m-clOw",
-     "title": "OpenAI Just Countersued Apple Over Trade Secrets",
-     "channel": "The Rundown Update",
-     "views": 1,
-     "age_hours": 2,
-     "relevance": 0.6,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-28T15:09:54.415Z"
-  },
-  {
    "first_seen": "2026-11-26T18:49:44.018Z",
    "id": "40060718",
    "ids": [
@@ -492,36 +494,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-11-26T09:50:00.534Z"
-  },
-  {
-   "first_seen": "2026-11-28T18:49:44.200Z",
-   "id": "40088202",
-   "ids": [
-    "40088202",
-    "40094277"
-   ],
-   "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
-   "url": "https://www.thehindubusinessline.com/info-tech/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/article71753908.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-11-28 08:05:25",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "gdelt-ai-global",
-     "title": "AI - led analytics , risk - based screening to shape future of employee verification : KPMG",
-     "url": "https://aninews.in/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg20261128120726/"
-    }
-   ],
-   "queries": [
-    "ai-led kpmg analytics risk-based"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-11-28T18:49:48.575Z"
   },
   {
    "first_seen": "2026-11-26T16:36:54.724Z",
@@ -943,68 +915,36 @@
    "searched_at": "2026-11-27T12:39:40.332Z"
   },
   {
-   "first_seen": "2026-11-27T21:49:26.600Z",
-   "id": "40081273",
+   "first_seen": "2026-11-28T02:49:14.421Z",
+   "id": "40085316",
    "ids": [
-    "40081273",
-    "40082437",
-    "40087250",
-    "40091777"
+    "40085316",
+    "40080910",
+    "40087344",
+    "40091101"
    ],
-   "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets",
-   "url": "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-11-28 05:42:05",
-   "story_sources": 2,
-   "score_norm": 59,
+   "title": "OpenAI countersues Apple over alleged trade secret theft",
+   "url": "https://www.techinasia.com/news/openai-countersues-apple-alleged-trade-secret-theft",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-11-28 02:28:09",
+   "story_sources": 3,
+   "score_norm": 54,
    "related_news": [
     {
+     "source_id": "eu-lemonde-pixels",
+     "title": "OpenAI countersues Apple in dispute over trade secret  thefts",
+     "url": "https://www.lemonde.fr/en/pixels/article/2026/11/28/openai-countersues-apple-in-dispute-over-trade-secret-thefts_6790291_13.html"
+    },
+    {
      "source_id": "hn",
-     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-     "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+     "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+     "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
     }
    ],
    "queries": [
-    "OpenAI Countersues Apple",
-    "openai countersues apple trade"
+    "openai apple countersues alleged"
    ],
    "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:xmqTNKoRg_g",
-     "url": "https://www.youtube.com/watch?v=xmqTNKoRg_g",
-     "title": "OpenAI countersues Apple for stealing trade secrets",
-     "channel": "CNBC Television",
-     "views": 5188,
-     "age_hours": 19,
-     "relevance": 0.83,
-     "velocity": 273
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mFOGxBS67VY",
-     "url": "https://www.youtube.com/watch?v=mFOGxBS67VY",
-     "title": "OpenAI Counter-Sues Apple Over Alleged Theft of Trade Secrets",
-     "channel": "Dosy Technology",
-     "views": 214,
-     "age_hours": 3,
-     "relevance": 0.67,
-     "velocity": 71
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:hC2nSLNC1n4",
-     "url": "https://www.youtube.com/watch?v=hC2nSLNC1n4",
-     "title": "OpenAI countersues Apple: 1 supplier, 1 night shift",
-     "channel": "The Trend Room",
-     "views": 35,
-     "age_hours": 0.55,
-     "relevance": 0.5,
-     "velocity": 35
-    },
     {
      "platform": "youtube",
      "kind": "видео",
@@ -1013,40 +953,76 @@
      "title": "OpenAI countersues Apple over stolen files and threats",
      "channel": "Whats up with AI?",
      "views": 353,
-     "age_hours": 19,
+     "age_hours": 18,
      "relevance": 0.5,
-     "velocity": 19
+     "velocity": 20
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:zxRv87W7ikE",
-     "url": "https://www.youtube.com/watch?v=zxRv87W7ikE",
-     "title": "OpenAI countersues Apple in trade secrets fight",
-     "channel": "4 News Now",
-     "views": 71,
-     "age_hours": 8,
-     "relevance": 0.83,
-     "velocity": 9
+     "id": "youtube:8FWRBrs3QR4",
+     "url": "https://www.youtube.com/watch?v=8FWRBrs3QR4",
+     "title": "OpenAI Countersues Apple Over Alleged Trade Secret Theft! #openai #apple #shorts #express247",
+     "channel": "Express 24-7",
+     "views": 12,
+     "age_hours": 5,
+     "relevance": 1,
+     "velocity": 2
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:79OnbMx_ajA",
-     "url": "https://www.youtube.com/watch?v=79OnbMx_ajA",
-     "title": "OpenAI Countersues Apple Over AI Device Trade Secrets #Shorts",
-     "channel": "zhuanxyz",
-     "views": 4,
+     "id": "youtube:3IhMv_WTIaY",
+     "url": "https://www.youtube.com/watch?v=3IhMv_WTIaY",
+     "title": "OpenAI Countersues Apple: What's Alleged #shorts",
+     "channel": "TheTechTweaks",
+     "views": 2,
      "age_hours": 1,
-     "relevance": 0.83,
-     "velocity": 4
+     "relevance": 0.8,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:l3hZehNPCoQ",
+     "url": "https://www.youtube.com/watch?v=l3hZehNPCoQ",
+     "title": "OpenAI Countersues Apple Over Shared Suppliers",
+     "channel": "AI Market Analyst",
+     "views": 30,
+     "age_hours": 13,
+     "relevance": 0.6,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:av4edayWrTQ",
+     "url": "https://www.youtube.com/watch?v=av4edayWrTQ",
+     "title": "OpenAI just sued Apple back",
+     "channel": "Model Tribune",
+     "views": 27,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bnVS9m-clOw",
+     "url": "https://www.youtube.com/watch?v=bnVS9m-clOw",
+     "title": "OpenAI Just Countersued Apple Over Trade Secrets",
+     "channel": "The Rundown Update",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 0.6,
+     "velocity": 1
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-11-28T16:11:31.874Z"
+   "searched_at": "2026-11-28T15:09:54.415Z"
   },
   {
    "first_seen": "2026-11-27T15:36:40.619Z",
@@ -1632,6 +1608,36 @@
    "searched_at": "2026-11-28T08:25:35.682Z"
   },
   {
+   "first_seen": "2026-11-28T18:49:44.200Z",
+   "id": "40088202",
+   "ids": [
+    "40088202",
+    "40094277"
+   ],
+   "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
+   "url": "https://www.thehindubusinessline.com/info-tech/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/article71753908.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-11-28 08:05:25",
+   "story_sources": 2,
+   "score_norm": 39,
+   "related_news": [
+    {
+     "source_id": "gdelt-ai-global",
+     "title": "AI - led analytics , risk - based screening to shape future of employee verification : KPMG",
+     "url": "https://aninews.in/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg20261128120726/"
+    }
+   ],
+   "queries": [
+    "ai-led kpmg analytics risk-based"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-11-28T18:49:48.575Z"
+  },
+  {
    "first_seen": "2026-11-26T04:13:57.046Z",
    "id": "40046787",
    "ids": [
@@ -1673,6 +1679,112 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-26T10:23:42.252Z"
+  },
+  {
+   "first_seen": "2026-11-27T21:49:26.600Z",
+   "id": "40081273",
+   "ids": [
+    "40081273",
+    "40082437",
+    "40087250",
+    "40091777"
+   ],
+   "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets",
+   "url": "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-11-28 05:42:05",
+   "story_sources": 2,
+   "score_norm": 32,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+     "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
+    }
+   ],
+   "queries": [
+    "OpenAI Countersues Apple",
+    "openai countersues apple trade"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:xmqTNKoRg_g",
+     "url": "https://www.youtube.com/watch?v=xmqTNKoRg_g",
+     "title": "OpenAI countersues Apple for stealing trade secrets",
+     "channel": "CNBC Television",
+     "views": 5188,
+     "age_hours": 19,
+     "relevance": 0.83,
+     "velocity": 273
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mFOGxBS67VY",
+     "url": "https://www.youtube.com/watch?v=mFOGxBS67VY",
+     "title": "OpenAI Counter-Sues Apple Over Alleged Theft of Trade Secrets",
+     "channel": "Dosy Technology",
+     "views": 214,
+     "age_hours": 3,
+     "relevance": 0.67,
+     "velocity": 71
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:hC2nSLNC1n4",
+     "url": "https://www.youtube.com/watch?v=hC2nSLNC1n4",
+     "title": "OpenAI countersues Apple: 1 supplier, 1 night shift",
+     "channel": "The Trend Room",
+     "views": 35,
+     "age_hours": 0.55,
+     "relevance": 0.5,
+     "velocity": 35
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:z4XHbnDl3ng",
+     "url": "https://www.youtube.com/watch?v=z4XHbnDl3ng",
+     "title": "OpenAI countersues Apple over stolen files and threats",
+     "channel": "Whats up with AI?",
+     "views": 353,
+     "age_hours": 19,
+     "relevance": 0.5,
+     "velocity": 19
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zxRv87W7ikE",
+     "url": "https://www.youtube.com/watch?v=zxRv87W7ikE",
+     "title": "OpenAI countersues Apple in trade secrets fight",
+     "channel": "4 News Now",
+     "views": 71,
+     "age_hours": 8,
+     "relevance": 0.83,
+     "velocity": 9
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:79OnbMx_ajA",
+     "url": "https://www.youtube.com/watch?v=79OnbMx_ajA",
+     "title": "OpenAI Countersues Apple Over AI Device Trade Secrets #Shorts",
+     "channel": "zhuanxyz",
+     "views": 4,
+     "age_hours": 1,
+     "relevance": 0.83,
+     "velocity": 4
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-11-28T16:11:31.874Z"
   }
  ]
 }
