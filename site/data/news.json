@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:38:10.970Z",
+ "generated_at": "2026-11-29T04:26:06.253Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai apple countersues accuses",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai apple countersues accuses",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
@@ -1661,10 +1670,10 @@
      "url": "https://www.youtube.com/watch?v=xmqTNKoRg_g",
      "title": "OpenAI countersues Apple for stealing trade secrets",
      "channel": "CNBC Television",
-     "views": 5957,
+     "views": 6390,
      "age_hours": 24,
      "relevance": 1,
-     "velocity": 248
+     "velocity": 266
     },
     {
      "platform": "youtube",
@@ -1681,57 +1690,57 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:s0I7-A0WLiw",
-     "url": "https://www.youtube.com/watch?v=s0I7-A0WLiw",
-     "title": "OpenAI just sued Apple back ⚖️",
-     "channel": "Trend Explained",
-     "views": 67,
-     "age_hours": 11,
-     "relevance": 0.5,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
      "id": "youtube:7IrlN-v2Phs",
      "url": "https://www.youtube.com/watch?v=7IrlN-v2Phs",
      "title": "OpenAI Accuses Apple of Squeezing Its Suppliers",
      "channel": "BigGo Finance",
      "views": 43,
-     "age_hours": 21,
+     "age_hours": 24,
      "relevance": 0.6,
      "velocity": 2
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:Nf5pz0EfFZs",
-     "url": "https://www.youtube.com/watch?v=Nf5pz0EfFZs",
-     "title": "OpenAI just accused Apple of stealing ITS secrets #ai #ainews #apple",
-     "channel": "Almost Obvious",
-     "views": 15,
-     "age_hours": 9,
+     "id": "youtube:3rwzpAG9wxg",
+     "url": "https://www.youtube.com/watch?v=3rwzpAG9wxg",
+     "title": "OpenAI Sues Apple Back Over Trade Secrets #AIdevices",
+     "channel": "The Aha-lorithm",
+     "views": 3,
+     "age_hours": 4,
      "relevance": 0.57,
-     "velocity": 2
+     "velocity": 1
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:79OnbMx_ajA",
-     "url": "https://www.youtube.com/watch?v=79OnbMx_ajA",
-     "title": "OpenAI Countersues Apple Over AI Device Trade Secrets #Shorts",
-     "channel": "zhuanxyz",
-     "views": 12,
-     "age_hours": 8,
-     "relevance": 0.63,
-     "velocity": 2
+     "id": "youtube:CfYaAZ1Rxrk",
+     "url": "https://www.youtube.com/watch?v=CfYaAZ1Rxrk",
+     "title": "OpenAI countersues Apple over alleged trade secret theft #Shorts",
+     "channel": "Northern Ledger",
+     "views": 14,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:av4edayWrTQ",
+     "url": "https://www.youtube.com/watch?v=av4edayWrTQ",
+     "title": "OpenAI just sued Apple back",
+     "channel": "Model Tribune",
+     "views": 32,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 1
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-11-28T22:20:28.554Z"
+   "searched_at": "2026-11-29T04:26:10.361Z"
   }
  ]
 }
