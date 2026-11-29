@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T07:22:02.206Z",
+ "generated_at": "2026-11-29T09:22:22.359Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic claude denies trained",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude denies trained",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
@@ -37,14 +46,38 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:Amjv4EgUbk0",
+     "url": "https://www.youtube.com/shorts/Amjv4EgUbk0",
+     "title": "Anthropic: Claude Not Trained To Sabotage",
+     "channel": "",
+     "views": 801,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:iM2spZFUDnA",
      "url": "https://www.youtube.com/shorts/iM2spZFUDnA",
      "title": "AI Sabotage Claims: Anthropic Denies Claude Is Trained to Sabotage #anthropic #ai #news",
      "channel": "",
-     "views": 36,
+     "views": 73,
      "age_hours": null,
      "relevance": 0.83,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:I5ivSQLP5hU",
+     "url": "https://www.youtube.com/watch?v=I5ivSQLP5hU",
+     "title": "Anthropic Denies Claude Is \"Trained to Sabotage Work\"; What Actually Happened",
+     "channel": "simpleprog",
+     "views": 3,
+     "age_hours": 2,
+     "relevance": 1,
+     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -53,10 +86,10 @@
      "url": "https://www.youtube.com/watch?v=fgodgtX-5QI",
      "title": "Anthropic denies Claude sabotage claims; OpenAI countersues Apple; UK MPs want METR report",
      "channel": "AI Shipped",
-     "views": 3,
-     "age_hours": 4,
+     "views": 23,
+     "age_hours": 10,
      "relevance": 0.67,
-     "velocity": 1
+     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -65,45 +98,21 @@
      "url": "https://www.youtube.com/watch?v=yUsTRGCK2vM",
      "title": "Claude Accused of Sabotage, Anthropic Blames Overcaution",
      "channel": "Midnight Signal AI",
-     "views": 3,
-     "age_hours": 3,
+     "views": 5,
+     "age_hours": 9,
      "relevance": 0.5,
      "velocity": 1
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:0tOsSsDjvT8",
-     "url": "https://www.youtube.com/shorts/0tOsSsDjvT8",
-     "title": "Why Anthropic Held Claude Back",
+     "id": "youtube:OB92pqD0EjI",
+     "url": "https://www.youtube.com/shorts/OB92pqD0EjI",
+     "title": "Anthropic Defends Claude Against Sabotage Claims",
      "channel": "",
-     "views": 20,
+     "views": 15,
      "age_hours": null,
      "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:57CueRam4Bg",
-     "url": "https://www.youtube.com/shorts/57CueRam4Bg",
-     "title": "Is Claude Sabotaging Your Research? Anthropic Denies It",
-     "channel": "",
-     "views": 19,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vnybXI4UWCc",
-     "url": "https://www.youtube.com/shorts/vnybXI4UWCc",
-     "title": "Anthropic Denies Claude AI Sabotage Claims TODAY",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -111,7 +120,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-11-29T03:13:58.000Z"
+   "searched_at": "2026-11-29T09:22:26.387Z"
   },
   {
    "first_seen": "2026-11-26T20:36:25.699Z",
