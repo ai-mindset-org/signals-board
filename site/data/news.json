@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T03:13:53.988Z",
+ "generated_at": "2026-11-29T03:38:10.970Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic claude denies trained",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic claude denies trained",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
@@ -1619,7 +1610,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-11-28 08:05:25",
    "story_sources": 2,
-   "score_norm": 41,
+   "score_norm": 42,
    "related_news": [
     {
      "source_id": "gdelt-ai-global",
@@ -1636,49 +1627,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-11-29T00:57:10.856Z"
-  },
-  {
-   "first_seen": "2026-11-26T04:13:57.046Z",
-   "id": "40046787",
-   "ids": [
-    "40046787",
-    "40037285"
-   ],
-   "title": "Billions in data centre deals grind to halt after US AI chip curbs",
-   "url": "https://www.thehindubusinessline.com/money-and-banking/billions-in-data-centre-deals-grind-to-halt-after-us-ai-chip-curbs/article71745033.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-11-26 03:29:37",
-   "story_sources": 2,
-   "score_norm": 36,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Billions in Data Center Deals Grind to Halt After AI Chip Curbs",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-25/billions-in-data-center-deals-grind-to-halt-after-ai-chip-curbs"
-    }
-   ],
-   "queries": [
-    "billions us data centre"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LvMeCfUnE94",
-     "url": "https://www.youtube.com/watch?v=LvMeCfUnE94",
-     "title": "Malaysia's AI Ambitions Tested as US Chip Curbs Threaten Data Center Boom",
-     "channel": "Bloomberg Television",
-     "views": 5367,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 224
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-26T10:23:42.252Z"
   },
   {
    "first_seen": "2026-11-27T21:49:26.600Z",
