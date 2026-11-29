@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T05:36:38.446Z",
+ "generated_at": "2026-11-29T07:11:26.546Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,14 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: ai-led kpmg analytics risk-based",
+   "ok": true
+  },
+  {
+   "source": "tiktok: ai-led kpmg analytics risk-based",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
    "id": "40095921",
    "ids": [
     "40095921",
-    "40086594"
+    "40086594",
+    "40100954"
    ],
    "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
    "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
@@ -24,9 +34,9 @@
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "Claude has not been trained to sabotage work",
-     "url": "https://twitter.com/edwinarbus/status/2126507795642187855"
+     "source_id": "in-express-tech",
+     "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-user-reports-sabotage-work-10983132/"
     }
    ],
    "queries": [
@@ -557,36 +567,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-26T16:36:58.681Z"
-  },
-  {
-   "first_seen": "2026-11-28T18:49:44.200Z",
-   "id": "40088202",
-   "ids": [
-    "40088202",
-    "40094277"
-   ],
-   "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
-   "url": "https://www.thehindubusinessline.com/info-tech/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/article71753908.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-11-28 08:05:25",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "gdelt-ai-global",
-     "title": "AI - led analytics , risk - based screening to shape future of employee verification : KPMG",
-     "url": "https://aninews.in/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg20261128120726/"
-    }
-   ],
-   "queries": [
-    "ai-led kpmg analytics risk-based"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-11-29T00:57:10.856Z"
   },
   {
    "first_seen": "2026-11-26T11:10:42.724Z",
@@ -1633,6 +1613,49 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-11-28T08:25:35.682Z"
+  },
+  {
+   "first_seen": "2026-11-28T18:49:44.200Z",
+   "id": "40088202",
+   "ids": [
+    "40088202",
+    "40094277"
+   ],
+   "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
+   "url": "https://www.thehindubusinessline.com/info-tech/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/article71753908.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-11-28 08:05:25",
+   "story_sources": 2,
+   "score_norm": 43,
+   "related_news": [
+    {
+     "source_id": "gdelt-ai-global",
+     "title": "AI - led analytics , risk - based screening to shape future of employee verification : KPMG",
+     "url": "https://aninews.in/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg20261128120726/"
+    }
+   ],
+   "queries": [
+    "ai-led kpmg analytics risk-based"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GCM87nx4Yxw",
+     "url": "https://www.youtube.com/watch?v=GCM87nx4Yxw",
+     "title": "RERIGHT · AI-led analytics, risk-based screening to shape future of em",
+     "channel": "reright",
+     "views": 0,
+     "age_hours": 6,
+     "relevance": 0.75,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-11-29T07:11:30.487Z"
   }
  ]
 }
