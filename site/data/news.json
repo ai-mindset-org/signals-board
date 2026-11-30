@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T07:16:54.243Z",
+ "generated_at": "2026-11-30T09:16:32.813Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,39 +7,25 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
- "stories": [
+ "search_report": [
   {
-   "first_seen": "2026-11-30T03:16:11.807Z",
-   "id": "40112213",
-   "ids": [
-    "40112213",
-    "40104530"
-   ],
-   "title": "Accel-backed Indian AI app builder Rocket to shut down",
-   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-11-30 00:40:28",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "AI app builder Rocket.new to shut down on December 31",
-     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
-    }
-   ],
-   "queries": [
-    "Accel-backed Indian",
-    "accel-backed indian rocket ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-11-30T03:16:19.149Z"
+   "source": "youtube: Accel-backed Indian",
+   "ok": true
   },
+  {
+   "source": "tiktok: Accel-backed Indian",
+   "ok": true
+  },
+  {
+   "source": "youtube: accel-backed indian rocket ai",
+   "ok": true
+  },
+  {
+   "source": "tiktok: accel-backed indian rocket ai",
+   "ok": true
+  }
+ ],
+ "stories": [
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
    "id": "40095921",
@@ -143,6 +129,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-29T15:35:42.064Z"
+  },
+  {
+   "first_seen": "2026-11-30T03:16:11.807Z",
+   "id": "40112213",
+   "ids": [
+    "40112213",
+    "40104530"
+   ],
+   "title": "Accel-backed Indian AI app builder Rocket to shut down",
+   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-11-30 00:40:28",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "in-yourstory",
+     "title": "AI app builder Rocket.new to shut down on December 31",
+     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
+    }
+   ],
+   "queries": [
+    "Accel-backed Indian",
+    "accel-backed indian rocket ai"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-11-30T09:16:40.046Z"
   },
   {
    "first_seen": "2026-11-27T18:26:00.277Z",
