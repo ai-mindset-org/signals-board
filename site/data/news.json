@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:12:36.973Z",
+ "generated_at": "2026-11-30T23:21:27.041Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Anthropic Delays Its Next",
+   "source": "youtube: Add Separate",
    "ok": true
   },
   {
-   "source": "tiktok: Anthropic Delays Its Next",
+   "source": "tiktok: Add Separate",
    "ok": true
   },
   {
-   "source": "youtube: anthropic delays next training",
+   "source": "youtube: google add separate training",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic delays next training",
+   "source": "tiktok: google add separate training",
    "ok": true
   }
  ],
@@ -197,7 +197,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-11-30 21:26:02",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -313,12 +313,37 @@
     "Add Separate",
     "google add separate training"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:md36j-IW2AU",
+     "url": "https://www.youtube.com/shorts/md36j-IW2AU",
+     "title": "Google will let future Search skip AI training. Take the opt-out #google #privacy #ai",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nI2PFvKr2WI",
+     "url": "https://www.youtube.com/shorts/nI2PFvKr2WI",
+     "title": "Google Adds Granular AI‑Training Opt",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-11-30T17:21:10.822Z"
+   "searched_at": "2026-11-30T23:21:34.930Z"
   },
   {
    "first_seen": "2026-11-30T03:16:11.807Z",
@@ -363,7 +388,7 @@
    "source_id": "x-techcrunch",
    "published_ts": "2026-11-30 13:47:50",
    "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "engadget",
