@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:37:25.585Z",
+ "generated_at": "2026-11-30T14:13:12.477Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: gcse ai become subject",
+   "source": "youtube: Slow Down",
    "ok": true
   },
   {
-   "source": "tiktok: gcse ai become subject",
+   "source": "tiktok: Slow Down",
+   "ok": true
+  },
+  {
+   "source": "youtube: mortgage house slow down",
+   "ok": true
+  },
+  {
+   "source": "tiktok: mortgage house slow down",
    "ok": true
   }
  ],
@@ -134,7 +142,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-11-30 10:17:32",
    "story_sources": 2,
-   "score_norm": 92,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "hn",
@@ -366,6 +374,62 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-11-28T06:41:15.723Z"
+  },
+  {
+   "first_seen": "2026-11-30T14:13:12.477Z",
+   "id": "40113221",
+   "ids": [
+    "40113221",
+    "40120123"
+   ],
+   "title": "Mortgage our House to Slow Down AI?",
+   "url": "https://www.lesswrong.com/posts/2jZKT4cc7fAyWxAbr/mortgage-our-house-to-slow-down-ai",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-11-30 03:50:58",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Mortgage Our House to Slow Down AI?",
+     "url": "https://www.jefftk.com/p/mortgage-our-house-to-slow-down-ai"
+    }
+   ],
+   "queries": [
+    "Slow Down",
+    "mortgage house slow down"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7HeReBUQCX4",
+     "url": "https://www.youtube.com/shorts/7HeReBUQCX4",
+     "title": "slow down it to 0.3x 💀",
+     "channel": "",
+     "views": 16000,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-XnzoijO2vw",
+     "url": "https://www.youtube.com/shorts/-XnzoijO2vw",
+     "title": "Slow Down | Lyric Video",
+     "channel": "",
+     "views": 2000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
    "first_seen": "2026-11-27T21:49:26.600Z",
