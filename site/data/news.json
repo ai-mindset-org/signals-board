@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T11:11:53.901Z",
+ "generated_at": "2026-11-30T11:36:32.211Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,72 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai indian copyright law",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai indian copyright law",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-11-30T11:36:32.211Z",
+   "id": "40117281",
+   "ids": [
+    "40117281",
+    "40117616"
+   ],
+   "title": "OpenAI says Indian copyright law cannot cover overseas AI training",
+   "url": "https://www.techinasia.com/news/openai-indian-copyright-law-cover-overseas-ai-training",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-11-30 10:17:32",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI asks Indian court to rule copyright law cannot cover overseas AI training",
+     "url": "https://www.reuters.com/world/openai-asks-indian-court-rule-copyright-law-cannot-cover-overseas-ai-training-2026-11-30/"
+    }
+   ],
+   "queries": [
+    "openai indian copyright law"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WrOLMoVVquw",
+     "url": "https://www.youtube.com/watch?v=WrOLMoVVquw",
+     "title": "OpenAI vs India: Can Copyright Law Reach AI Training? #Shorts",
+     "channel": "DevTech AI & Automation",
+     "views": 4,
+     "age_hours": 0.7333333333333333,
+     "relevance": 0.56,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:t-lJ5uLjqv8",
+     "url": "https://www.youtube.com/watch?v=t-lJ5uLjqv8",
+     "title": "OpenAI Seeks Indian Court Ruling to Shield Overseas AI Training from Local Copyright Laws",
+     "channel": "BEAMSTART",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.67,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-11-30T11:36:36.138Z"
+  },
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
    "id": "40095921",
@@ -125,7 +189,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-11-30 00:40:28",
    "story_sources": 2,
-   "score_norm": 92,
+   "score_norm": 70,
    "related_news": [
     {
      "source_id": "in-yourstory",
