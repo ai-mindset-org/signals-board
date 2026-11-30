@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T18:49:35.544Z",
+ "generated_at": "2026-11-30T19:35:36.993Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,20 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: AI-native Docs",
+   "source": "youtube: aws salesforce bring trusted",
    "ok": true
   },
   {
-   "source": "tiktok: AI-native Docs",
-   "ok": true
-  },
-  {
-   "source": "youtube: amazon ai-native docs sheets",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: amazon ai-native docs sheets",
+   "source": "tiktok: aws salesforce bring trusted",
    "ok": true
   }
  ],
@@ -336,6 +327,61 @@
    "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
+   "first_seen": "2026-11-30T19:35:36.993Z",
+   "id": "40126518",
+   "ids": [
+    "40126518",
+    "40125188"
+   ],
+   "title": "AWS and Salesforce bring trusted business data and AI agents together",
+   "url": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
+   "source_id": "siliconangle-ai",
+   "published_ts": "2026-11-30 17:00:03",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Salesforce and AWS Bring Trusted Business Context to AI",
+     "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/?bc=HL"
+    }
+   ],
+   "queries": [
+    "aws salesforce bring trusted"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VynUp13J66c",
+     "url": "https://www.youtube.com/shorts/VynUp13J66c",
+     "title": "What If AI Agents Ran Your Salesforce Delivery?",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:whLyjj1C7FA",
+     "url": "https://www.youtube.com/shorts/whLyjj1C7FA",
+     "title": "AI Becomes the New UI in Salesforce",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-11-30T19:35:41.351Z"
+  },
+  {
    "first_seen": "2026-11-30T13:37:25.585Z",
    "id": "40119639",
    "ids": [
@@ -617,7 +663,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-11-30 10:17:32",
    "story_sources": 2,
-   "score_norm": 55,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "hn",
