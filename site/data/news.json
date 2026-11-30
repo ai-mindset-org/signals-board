@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T15:49:36.734Z",
+ "generated_at": "2026-11-30T17:21:02.909Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,56 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Add Separate",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Add Separate",
+   "ok": true
+  },
+  {
+   "source": "youtube: google add separate training",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google add separate training",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-11-30T17:21:02.909Z",
+   "id": "40123973",
+   "ids": [
+    "40123973",
+    "40121337"
+   ],
+   "title": "Google to Add Separate AI Training Opt-Out for Search",
+   "url": "https://thedefiant.io/frontier/ai/google-to-add-separate-ai-training-opt-out-for-search",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-11-30 17:01:25",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Google adds opt-out from training AI models on your Search and Maps activity",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    }
+   ],
+   "queries": [
+    "Add Separate",
+    "google add separate training"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-11-30T17:21:10.822Z"
+  },
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
    "id": "40095921",
@@ -125,7 +173,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-11-30 10:17:32",
    "story_sources": 2,
-   "score_norm": 93,
+   "score_norm": 77,
    "related_news": [
     {
      "source_id": "hn",
@@ -167,61 +215,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T11:36:36.138Z"
-  },
-  {
-   "first_seen": "2026-11-30T13:37:25.585Z",
-   "id": "40119639",
-   "ids": [
-    "40119639",
-    "40118031"
-   ],
-   "title": "AI to become GCSE subject under national curriculum overhaul",
-   "url": "https://www.itpro.com/business/careers-training/ai-to-become-gcse-subject-under-national-curriculum-overhaul",
-   "source_id": "eu-itpro",
-   "published_ts": "2026-11-30 11:31:12",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
-     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo"
-    }
-   ],
-   "queries": [
-    "gcse ai become subject"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qobNDutNLkM",
-     "url": "https://www.youtube.com/shorts/qobNDutNLkM",
-     "title": "Curriculum overhaul to include AI GCSE",
-     "channel": "",
-     "views": 700,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tbKtQ7Q2m1I",
-     "url": "https://www.youtube.com/shorts/tbKtQ7Q2m1I",
-     "title": "AI to Become a GCSE Subject? Schools in England Face Huge Shake-Up",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-30T13:37:29.546Z"
   },
   {
    "first_seen": "2026-11-30T03:16:11.807Z",
@@ -413,6 +406,61 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-11-30T14:13:20.489Z"
+  },
+  {
+   "first_seen": "2026-11-30T13:37:25.585Z",
+   "id": "40119639",
+   "ids": [
+    "40119639",
+    "40118031"
+   ],
+   "title": "AI to become GCSE subject under national curriculum overhaul",
+   "url": "https://www.itpro.com/business/careers-training/ai-to-become-gcse-subject-under-national-curriculum-overhaul",
+   "source_id": "eu-itpro",
+   "published_ts": "2026-11-30 11:31:12",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
+     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo"
+    }
+   ],
+   "queries": [
+    "gcse ai become subject"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qobNDutNLkM",
+     "url": "https://www.youtube.com/shorts/qobNDutNLkM",
+     "title": "Curriculum overhaul to include AI GCSE",
+     "channel": "",
+     "views": 700,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tbKtQ7Q2m1I",
+     "url": "https://www.youtube.com/shorts/tbKtQ7Q2m1I",
+     "title": "AI to Become a GCSE Subject? Schools in England Face Huge Shake-Up",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-11-30T13:37:29.546Z"
   },
   {
    "first_seen": "2026-11-27T21:49:26.600Z",
