@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T05:18:18.264Z",
+ "generated_at": "2026-12-01T05:43:32.767Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -10,11 +10,27 @@
  "search_report": [
   {
    "source": "youtube: anthropic plans post-quantum encryption",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic plans post-quantum encryption",
+   "ok": true
+  },
+  {
+   "source": "youtube: Add Separate",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Add Separate",
+   "ok": true
+  },
+  {
+   "source": "youtube: google add separate training",
    "ok": false,
    "error": "fetch failed"
   },
   {
-   "source": "tiktok: anthropic plans post-quantum encryption",
+   "source": "tiktok: google add separate training",
    "ok": true
   }
  ],
@@ -289,7 +305,89 @@
      "title": "Anthropic plans post-quantum encryption announcement, Reuters reports",
      "url": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement"
     }
-   ]
+   ],
+   "queries": [
+    "anthropic plans post-quantum encryption"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1HllroE3l0A",
+     "url": "https://www.youtube.com/shorts/1HllroE3l0A",
+     "title": "Claude Just Targeted \"Unbreakable\" Post-Quantum Encryption… Then Anthropic Paused",
+     "channel": "",
+     "views": 226,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Bt9k20Zp4jg",
+     "url": "https://www.youtube.com/shorts/Bt9k20Zp4jg",
+     "title": "Anthropic Post-Quantum Encryption Attack: What It Means",
+     "channel": "",
+     "views": 147,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Y5IlBmRhJlE",
+     "url": "https://www.youtube.com/shorts/Y5IlBmRhJlE",
+     "title": "ANTHROPIC PREPARES POST QUANTUM ENCRYPTION SECURITY ANNOUNCEMENT",
+     "channel": "",
+     "views": 80,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:v8BK5yDLEuo",
+     "url": "https://www.youtube.com/shorts/v8BK5yDLEuo",
+     "title": "Anthropic Breaks Post-Quantum Encryption: Quasipolynomial Lattice Attack",
+     "channel": "",
+     "views": 46,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nib3da0-i6Q",
+     "url": "https://www.youtube.com/shorts/nib3da0-i6Q",
+     "title": "Anthropic Post-Quantum Encryption Announcement: What We Know #Shorts",
+     "channel": "",
+     "views": 25,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p1B_jz11WPE",
+     "url": "https://www.youtube.com/shorts/p1B_jz11WPE",
+     "title": "Anthropic's AI found a quantum attack on post-quantum encryption. #Shorts",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T05:43:36.820Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
@@ -419,37 +517,12 @@
     "Add Separate",
     "google add separate training"
    ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:md36j-IW2AU",
-     "url": "https://www.youtube.com/shorts/md36j-IW2AU",
-     "title": "Google will let future Search skip AI training. Take the opt-out #google #privacy #ai",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nI2PFvKr2WI",
-     "url": "https://www.youtube.com/shorts/nI2PFvKr2WI",
-     "title": "Google Adds Granular AI‑Training Opt",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
+   "videos": [],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-11-30T23:21:34.930Z"
+   "searched_at": "2026-12-01T05:43:43.394Z"
   },
   {
    "first_seen": "2026-11-30T03:16:11.807Z",
@@ -854,111 +927,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T23:50:04.285Z"
-  },
-  {
-   "first_seen": "2026-11-27T21:49:26.600Z",
-   "id": "40081273",
-   "ids": [
-    "40081273",
-    "40082437",
-    "40087250",
-    "40091777"
-   ],
-   "title": "OpenAI countersues Apple, accuses iPhone maker of stealing trade secrets",
-   "url": "https://indianexpress.com/article/technology/openai-countersues-apple-accuses-iphone-maker-of-stealing-trade-secrets-10982117/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-11-28 05:42:05",
-   "story_sources": 2,
-   "score_norm": 58,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
-     "url": "https://www.theguardian.com/technology/2026/nov/27/openai-countersues-apple-trade-secrets"
-    }
-   ],
-   "queries": [
-    "openai apple countersues accuses"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:xmqTNKoRg_g",
-     "url": "https://www.youtube.com/watch?v=xmqTNKoRg_g",
-     "title": "OpenAI countersues Apple for stealing trade secrets",
-     "channel": "CNBC Television",
-     "views": 6390,
-     "age_hours": 24,
-     "relevance": 1,
-     "velocity": 266
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:z4XHbnDl3ng",
-     "url": "https://www.youtube.com/watch?v=z4XHbnDl3ng",
-     "title": "OpenAI countersues Apple over stolen files and threats",
-     "channel": "Whats up with AI?",
-     "views": 347,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 14
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7IrlN-v2Phs",
-     "url": "https://www.youtube.com/watch?v=7IrlN-v2Phs",
-     "title": "OpenAI Accuses Apple of Squeezing Its Suppliers",
-     "channel": "BigGo Finance",
-     "views": 43,
-     "age_hours": 24,
-     "relevance": 0.6,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3rwzpAG9wxg",
-     "url": "https://www.youtube.com/watch?v=3rwzpAG9wxg",
-     "title": "OpenAI Sues Apple Back Over Trade Secrets #AIdevices",
-     "channel": "The Aha-lorithm",
-     "views": 3,
-     "age_hours": 4,
-     "relevance": 0.57,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CfYaAZ1Rxrk",
-     "url": "https://www.youtube.com/watch?v=CfYaAZ1Rxrk",
-     "title": "OpenAI countersues Apple over alleged trade secret theft #Shorts",
-     "channel": "Northern Ledger",
-     "views": 14,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:av4edayWrTQ",
-     "url": "https://www.youtube.com/watch?v=av4edayWrTQ",
-     "title": "OpenAI just sued Apple back",
-     "channel": "Model Tribune",
-     "views": 32,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-29T04:26:10.361Z"
   },
   {
    "first_seen": "2026-11-30T21:11:17.568Z",
