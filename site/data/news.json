@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:56:22.423Z",
+ "generated_at": "2026-12-01T07:23:08.415Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,29 @@
  },
  "search_report": [
   {
-   "source": "youtube: uk cyberattack welfare department",
+   "source": "youtube: import 483 google ai",
    "ok": true
   },
   {
-   "source": "tiktok: uk cyberattack welfare department",
+   "source": "tiktok: import 483 google ai",
    "ok": true
   },
   {
-   "source": "youtube: anthropic january delays next",
+   "source": "youtube: AI-native Docs",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: AI-native Docs",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic january delays next",
+   "source": "youtube: amazon ai-native docs sheets",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: amazon ai-native docs sheets",
    "ok": true
   }
  ],
@@ -547,6 +557,49 @@
    "searched_at": "2026-11-30T09:16:40.046Z"
   },
   {
+   "first_seen": "2026-12-01T07:23:08.415Z",
+   "id": "40125871",
+   "ids": [
+    "40125871",
+    "40135391"
+   ],
+   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+   "source_id": "import-ai",
+   "published_ts": "2026-11-30 13:31:36",
+   "story_sources": 2,
+   "score_norm": 68,
+   "related_news": [
+    {
+     "source_id": "x-importai-substack",
+     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+    }
+   ],
+   "queries": [
+    "import 483 google ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GPI2-vF50bI",
+     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
+     "title": "Google's New AI Just Broke the Record",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T07:23:12.412Z"
+  },
+  {
    "first_seen": "2026-12-01T06:27:26.878Z",
    "id": "40134820",
    "ids": [
@@ -558,7 +611,7 @@
    "source_id": "in-express-tech",
    "published_ts": "2026-12-01 02:50:45",
    "story_sources": 2,
-   "score_norm": 68,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "hn",
