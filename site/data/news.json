@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:14:45.060Z",
+ "generated_at": "2026-12-01T11:30:37.088Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,103 +7,44 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Anthropic's Claude",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Anthropic's Claude",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic claude bitcoin ethereum",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic claude bitcoin ethereum",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
-   "first_seen": "2026-12-01T09:18:05.356Z",
-   "id": "40136986",
+   "first_seen": "2026-11-30T17:21:02.909Z",
+   "id": "40123973",
    "ids": [
-    "40136986",
-    "40135774"
+    "40123973",
+    "40121337",
+    "40138714"
    ],
-   "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
-   "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-01 08:34:18",
-   "story_sources": 2,
+   "title": "Google to let users opt out of AI training on future Search activity",
+   "url": "https://www.medianama.com/2026/12/223-google-ai-training-future-search-activity/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-01 10:46:34",
+   "story_sources": 3,
    "score_norm": 100,
    "related_news": [
     {
+     "source_id": "x-thedefiant-io",
+     "title": "Google to Add Separate AI Training Opt-Out for Search",
+     "url": "https://thedefiant.io/frontier/ai/google-to-add-separate-ai-training-opt-out-for-search"
+    },
+    {
      "source_id": "hn",
-     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+     "title": "Google adds opt-out from training AI models on your Search and Maps activity",
+     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
     }
    ],
    "queries": [
-    "anthropic claude found theoretical"
+    "Add Separate",
+    "google add separate training"
    ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:UubHqYSEnLc",
-     "url": "https://www.youtube.com/shorts/UubHqYSEnLc",
-     "title": "Anthropic Admitted This About Claude #shorts",
-     "channel": "",
-     "views": 144,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yWomMOJZtfs",
-     "url": "https://www.youtube.com/shorts/yWomMOJZtfs",
-     "title": "Anthropic’s Claude Just Found New Post-Quantum Crypto Math #ai #quantum #anthropic",
-     "channel": "",
-     "views": 131,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:71_LuY_twtc",
-     "url": "https://www.youtube.com/shorts/71_LuY_twtc",
-     "title": "Anthropic says its unreleased Claude models found a new theoretical attack on lattice-based...",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wJoucdw0uYY",
-     "url": "https://www.youtube.com/shorts/wJoucdw0uYY",
-     "title": "Anthropic says unreleased Claude models found a theoretical attack on post-quantum math",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    }
-   ],
+   "videos": [],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-01T09:43:43.159Z"
+   "searched_at": "2026-12-01T05:43:43.394Z"
   },
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
@@ -210,6 +151,116 @@
    "searched_at": "2026-11-29T15:35:42.064Z"
   },
   {
+   "first_seen": "2026-11-30T03:16:11.807Z",
+   "id": "40112213",
+   "ids": [
+    "40112213",
+    "40104530"
+   ],
+   "title": "Accel-backed Indian AI app builder Rocket to shut down",
+   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-11-30 00:40:28",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "in-yourstory",
+     "title": "AI app builder Rocket.new to shut down on December 31",
+     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
+    }
+   ],
+   "queries": [
+    "Accel-backed Indian",
+    "accel-backed indian rocket ai"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-11-30T09:16:40.046Z"
+  },
+  {
+   "first_seen": "2026-12-01T09:18:05.356Z",
+   "id": "40136986",
+   "ids": [
+    "40136986",
+    "40135774"
+   ],
+   "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+   "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-01 08:34:18",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+    }
+   ],
+   "queries": [
+    "anthropic claude found theoretical"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UubHqYSEnLc",
+     "url": "https://www.youtube.com/shorts/UubHqYSEnLc",
+     "title": "Anthropic Admitted This About Claude #shorts",
+     "channel": "",
+     "views": 144,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yWomMOJZtfs",
+     "url": "https://www.youtube.com/shorts/yWomMOJZtfs",
+     "title": "Anthropic’s Claude Just Found New Post-Quantum Crypto Math #ai #quantum #anthropic",
+     "channel": "",
+     "views": 131,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:71_LuY_twtc",
+     "url": "https://www.youtube.com/shorts/71_LuY_twtc",
+     "title": "Anthropic says its unreleased Claude models found a new theoretical attack on lattice-based...",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wJoucdw0uYY",
+     "url": "https://www.youtube.com/shorts/wJoucdw0uYY",
+     "title": "Anthropic says unreleased Claude models found a theoretical attack on post-quantum math",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T09:43:43.159Z"
+  },
+  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -221,7 +272,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-11-30 17:28:24",
    "story_sources": 2,
-   "score_norm": 97,
+   "score_norm": 68,
    "related_news": [
     {
      "source_id": "hn",
@@ -301,409 +352,6 @@
    "searched_at": "2026-12-01T06:56:26.465Z"
   },
   {
-   "first_seen": "2026-12-01T10:15:43.031Z",
-   "id": "40137672",
-   "ids": [
-    "40137672",
-    "40136988"
-   ],
-   "title": "Reonic raises €40M to put AI agents to work for installers",
-   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-01 07:00:27",
-   "story_sources": 2,
-   "score_norm": 91,
-   "related_news": [
-    {
-     "source_id": "eu-tech-eu",
-     "title": "AI operating system for installers Reonic raises €40M",
-     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
-    }
-   ],
-   "queries": [
-    "reonic 40m ai operating"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-01T10:41:16.004Z"
-  },
-  {
-   "first_seen": "2026-12-01T04:56:31.389Z",
-   "id": "40127579",
-   "ids": [
-    "40127579",
-    "40133996"
-   ],
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-11-30 20:38:01",
-   "story_sources": 2,
-   "score_norm": 89,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough",
-     "url": "https://2tinteractive.com/watch/episodes/5785/"
-    }
-   ],
-   "queries": [
-    "Anthropic's Claude",
-    "anthropic claude bitcoin ethereum"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ICfSrfYSoGU",
-     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
-     "title": "How Anthropic Gives Claude Memory",
-     "channel": "",
-     "views": 14000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:euNGZjGEPdY",
-     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
-     "title": "Anthropic denies Claude sabotage",
-     "channel": "",
-     "views": 139,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5od494KODZk",
-     "url": "https://www.youtube.com/watch?v=5od494KODZk",
-     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
-     "channel": "Altcoin Media",
-     "views": 33,
-     "age_hours": 12,
-     "relevance": 0.5,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:D5lmhKlaJJw",
-     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
-     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:beau-iSECZ4",
-     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:CWrgYObcmQw",
-     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
-     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T11:14:52.763Z"
-  },
-  {
-   "first_seen": "2026-12-01T05:18:18.264Z",
-   "id": "40134175",
-   "ids": [
-    "40134175",
-    "40124610"
-   ],
-   "title": "Anthropic plans post-quantum encryption announcement: sources",
-   "url": "https://www.techinasia.com/news/anthropic-plans-postquantum-encryption-announcement-sources",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-01 01:13:57",
-   "story_sources": 2,
-   "score_norm": 80,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic plans post-quantum encryption announcement, Reuters reports",
-     "url": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement"
-    }
-   ],
-   "queries": [
-    "anthropic plans post-quantum encryption"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:1HllroE3l0A",
-     "url": "https://www.youtube.com/shorts/1HllroE3l0A",
-     "title": "Claude Just Targeted \"Unbreakable\" Post-Quantum Encryption… Then Anthropic Paused",
-     "channel": "",
-     "views": 226,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Bt9k20Zp4jg",
-     "url": "https://www.youtube.com/shorts/Bt9k20Zp4jg",
-     "title": "Anthropic Post-Quantum Encryption Attack: What It Means",
-     "channel": "",
-     "views": 147,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Y5IlBmRhJlE",
-     "url": "https://www.youtube.com/shorts/Y5IlBmRhJlE",
-     "title": "ANTHROPIC PREPARES POST QUANTUM ENCRYPTION SECURITY ANNOUNCEMENT",
-     "channel": "",
-     "views": 80,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:v8BK5yDLEuo",
-     "url": "https://www.youtube.com/shorts/v8BK5yDLEuo",
-     "title": "Anthropic Breaks Post-Quantum Encryption: Quasipolynomial Lattice Attack",
-     "channel": "",
-     "views": 46,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nib3da0-i6Q",
-     "url": "https://www.youtube.com/shorts/nib3da0-i6Q",
-     "title": "Anthropic Post-Quantum Encryption Announcement: What We Know #Shorts",
-     "channel": "",
-     "views": 25,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:p1B_jz11WPE",
-     "url": "https://www.youtube.com/shorts/p1B_jz11WPE",
-     "title": "Anthropic's AI found a quantum attack on post-quantum encryption. #Shorts",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T05:43:36.820Z"
-  },
-  {
-   "first_seen": "2026-11-30T22:12:36.973Z",
-   "id": "40128934",
-   "ids": [
-    "40128934",
-    "40128563"
-   ],
-   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-   "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-11-30 21:26:02",
-   "story_sources": 2,
-   "score_norm": 77,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic delays its next model and asks Congress for an AI speed limit",
-     "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"
-    }
-   ],
-   "queries": [
-    "Anthropic Delays Its Next",
-    "anthropic delays next training"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8FZPXup49MQ",
-     "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
-     "title": "Anthropic Just Delayed the Next Claude",
-     "channel": "Nate Herk | AI Automation",
-     "views": 33226,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 1846
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vQx0NAkGtnQ",
-     "url": "https://www.youtube.com/shorts/vQx0NAkGtnQ",
-     "title": "Anthropic Just Delayed the Next Claude Model",
-     "channel": "",
-     "views": 30000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:dCJoYpJRCQE",
-     "url": "https://www.youtube.com/watch?v=dCJoYpJRCQE",
-     "title": "Anthropic delays next AI model for safety reasons",
-     "channel": "CBS News",
-     "views": 7107,
-     "age_hours": 11,
-     "relevance": 0.71,
-     "velocity": 646
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UTwPxguWziY",
-     "url": "https://www.youtube.com/watch?v=UTwPxguWziY",
-     "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
-     "channel": "Bloomberg Podcasts",
-     "views": 5263,
-     "age_hours": 12,
-     "relevance": 0.5,
-     "velocity": 439
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SXTZ59aQ8cI",
-     "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
-     "title": "Anthropic delays model for safety: What you need to know",
-     "channel": "CNBC Television",
-     "views": 5237,
-     "age_hours": 15,
-     "relevance": 0.5,
-     "velocity": 349
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:udIB2OVQPOM",
-     "url": "https://www.youtube.com/watch?v=udIB2OVQPOM",
-     "title": "Anthropic Pauses New AI Model Release, Delays Next Model's Pre-Training To January | N18G",
-     "channel": "CNBC-TV18",
-     "views": 333,
-     "age_hours": 6,
-     "relevance": 0.5,
-     "velocity": 56
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T10:41:23.059Z"
-  },
-  {
-   "first_seen": "2026-11-30T03:16:11.807Z",
-   "id": "40112213",
-   "ids": [
-    "40112213",
-    "40104530"
-   ],
-   "title": "Accel-backed Indian AI app builder Rocket to shut down",
-   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-11-30 00:40:28",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "AI app builder Rocket.new to shut down on December 31",
-     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
-    }
-   ],
-   "queries": [
-    "Accel-backed Indian",
-    "accel-backed indian rocket ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-11-30T09:16:40.046Z"
-  },
-  {
-   "first_seen": "2026-11-30T17:21:02.909Z",
-   "id": "40123973",
-   "ids": [
-    "40123973",
-    "40121337"
-   ],
-   "title": "Google to Add Separate AI Training Opt-Out for Search",
-   "url": "https://thedefiant.io/frontier/ai/google-to-add-separate-ai-training-opt-out-for-search",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-11-30 17:01:25",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Google adds opt-out from training AI models on your Search and Maps activity",
-     "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
-    }
-   ],
-   "queries": [
-    "Add Separate",
-    "google add separate training"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-01T05:43:43.394Z"
-  },
-  {
    "first_seen": "2026-12-01T07:23:08.415Z",
    "id": "40125871",
    "ids": [
@@ -745,6 +393,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T07:23:12.412Z"
+  },
+  {
+   "first_seen": "2026-12-01T10:15:43.031Z",
+   "id": "40137672",
+   "ids": [
+    "40137672",
+    "40136988"
+   ],
+   "title": "Reonic raises €40M to put AI agents to work for installers",
+   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-01 07:00:27",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "eu-tech-eu",
+     "title": "AI operating system for installers Reonic raises €40M",
+     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+    }
+   ],
+   "queries": [
+    "reonic 40m ai operating"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-01T10:41:16.004Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -1010,6 +688,110 @@
    "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
+   "first_seen": "2026-12-01T04:56:31.389Z",
+   "id": "40127579",
+   "ids": [
+    "40127579",
+    "40133996"
+   ],
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-11-30 20:38:01",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough",
+     "url": "https://2tinteractive.com/watch/episodes/5785/"
+    }
+   ],
+   "queries": [
+    "Anthropic's Claude",
+    "anthropic claude bitcoin ethereum"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ICfSrfYSoGU",
+     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
+     "title": "How Anthropic Gives Claude Memory",
+     "channel": "",
+     "views": 14000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:euNGZjGEPdY",
+     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
+     "title": "Anthropic denies Claude sabotage",
+     "channel": "",
+     "views": 139,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5od494KODZk",
+     "url": "https://www.youtube.com/watch?v=5od494KODZk",
+     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
+     "channel": "Altcoin Media",
+     "views": 33,
+     "age_hours": 12,
+     "relevance": 0.5,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:D5lmhKlaJJw",
+     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
+     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:beau-iSECZ4",
+     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CWrgYObcmQw",
+     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
+     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T11:14:52.763Z"
+  },
+  {
    "first_seen": "2026-11-30T19:35:36.993Z",
    "id": "40126518",
    "ids": [
@@ -1223,6 +1005,109 @@
    "searched_at": "2026-11-30T23:50:04.285Z"
   },
   {
+   "first_seen": "2026-12-01T05:18:18.264Z",
+   "id": "40134175",
+   "ids": [
+    "40134175",
+    "40124610"
+   ],
+   "title": "Anthropic plans post-quantum encryption announcement: sources",
+   "url": "https://www.techinasia.com/news/anthropic-plans-postquantum-encryption-announcement-sources",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-01 01:13:57",
+   "story_sources": 2,
+   "score_norm": 55,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic plans post-quantum encryption announcement, Reuters reports",
+     "url": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement"
+    }
+   ],
+   "queries": [
+    "anthropic plans post-quantum encryption"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1HllroE3l0A",
+     "url": "https://www.youtube.com/shorts/1HllroE3l0A",
+     "title": "Claude Just Targeted \"Unbreakable\" Post-Quantum Encryption… Then Anthropic Paused",
+     "channel": "",
+     "views": 226,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Bt9k20Zp4jg",
+     "url": "https://www.youtube.com/shorts/Bt9k20Zp4jg",
+     "title": "Anthropic Post-Quantum Encryption Attack: What It Means",
+     "channel": "",
+     "views": 147,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Y5IlBmRhJlE",
+     "url": "https://www.youtube.com/shorts/Y5IlBmRhJlE",
+     "title": "ANTHROPIC PREPARES POST QUANTUM ENCRYPTION SECURITY ANNOUNCEMENT",
+     "channel": "",
+     "views": 80,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:v8BK5yDLEuo",
+     "url": "https://www.youtube.com/shorts/v8BK5yDLEuo",
+     "title": "Anthropic Breaks Post-Quantum Encryption: Quasipolynomial Lattice Attack",
+     "channel": "",
+     "views": 46,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nib3da0-i6Q",
+     "url": "https://www.youtube.com/shorts/nib3da0-i6Q",
+     "title": "Anthropic Post-Quantum Encryption Announcement: What We Know #Shorts",
+     "channel": "",
+     "views": 25,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p1B_jz11WPE",
+     "url": "https://www.youtube.com/shorts/p1B_jz11WPE",
+     "title": "Anthropic's AI found a quantum attack on post-quantum encryption. #Shorts",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T05:43:36.820Z"
+  },
+  {
    "first_seen": "2026-11-30T21:11:17.568Z",
    "id": "40128097",
    "ids": [
@@ -1265,6 +1150,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T21:11:25.008Z"
+  },
+  {
+   "first_seen": "2026-11-30T22:12:36.973Z",
+   "id": "40128934",
+   "ids": [
+    "40128934",
+    "40128563"
+   ],
+   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
+   "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
+   "source_id": "crypto-decrypt",
+   "published_ts": "2026-11-30 21:26:02",
+   "story_sources": 2,
+   "score_norm": 53,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic delays its next model and asks Congress for an AI speed limit",
+     "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"
+    }
+   ],
+   "queries": [
+    "Anthropic Delays Its Next",
+    "anthropic delays next training"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:8FZPXup49MQ",
+     "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
+     "title": "Anthropic Just Delayed the Next Claude",
+     "channel": "Nate Herk | AI Automation",
+     "views": 33226,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 1846
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vQx0NAkGtnQ",
+     "url": "https://www.youtube.com/shorts/vQx0NAkGtnQ",
+     "title": "Anthropic Just Delayed the Next Claude Model",
+     "channel": "",
+     "views": 30000,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:dCJoYpJRCQE",
+     "url": "https://www.youtube.com/watch?v=dCJoYpJRCQE",
+     "title": "Anthropic delays next AI model for safety reasons",
+     "channel": "CBS News",
+     "views": 7107,
+     "age_hours": 11,
+     "relevance": 0.71,
+     "velocity": 646
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UTwPxguWziY",
+     "url": "https://www.youtube.com/watch?v=UTwPxguWziY",
+     "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+     "channel": "Bloomberg Podcasts",
+     "views": 5263,
+     "age_hours": 12,
+     "relevance": 0.5,
+     "velocity": 439
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:SXTZ59aQ8cI",
+     "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
+     "title": "Anthropic delays model for safety: What you need to know",
+     "channel": "CNBC Television",
+     "views": 5237,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 349
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:udIB2OVQPOM",
+     "url": "https://www.youtube.com/watch?v=udIB2OVQPOM",
+     "title": "Anthropic Pauses New AI Model Release, Delays Next Model's Pre-Training To January | N18G",
+     "channel": "CNBC-TV18",
+     "views": 333,
+     "age_hours": 6,
+     "relevance": 0.5,
+     "velocity": 56
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T10:41:23.059Z"
   }
  ]
 }
