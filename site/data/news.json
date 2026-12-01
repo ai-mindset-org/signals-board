@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:41:11.732Z",
+ "generated_at": "2026-12-01T11:14:45.060Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,27 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: reonic 40m ai operating",
+   "source": "youtube: Anthropic's Claude",
    "ok": true
   },
   {
-   "source": "tiktok: reonic 40m ai operating",
+   "source": "tiktok: Anthropic's Claude",
    "ok": true
   },
   {
-   "source": "youtube: Anthropic Delays Its Next",
+   "source": "youtube: anthropic claude bitcoin ethereum",
    "ok": true
   },
   {
-   "source": "tiktok: Anthropic Delays Its Next",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic delays next training",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic delays next training",
+   "source": "tiktok: anthropic claude bitcoin ethereum",
    "ok": true
   }
  ],
@@ -315,17 +307,17 @@
     "40137672",
     "40136988"
    ],
-   "title": "AI operating system for installers Reonic raises €40M",
-   "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
-   "source_id": "eu-tech-eu",
-   "published_ts": "2026-12-01 07:20:00",
+   "title": "Reonic raises €40M to put AI agents to work for installers",
+   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-01 07:00:27",
    "story_sources": 2,
    "score_norm": 91,
    "related_news": [
     {
-     "source_id": "eu-tnw",
-     "title": "Reonic raises €40M to put AI agents to work for installers",
-     "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers"
+     "source_id": "eu-tech-eu",
+     "title": "AI operating system for installers Reonic raises €40M",
+     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
     }
    ],
    "queries": [
@@ -350,7 +342,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-11-30 20:38:01",
    "story_sources": 2,
-   "score_norm": 88,
+   "score_norm": 89,
    "related_news": [
     {
      "source_id": "hn",
@@ -382,7 +374,55 @@
      "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
      "title": "Anthropic denies Claude sabotage",
      "channel": "",
-     "views": 117,
+     "views": 139,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5od494KODZk",
+     "url": "https://www.youtube.com/watch?v=5od494KODZk",
+     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
+     "channel": "Altcoin Media",
+     "views": 33,
+     "age_hours": 12,
+     "relevance": 0.5,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:D5lmhKlaJJw",
+     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
+     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:beau-iSECZ4",
+     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CWrgYObcmQw",
+     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
+     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
+     "channel": "",
+     "views": 3,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -392,7 +432,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-01T04:56:38.767Z"
+   "searched_at": "2026-12-01T11:14:52.763Z"
   },
   {
    "first_seen": "2026-12-01T05:18:18.264Z",
@@ -509,7 +549,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-11-30 21:26:02",
    "story_sources": 2,
-   "score_norm": 76,
+   "score_norm": 77,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -675,7 +715,7 @@
    "source_id": "import-ai",
    "published_ts": "2026-11-30 13:31:36",
    "story_sources": 2,
-   "score_norm": 66,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "x-importai-substack",
