@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:23:08.415Z",
+ "generated_at": "2026-12-01T07:45:22.655Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,17 +9,8 @@
  },
  "search_report": [
   {
-   "source": "youtube: import 483 google ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: import 483 google ai",
-   "ok": true
-  },
-  {
    "source": "youtube: AI-native Docs",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: AI-native Docs",
@@ -27,8 +18,7 @@
   },
   {
    "source": "youtube: amazon ai-native docs sheets",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: amazon ai-native docs sheets",
@@ -402,7 +392,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-11-30 21:26:02",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -734,7 +724,7 @@
      "url": "https://www.youtube.com/shorts/Uwndh6Oqh1k",
      "title": "Amazon launches AI Docs, Sheets and Slides where the AI gets its own cursor",
      "channel": "",
-     "views": 103,
+     "views": 109,
      "age_hours": null,
      "relevance": 0.56,
      "velocity": null
@@ -742,14 +732,14 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:01dS9Y3ctP4",
-     "url": "https://www.youtube.com/watch?v=01dS9Y3ctP4",
-     "title": "Amazon Launches AI-Native Docs, Sheets, and Slides to Challenge Microsoft and Google",
-     "channel": "Signal Brief",
-     "views": 2,
-     "age_hours": 1,
-     "relevance": 1,
-     "velocity": 2
+     "id": "youtube:V_-2G3VwbwQ",
+     "url": "https://www.youtube.com/watch?v=V_-2G3VwbwQ",
+     "title": "Can Amazon's AWS Quick Break Microsoft 365's Enterprise Lock-In? | Docs, Sheets & Slides",
+     "channel": "Asset Guardian Global",
+     "views": 19,
+     "age_hours": 6,
+     "relevance": 0.56,
+     "velocity": 3
     },
     {
      "platform": "youtube",
@@ -758,7 +748,7 @@
      "url": "https://www.youtube.com/shorts/mdCFQKGiEZU",
      "title": "Amazon Launches AI Office Tools: Quick Docs, Sheets & Slides 📄 AI News #Shorts",
      "channel": "",
-     "views": 56,
+     "views": 62,
      "age_hours": null,
      "relevance": 0.56,
      "velocity": null
@@ -770,7 +760,7 @@
      "url": "https://www.youtube.com/shorts/jVNz4AM7TA0",
      "title": "AWS Quick Adds AI-Native Docs, Sheets and Slides for Agents",
      "channel": "",
-     "views": 50,
+     "views": 56,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -782,29 +772,29 @@
      "url": "https://www.youtube.com/shorts/Xesn_kgLLrE",
      "title": "Amazon just took aim at Microsoft Office with AI Docs, Sheets and Slides #Shorts",
      "channel": "",
-     "views": 48,
+     "views": 53,
      "age_hours": null,
      "relevance": 0.56,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:VGenVq4c65A",
-     "url": "https://www.youtube.com/shorts/VGenVq4c65A",
-     "title": "Amazon adds Docs, Sheets and Slides to AWS Quick to challenge Microsoft 365 #Shorts",
-     "channel": "",
-     "views": 31,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:01dS9Y3ctP4",
+     "url": "https://www.youtube.com/watch?v=01dS9Y3ctP4",
+     "title": "Amazon Launches AI-Native Docs, Sheets, and Slides to Challenge Microsoft and Google",
+     "channel": "Signal Brief",
+     "views": 9,
+     "age_hours": 7,
+     "relevance": 1,
+     "velocity": 1
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T01:12:04.998Z"
+   "searched_at": "2026-12-01T07:45:30.090Z"
   },
   {
    "first_seen": "2026-11-30T14:13:12.477Z",
