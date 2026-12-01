@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T12:22:11.382Z",
+ "generated_at": "2026-12-01T13:16:40.264Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: uk cyberattack welfare department",
+   "ok": true
+  },
+  {
+   "source": "tiktok: uk cyberattack welfare department",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -235,7 +244,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-01 08:34:18",
    "story_sources": 3,
-   "score_norm": 92,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "x-dailyai",
@@ -443,6 +452,97 @@
    "searched_at": "2026-12-01T11:51:09.986Z"
   },
   {
+   "first_seen": "2026-11-30T18:38:02.307Z",
+   "id": "40125533",
+   "ids": [
+    "40125533",
+    "40124959"
+   ],
+   "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-11-30 17:28:24",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools'",
+     "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham"
+    }
+   ],
+   "queries": [
+    "uk cyberattack welfare department"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:uIauUpanz0E",
+     "url": "https://www.youtube.com/watch?v=uIauUpanz0E",
+     "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
+     "channel": "euronews",
+     "views": 12110,
+     "age_hours": 17,
+     "relevance": 0.6,
+     "velocity": 712
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GjKeyy4oxwY",
+     "url": "https://www.youtube.com/watch?v=GjKeyy4oxwY",
+     "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
+     "channel": "euronews",
+     "views": 4178,
+     "age_hours": 17,
+     "relevance": 0.6,
+     "velocity": 246
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:_aHlgV9UDdc",
+     "url": "https://www.youtube.com/watch?v=_aHlgV9UDdc",
+     "title": "UK Pensions Department Hit by Major Cyberattack | WION",
+     "channel": "WION",
+     "views": 2474,
+     "age_hours": 48,
+     "relevance": 0.6,
+     "velocity": 52
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JfnuJ3s39Fc",
+     "url": "https://www.youtube.com/watch?v=JfnuJ3s39Fc",
+     "title": "UK's Largest Government Department Hit by Cyberattack",
+     "channel": "EverydaySpy",
+     "views": 862,
+     "age_hours": 48,
+     "relevance": 0.6,
+     "velocity": 18
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:VKBEI3euVrs",
+     "url": "https://www.youtube.com/watch?v=VKBEI3euVrs",
+     "title": "AI cyberattack knocks UK welfare services offline",
+     "channel": "TechBiz English",
+     "views": 1,
+     "age_hours": 13,
+     "relevance": 0.6,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T13:16:44.401Z"
+  },
+  {
    "first_seen": "2026-11-30T03:16:11.807Z",
    "id": "40112213",
    "ids": [
@@ -472,97 +572,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-11-30T09:16:40.046Z"
-  },
-  {
-   "first_seen": "2026-11-30T18:38:02.307Z",
-   "id": "40125533",
-   "ids": [
-    "40125533",
-    "40124959"
-   ],
-   "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
-   "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-11-30 17:28:24",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools'",
-     "url": "https://www.euronews.com/2026/11/30/cyberattack-on-uk-welfare-ministry-was-enabled-using-ai-tools-says-burnham"
-    }
-   ],
-   "queries": [
-    "uk cyberattack welfare department"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:uIauUpanz0E",
-     "url": "https://www.youtube.com/watch?v=uIauUpanz0E",
-     "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
-     "channel": "euronews",
-     "views": 10877,
-     "age_hours": 11,
-     "relevance": 0.6,
-     "velocity": 989
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:GjKeyy4oxwY",
-     "url": "https://www.youtube.com/watch?v=GjKeyy4oxwY",
-     "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
-     "channel": "euronews",
-     "views": 3031,
-     "age_hours": 11,
-     "relevance": 0.6,
-     "velocity": 276
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:_aHlgV9UDdc",
-     "url": "https://www.youtube.com/watch?v=_aHlgV9UDdc",
-     "title": "UK Pensions Department Hit by Major Cyberattack | WION",
-     "channel": "WION",
-     "views": 2471,
-     "age_hours": 48,
-     "relevance": 0.6,
-     "velocity": 51
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JfnuJ3s39Fc",
-     "url": "https://www.youtube.com/watch?v=JfnuJ3s39Fc",
-     "title": "UK's Largest Government Department Hit by Cyberattack",
-     "channel": "EverydaySpy",
-     "views": 828,
-     "age_hours": 24,
-     "relevance": 0.6,
-     "velocity": 35
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:VKBEI3euVrs",
-     "url": "https://www.youtube.com/watch?v=VKBEI3euVrs",
-     "title": "AI cyberattack knocks UK welfare services offline",
-     "channel": "TechBiz English",
-     "views": 1,
-     "age_hours": 7,
-     "relevance": 0.6,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T06:56:26.465Z"
   },
   {
    "first_seen": "2026-12-01T07:23:08.415Z",
@@ -741,6 +750,110 @@
    "searched_at": "2026-12-01T06:56:29.997Z"
   },
   {
+   "first_seen": "2026-12-01T04:56:31.389Z",
+   "id": "40127579",
+   "ids": [
+    "40127579",
+    "40133996"
+   ],
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-11-30 20:38:01",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough",
+     "url": "https://2tinteractive.com/watch/episodes/5785/"
+    }
+   ],
+   "queries": [
+    "Anthropic's Claude",
+    "anthropic claude bitcoin ethereum"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ICfSrfYSoGU",
+     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
+     "title": "How Anthropic Gives Claude Memory",
+     "channel": "",
+     "views": 14000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:euNGZjGEPdY",
+     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
+     "title": "Anthropic denies Claude sabotage",
+     "channel": "",
+     "views": 139,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5od494KODZk",
+     "url": "https://www.youtube.com/watch?v=5od494KODZk",
+     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
+     "channel": "Altcoin Media",
+     "views": 33,
+     "age_hours": 12,
+     "relevance": 0.5,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:D5lmhKlaJJw",
+     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
+     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:beau-iSECZ4",
+     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CWrgYObcmQw",
+     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
+     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T11:14:52.763Z"
+  },
+  {
    "first_seen": "2026-11-30T18:49:35.544Z",
    "id": "40120322",
    "ids": [
@@ -899,110 +1012,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-11-30T14:13:20.489Z"
-  },
-  {
-   "first_seen": "2026-12-01T04:56:31.389Z",
-   "id": "40127579",
-   "ids": [
-    "40127579",
-    "40133996"
-   ],
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-11-30 20:38:01",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough",
-     "url": "https://2tinteractive.com/watch/episodes/5785/"
-    }
-   ],
-   "queries": [
-    "Anthropic's Claude",
-    "anthropic claude bitcoin ethereum"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ICfSrfYSoGU",
-     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
-     "title": "How Anthropic Gives Claude Memory",
-     "channel": "",
-     "views": 14000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:euNGZjGEPdY",
-     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
-     "title": "Anthropic denies Claude sabotage",
-     "channel": "",
-     "views": 139,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5od494KODZk",
-     "url": "https://www.youtube.com/watch?v=5od494KODZk",
-     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
-     "channel": "Altcoin Media",
-     "views": 33,
-     "age_hours": 12,
-     "relevance": 0.5,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:D5lmhKlaJJw",
-     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
-     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:beau-iSECZ4",
-     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:CWrgYObcmQw",
-     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
-     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T11:14:52.763Z"
   },
   {
    "first_seen": "2026-11-30T19:35:36.993Z",
@@ -1229,7 +1238,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-01 01:13:57",
    "story_sources": 2,
-   "score_norm": 56,
+   "score_norm": 57,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1332,7 +1341,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-11-30 21:26:02",
    "story_sources": 2,
-   "score_norm": 54,
+   "score_norm": 55,
    "related_news": [
     {
      "source_id": "eu-tnw",
