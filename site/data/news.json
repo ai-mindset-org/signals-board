@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:15:43.031Z",
+ "generated_at": "2026-12-01T10:41:11.732Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -10,11 +10,26 @@
  "search_report": [
   {
    "source": "youtube: reonic 40m ai operating",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: reonic 40m ai operating",
+   "ok": true
+  },
+  {
+   "source": "youtube: Anthropic Delays Its Next",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Anthropic Delays Its Next",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic delays next training",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic delays next training",
    "ok": true
   }
  ],
@@ -214,7 +229,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-11-30 17:28:24",
    "story_sources": 2,
-   "score_norm": 96,
+   "score_norm": 97,
    "related_news": [
     {
      "source_id": "hn",
@@ -312,7 +327,16 @@
      "title": "Reonic raises €40M to put AI agents to work for installers",
      "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers"
     }
-   ]
+   ],
+   "queries": [
+    "reonic 40m ai operating"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-01T10:41:16.004Z"
   },
   {
    "first_seen": "2026-12-01T04:56:31.389Z",
@@ -382,7 +406,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-01 01:13:57",
    "story_sources": 2,
-   "score_norm": 79,
+   "score_norm": 80,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -505,10 +529,34 @@
      "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
      "title": "Anthropic Just Delayed the Next Claude",
      "channel": "Nate Herk | AI Automation",
-     "views": 28437,
-     "age_hours": 12,
+     "views": 33226,
+     "age_hours": 18,
      "relevance": 0.5,
-     "velocity": 2370
+     "velocity": 1846
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vQx0NAkGtnQ",
+     "url": "https://www.youtube.com/shorts/vQx0NAkGtnQ",
+     "title": "Anthropic Just Delayed the Next Claude Model",
+     "channel": "",
+     "views": 30000,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:dCJoYpJRCQE",
+     "url": "https://www.youtube.com/watch?v=dCJoYpJRCQE",
+     "title": "Anthropic delays next AI model for safety reasons",
+     "channel": "CBS News",
+     "views": 7107,
+     "age_hours": 11,
+     "relevance": 0.71,
+     "velocity": 646
     },
     {
      "platform": "youtube",
@@ -517,10 +565,10 @@
      "url": "https://www.youtube.com/watch?v=UTwPxguWziY",
      "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
      "channel": "Bloomberg Podcasts",
-     "views": 4105,
-     "age_hours": 6,
+     "views": 5263,
+     "age_hours": 12,
      "relevance": 0.5,
-     "velocity": 684
+     "velocity": 439
     },
     {
      "platform": "youtube",
@@ -529,53 +577,29 @@
      "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
      "title": "Anthropic delays model for safety: What you need to know",
      "channel": "CNBC Television",
-     "views": 4532,
-     "age_hours": 9,
+     "views": 5237,
+     "age_hours": 15,
      "relevance": 0.5,
-     "velocity": 504
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mOV6s2BLJ1U",
-     "url": "https://www.youtube.com/shorts/mOV6s2BLJ1U",
-     "title": "Anthropic Just Delayed Its Next AI Model. It Says Nothing Went Wrong",
-     "channel": "",
-     "views": 168,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "velocity": 349
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:u6tJ2VlSAB4",
-     "url": "https://www.youtube.com/watch?v=u6tJ2VlSAB4",
-     "title": "Anthropic delays next AI models over safety and security concerns",
-     "channel": "KGW News",
-     "views": 13,
-     "age_hours": 3,
+     "id": "youtube:udIB2OVQPOM",
+     "url": "https://www.youtube.com/watch?v=udIB2OVQPOM",
+     "title": "Anthropic Pauses New AI Model Release, Delays Next Model's Pre-Training To January | N18G",
+     "channel": "CNBC-TV18",
+     "views": 333,
+     "age_hours": 6,
      "relevance": 0.5,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NvaIVlL8XrE",
-     "url": "https://www.youtube.com/shorts/NvaIVlL8XrE",
-     "title": "Anthropic delays the training of its latest AI model over safety concerns (AP Story)",
-     "channel": "",
-     "views": 48,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "velocity": 56
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-01T04:18:35.373Z"
+   "searched_at": "2026-12-01T10:41:23.059Z"
   },
   {
    "first_seen": "2026-11-30T03:16:11.807Z",
@@ -620,7 +644,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-11-30 17:01:25",
    "story_sources": 2,
-   "score_norm": 68,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "hn",
