@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:15:08.274Z",
+ "generated_at": "2026-12-01T22:29:32.890Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -10,8 +10,7 @@
  "search_report": [
   {
    "source": "youtube: Las Vegas",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: Las Vegas",
@@ -19,8 +18,7 @@
   },
   {
    "source": "youtube: las vegas 12 24",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: las vegas 12 24",
@@ -28,8 +26,7 @@
   },
   {
    "source": "youtube: openai 20 struggles close",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: openai 20 struggles close",
@@ -37,8 +34,7 @@
   },
   {
    "source": "youtube: anthropic ai finds theoretical",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: anthropic ai finds theoretical",
@@ -479,13 +475,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:LyptLlynAqU",
-     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
-     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
+     "id": "youtube:wPVylHcnMLY",
+     "url": "https://www.youtube.com/shorts/wPVylHcnMLY",
+     "title": "Las Vegas culture #standupcomedy",
      "channel": "",
-     "views": 10000,
+     "views": 44000,
      "age_hours": null,
-     "relevance": 0.6,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -495,10 +491,22 @@
      "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
      "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
      "channel": "United States Attorneys",
-     "views": 161,
-     "age_hours": 1,
+     "views": 2760,
+     "age_hours": 8,
      "relevance": 0.62,
-     "velocity": 161
+     "velocity": 345
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LyptLlynAqU",
+     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
+     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
+     "channel": "",
+     "views": 11000,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
     },
     {
      "platform": "youtube",
@@ -507,10 +515,10 @@
      "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
      "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
      "channel": "News 3 Las Vegas",
-     "views": 1180,
-     "age_hours": 10,
+     "views": 2279,
+     "age_hours": 16,
      "relevance": 0.64,
-     "velocity": 118
+     "velocity": 142
     },
     {
      "platform": "youtube",
@@ -519,10 +527,10 @@
      "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
      "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
      "channel": "8 News Now — Las Vegas",
-     "views": 1374,
-     "age_hours": 14,
+     "views": 1907,
+     "age_hours": 21,
      "relevance": 0.73,
-     "velocity": 98
+     "velocity": 91
     },
     {
      "platform": "youtube",
@@ -531,7 +539,7 @@
      "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
      "title": "Enchant Christmas in Las Vegas 🎄✨",
      "channel": "",
-     "views": 1100,
+     "views": 1400,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -541,7 +549,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-01T15:52:10.358Z"
+   "searched_at": "2026-12-01T22:29:41.626Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -892,9 +900,21 @@
      "url": "https://www.youtube.com/shorts/8CWYOf1Y24U",
      "title": "Why OpenAI Can't Close a $20 Billion Round",
      "channel": "",
-     "views": 280,
+     "views": 1000,
      "age_hours": null,
      "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jh9aqxUcrms",
+     "url": "https://www.youtube.com/shorts/jh9aqxUcrms",
+     "title": "OpenAI cut its raise to $20 billion. Now it's struggling to close even that #Shorts",
+     "channel": "",
+     "views": 216,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -904,9 +924,21 @@
      "url": "https://www.youtube.com/shorts/78baaz_Q1DM",
      "title": "OpenAI Is Struggling to Raise $20 Billion #shorts",
      "channel": "",
-     "views": 9,
+     "views": 14,
      "age_hours": null,
      "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rpbxHDAYyJY",
+     "url": "https://www.youtube.com/shorts/rpbxHDAYyJY",
+     "title": "OpenAI is struggling to close its $20 billion round after Anthropic's IPO",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.63,
      "velocity": null
     },
     {
@@ -923,38 +955,14 @@
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:W0fQ_beL58U",
-     "url": "https://www.youtube.com/watch?v=W0fQ_beL58U",
-     "title": "Struggles to close $20 billion funding round - OpenAI | Dec 1, 2026",
-     "channel": "Stocks News Daily",
-     "views": 0,
-     "age_hours": 0.35,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:31oa4t5V00k",
-     "url": "https://www.youtube.com/shorts/31oa4t5V00k",
-     "title": "OpenAI Is Struggling to Close $20 Billion Funding Round, Financial Times Reports",
+     "id": "youtube:G2PDfJBYRKk",
+     "url": "https://www.youtube.com/shorts/G2PDfJBYRKk",
+     "title": "Why Can't OpenAI Close Its $20 Billion Round?",
      "channel": "",
-     "views": 0,
+     "views": 1,
      "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mi4iqvFbYzY",
-     "url": "https://www.youtube.com/shorts/mi4iqvFbYzY",
-     "title": "OpenAI Can't Fill a $20 Billion Round? #Shorts",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.57,
+     "relevance": 0.83,
      "velocity": null
     }
    ],
@@ -962,7 +970,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T15:52:13.876Z"
+   "searched_at": "2026-12-01T22:29:45.343Z"
   },
   {
    "first_seen": "2026-12-01T09:18:05.356Z",
@@ -996,15 +1004,27 @@
    "videos": [
     {
      "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rKPfqKrcS2c",
+     "url": "https://www.youtube.com/shorts/rKPfqKrcS2c",
+     "title": "What Anthropic's AI Really Found in Encryption",
+     "channel": "",
+     "views": 848,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
      "kind": "видео",
      "id": "youtube:USeIznuU-qk",
      "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
      "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
      "channel": "US Trends Daily",
-     "views": 54,
-     "age_hours": 17,
+     "views": 59,
+     "age_hours": 24,
      "relevance": 0.71,
-     "velocity": 3
+     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -1013,8 +1033,8 @@
      "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
      "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
      "channel": "Toravo",
-     "views": 16,
-     "age_hours": 10,
+     "views": 34,
+     "age_hours": 17,
      "relevance": 0.57,
      "velocity": 2
     },
@@ -1025,17 +1045,41 @@
      "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
      "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
      "channel": "Chista AI News",
-     "views": 1,
-     "age_hours": 0.85,
+     "views": 7,
+     "age_hours": 7,
      "relevance": 0.86,
      "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fE4frm0T9GM",
+     "url": "https://www.youtube.com/shorts/fE4frm0T9GM",
+     "title": "Anthropic's AI finds theoretical encryption attack | 4 papers out",
+     "channel": "",
+     "views": 33,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2LCgW2nukAQ",
+     "url": "https://www.youtube.com/shorts/2LCgW2nukAQ",
+     "title": "Anthropic AI Finds Theoretical Quantum Attack On Lattice Problem",
+     "channel": "",
+     "views": 26,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T15:52:17.391Z"
+   "searched_at": "2026-12-01T22:29:48.984Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
