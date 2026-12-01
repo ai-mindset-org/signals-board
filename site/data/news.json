@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T19:12:26.580Z",
+ "generated_at": "2026-12-01T20:16:04.772Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -19,8 +19,7 @@
   },
   {
    "source": "youtube: introducing dr tulu open",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: introducing dr tulu open",
@@ -28,8 +27,7 @@
   },
   {
    "source": "youtube: aws ergo adds open-weight",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: aws ergo adds open-weight",
@@ -56,7 +54,30 @@
      "title": "DR Tulu 2: an open deep research agent",
      "url": "https://allenai.org/blog/dr-tulu2"
     }
-   ]
+   ],
+   "queries": [
+    "Introducing DR Tulu 2",
+    "introducing dr tulu open"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mpDiq3DV1nQ",
+     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
+     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
+     "channel": "Nebula",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 4
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
@@ -842,27 +863,6 @@
    "searched_at": "2026-12-01T01:36:31.693Z"
   },
   {
-   "first_seen": "2026-12-01T18:45:42.889Z",
-   "id": "40146088",
-   "ids": [
-    "40146088",
-    "40147031"
-   ],
-   "title": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
-   "url": "https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads/",
-   "source_id": "siliconangle-ai",
-   "published_ts": "2026-12-01 17:45:54",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "eu-itpro",
-     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
-     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-01T15:52:02.187Z",
    "id": "40141349",
    "ids": [
@@ -874,7 +874,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-12-01 12:11:49",
    "story_sources": 2,
-   "score_norm": 60,
+   "score_norm": 61,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -964,6 +964,97 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T15:52:13.876Z"
+  },
+  {
+   "first_seen": "2026-12-01T18:45:42.889Z",
+   "id": "40146088",
+   "ids": [
+    "40146088",
+    "40147031"
+   ],
+   "title": "AWS adds open-weight AI model Ergo for agentic coding and complex workloads",
+   "url": "https://siliconangle.com/2026/12/01/aws-adds-open-weight-ai-model-ergo-for-agentic-coding-and-complex-workloads/",
+   "source_id": "siliconangle-ai",
+   "published_ts": "2026-12-01 17:45:54",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "eu-itpro",
+     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
+     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
+    }
+   ],
+   "queries": [
+    "aws ergo adds open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Jf5buUrG2y0",
+     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
+     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9YU-RjXbglc",
+     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
+     "title": "Amazon releases Ergo, a free open-weight AI model",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x_9KxwUokGM",
+     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
+     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:FtX-0rEBLC8",
+     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
+     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:20sNcPQV4uU",
+     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
+     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
+     "channel": "AIPopDB",
+     "views": 0,
+     "age_hours": 1,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:15.588Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
@@ -1068,6 +1159,79 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T10:41:23.059Z"
+  },
+  {
+   "first_seen": "2026-12-01T09:18:05.356Z",
+   "id": "40136986",
+   "ids": [
+    "40136986",
+    "40135774",
+    "40139379"
+   ],
+   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-01 08:03:31",
+   "story_sources": 3,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+    },
+    {
+     "source_id": "hn",
+     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+    }
+   ],
+   "queries": [
+    "anthropic ai finds theoretical"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:USeIznuU-qk",
+     "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
+     "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
+     "channel": "US Trends Daily",
+     "views": 54,
+     "age_hours": 17,
+     "relevance": 0.71,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EWa01ZQltIA",
+     "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
+     "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
+     "channel": "Toravo",
+     "views": 16,
+     "age_hours": 10,
+     "relevance": 0.57,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LKmQey2Macw",
+     "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
+     "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
+     "channel": "Chista AI News",
+     "views": 1,
+     "age_hours": 0.85,
+     "relevance": 0.86,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T15:52:17.391Z"
   },
   {
    "first_seen": "2026-11-30T13:37:25.585Z",
@@ -1226,79 +1390,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T23:50:04.285Z"
-  },
-  {
-   "first_seen": "2026-12-01T09:18:05.356Z",
-   "id": "40136986",
-   "ids": [
-    "40136986",
-    "40135774",
-    "40139379"
-   ],
-   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
-   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-01 08:03:31",
-   "story_sources": 3,
-   "score_norm": 58,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
-     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
-    },
-    {
-     "source_id": "hn",
-     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
-    }
-   ],
-   "queries": [
-    "anthropic ai finds theoretical"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:USeIznuU-qk",
-     "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
-     "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
-     "channel": "US Trends Daily",
-     "views": 54,
-     "age_hours": 17,
-     "relevance": 0.71,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:EWa01ZQltIA",
-     "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
-     "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
-     "channel": "Toravo",
-     "views": 16,
-     "age_hours": 10,
-     "relevance": 0.57,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LKmQey2Macw",
-     "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
-     "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
-     "channel": "Chista AI News",
-     "views": 1,
-     "age_hours": 0.85,
-     "relevance": 0.86,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T15:52:17.391Z"
   },
   {
    "first_seen": "2026-12-01T05:18:18.264Z",
