@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:53:14.539Z",
+ "generated_at": "2026-12-01T18:19:06.263Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,27 +9,12 @@
  },
  "search_report": [
   {
-   "source": "youtube: Project C2",
-   "ok": true
+   "source": "youtube: google lets keep search",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
-   "source": "tiktok: Project C2",
-   "ok": true
-  },
-  {
-   "source": "youtube: aws project c2 launches",
-   "ok": true
-  },
-  {
-   "source": "tiktok: aws project c2 launches",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai 20b reportedly struggles",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai 20b reportedly struggles",
+   "source": "tiktok: google lets keep search",
    "ok": true
   }
  ],
@@ -242,7 +227,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-12-01 12:11:49",
    "story_sources": 2,
-   "score_norm": 92,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -346,7 +331,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-01 08:03:31",
    "story_sources": 3,
-   "score_norm": 88,
+   "score_norm": 89,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -847,6 +832,27 @@
    "searched_at": "2026-12-01T07:23:12.412Z"
   },
   {
+   "first_seen": "2026-12-01T18:19:06.263Z",
+   "id": "40139380",
+   "ids": [
+    "40139380",
+    "40146621"
+   ],
+   "title": "Google lets you keep search history without training its AI",
+   "url": "https://dailyai.com/2026/12/google-lets-you-keep-search-history-without-training-its-ai/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-01 07:15:18",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "africa-techcityng",
+     "title": "Google adds a way to keep your Search history out of AI training",
+     "url": "https://www.techcityng.com/google-search-history-ai-training/"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-01T06:27:26.878Z",
    "id": "40134820",
    "ids": [
@@ -1214,6 +1220,36 @@
    "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
+   "first_seen": "2026-12-01T10:15:43.031Z",
+   "id": "40137672",
+   "ids": [
+    "40137672",
+    "40136988"
+   ],
+   "title": "Reonic raises €40M to put AI agents to work for installers",
+   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-01 07:00:27",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "eu-tech-eu",
+     "title": "AI operating system for installers Reonic raises €40M",
+     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+    }
+   ],
+   "queries": [
+    "reonic 40m raises put"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-01T16:52:22.618Z"
+  },
+  {
    "first_seen": "2026-11-30T19:35:36.993Z",
    "id": "40126518",
    "ids": [
@@ -1267,36 +1303,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T01:36:31.693Z"
-  },
-  {
-   "first_seen": "2026-12-01T10:15:43.031Z",
-   "id": "40137672",
-   "ids": [
-    "40137672",
-    "40136988"
-   ],
-   "title": "Reonic raises €40M to put AI agents to work for installers",
-   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-01 07:00:27",
-   "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "eu-tech-eu",
-     "title": "AI operating system for installers Reonic raises €40M",
-     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
-    }
-   ],
-   "queries": [
-    "reonic 40m raises put"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-01T16:52:22.618Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
