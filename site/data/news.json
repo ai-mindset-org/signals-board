@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:18:27.598Z",
+ "generated_at": "2026-12-01T04:56:31.389Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,20 @@
  },
  "search_report": [
   {
-   "source": "youtube: Anthropic Delays Its Next",
+   "source": "youtube: Anthropic's Claude",
    "ok": true
   },
   {
-   "source": "tiktok: Anthropic Delays Its Next",
+   "source": "tiktok: Anthropic's Claude",
    "ok": true
   },
   {
-   "source": "youtube: anthropic delays next training",
-   "ok": true
+   "source": "youtube: anthropic claude bitcoin ethereum",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
-   "source": "tiktok: anthropic delays next training",
+   "source": "tiktok: anthropic claude bitcoin ethereum",
    "ok": true
   }
  ],
@@ -220,6 +221,62 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-29T15:35:42.064Z"
+  },
+  {
+   "first_seen": "2026-12-01T04:56:31.389Z",
+   "id": "40127579",
+   "ids": [
+    "40127579",
+    "40133996"
+   ],
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-11-30 20:38:01",
+   "story_sources": 2,
+   "score_norm": 92,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough",
+     "url": "https://2tinteractive.com/watch/episodes/5785/"
+    }
+   ],
+   "queries": [
+    "Anthropic's Claude",
+    "anthropic claude bitcoin ethereum"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ICfSrfYSoGU",
+     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
+     "title": "How Anthropic Gives Claude Memory",
+     "channel": "",
+     "views": 14000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:euNGZjGEPdY",
+     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
+     "title": "Anthropic denies Claude sabotage",
+     "channel": "",
+     "views": 117,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T04:56:38.767Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
