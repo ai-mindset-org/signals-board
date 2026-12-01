@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:18:05.356Z",
+ "generated_at": "2026-12-01T09:43:38.902Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -10,8 +10,7 @@
  "search_report": [
   {
    "source": "youtube: anthropic claude found theoretical",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: anthropic claude found theoretical",
@@ -38,7 +37,65 @@
      "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
      "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
     }
-   ]
+   ],
+   "queries": [
+    "anthropic claude found theoretical"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UubHqYSEnLc",
+     "url": "https://www.youtube.com/shorts/UubHqYSEnLc",
+     "title": "Anthropic Admitted This About Claude #shorts",
+     "channel": "",
+     "views": 144,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yWomMOJZtfs",
+     "url": "https://www.youtube.com/shorts/yWomMOJZtfs",
+     "title": "Anthropic’s Claude Just Found New Post-Quantum Crypto Math #ai #quantum #anthropic",
+     "channel": "",
+     "views": 131,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:71_LuY_twtc",
+     "url": "https://www.youtube.com/shorts/71_LuY_twtc",
+     "title": "Anthropic says its unreleased Claude models found a new theoretical attack on lattice-based...",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wJoucdw0uYY",
+     "url": "https://www.youtube.com/shorts/wJoucdw0uYY",
+     "title": "Anthropic says unreleased Claude models found a theoretical attack on post-quantum math",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T09:43:43.159Z"
   },
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
@@ -541,7 +598,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-11-30 17:01:25",
    "story_sources": 2,
-   "score_norm": 67,
+   "score_norm": 68,
    "related_news": [
     {
      "source_id": "hn",
@@ -707,6 +764,110 @@
    "searched_at": "2026-12-01T06:56:29.997Z"
   },
   {
+   "first_seen": "2026-11-30T18:49:35.544Z",
+   "id": "40120322",
+   "ids": [
+    "40120322",
+    "40125682"
+   ],
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source_id": "x-techcrunch",
+   "published_ts": "2026-11-30 13:47:50",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "engadget",
+     "title": "Amazon's AI workspace launches docs, sheets and slides apps",
+     "url": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/"
+    }
+   ],
+   "queries": [
+    "AI-native Docs",
+    "amazon ai-native docs sheets"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Uwndh6Oqh1k",
+     "url": "https://www.youtube.com/shorts/Uwndh6Oqh1k",
+     "title": "Amazon launches AI Docs, Sheets and Slides where the AI gets its own cursor",
+     "channel": "",
+     "views": 109,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:V_-2G3VwbwQ",
+     "url": "https://www.youtube.com/watch?v=V_-2G3VwbwQ",
+     "title": "Can Amazon's AWS Quick Break Microsoft 365's Enterprise Lock-In? | Docs, Sheets & Slides",
+     "channel": "Asset Guardian Global",
+     "views": 19,
+     "age_hours": 6,
+     "relevance": 0.56,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mdCFQKGiEZU",
+     "url": "https://www.youtube.com/shorts/mdCFQKGiEZU",
+     "title": "Amazon Launches AI Office Tools: Quick Docs, Sheets & Slides 📄 AI News #Shorts",
+     "channel": "",
+     "views": 62,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jVNz4AM7TA0",
+     "url": "https://www.youtube.com/shorts/jVNz4AM7TA0",
+     "title": "AWS Quick Adds AI-Native Docs, Sheets and Slides for Agents",
+     "channel": "",
+     "views": 56,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Xesn_kgLLrE",
+     "url": "https://www.youtube.com/shorts/Xesn_kgLLrE",
+     "title": "Amazon just took aim at Microsoft Office with AI Docs, Sheets and Slides #Shorts",
+     "channel": "",
+     "views": 53,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:01dS9Y3ctP4",
+     "url": "https://www.youtube.com/watch?v=01dS9Y3ctP4",
+     "title": "Amazon Launches AI-Native Docs, Sheets, and Slides to Challenge Microsoft and Google",
+     "channel": "Signal Brief",
+     "views": 9,
+     "age_hours": 7,
+     "relevance": 1,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T07:45:30.090Z"
+  },
+  {
    "first_seen": "2026-11-30T14:13:12.477Z",
    "id": "40113221",
    "ids": [
@@ -816,110 +977,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T01:36:31.693Z"
-  },
-  {
-   "first_seen": "2026-11-30T18:49:35.544Z",
-   "id": "40120322",
-   "ids": [
-    "40120322",
-    "40125682"
-   ],
-   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
-   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
-   "source_id": "x-techcrunch",
-   "published_ts": "2026-11-30 13:47:50",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "engadget",
-     "title": "Amazon's AI workspace launches docs, sheets and slides apps",
-     "url": "https://www.engadget.com/2331109/amazon-ai-workspace-launches-docs-sheets-and-slides-apps/"
-    }
-   ],
-   "queries": [
-    "AI-native Docs",
-    "amazon ai-native docs sheets"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Uwndh6Oqh1k",
-     "url": "https://www.youtube.com/shorts/Uwndh6Oqh1k",
-     "title": "Amazon launches AI Docs, Sheets and Slides where the AI gets its own cursor",
-     "channel": "",
-     "views": 109,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:V_-2G3VwbwQ",
-     "url": "https://www.youtube.com/watch?v=V_-2G3VwbwQ",
-     "title": "Can Amazon's AWS Quick Break Microsoft 365's Enterprise Lock-In? | Docs, Sheets & Slides",
-     "channel": "Asset Guardian Global",
-     "views": 19,
-     "age_hours": 6,
-     "relevance": 0.56,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mdCFQKGiEZU",
-     "url": "https://www.youtube.com/shorts/mdCFQKGiEZU",
-     "title": "Amazon Launches AI Office Tools: Quick Docs, Sheets & Slides 📄 AI News #Shorts",
-     "channel": "",
-     "views": 62,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:jVNz4AM7TA0",
-     "url": "https://www.youtube.com/shorts/jVNz4AM7TA0",
-     "title": "AWS Quick Adds AI-Native Docs, Sheets and Slides for Agents",
-     "channel": "",
-     "views": 56,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Xesn_kgLLrE",
-     "url": "https://www.youtube.com/shorts/Xesn_kgLLrE",
-     "title": "Amazon just took aim at Microsoft Office with AI Docs, Sheets and Slides #Shorts",
-     "channel": "",
-     "views": 53,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:01dS9Y3ctP4",
-     "url": "https://www.youtube.com/watch?v=01dS9Y3ctP4",
-     "title": "Amazon Launches AI-Native Docs, Sheets, and Slides to Challenge Microsoft and Google",
-     "channel": "Signal Brief",
-     "views": 9,
-     "age_hours": 7,
-     "relevance": 1,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T07:45:30.090Z"
   },
   {
    "first_seen": "2026-11-30T13:37:25.585Z",
