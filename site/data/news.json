@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T04:56:31.389Z",
+ "generated_at": "2026-12-01T05:18:18.264Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,20 +9,12 @@
  },
  "search_report": [
   {
-   "source": "youtube: Anthropic's Claude",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Anthropic's Claude",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic claude bitcoin ethereum",
+   "source": "youtube: anthropic plans post-quantum encryption",
    "ok": false,
    "error": "fetch failed"
   },
   {
-   "source": "tiktok: anthropic claude bitcoin ethereum",
+   "source": "tiktok: anthropic plans post-quantum encryption",
    "ok": true
   }
  ],
@@ -277,6 +269,27 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T04:56:38.767Z"
+  },
+  {
+   "first_seen": "2026-12-01T05:18:18.264Z",
+   "id": "40134175",
+   "ids": [
+    "40134175",
+    "40124610"
+   ],
+   "title": "Anthropic plans post-quantum encryption announcement: sources",
+   "url": "https://www.techinasia.com/news/anthropic-plans-postquantum-encryption-announcement-sources",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-01 01:13:57",
+   "story_sources": 2,
+   "score_norm": 85,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic plans post-quantum encryption announcement, Reuters reports",
+     "url": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement"
+    }
+   ]
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
