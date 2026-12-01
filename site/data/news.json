@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T11:50:54.447Z",
+ "generated_at": "2026-12-01T12:22:11.382Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,48 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: google search let users",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google search let users",
-   "ok": true
-  },
-  {
-   "source": "youtube: Project C2",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Project C2",
-   "ok": true
-  },
-  {
-   "source": "youtube: aws project c2 launches",
-   "ok": true
-  },
-  {
-   "source": "tiktok: aws project c2 launches",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai 20b reportedly struggles",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai 20b reportedly struggles",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic plans post-quantum encryption",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic plans post-quantum encryption",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -264,6 +223,91 @@
    "searched_at": "2026-11-29T15:35:42.064Z"
   },
   {
+   "first_seen": "2026-12-01T09:18:05.356Z",
+   "id": "40136986",
+   "ids": [
+    "40136986",
+    "40135774",
+    "40139379"
+   ],
+   "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+   "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-01 08:34:18",
+   "story_sources": 3,
+   "score_norm": 92,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+     "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+    }
+   ],
+   "queries": [
+    "anthropic claude found theoretical"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UubHqYSEnLc",
+     "url": "https://www.youtube.com/shorts/UubHqYSEnLc",
+     "title": "Anthropic Admitted This About Claude #shorts",
+     "channel": "",
+     "views": 144,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yWomMOJZtfs",
+     "url": "https://www.youtube.com/shorts/yWomMOJZtfs",
+     "title": "Anthropic’s Claude Just Found New Post-Quantum Crypto Math #ai #quantum #anthropic",
+     "channel": "",
+     "views": 131,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:71_LuY_twtc",
+     "url": "https://www.youtube.com/shorts/71_LuY_twtc",
+     "title": "Anthropic says its unreleased Claude models found a new theoretical attack on lattice-based...",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wJoucdw0uYY",
+     "url": "https://www.youtube.com/shorts/wJoucdw0uYY",
+     "title": "Anthropic says unreleased Claude models found a theoretical attack on post-quantum math",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T09:43:43.159Z"
+  },
+  {
    "first_seen": "2026-12-01T11:50:54.447Z",
    "id": "40139126",
    "ids": [
@@ -430,85 +474,6 @@
    "searched_at": "2026-11-30T09:16:40.046Z"
   },
   {
-   "first_seen": "2026-12-01T09:18:05.356Z",
-   "id": "40136986",
-   "ids": [
-    "40136986",
-    "40135774"
-   ],
-   "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
-   "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-01 08:34:18",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
-    }
-   ],
-   "queries": [
-    "anthropic claude found theoretical"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:UubHqYSEnLc",
-     "url": "https://www.youtube.com/shorts/UubHqYSEnLc",
-     "title": "Anthropic Admitted This About Claude #shorts",
-     "channel": "",
-     "views": 144,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yWomMOJZtfs",
-     "url": "https://www.youtube.com/shorts/yWomMOJZtfs",
-     "title": "Anthropic’s Claude Just Found New Post-Quantum Crypto Math #ai #quantum #anthropic",
-     "channel": "",
-     "views": 131,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:71_LuY_twtc",
-     "url": "https://www.youtube.com/shorts/71_LuY_twtc",
-     "title": "Anthropic says its unreleased Claude models found a new theoretical attack on lattice-based...",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wJoucdw0uYY",
-     "url": "https://www.youtube.com/shorts/wJoucdw0uYY",
-     "title": "Anthropic says unreleased Claude models found a theoretical attack on post-quantum math",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T09:43:43.159Z"
-  },
-  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -520,7 +485,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-11-30 17:28:24",
    "story_sources": 2,
-   "score_norm": 68,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "hn",
