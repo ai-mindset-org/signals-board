@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:30:22.966Z",
+ "generated_at": "2026-12-01T15:52:02.187Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,93 +7,41 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
- "stories": [
+ "search_report": [
   {
-   "first_seen": "2026-12-01T09:18:05.356Z",
-   "id": "40136986",
-   "ids": [
-    "40136986",
-    "40135774",
-    "40139379"
-   ],
-   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
-   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-01 08:03:31",
-   "story_sources": 3,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
-     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
-    },
-    {
-     "source_id": "hn",
-     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
-    }
-   ],
-   "queries": [
-    "anthropic claude found theoretical"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:UubHqYSEnLc",
-     "url": "https://www.youtube.com/shorts/UubHqYSEnLc",
-     "title": "Anthropic Admitted This About Claude #shorts",
-     "channel": "",
-     "views": 144,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yWomMOJZtfs",
-     "url": "https://www.youtube.com/shorts/yWomMOJZtfs",
-     "title": "Anthropic’s Claude Just Found New Post-Quantum Crypto Math #ai #quantum #anthropic",
-     "channel": "",
-     "views": 131,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:71_LuY_twtc",
-     "url": "https://www.youtube.com/shorts/71_LuY_twtc",
-     "title": "Anthropic says its unreleased Claude models found a new theoretical attack on lattice-based...",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wJoucdw0uYY",
-     "url": "https://www.youtube.com/shorts/wJoucdw0uYY",
-     "title": "Anthropic says unreleased Claude models found a theoretical attack on post-quantum math",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T09:43:43.159Z"
+   "source": "youtube: Las Vegas",
+   "ok": true
   },
+  {
+   "source": "tiktok: Las Vegas",
+   "ok": true
+  },
+  {
+   "source": "youtube: las vegas 12 24",
+   "ok": true
+  },
+  {
+   "source": "tiktok: las vegas 12 24",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai 20 struggles close",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai 20 struggles close",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic ai finds theoretical",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic ai finds theoretical",
+   "ok": true
+  }
+ ],
+ "stories": [
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
    "id": "40095921",
@@ -199,6 +147,274 @@
    "searched_at": "2026-11-29T15:35:42.064Z"
   },
   {
+   "first_seen": "2026-12-01T15:52:02.187Z",
+   "id": "40143361",
+   "ids": [
+    "40143361",
+    "40139182"
+   ],
+   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-12-01 14:05:47",
+   "story_sources": 2,
+   "score_norm": 99,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
+    }
+   ],
+   "queries": [
+    "Las Vegas",
+    "las vegas 12 24"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LyptLlynAqU",
+     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
+     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
+     "channel": "",
+     "views": 10000,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tn3W8oMfA5k",
+     "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
+     "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
+     "channel": "United States Attorneys",
+     "views": 161,
+     "age_hours": 1,
+     "relevance": 0.62,
+     "velocity": 161
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UHfAt9C9CZE",
+     "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
+     "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
+     "channel": "News 3 Las Vegas",
+     "views": 1180,
+     "age_hours": 10,
+     "relevance": 0.64,
+     "velocity": 118
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:hMAym7OIfsY",
+     "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
+     "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
+     "channel": "8 News Now — Las Vegas",
+     "views": 1374,
+     "age_hours": 14,
+     "relevance": 0.73,
+     "velocity": 98
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oE3VgdzBtQo",
+     "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
+     "title": "Enchant Christmas in Las Vegas 🎄✨",
+     "channel": "",
+     "views": 1100,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T15:52:10.358Z"
+  },
+  {
+   "first_seen": "2026-12-01T15:52:02.187Z",
+   "id": "40141349",
+   "ids": [
+    "40141349",
+    "40143252"
+   ],
+   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-12-01 12:11:49",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "eu-the-decoder",
+     "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+     "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+    }
+   ],
+   "queries": [
+    "openai 20 struggles close"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8CWYOf1Y24U",
+     "url": "https://www.youtube.com/shorts/8CWYOf1Y24U",
+     "title": "Why OpenAI Can't Close a $20 Billion Round",
+     "channel": "",
+     "views": 280,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:78baaz_Q1DM",
+     "url": "https://www.youtube.com/shorts/78baaz_Q1DM",
+     "title": "OpenAI Is Struggling to Raise $20 Billion #shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yETEvF6X7xU",
+     "url": "https://www.youtube.com/shorts/yETEvF6X7xU",
+     "title": "OpenAI struggles to close 20 billion dollar funding at lower valuation",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:W0fQ_beL58U",
+     "url": "https://www.youtube.com/watch?v=W0fQ_beL58U",
+     "title": "Struggles to close $20 billion funding round - OpenAI | Dec 1, 2026",
+     "channel": "Stocks News Daily",
+     "views": 0,
+     "age_hours": 0.35,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:31oa4t5V00k",
+     "url": "https://www.youtube.com/shorts/31oa4t5V00k",
+     "title": "OpenAI Is Struggling to Close $20 Billion Funding Round, Financial Times Reports",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mi4iqvFbYzY",
+     "url": "https://www.youtube.com/shorts/mi4iqvFbYzY",
+     "title": "OpenAI Can't Fill a $20 Billion Round? #Shorts",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T15:52:13.876Z"
+  },
+  {
+   "first_seen": "2026-12-01T09:18:05.356Z",
+   "id": "40136986",
+   "ids": [
+    "40136986",
+    "40135774",
+    "40139379"
+   ],
+   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-01 08:03:31",
+   "story_sources": 3,
+   "score_norm": 87,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+    },
+    {
+     "source_id": "hn",
+     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+    }
+   ],
+   "queries": [
+    "anthropic ai finds theoretical"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:USeIznuU-qk",
+     "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
+     "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
+     "channel": "US Trends Daily",
+     "views": 54,
+     "age_hours": 17,
+     "relevance": 0.71,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EWa01ZQltIA",
+     "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
+     "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
+     "channel": "Toravo",
+     "views": 16,
+     "age_hours": 10,
+     "relevance": 0.57,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LKmQey2Macw",
+     "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
+     "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
+     "channel": "Chista AI News",
+     "views": 1,
+     "age_hours": 0.85,
+     "relevance": 0.86,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T15:52:17.391Z"
+  },
+  {
    "first_seen": "2026-12-01T11:50:54.447Z",
    "id": "40139126",
    "ids": [
@@ -210,7 +426,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-01 11:02:59",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -291,7 +507,7 @@
    "source_id": "in-medianama",
    "published_ts": "2026-12-01 10:46:34",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 70,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -383,6 +599,37 @@
    "searched_at": "2026-12-01T11:50:59.697Z"
   },
   {
+   "first_seen": "2026-11-30T03:16:11.807Z",
+   "id": "40112213",
+   "ids": [
+    "40112213",
+    "40104530"
+   ],
+   "title": "Accel-backed Indian AI app builder Rocket to shut down",
+   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-11-30 00:40:28",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "in-yourstory",
+     "title": "AI app builder Rocket.new to shut down on December 31",
+     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
+    }
+   ],
+   "queries": [
+    "Accel-backed Indian",
+    "accel-backed indian rocket ai"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-11-30T09:16:40.046Z"
+  },
+  {
    "first_seen": "2026-12-01T11:50:54.447Z",
    "id": "40139127",
    "ids": [
@@ -394,7 +641,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-01 10:36:39",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -438,6 +685,49 @@
    "searched_at": "2026-12-01T11:51:09.986Z"
   },
   {
+   "first_seen": "2026-12-01T07:23:08.415Z",
+   "id": "40125871",
+   "ids": [
+    "40125871",
+    "40135391"
+   ],
+   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+   "source_id": "import-ai",
+   "published_ts": "2026-11-30 13:31:36",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "x-importai-substack",
+     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+    }
+   ],
+   "queries": [
+    "import 483 google ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GPI2-vF50bI",
+     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
+     "title": "Google's New AI Just Broke the Record",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T07:23:12.412Z"
+  },
+  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -449,7 +739,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-11-30 17:28:24",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "hn",
@@ -527,214 +817,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T13:16:44.401Z"
-  },
-  {
-   "first_seen": "2026-12-01T04:56:31.389Z",
-   "id": "40127579",
-   "ids": [
-    "40127579",
-    "40133996"
-   ],
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-11-30 20:38:01",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough",
-     "url": "https://2tinteractive.com/watch/episodes/5785/"
-    }
-   ],
-   "queries": [
-    "Anthropic's Claude",
-    "anthropic claude bitcoin ethereum"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ICfSrfYSoGU",
-     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
-     "title": "How Anthropic Gives Claude Memory",
-     "channel": "",
-     "views": 14000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:euNGZjGEPdY",
-     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
-     "title": "Anthropic denies Claude sabotage",
-     "channel": "",
-     "views": 139,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5od494KODZk",
-     "url": "https://www.youtube.com/watch?v=5od494KODZk",
-     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
-     "channel": "Altcoin Media",
-     "views": 33,
-     "age_hours": 12,
-     "relevance": 0.5,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:D5lmhKlaJJw",
-     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
-     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:beau-iSECZ4",
-     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:CWrgYObcmQw",
-     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
-     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T11:14:52.763Z"
-  },
-  {
-   "first_seen": "2026-11-30T03:16:11.807Z",
-   "id": "40112213",
-   "ids": [
-    "40112213",
-    "40104530"
-   ],
-   "title": "Accel-backed Indian AI app builder Rocket to shut down",
-   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-11-30 00:40:28",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "AI app builder Rocket.new to shut down on December 31",
-     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
-    }
-   ],
-   "queries": [
-    "Accel-backed Indian",
-    "accel-backed indian rocket ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-11-30T09:16:40.046Z"
-  },
-  {
-   "first_seen": "2026-12-01T10:15:43.031Z",
-   "id": "40137672",
-   "ids": [
-    "40137672",
-    "40136988"
-   ],
-   "title": "Reonic raises €40M to put AI agents to work for installers",
-   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-01 07:00:27",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "eu-tech-eu",
-     "title": "AI operating system for installers Reonic raises €40M",
-     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
-    }
-   ],
-   "queries": [
-    "reonic 40m ai operating"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-01T10:41:16.004Z"
-  },
-  {
-   "first_seen": "2026-12-01T07:23:08.415Z",
-   "id": "40125871",
-   "ids": [
-    "40125871",
-    "40135391"
-   ],
-   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-   "source_id": "import-ai",
-   "published_ts": "2026-11-30 13:31:36",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "x-importai-substack",
-     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
-    }
-   ],
-   "queries": [
-    "import 483 google ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GPI2-vF50bI",
-     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
-     "title": "Google's New AI Just Broke the Record",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T07:23:12.412Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -1000,109 +1082,6 @@
    "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
-   "first_seen": "2026-12-01T05:18:18.264Z",
-   "id": "40134175",
-   "ids": [
-    "40134175",
-    "40124610"
-   ],
-   "title": "Anthropic plans post-quantum encryption announcement: sources",
-   "url": "https://www.techinasia.com/news/anthropic-plans-postquantum-encryption-announcement-sources",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-01 01:13:57",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic plans post-quantum encryption announcement, Reuters reports",
-     "url": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement"
-    }
-   ],
-   "queries": [
-    "anthropic plans post-quantum encryption"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Bt9k20Zp4jg",
-     "url": "https://www.youtube.com/shorts/Bt9k20Zp4jg",
-     "title": "Anthropic Post-Quantum Encryption Attack: What It Means",
-     "channel": "",
-     "views": 340,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Y5IlBmRhJlE",
-     "url": "https://www.youtube.com/shorts/Y5IlBmRhJlE",
-     "title": "ANTHROPIC PREPARES POST QUANTUM ENCRYPTION SECURITY ANNOUNCEMENT",
-     "channel": "",
-     "views": 100,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NTEBWXeW1qM",
-     "url": "https://www.youtube.com/shorts/NTEBWXeW1qM",
-     "title": "Anthropic flags weaker post-quantum encryption standards #Anthropic #AI #Shorts",
-     "channel": "",
-     "views": 85,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:v8BK5yDLEuo",
-     "url": "https://www.youtube.com/shorts/v8BK5yDLEuo",
-     "title": "Anthropic Breaks Post-Quantum Encryption: Quasipolynomial Lattice Attack",
-     "channel": "",
-     "views": 60,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8AK-uB9PM-s",
-     "url": "https://www.youtube.com/shorts/8AK-uB9PM-s",
-     "title": "Anthropic plans to announce a break in encryption designed to resist quantum computers",
-     "channel": "",
-     "views": 38,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nib3da0-i6Q",
-     "url": "https://www.youtube.com/shorts/nib3da0-i6Q",
-     "title": "Anthropic Post-Quantum Encryption Announcement: What We Know #Shorts",
-     "channel": "",
-     "views": 31,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T11:51:13.507Z"
-  },
-  {
    "first_seen": "2026-11-30T19:35:36.993Z",
    "id": "40126518",
    "ids": [
@@ -1156,6 +1135,140 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T01:36:31.693Z"
+  },
+  {
+   "first_seen": "2026-12-01T04:56:31.389Z",
+   "id": "40127579",
+   "ids": [
+    "40127579",
+    "40133996"
+   ],
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-11-30 20:38:01",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough",
+     "url": "https://2tinteractive.com/watch/episodes/5785/"
+    }
+   ],
+   "queries": [
+    "Anthropic's Claude",
+    "anthropic claude bitcoin ethereum"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ICfSrfYSoGU",
+     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
+     "title": "How Anthropic Gives Claude Memory",
+     "channel": "",
+     "views": 14000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:euNGZjGEPdY",
+     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
+     "title": "Anthropic denies Claude sabotage",
+     "channel": "",
+     "views": 139,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5od494KODZk",
+     "url": "https://www.youtube.com/watch?v=5od494KODZk",
+     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
+     "channel": "Altcoin Media",
+     "views": 33,
+     "age_hours": 12,
+     "relevance": 0.5,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:D5lmhKlaJJw",
+     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
+     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:beau-iSECZ4",
+     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CWrgYObcmQw",
+     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
+     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T11:14:52.763Z"
+  },
+  {
+   "first_seen": "2026-12-01T10:15:43.031Z",
+   "id": "40137672",
+   "ids": [
+    "40137672",
+    "40136988"
+   ],
+   "title": "Reonic raises €40M to put AI agents to work for installers",
+   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-01 07:00:27",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "eu-tech-eu",
+     "title": "AI operating system for installers Reonic raises €40M",
+     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
+    }
+   ],
+   "queries": [
+    "reonic 40m ai operating"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-01T10:41:16.004Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
@@ -1418,6 +1531,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T23:50:04.285Z"
+  },
+  {
+   "first_seen": "2026-12-01T05:18:18.264Z",
+   "id": "40134175",
+   "ids": [
+    "40134175",
+    "40124610"
+   ],
+   "title": "Anthropic plans post-quantum encryption announcement: sources",
+   "url": "https://www.techinasia.com/news/anthropic-plans-postquantum-encryption-announcement-sources",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-01 01:13:57",
+   "story_sources": 2,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic plans post-quantum encryption announcement, Reuters reports",
+     "url": "https://thenextweb.com/news/anthropic-post-quantum-encryption-announcement"
+    }
+   ],
+   "queries": [
+    "anthropic plans post-quantum encryption"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Bt9k20Zp4jg",
+     "url": "https://www.youtube.com/shorts/Bt9k20Zp4jg",
+     "title": "Anthropic Post-Quantum Encryption Attack: What It Means",
+     "channel": "",
+     "views": 340,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Y5IlBmRhJlE",
+     "url": "https://www.youtube.com/shorts/Y5IlBmRhJlE",
+     "title": "ANTHROPIC PREPARES POST QUANTUM ENCRYPTION SECURITY ANNOUNCEMENT",
+     "channel": "",
+     "views": 100,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NTEBWXeW1qM",
+     "url": "https://www.youtube.com/shorts/NTEBWXeW1qM",
+     "title": "Anthropic flags weaker post-quantum encryption standards #Anthropic #AI #Shorts",
+     "channel": "",
+     "views": 85,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:v8BK5yDLEuo",
+     "url": "https://www.youtube.com/shorts/v8BK5yDLEuo",
+     "title": "Anthropic Breaks Post-Quantum Encryption: Quasipolynomial Lattice Attack",
+     "channel": "",
+     "views": 60,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8AK-uB9PM-s",
+     "url": "https://www.youtube.com/shorts/8AK-uB9PM-s",
+     "title": "Anthropic plans to announce a break in encryption designed to resist quantum computers",
+     "channel": "",
+     "views": 38,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nib3da0-i6Q",
+     "url": "https://www.youtube.com/shorts/nib3da0-i6Q",
+     "title": "Anthropic Post-Quantum Encryption Announcement: What We Know #Shorts",
+     "channel": "",
+     "views": 31,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T11:51:13.507Z"
   },
   {
    "first_seen": "2026-11-30T21:11:17.568Z",
