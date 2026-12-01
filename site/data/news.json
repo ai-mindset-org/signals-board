@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T16:52:18.563Z",
+ "generated_at": "2026-12-01T17:29:27.407Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: reonic 40m raises put",
+   "source": "youtube: Anthropic's Claude",
    "ok": true
   },
   {
-   "source": "tiktok: reonic 40m raises put",
+   "source": "tiktok: Anthropic's Claude",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic claude bitcoin ethereum",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude bitcoin ethereum",
    "ok": true
   }
  ],
@@ -575,37 +583,6 @@
    "searched_at": "2026-12-01T11:50:59.697Z"
   },
   {
-   "first_seen": "2026-11-30T03:16:11.807Z",
-   "id": "40112213",
-   "ids": [
-    "40112213",
-    "40104530"
-   ],
-   "title": "Accel-backed Indian AI app builder Rocket to shut down",
-   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-11-30 00:40:28",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "AI app builder Rocket.new to shut down on December 31",
-     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
-    }
-   ],
-   "queries": [
-    "Accel-backed Indian",
-    "accel-backed indian rocket ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-11-30T09:16:40.046Z"
-  },
-  {
    "first_seen": "2026-12-01T11:50:54.447Z",
    "id": "40139127",
    "ids": [
@@ -617,7 +594,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-01 10:36:39",
    "story_sources": 2,
-   "score_norm": 69,
+   "score_norm": 70,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -659,6 +636,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T11:51:09.986Z"
+  },
+  {
+   "first_seen": "2026-11-30T03:16:11.807Z",
+   "id": "40112213",
+   "ids": [
+    "40112213",
+    "40104530"
+   ],
+   "title": "Accel-backed Indian AI app builder Rocket to shut down",
+   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-11-30 00:40:28",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "in-yourstory",
+     "title": "AI app builder Rocket.new to shut down on December 31",
+     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
+    }
+   ],
+   "queries": [
+    "Accel-backed Indian",
+    "accel-backed indian rocket ai"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-11-30T09:16:40.046Z"
   },
   {
    "first_seen": "2026-11-30T18:38:02.307Z",
@@ -1085,11 +1093,23 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:ICfSrfYSoGU",
-     "url": "https://www.youtube.com/shorts/ICfSrfYSoGU",
-     "title": "How Anthropic Gives Claude Memory",
+     "id": "youtube:zl5_KzBZHsY",
+     "url": "https://www.youtube.com/shorts/zl5_KzBZHsY",
+     "title": "Anthropic Is Replacing Its Software With Claude",
      "channel": "",
-     "views": 14000,
+     "views": 469,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:EPhJ9VSLya4",
+     "url": "https://www.youtube.com/shorts/EPhJ9VSLya4",
+     "title": "Anthropic Breaks Bitcoin?! 💀 #Shorts",
+     "channel": "",
+     "views": 276,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1101,7 +1121,7 @@
      "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
      "title": "Anthropic denies Claude sabotage",
      "channel": "",
-     "views": 139,
+     "views": 153,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1113,10 +1133,10 @@
      "url": "https://www.youtube.com/watch?v=5od494KODZk",
      "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
      "channel": "Altcoin Media",
-     "views": 33,
-     "age_hours": 12,
+     "views": 44,
+     "age_hours": 18,
      "relevance": 0.5,
-     "velocity": 3
+     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -1125,7 +1145,7 @@
      "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
      "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
      "channel": "",
-     "views": 14,
+     "views": 16,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -1141,25 +1161,13 @@
      "age_hours": null,
      "relevance": 0.86,
      "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:CWrgYObcmQw",
-     "url": "https://www.youtube.com/shorts/CWrgYObcmQw",
-     "title": "Claude Cracked Crypto's Code? Bitcoin Is Safe",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
     }
    ],
    "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T11:14:52.763Z"
+   "searched_at": "2026-12-01T17:29:35.737Z"
   },
   {
    "first_seen": "2026-11-30T19:35:36.993Z",
