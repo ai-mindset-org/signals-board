@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T06:27:26.878Z",
+ "generated_at": "2026-12-01T06:56:22.423Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,9 +9,16 @@
  },
  "search_report": [
   {
+   "source": "youtube: uk cyberattack welfare department",
+   "ok": true
+  },
+  {
+   "source": "tiktok: uk cyberattack welfare department",
+   "ok": true
+  },
+  {
    "source": "youtube: anthropic january delays next",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: anthropic january delays next",
@@ -50,10 +57,10 @@
      "url": "https://www.youtube.com/watch?v=uIauUpanz0E",
      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
      "channel": "euronews",
-     "views": 8268,
-     "age_hours": 5,
+     "views": 10877,
+     "age_hours": 11,
      "relevance": 0.6,
-     "velocity": 1654
+     "velocity": 989
     },
     {
      "platform": "youtube",
@@ -62,10 +69,10 @@
      "url": "https://www.youtube.com/watch?v=GjKeyy4oxwY",
      "title": "Cyberattack on UK welfare ministry was 'enabled using AI tools', says Burnham",
      "channel": "euronews",
-     "views": 2105,
-     "age_hours": 5,
+     "views": 3031,
+     "age_hours": 11,
      "relevance": 0.6,
-     "velocity": 421
+     "velocity": 276
     },
     {
      "platform": "youtube",
@@ -74,10 +81,10 @@
      "url": "https://www.youtube.com/watch?v=_aHlgV9UDdc",
      "title": "UK Pensions Department Hit by Major Cyberattack | WION",
      "channel": "WION",
-     "views": 2461,
-     "age_hours": 24,
+     "views": 2471,
+     "age_hours": 48,
      "relevance": 0.6,
-     "velocity": 103
+     "velocity": 51
     },
     {
      "platform": "youtube",
@@ -86,10 +93,10 @@
      "url": "https://www.youtube.com/watch?v=JfnuJ3s39Fc",
      "title": "UK's Largest Government Department Hit by Cyberattack",
      "channel": "EverydaySpy",
-     "views": 745,
+     "views": 828,
      "age_hours": 24,
      "relevance": 0.6,
-     "velocity": 31
+     "velocity": 35
     },
     {
      "platform": "youtube",
@@ -98,17 +105,17 @@
      "url": "https://www.youtube.com/watch?v=VKBEI3euVrs",
      "title": "AI cyberattack knocks UK welfare services offline",
      "channel": "TechBiz English",
-     "views": 0,
-     "age_hours": 0.8,
+     "views": 1,
+     "age_hours": 7,
      "relevance": 0.6,
-     "velocity": null
+     "velocity": 0
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-01T00:42:42.534Z"
+   "searched_at": "2026-12-01T06:56:26.465Z"
   },
   {
    "first_seen": "2026-11-28T21:09:37.260Z",
@@ -558,7 +565,89 @@
      "title": "Anthropic delays next AI model pretraining until January",
      "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
     }
-   ]
+   ],
+   "queries": [
+    "anthropic january delays next"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UTwPxguWziY",
+     "url": "https://www.youtube.com/watch?v=UTwPxguWziY",
+     "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
+     "channel": "Bloomberg Podcasts",
+     "views": 4666,
+     "age_hours": 8,
+     "relevance": 0.63,
+     "velocity": 583
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:SXTZ59aQ8cI",
+     "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
+     "title": "Anthropic delays model for safety: What you need to know",
+     "channel": "CNBC Television",
+     "views": 4901,
+     "age_hours": 12,
+     "relevance": 0.5,
+     "velocity": 408
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:a-wg8497qMU",
+     "url": "https://www.youtube.com/watch?v=a-wg8497qMU",
+     "title": "Anthropic Delaying Next Model By At Least 6 Weeks",
+     "channel": "Forbes",
+     "views": 3224,
+     "age_hours": 8,
+     "relevance": 0.5,
+     "velocity": 403
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:udIB2OVQPOM",
+     "url": "https://www.youtube.com/watch?v=udIB2OVQPOM",
+     "title": "Anthropic Pauses New AI Model Release, Delays Next Model's Pre-Training To January | N18G",
+     "channel": "CNBC-TV18",
+     "views": 235,
+     "age_hours": 2,
+     "relevance": 0.6,
+     "velocity": 118
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bXOh4nPjrO4",
+     "url": "https://www.youtube.com/shorts/bXOh4nPjrO4",
+     "title": "Anthropic Delays Its Next AI Model by 6+ Weeks #Shorts",
+     "channel": "",
+     "views": 162,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p1GsxaHcKmo",
+     "url": "https://www.youtube.com/shorts/p1GsxaHcKmo",
+     "title": "Anthropic delays its next AI model: why it hit the brakes until January",
+     "channel": "",
+     "views": 73,
+     "age_hours": null,
+     "relevance": 0.78,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T06:56:29.997Z"
   },
   {
    "first_seen": "2026-11-30T18:49:35.544Z",
