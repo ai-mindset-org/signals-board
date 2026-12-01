@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T17:29:27.407Z",
+ "generated_at": "2026-12-01T17:53:14.539Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: Anthropic's Claude",
+   "source": "youtube: Project C2",
    "ok": true
   },
   {
-   "source": "tiktok: Anthropic's Claude",
+   "source": "tiktok: Project C2",
    "ok": true
   },
   {
-   "source": "youtube: anthropic claude bitcoin ethereum",
+   "source": "youtube: aws project c2 launches",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic claude bitcoin ethereum",
+   "source": "tiktok: aws project c2 launches",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai 20b reportedly struggles",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai 20b reportedly struggles",
    "ok": true
   }
  ],
@@ -410,7 +418,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-01 11:02:59",
    "story_sources": 2,
-   "score_norm": 71,
+   "score_norm": 72,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -430,7 +438,7 @@
      "url": "https://www.youtube.com/shorts/ak3pcl0IUhk",
      "title": "AWS's C2 Hunts the Bugs AI Coding Misses #Shorts",
      "channel": "",
-     "views": 107,
+     "views": 100,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -442,21 +450,21 @@
      "url": "https://www.youtube.com/watch?v=8KJCzxdbZKY",
      "title": "AI Bug Hunter Found 800 Hidden Bugs — Amazon's Project C2 Pairs AI With Math Proofs | AWS re:Invent",
      "channel": "English World TV",
-     "views": 1,
-     "age_hours": 0.13333333333333333,
+     "views": 4,
+     "age_hours": 6,
      "relevance": 0.5,
      "velocity": 1
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:bHBRXlDlns4",
-     "url": "https://www.youtube.com/shorts/bHBRXlDlns4",
-     "title": "AWS Says AI Agents Can Now Buy Software",
+     "id": "youtube:DstsfEwse2A",
+     "url": "https://www.youtube.com/shorts/DstsfEwse2A",
+     "title": "AWS Unveils Project C2 AI Bug Hunter",
      "channel": "",
-     "views": 16,
+     "views": 4,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.57,
      "velocity": null
     },
     {
@@ -466,9 +474,21 @@
      "url": "https://www.youtube.com/shorts/r5b0IvbRse8",
      "title": "AWS Project C2 Targets Missed Code Bugs | AI News in English",
      "channel": "",
-     "views": 0,
+     "views": 2,
      "age_hours": null,
      "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:49qCFz7GEUA",
+     "url": "https://www.youtube.com/shorts/49qCFz7GEUA",
+     "title": "AWS Project C2 Found 800+ Bugs AI Models Miss! #AWS #projectc2",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.7,
      "velocity": null
     }
    ],
@@ -476,7 +496,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T11:51:06.608Z"
+   "searched_at": "2026-12-01T17:53:22.132Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -609,11 +629,35 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:8CWYOf1Y24U",
+     "url": "https://www.youtube.com/shorts/8CWYOf1Y24U",
+     "title": "Why OpenAI Can't Close a $20 Billion Round",
+     "channel": "",
+     "views": 320,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vZk_pGWIBHo",
+     "url": "https://www.youtube.com/shorts/vZk_pGWIBHo",
+     "title": "OpenAI's latest funding round is reportedly stalling.",
+     "channel": "",
+     "views": 32,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:yETEvF6X7xU",
      "url": "https://www.youtube.com/shorts/yETEvF6X7xU",
      "title": "OpenAI struggles to close 20 billion dollar funding at lower valuation",
      "channel": "",
-     "views": 1,
+     "views": 2,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -635,7 +679,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T11:51:09.986Z"
+   "searched_at": "2026-12-01T17:53:25.554Z"
   },
   {
    "first_seen": "2026-11-30T03:16:11.807Z",
@@ -906,6 +950,110 @@
    "searched_at": "2026-12-01T06:56:29.997Z"
   },
   {
+   "first_seen": "2026-12-01T04:56:31.389Z",
+   "id": "40127579",
+   "ids": [
+    "40127579",
+    "40133996"
+   ],
+   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-11-30 20:38:01",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough",
+     "url": "https://2tinteractive.com/watch/episodes/5785/"
+    }
+   ],
+   "queries": [
+    "Anthropic's Claude",
+    "anthropic claude bitcoin ethereum"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zl5_KzBZHsY",
+     "url": "https://www.youtube.com/shorts/zl5_KzBZHsY",
+     "title": "Anthropic Is Replacing Its Software With Claude",
+     "channel": "",
+     "views": 469,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:EPhJ9VSLya4",
+     "url": "https://www.youtube.com/shorts/EPhJ9VSLya4",
+     "title": "Anthropic Breaks Bitcoin?! 💀 #Shorts",
+     "channel": "",
+     "views": 276,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:euNGZjGEPdY",
+     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
+     "title": "Anthropic denies Claude sabotage",
+     "channel": "",
+     "views": 153,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5od494KODZk",
+     "url": "https://www.youtube.com/watch?v=5od494KODZk",
+     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
+     "channel": "Altcoin Media",
+     "views": 44,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:D5lmhKlaJJw",
+     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
+     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
+     "channel": "",
+     "views": 16,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:beau-iSECZ4",
+     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
+     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T17:29:35.737Z"
+  },
+  {
    "first_seen": "2026-11-30T18:49:35.544Z",
    "id": "40120322",
    "ids": [
@@ -1064,110 +1212,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-11-30T14:13:20.489Z"
-  },
-  {
-   "first_seen": "2026-12-01T04:56:31.389Z",
-   "id": "40127579",
-   "ids": [
-    "40127579",
-    "40133996"
-   ],
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-11-30 20:38:01",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough",
-     "url": "https://2tinteractive.com/watch/episodes/5785/"
-    }
-   ],
-   "queries": [
-    "Anthropic's Claude",
-    "anthropic claude bitcoin ethereum"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zl5_KzBZHsY",
-     "url": "https://www.youtube.com/shorts/zl5_KzBZHsY",
-     "title": "Anthropic Is Replacing Its Software With Claude",
-     "channel": "",
-     "views": 469,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:EPhJ9VSLya4",
-     "url": "https://www.youtube.com/shorts/EPhJ9VSLya4",
-     "title": "Anthropic Breaks Bitcoin?! 💀 #Shorts",
-     "channel": "",
-     "views": 276,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:euNGZjGEPdY",
-     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
-     "title": "Anthropic denies Claude sabotage",
-     "channel": "",
-     "views": 153,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5od494KODZk",
-     "url": "https://www.youtube.com/watch?v=5od494KODZk",
-     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
-     "channel": "Altcoin Media",
-     "views": 44,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:D5lmhKlaJJw",
-     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
-     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
-     "channel": "",
-     "views": 16,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:beau-iSECZ4",
-     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T17:29:35.737Z"
   },
   {
    "first_seen": "2026-11-30T19:35:36.993Z",
