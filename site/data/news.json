@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T15:52:02.187Z",
+ "generated_at": "2026-12-01T16:52:18.563Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,35 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Las Vegas",
+   "source": "youtube: reonic 40m raises put",
    "ok": true
   },
   {
-   "source": "tiktok: Las Vegas",
-   "ok": true
-  },
-  {
-   "source": "youtube: las vegas 12 24",
-   "ok": true
-  },
-  {
-   "source": "tiktok: las vegas 12 24",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai 20 struggles close",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai 20 struggles close",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic ai finds theoretical",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic ai finds theoretical",
+   "source": "tiktok: reonic 40m raises put",
    "ok": true
   }
  ],
@@ -250,7 +226,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-12-01 12:11:49",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -354,7 +330,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-01 08:03:31",
    "story_sources": 3,
-   "score_norm": 87,
+   "score_norm": 88,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -507,7 +483,7 @@
    "source_id": "in-medianama",
    "published_ts": "2026-12-01 10:46:34",
    "story_sources": 2,
-   "score_norm": 70,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -685,49 +661,6 @@
    "searched_at": "2026-12-01T11:51:09.986Z"
   },
   {
-   "first_seen": "2026-12-01T07:23:08.415Z",
-   "id": "40125871",
-   "ids": [
-    "40125871",
-    "40135391"
-   ],
-   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-   "source_id": "import-ai",
-   "published_ts": "2026-11-30 13:31:36",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "x-importai-substack",
-     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
-    }
-   ],
-   "queries": [
-    "import 483 google ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GPI2-vF50bI",
-     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
-     "title": "Google's New AI Just Broke the Record",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T07:23:12.412Z"
-  },
-  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -739,7 +672,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-11-30 17:28:24",
    "story_sources": 2,
-   "score_norm": 67,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "hn",
@@ -817,6 +750,49 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T13:16:44.401Z"
+  },
+  {
+   "first_seen": "2026-12-01T07:23:08.415Z",
+   "id": "40125871",
+   "ids": [
+    "40125871",
+    "40135391"
+   ],
+   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+   "source_id": "import-ai",
+   "published_ts": "2026-11-30 13:31:36",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "x-importai-substack",
+     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+    }
+   ],
+   "queries": [
+    "import 483 google ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GPI2-vF50bI",
+     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
+     "title": "Google's New AI Just Broke the Record",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T07:23:12.412Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -1082,61 +1058,6 @@
    "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
-   "first_seen": "2026-11-30T19:35:36.993Z",
-   "id": "40126518",
-   "ids": [
-    "40126518",
-    "40125188"
-   ],
-   "title": "AWS and Salesforce bring trusted business data and AI agents together",
-   "url": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
-   "source_id": "siliconangle-ai",
-   "published_ts": "2026-11-30 17:00:03",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Salesforce and AWS Bring Trusted Business Context to AI",
-     "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/?bc=HL"
-    }
-   ],
-   "queries": [
-    "aws salesforce bring trusted"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:VynUp13J66c",
-     "url": "https://www.youtube.com/shorts/VynUp13J66c",
-     "title": "What If AI Agents Ran Your Salesforce Delivery?",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:whLyjj1C7FA",
-     "url": "https://www.youtube.com/shorts/whLyjj1C7FA",
-     "title": "AI Becomes the New UI in Salesforce",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T01:36:31.693Z"
-  },
-  {
    "first_seen": "2026-12-01T04:56:31.389Z",
    "id": "40127579",
    "ids": [
@@ -1148,7 +1069,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-11-30 20:38:01",
    "story_sources": 2,
-   "score_norm": 61,
+   "score_norm": 62,
    "related_news": [
     {
      "source_id": "hn",
@@ -1241,6 +1162,61 @@
    "searched_at": "2026-12-01T11:14:52.763Z"
   },
   {
+   "first_seen": "2026-11-30T19:35:36.993Z",
+   "id": "40126518",
+   "ids": [
+    "40126518",
+    "40125188"
+   ],
+   "title": "AWS and Salesforce bring trusted business data and AI agents together",
+   "url": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
+   "source_id": "siliconangle-ai",
+   "published_ts": "2026-11-30 17:00:03",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Salesforce and AWS Bring Trusted Business Context to AI",
+     "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/?bc=HL"
+    }
+   ],
+   "queries": [
+    "aws salesforce bring trusted"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VynUp13J66c",
+     "url": "https://www.youtube.com/shorts/VynUp13J66c",
+     "title": "What If AI Agents Ran Your Salesforce Delivery?",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:whLyjj1C7FA",
+     "url": "https://www.youtube.com/shorts/whLyjj1C7FA",
+     "title": "AI Becomes the New UI in Salesforce",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T01:36:31.693Z"
+  },
+  {
    "first_seen": "2026-12-01T10:15:43.031Z",
    "id": "40137672",
    "ids": [
@@ -1252,7 +1228,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-01 07:00:27",
    "story_sources": 2,
-   "score_norm": 60,
+   "score_norm": 61,
    "related_news": [
     {
      "source_id": "eu-tech-eu",
@@ -1261,14 +1237,14 @@
     }
    ],
    "queries": [
-    "reonic 40m ai operating"
+    "reonic 40m raises put"
    ],
    "videos": [],
    "verdict": {
     "code": "gap",
     "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-01T10:41:16.004Z"
+   "searched_at": "2026-12-01T16:52:22.618Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
