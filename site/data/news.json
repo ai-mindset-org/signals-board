@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T02:46:30.919Z",
+ "generated_at": "2026-12-01T04:18:27.598Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Anthropic Delays Its Next",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Anthropic Delays Its Next",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic delays next training",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic delays next training",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-11-30T18:38:02.307Z",
@@ -216,7 +233,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-11-30 21:26:02",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 80,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -236,22 +253,10 @@
      "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
      "title": "Anthropic Just Delayed the Next Claude",
      "channel": "Nate Herk | AI Automation",
-     "views": 19276,
-     "age_hours": 6,
+     "views": 28437,
+     "age_hours": 12,
      "relevance": 0.5,
-     "velocity": 3213
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SXTZ59aQ8cI",
-     "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
-     "title": "Anthropic delays model for safety: What you need to know",
-     "channel": "CNBC Television",
-     "views": 2248,
-     "age_hours": 3,
-     "relevance": 0.5,
-     "velocity": 749
+     "velocity": 2370
     },
     {
      "platform": "youtube",
@@ -260,53 +265,65 @@
      "url": "https://www.youtube.com/watch?v=UTwPxguWziY",
      "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
      "channel": "Bloomberg Podcasts",
-     "views": 60,
-     "age_hours": 0.18333333333333332,
+     "views": 4105,
+     "age_hours": 6,
      "relevance": 0.5,
-     "velocity": 60
+     "velocity": 684
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:6tV2PkL0chk",
-     "url": "https://www.youtube.com/watch?v=6tV2PkL0chk",
-     "title": "Anthropic delays training of its next advanced AI by six weeks | AFP",
-     "channel": "AFP Português",
-     "views": 65,
-     "age_hours": 2,
-     "relevance": 0.56,
-     "velocity": 33
+     "id": "youtube:SXTZ59aQ8cI",
+     "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
+     "title": "Anthropic delays model for safety: What you need to know",
+     "channel": "CNBC Television",
+     "views": 4532,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 504
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mOV6s2BLJ1U",
+     "url": "https://www.youtube.com/shorts/mOV6s2BLJ1U",
+     "title": "Anthropic Just Delayed Its Next AI Model. It Says Nothing Went Wrong",
+     "channel": "",
+     "views": 168,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:v-FtLtGbaWs",
-     "url": "https://www.youtube.com/watch?v=v-FtLtGbaWs",
-     "title": "Afternoon headlines: Anthropic delays its next AI model over safety concerns",
-     "channel": "Scripps News",
-     "views": 5,
-     "age_hours": 0.2,
-     "relevance": 0.56,
-     "velocity": 5
+     "id": "youtube:u6tJ2VlSAB4",
+     "url": "https://www.youtube.com/watch?v=u6tJ2VlSAB4",
+     "title": "Anthropic delays next AI models over safety and security concerns",
+     "channel": "KGW News",
+     "views": 13,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 4
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CpI1bU5U6c0",
-     "url": "https://www.youtube.com/watch?v=CpI1bU5U6c0",
-     "title": "Anthropic Just Delayed Its Next AI Model",
-     "channel": "Krispy AI News",
-     "views": 3,
-     "age_hours": 1,
-     "relevance": 0.8,
-     "velocity": 3
+     "kind": "shorts",
+     "id": "youtube:NvaIVlL8XrE",
+     "url": "https://www.youtube.com/shorts/NvaIVlL8XrE",
+     "title": "Anthropic delays the training of its latest AI model over safety concerns (AP Story)",
+     "channel": "",
+     "views": 48,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-11-30T22:12:44.641Z"
+   "searched_at": "2026-12-01T04:18:35.373Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -407,7 +424,7 @@
    "source_id": "x-techcrunch",
    "published_ts": "2026-11-30 13:47:50",
    "story_sources": 2,
-   "score_norm": 64,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "engadget",
