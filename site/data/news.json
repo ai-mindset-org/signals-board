@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T07:45:22.655Z",
+ "generated_at": "2026-12-01T08:20:44.302Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: AI-native Docs",
-   "ok": true
-  },
-  {
-   "source": "tiktok: AI-native Docs",
-   "ok": true
-  },
-  {
-   "source": "youtube: amazon ai-native docs sheets",
-   "ok": true
-  },
-  {
-   "source": "tiktok: amazon ai-native docs sheets",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-11-30T18:38:02.307Z",
@@ -289,7 +272,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-01 01:13:57",
    "story_sources": 2,
-   "score_norm": 84,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1108,49 +1091,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T21:11:25.008Z"
-  },
-  {
-   "first_seen": "2026-11-28T18:49:44.200Z",
-   "id": "40088202",
-   "ids": [
-    "40088202",
-    "40094277"
-   ],
-   "title": "AI-led analytics, risk-based screening to shape future of employee verification: KPMG",
-   "url": "https://www.thehindubusinessline.com/info-tech/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg/article71753908.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-11-28 08:05:25",
-   "story_sources": 2,
-   "score_norm": 43,
-   "related_news": [
-    {
-     "source_id": "gdelt-ai-global",
-     "title": "AI - led analytics , risk - based screening to shape future of employee verification : KPMG",
-     "url": "https://aninews.in/news/business/ai-led-analytics-risk-based-screening-to-shape-future-of-employee-verification-kpmg20261128120726/"
-    }
-   ],
-   "queries": [
-    "ai-led kpmg analytics risk-based"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:GCM87nx4Yxw",
-     "url": "https://www.youtube.com/watch?v=GCM87nx4Yxw",
-     "title": "RERIGHT · AI-led analytics, risk-based screening to shape future of em",
-     "channel": "reright",
-     "views": 0,
-     "age_hours": 6,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-29T07:11:30.487Z"
   }
  ]
 }
