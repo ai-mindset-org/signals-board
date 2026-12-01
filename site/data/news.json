@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:29:32.890Z",
+ "generated_at": "2026-12-01T22:40:49.149Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,41 +7,112 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Las Vegas",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Las Vegas",
-   "ok": true
-  },
-  {
-   "source": "youtube: las vegas 12 24",
-   "ok": true
-  },
-  {
-   "source": "tiktok: las vegas 12 24",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai 20 struggles close",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai 20 struggles close",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic ai finds theoretical",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic ai finds theoretical",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
+  {
+   "first_seen": "2026-12-01T18:19:06.263Z",
+   "id": "40139380",
+   "ids": [
+    "40139380",
+    "40146621",
+    "40151341"
+   ],
+   "title": "Google will allow you to opt out of AI training without losing your search history",
+   "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+   "source_id": "theverge",
+   "published_ts": "2026-12-01 22:15:33",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "africa-techcityng",
+     "title": "Google adds a way to keep your Search history out of AI training",
+     "url": "https://www.techcityng.com/google-search-history-ai-training/"
+    }
+   ],
+   "queries": [
+    "google lets keep search"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kGaWK_Eq1k0",
+     "url": "https://www.youtube.com/shorts/kGaWK_Eq1k0",
+     "title": "Google Now Lets You Keep Your Search History Out of AI Training",
+     "channel": "",
+     "views": 28,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:4H6PAnRhKjE",
+     "url": "https://www.youtube.com/shorts/4H6PAnRhKjE",
+     "title": "Google Search to Let You Keep History but Skip AI Training #Shorts",
+     "channel": "",
+     "views": 25,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:l_eTmAPJ4tc",
+     "url": "https://www.youtube.com/shorts/l_eTmAPJ4tc",
+     "title": "⏱️ 1 New Google Control: Keep History, Opt Out of Future AI Training",
+     "channel": "",
+     "views": 25,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:TP1S3ezbi8c",
+     "url": "https://www.youtube.com/shorts/TP1S3ezbi8c",
+     "title": "Google Search: Keep your history, opt out of AI training",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:c9Yw0dQFsw8",
+     "url": "https://www.youtube.com/shorts/c9Yw0dQFsw8",
+     "title": "Is Your Search History Training AI? Google's New Opt-Out #AI #Google #Privacy #Shorts",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZyV7Eaz7YOo",
+     "url": "https://www.youtube.com/shorts/ZyV7Eaz7YOo",
+     "title": "Keep Your Google History, Skip AI Training #shorts",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T18:45:50.368Z"
+  },
   {
    "first_seen": "2026-12-01T19:12:26.580Z",
    "id": "40147252",
@@ -54,7 +125,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-01 15:56:55",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "hn",
@@ -85,98 +156,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T20:16:12.031Z"
-  },
-  {
-   "first_seen": "2026-12-01T18:45:42.889Z",
-   "id": "40146088",
-   "ids": [
-    "40146088",
-    "40147031",
-    "40150819"
-   ],
-   "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-   "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-12-01 21:46:03",
-   "story_sources": 2,
-   "score_norm": 75,
-   "related_news": [
-    {
-     "source_id": "eu-itpro",
-     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
-     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
-    }
-   ],
-   "queries": [
-    "aws ergo adds open-weight"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Jf5buUrG2y0",
-     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
-     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
-     "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:9YU-RjXbglc",
-     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
-     "title": "Amazon releases Ergo, a free open-weight AI model",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x_9KxwUokGM",
-     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
-     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:FtX-0rEBLC8",
-     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
-     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:20sNcPQV4uU",
-     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
-     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
-     "channel": "AIPopDB",
-     "views": 0,
-     "age_hours": 1,
-     "relevance": 0.56,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T20:16:15.588Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -314,6 +293,98 @@
    "searched_at": "2026-11-30T09:16:40.046Z"
   },
   {
+   "first_seen": "2026-12-01T18:45:42.889Z",
+   "id": "40146088",
+   "ids": [
+    "40146088",
+    "40147031",
+    "40150819"
+   ],
+   "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
+   "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
+   "source_id": "crypto-decrypt",
+   "published_ts": "2026-12-01 21:46:03",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "eu-itpro",
+     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
+     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
+    }
+   ],
+   "queries": [
+    "aws ergo adds open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Jf5buUrG2y0",
+     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
+     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9YU-RjXbglc",
+     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
+     "title": "Amazon releases Ergo, a free open-weight AI model",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x_9KxwUokGM",
+     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
+     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:FtX-0rEBLC8",
+     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
+     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:20sNcPQV4uU",
+     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
+     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
+     "channel": "AIPopDB",
+     "views": 0,
+     "age_hours": 1,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:15.588Z"
+  },
+  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -446,110 +517,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T07:23:12.412Z"
-  },
-  {
-   "first_seen": "2026-12-01T15:52:02.187Z",
-   "id": "40143361",
-   "ids": [
-    "40143361",
-    "40139182"
-   ],
-   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-12-01 14:05:47",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "crypto-decrypt",
-     "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
-    }
-   ],
-   "queries": [
-    "Las Vegas",
-    "las vegas 12 24"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wPVylHcnMLY",
-     "url": "https://www.youtube.com/shorts/wPVylHcnMLY",
-     "title": "Las Vegas culture #standupcomedy",
-     "channel": "",
-     "views": 44000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tn3W8oMfA5k",
-     "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
-     "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
-     "channel": "United States Attorneys",
-     "views": 2760,
-     "age_hours": 8,
-     "relevance": 0.62,
-     "velocity": 345
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LyptLlynAqU",
-     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
-     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
-     "channel": "",
-     "views": 11000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UHfAt9C9CZE",
-     "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
-     "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
-     "channel": "News 3 Las Vegas",
-     "views": 2279,
-     "age_hours": 16,
-     "relevance": 0.64,
-     "velocity": 142
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:hMAym7OIfsY",
-     "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
-     "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
-     "channel": "8 News Now — Las Vegas",
-     "views": 1907,
-     "age_hours": 21,
-     "relevance": 0.73,
-     "velocity": 91
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:oE3VgdzBtQo",
-     "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
-     "title": "Enchant Christmas in Las Vegas 🎄✨",
-     "channel": "",
-     "views": 1400,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T22:29:41.626Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -871,145 +838,61 @@
   },
   {
    "first_seen": "2026-12-01T15:52:02.187Z",
-   "id": "40141349",
+   "id": "40143361",
    "ids": [
-    "40141349",
-    "40143252"
+    "40143361",
+    "40139182"
    ],
-   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
    "source_id": "crypto-coindesk",
-   "published_ts": "2026-12-01 12:11:49",
+   "published_ts": "2026-12-01 14:05:47",
    "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "eu-the-decoder",
-     "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-     "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
-    }
-   ],
-   "queries": [
-    "openai 20 struggles close"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8CWYOf1Y24U",
-     "url": "https://www.youtube.com/shorts/8CWYOf1Y24U",
-     "title": "Why OpenAI Can't Close a $20 Billion Round",
-     "channel": "",
-     "views": 1000,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:jh9aqxUcrms",
-     "url": "https://www.youtube.com/shorts/jh9aqxUcrms",
-     "title": "OpenAI cut its raise to $20 billion. Now it's struggling to close even that #Shorts",
-     "channel": "",
-     "views": 216,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:78baaz_Q1DM",
-     "url": "https://www.youtube.com/shorts/78baaz_Q1DM",
-     "title": "OpenAI Is Struggling to Raise $20 Billion #shorts",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rpbxHDAYyJY",
-     "url": "https://www.youtube.com/shorts/rpbxHDAYyJY",
-     "title": "OpenAI is struggling to close its $20 billion round after Anthropic's IPO",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yETEvF6X7xU",
-     "url": "https://www.youtube.com/shorts/yETEvF6X7xU",
-     "title": "OpenAI struggles to close 20 billion dollar funding at lower valuation",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:G2PDfJBYRKk",
-     "url": "https://www.youtube.com/shorts/G2PDfJBYRKk",
-     "title": "Why Can't OpenAI Close Its $20 Billion Round?",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T22:29:45.343Z"
-  },
-  {
-   "first_seen": "2026-12-01T09:18:05.356Z",
-   "id": "40136986",
-   "ids": [
-    "40136986",
-    "40135774",
-    "40139379"
-   ],
-   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
-   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-01 08:03:31",
-   "story_sources": 3,
    "score_norm": 60,
    "related_news": [
     {
-     "source_id": "eu-tnw",
-     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
-     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
-    },
-    {
-     "source_id": "hn",
-     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+     "source_id": "crypto-decrypt",
+     "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
     }
    ],
    "queries": [
-    "anthropic ai finds theoretical"
+    "Las Vegas",
+    "las vegas 12 24"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:rKPfqKrcS2c",
-     "url": "https://www.youtube.com/shorts/rKPfqKrcS2c",
-     "title": "What Anthropic's AI Really Found in Encryption",
+     "id": "youtube:wPVylHcnMLY",
+     "url": "https://www.youtube.com/shorts/wPVylHcnMLY",
+     "title": "Las Vegas culture #standupcomedy",
      "channel": "",
-     "views": 848,
+     "views": 44000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tn3W8oMfA5k",
+     "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
+     "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
+     "channel": "United States Attorneys",
+     "views": 2760,
+     "age_hours": 8,
+     "relevance": 0.62,
+     "velocity": 345
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LyptLlynAqU",
+     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
+     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
+     "channel": "",
+     "views": 11000,
      "age_hours": null,
      "relevance": 0.6,
      "velocity": null
@@ -1017,69 +900,45 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:USeIznuU-qk",
-     "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
-     "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
-     "channel": "US Trends Daily",
-     "views": 59,
-     "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 2
+     "id": "youtube:UHfAt9C9CZE",
+     "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
+     "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
+     "channel": "News 3 Las Vegas",
+     "views": 2279,
+     "age_hours": 16,
+     "relevance": 0.64,
+     "velocity": 142
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:EWa01ZQltIA",
-     "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
-     "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
-     "channel": "Toravo",
-     "views": 34,
-     "age_hours": 17,
-     "relevance": 0.57,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LKmQey2Macw",
-     "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
-     "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
-     "channel": "Chista AI News",
-     "views": 7,
-     "age_hours": 7,
-     "relevance": 0.86,
-     "velocity": 1
+     "id": "youtube:hMAym7OIfsY",
+     "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
+     "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
+     "channel": "8 News Now — Las Vegas",
+     "views": 1907,
+     "age_hours": 21,
+     "relevance": 0.73,
+     "velocity": 91
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:fE4frm0T9GM",
-     "url": "https://www.youtube.com/shorts/fE4frm0T9GM",
-     "title": "Anthropic's AI finds theoretical encryption attack | 4 papers out",
+     "id": "youtube:oE3VgdzBtQo",
+     "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
+     "title": "Enchant Christmas in Las Vegas 🎄✨",
      "channel": "",
-     "views": 33,
+     "views": 1400,
      "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:2LCgW2nukAQ",
-     "url": "https://www.youtube.com/shorts/2LCgW2nukAQ",
-     "title": "Anthropic AI Finds Theoretical Quantum Attack On Lattice Problem",
-     "channel": "",
-     "views": 26,
-     "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-01T22:29:48.984Z"
+   "searched_at": "2026-12-01T22:29:41.626Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
@@ -1344,6 +1203,218 @@
    "searched_at": "2026-11-30T23:50:04.285Z"
   },
   {
+   "first_seen": "2026-12-01T15:52:02.187Z",
+   "id": "40141349",
+   "ids": [
+    "40141349",
+    "40143252"
+   ],
+   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-12-01 12:11:49",
+   "story_sources": 2,
+   "score_norm": 56,
+   "related_news": [
+    {
+     "source_id": "eu-the-decoder",
+     "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+     "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+    }
+   ],
+   "queries": [
+    "openai 20 struggles close"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8CWYOf1Y24U",
+     "url": "https://www.youtube.com/shorts/8CWYOf1Y24U",
+     "title": "Why OpenAI Can't Close a $20 Billion Round",
+     "channel": "",
+     "views": 1000,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jh9aqxUcrms",
+     "url": "https://www.youtube.com/shorts/jh9aqxUcrms",
+     "title": "OpenAI cut its raise to $20 billion. Now it's struggling to close even that #Shorts",
+     "channel": "",
+     "views": 216,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:78baaz_Q1DM",
+     "url": "https://www.youtube.com/shorts/78baaz_Q1DM",
+     "title": "OpenAI Is Struggling to Raise $20 Billion #shorts",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rpbxHDAYyJY",
+     "url": "https://www.youtube.com/shorts/rpbxHDAYyJY",
+     "title": "OpenAI is struggling to close its $20 billion round after Anthropic's IPO",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yETEvF6X7xU",
+     "url": "https://www.youtube.com/shorts/yETEvF6X7xU",
+     "title": "OpenAI struggles to close 20 billion dollar funding at lower valuation",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:G2PDfJBYRKk",
+     "url": "https://www.youtube.com/shorts/G2PDfJBYRKk",
+     "title": "Why Can't OpenAI Close Its $20 Billion Round?",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T22:29:45.343Z"
+  },
+  {
+   "first_seen": "2026-12-01T09:18:05.356Z",
+   "id": "40136986",
+   "ids": [
+    "40136986",
+    "40135774",
+    "40139379"
+   ],
+   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-01 08:03:31",
+   "story_sources": 3,
+   "score_norm": 55,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+    },
+    {
+     "source_id": "hn",
+     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+    }
+   ],
+   "queries": [
+    "anthropic ai finds theoretical"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rKPfqKrcS2c",
+     "url": "https://www.youtube.com/shorts/rKPfqKrcS2c",
+     "title": "What Anthropic's AI Really Found in Encryption",
+     "channel": "",
+     "views": 848,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:USeIznuU-qk",
+     "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
+     "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
+     "channel": "US Trends Daily",
+     "views": 59,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EWa01ZQltIA",
+     "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
+     "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
+     "channel": "Toravo",
+     "views": 34,
+     "age_hours": 17,
+     "relevance": 0.57,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LKmQey2Macw",
+     "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
+     "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
+     "channel": "Chista AI News",
+     "views": 7,
+     "age_hours": 7,
+     "relevance": 0.86,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fE4frm0T9GM",
+     "url": "https://www.youtube.com/shorts/fE4frm0T9GM",
+     "title": "Anthropic's AI finds theoretical encryption attack | 4 papers out",
+     "channel": "",
+     "views": 33,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2LCgW2nukAQ",
+     "url": "https://www.youtube.com/shorts/2LCgW2nukAQ",
+     "title": "Anthropic AI Finds Theoretical Quantum Attack On Lattice Problem",
+     "channel": "",
+     "views": 26,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T22:29:48.984Z"
+  },
+  {
    "first_seen": "2026-12-01T05:18:18.264Z",
    "id": "40134175",
    "ids": [
@@ -1502,7 +1573,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-01 07:37:54",
    "story_sources": 2,
-   "score_norm": 48,
+   "score_norm": 44,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1594,7 +1665,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-01 10:36:39",
    "story_sources": 2,
-   "score_norm": 47,
+   "score_norm": 43,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -1660,109 +1731,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T17:53:25.554Z"
-  },
-  {
-   "first_seen": "2026-12-01T18:19:06.263Z",
-   "id": "40139380",
-   "ids": [
-    "40139380",
-    "40146621"
-   ],
-   "title": "Google lets you keep search history without training its AI",
-   "url": "https://dailyai.com/2026/12/google-lets-you-keep-search-history-without-training-its-ai/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-01 07:15:18",
-   "story_sources": 2,
-   "score_norm": 43,
-   "related_news": [
-    {
-     "source_id": "africa-techcityng",
-     "title": "Google adds a way to keep your Search history out of AI training",
-     "url": "https://www.techcityng.com/google-search-history-ai-training/"
-    }
-   ],
-   "queries": [
-    "google lets keep search"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kGaWK_Eq1k0",
-     "url": "https://www.youtube.com/shorts/kGaWK_Eq1k0",
-     "title": "Google Now Lets You Keep Your Search History Out of AI Training",
-     "channel": "",
-     "views": 28,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:4H6PAnRhKjE",
-     "url": "https://www.youtube.com/shorts/4H6PAnRhKjE",
-     "title": "Google Search to Let You Keep History but Skip AI Training #Shorts",
-     "channel": "",
-     "views": 25,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:l_eTmAPJ4tc",
-     "url": "https://www.youtube.com/shorts/l_eTmAPJ4tc",
-     "title": "⏱️ 1 New Google Control: Keep History, Opt Out of Future AI Training",
-     "channel": "",
-     "views": 25,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:TP1S3ezbi8c",
-     "url": "https://www.youtube.com/shorts/TP1S3ezbi8c",
-     "title": "Google Search: Keep your history, opt out of AI training",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:c9Yw0dQFsw8",
-     "url": "https://www.youtube.com/shorts/c9Yw0dQFsw8",
-     "title": "Is Your Search History Training AI? Google's New Opt-Out #AI #Google #Privacy #Shorts",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZyV7Eaz7YOo",
-     "url": "https://www.youtube.com/shorts/ZyV7Eaz7YOo",
-     "title": "Keep Your Google History, Skip AI Training #shorts",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T18:45:50.368Z"
   },
   {
    "first_seen": "2026-12-01T04:56:31.389Z",
