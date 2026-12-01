@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T09:43:38.902Z",
+ "generated_at": "2026-12-01T10:15:43.031Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,12 @@
  },
  "search_report": [
   {
-   "source": "youtube: anthropic claude found theoretical",
-   "ok": true
+   "source": "youtube: reonic 40m ai operating",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
-   "source": "tiktok: anthropic claude found theoretical",
+   "source": "tiktok: reonic 40m ai operating",
    "ok": true
   }
  ],
@@ -213,7 +214,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-11-30 17:28:24",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "hn",
@@ -293,6 +294,27 @@
    "searched_at": "2026-12-01T06:56:26.465Z"
   },
   {
+   "first_seen": "2026-12-01T10:15:43.031Z",
+   "id": "40137672",
+   "ids": [
+    "40137672",
+    "40136988"
+   ],
+   "title": "AI operating system for installers Reonic raises €40M",
+   "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-01 07:20:00",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Reonic raises €40M to put AI agents to work for installers",
+     "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-01T04:56:31.389Z",
    "id": "40127579",
    "ids": [
@@ -304,7 +326,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-11-30 20:38:01",
    "story_sources": 2,
-   "score_norm": 87,
+   "score_norm": 88,
    "related_news": [
     {
      "source_id": "hn",
@@ -463,7 +485,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-11-30 21:26:02",
    "story_sources": 2,
-   "score_norm": 75,
+   "score_norm": 76,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -629,7 +651,7 @@
    "source_id": "import-ai",
    "published_ts": "2026-11-30 13:31:36",
    "story_sources": 2,
-   "score_norm": 65,
+   "score_norm": 66,
    "related_news": [
     {
      "source_id": "x-importai-substack",
