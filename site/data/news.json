@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T20:16:04.772Z",
+ "generated_at": "2026-12-01T20:52:30.089Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,33 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Introducing DR Tulu 2",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: Introducing DR Tulu 2",
-   "ok": true
-  },
-  {
-   "source": "youtube: introducing dr tulu open",
-   "ok": true
-  },
-  {
-   "source": "tiktok: introducing dr tulu open",
-   "ok": true
-  },
-  {
-   "source": "youtube: aws ergo adds open-weight",
-   "ok": true
-  },
-  {
-   "source": "tiktok: aws ergo adds open-weight",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-01T19:12:26.580Z",
@@ -78,110 +52,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T20:16:12.031Z"
-  },
-  {
-   "first_seen": "2026-11-28T21:09:37.260Z",
-   "id": "40095921",
-   "ids": [
-    "40095921",
-    "40086594",
-    "40100954"
-   ],
-   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-11-28 20:45:00",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "in-express-tech",
-     "title": "Anthropic rejects users’ claims that Claude is ‘trained to sabotage work’",
-     "url": "https://indianexpress.com/article/technology/artificial-intelligence/anthropic-claude-user-reports-sabotage-work-10983132/"
-    }
-   ],
-   "queries": [
-    "anthropic claude denies trained"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Amjv4EgUbk0",
-     "url": "https://www.youtube.com/shorts/Amjv4EgUbk0",
-     "title": "Anthropic: Claude Not Trained To Sabotage",
-     "channel": "",
-     "views": 967,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ayRU8IeNACc",
-     "url": "https://www.youtube.com/watch?v=ayRU8IeNACc",
-     "title": "Anthropic: Claude Is Not Trained to Sabotage Work",
-     "channel": "Elias Bounenni",
-     "views": 33,
-     "age_hours": 6,
-     "relevance": 0.83,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:fgodgtX-5QI",
-     "url": "https://www.youtube.com/watch?v=fgodgtX-5QI",
-     "title": "Anthropic denies Claude sabotage claims; OpenAI countersues Apple; UK MPs want METR report",
-     "channel": "AI Shipped",
-     "views": 63,
-     "age_hours": 17,
-     "relevance": 0.67,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:iM2spZFUDnA",
-     "url": "https://www.youtube.com/shorts/iM2spZFUDnA",
-     "title": "AI Sabotage Claims: Anthropic Denies Claude Is Trained to Sabotage #anthropic #ai #news",
-     "channel": "",
-     "views": 105,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:I5ivSQLP5hU",
-     "url": "https://www.youtube.com/watch?v=I5ivSQLP5hU",
-     "title": "Anthropic Denies Claude Is \"Trained to Sabotage Work\"; What Actually Happened",
-     "channel": "simpleprog",
-     "views": 12,
-     "age_hours": 8,
-     "relevance": 1,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:SgzpCoIthYo",
-     "url": "https://www.youtube.com/shorts/SgzpCoIthYo",
-     "title": "Anthropic: 'Claude Has Not Been Trained to Sabotage Work'",
-     "channel": "",
-     "views": 46,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-29T15:35:42.064Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -1721,7 +1591,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-01 07:15:18",
    "story_sources": 2,
-   "score_norm": 42,
+   "score_norm": 43,
    "related_news": [
     {
      "source_id": "africa-techcityng",
