@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T06:56:00.350Z",
+ "generated_at": "2026-12-02T08:19:34.015Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -97,7 +97,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-01 16:30:00",
    "story_sources": 2,
-   "score_norm": 97,
+   "score_norm": 98,
    "related_news": [
     {
      "source_id": "hn",
@@ -222,7 +222,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-01 15:56:55",
    "story_sources": 2,
-   "score_norm": 93,
+   "score_norm": 94,
    "related_news": [
     {
      "source_id": "hn",
@@ -255,6 +255,27 @@
    "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
+   "first_seen": "2026-12-02T08:19:34.015Z",
+   "id": "40158132",
+   "ids": [
+    "40158132",
+    "40145990"
+   ],
+   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-02 06:54:35",
+   "story_sources": 2,
+   "score_norm": 82,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Google DeepMind Releases CellGemma for Drug Screening",
+     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-02T02:47:27.010Z",
    "id": "40154768",
    "ids": [
@@ -274,6 +295,99 @@
      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
     }
    ]
+  },
+  {
+   "first_seen": "2026-12-01T18:45:42.889Z",
+   "id": "40146088",
+   "ids": [
+    "40146088",
+    "40147031",
+    "40150819",
+    "40158133"
+   ],
+   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+   "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-02 06:25:46",
+   "story_sources": 2,
+   "score_norm": 80,
+   "related_news": [
+    {
+     "source_id": "eu-itpro",
+     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
+     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
+    }
+   ],
+   "queries": [
+    "aws ergo adds open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Jf5buUrG2y0",
+     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
+     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9YU-RjXbglc",
+     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
+     "title": "Amazon releases Ergo, a free open-weight AI model",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x_9KxwUokGM",
+     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
+     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:FtX-0rEBLC8",
+     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
+     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:20sNcPQV4uU",
+     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
+     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
+     "channel": "AIPopDB",
+     "views": 0,
+     "age_hours": 1,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:15.588Z"
   },
   {
    "first_seen": "2026-12-02T01:33:53.708Z",
@@ -527,98 +641,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T13:16:44.401Z"
-  },
-  {
-   "first_seen": "2026-12-01T18:45:42.889Z",
-   "id": "40146088",
-   "ids": [
-    "40146088",
-    "40147031",
-    "40150819"
-   ],
-   "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-   "url": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-12-01 21:46:03",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "eu-itpro",
-     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
-     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
-    }
-   ],
-   "queries": [
-    "aws ergo adds open-weight"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Jf5buUrG2y0",
-     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
-     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
-     "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:9YU-RjXbglc",
-     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
-     "title": "Amazon releases Ergo, a free open-weight AI model",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x_9KxwUokGM",
-     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
-     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:FtX-0rEBLC8",
-     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
-     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:20sNcPQV4uU",
-     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
-     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
-     "channel": "AIPopDB",
-     "views": 0,
-     "age_hours": 1,
-     "relevance": 0.56,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T20:16:15.588Z"
   },
   {
    "first_seen": "2026-12-01T07:23:08.415Z",
@@ -1086,6 +1108,27 @@
    "searched_at": "2026-12-01T01:36:31.693Z"
   },
   {
+   "first_seen": "2026-12-02T08:19:34.015Z",
+   "id": "40158177",
+   "ids": [
+    "40158177",
+    "40148209"
+   ],
+   "title": "Amazon is back in the LLM race with open-weights Ergo",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+   "source_id": "theregister",
+   "published_ts": "2026-12-02 00:19:27",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Amazon Ergo Open-Weights License",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-11-30T22:12:36.973Z",
    "id": "40128934",
    "ids": [
@@ -1188,6 +1231,109 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T10:41:23.059Z"
+  },
+  {
+   "first_seen": "2026-12-01T15:52:02.187Z",
+   "id": "40141349",
+   "ids": [
+    "40141349",
+    "40143252"
+   ],
+   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-12-01 12:11:49",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "eu-the-decoder",
+     "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
+     "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+    }
+   ],
+   "queries": [
+    "openai 20 struggles close"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8CWYOf1Y24U",
+     "url": "https://www.youtube.com/shorts/8CWYOf1Y24U",
+     "title": "Why OpenAI Can't Close a $20 Billion Round",
+     "channel": "",
+     "views": 1000,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jh9aqxUcrms",
+     "url": "https://www.youtube.com/shorts/jh9aqxUcrms",
+     "title": "OpenAI cut its raise to $20 billion. Now it's struggling to close even that #Shorts",
+     "channel": "",
+     "views": 216,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:78baaz_Q1DM",
+     "url": "https://www.youtube.com/shorts/78baaz_Q1DM",
+     "title": "OpenAI Is Struggling to Raise $20 Billion #shorts",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rpbxHDAYyJY",
+     "url": "https://www.youtube.com/shorts/rpbxHDAYyJY",
+     "title": "OpenAI is struggling to close its $20 billion round after Anthropic's IPO",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yETEvF6X7xU",
+     "url": "https://www.youtube.com/shorts/yETEvF6X7xU",
+     "title": "OpenAI struggles to close 20 billion dollar funding at lower valuation",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:G2PDfJBYRKk",
+     "url": "https://www.youtube.com/shorts/G2PDfJBYRKk",
+     "title": "Why Can't OpenAI Close Its $20 Billion Round?",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T22:29:45.343Z"
   },
   {
    "first_seen": "2026-11-30T13:37:25.585Z",
@@ -1346,109 +1492,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T23:50:04.285Z"
-  },
-  {
-   "first_seen": "2026-12-01T15:52:02.187Z",
-   "id": "40141349",
-   "ids": [
-    "40141349",
-    "40143252"
-   ],
-   "title": "OpenAI struggles to close $20 billion round after cutting valuation",
-   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-12-01 12:11:49",
-   "story_sources": 2,
-   "score_norm": 58,
-   "related_news": [
-    {
-     "source_id": "eu-the-decoder",
-     "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-     "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
-    }
-   ],
-   "queries": [
-    "openai 20 struggles close"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8CWYOf1Y24U",
-     "url": "https://www.youtube.com/shorts/8CWYOf1Y24U",
-     "title": "Why OpenAI Can't Close a $20 Billion Round",
-     "channel": "",
-     "views": 1000,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:jh9aqxUcrms",
-     "url": "https://www.youtube.com/shorts/jh9aqxUcrms",
-     "title": "OpenAI cut its raise to $20 billion. Now it's struggling to close even that #Shorts",
-     "channel": "",
-     "views": 216,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:78baaz_Q1DM",
-     "url": "https://www.youtube.com/shorts/78baaz_Q1DM",
-     "title": "OpenAI Is Struggling to Raise $20 Billion #shorts",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rpbxHDAYyJY",
-     "url": "https://www.youtube.com/shorts/rpbxHDAYyJY",
-     "title": "OpenAI is struggling to close its $20 billion round after Anthropic's IPO",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yETEvF6X7xU",
-     "url": "https://www.youtube.com/shorts/yETEvF6X7xU",
-     "title": "OpenAI struggles to close 20 billion dollar funding at lower valuation",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:G2PDfJBYRKk",
-     "url": "https://www.youtube.com/shorts/G2PDfJBYRKk",
-     "title": "Why Can't OpenAI Close Its $20 Billion Round?",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T22:29:45.343Z"
   },
   {
    "first_seen": "2026-12-01T09:18:05.356Z",
