@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:48:56.168Z",
+ "generated_at": "2026-12-02T14:43:22.617Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -8,6 +8,15 @@
   "min_sources": 2
  },
  "search_report": [
+  {
+   "source": "youtube: parents google gemini us",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: parents google gemini us",
+   "ok": true
+  },
   {
    "source": "youtube: Nudification Apps Takes Effect",
    "ok": false,
@@ -52,124 +61,35 @@
   {
    "source": "tiktok: claude apple watch can",
    "ok": true
-  },
-  {
-   "source": "youtube: google allow opt out",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: google allow opt out",
-   "ok": true
   }
  ],
  "stories": [
   {
    "first_seen": "2026-12-02T12:48:56.168Z",
-   "id": "40161210",
+   "id": "40158418",
    "ids": [
-    "40161210",
-    "40161829"
+    "40158418",
+    "40161838",
+    "40163463"
    ],
-   "title": "EU Ban on AI 'Nudification' Apps Takes Effect",
-   "url": "https://thedefiant.io/frontier/regulation/eu-ban-on-ai-nudification-apps-takes-effect",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-02 11:52:51",
-   "story_sources": 2,
+   "title": "Parents sue Google to pull Gemini out of US schools",
+   "url": "https://dailyai.com/2026/12/parents-sue-google-to-pull-gemini-out-of-us-schools/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-02 08:02:35",
+   "story_sources": 3,
    "score_norm": 100,
    "related_news": [
     {
      "source_id": "eu-tnw",
-     "title": "EU ban on AI nudification apps takes effect with fines up to €35M",
-     "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-01T23:38:56.138Z",
-   "id": "40152251",
-   "ids": [
-    "40152251",
-    "40148459"
-   ],
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-01 23:25:16",
-   "story_sources": 2,
-   "score_norm": 95,
-   "related_news": [
+     "title": "Parents sue Google to force Gemini out of US classrooms",
+     "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
+    },
     {
      "source_id": "hn",
-     "title": "Claude for Apple Watch",
-     "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+     "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
     }
    ]
-  },
-  {
-   "first_seen": "2026-12-01T23:38:56.138Z",
-   "id": "40152221",
-   "ids": [
-    "40152221",
-    "40144675"
-   ],
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-01 16:30:00",
-   "story_sources": 2,
-   "score_norm": 95,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI and AWS expand partnership at re:Invent",
-     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-01T19:12:26.580Z",
-   "id": "40147252",
-   "ids": [
-    "40147252",
-    "40145907"
-   ],
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source_id": "hf-blog",
-   "published_ts": "2026-12-01 15:56:55",
-   "story_sources": 2,
-   "score_norm": 91,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "DR Tulu 2: an open deep research agent",
-     "url": "https://allenai.org/blog/dr-tulu2"
-    }
-   ],
-   "queries": [
-    "Introducing DR Tulu 2",
-    "introducing dr tulu open"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mpDiq3DV1nQ",
-     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
-     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
-     "channel": "Nebula",
-     "views": 8,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 4
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
    "first_seen": "2026-12-01T18:19:06.263Z",
@@ -277,180 +197,110 @@
   },
   {
    "first_seen": "2026-12-02T12:48:56.168Z",
-   "id": "40158418",
+   "id": "40161210",
    "ids": [
-    "40158418",
-    "40161838"
+    "40161210",
+    "40161829"
    ],
-   "title": "Parents sue Google to pull Gemini out of US schools",
-   "url": "https://dailyai.com/2026/12/parents-sue-google-to-pull-gemini-out-of-us-schools/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-02 08:02:35",
+   "title": "EU Ban on AI 'Nudification' Apps Takes Effect",
+   "url": "https://thedefiant.io/frontier/regulation/eu-ban-on-ai-nudification-apps-takes-effect",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-02 11:52:51",
    "story_sources": 2,
    "score_norm": 86,
    "related_news": [
     {
      "source_id": "eu-tnw",
-     "title": "Parents sue Google to force Gemini out of US classrooms",
-     "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
+     "title": "EU ban on AI nudification apps takes effect with fines up to €35M",
+     "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
     }
    ]
   },
   {
-   "first_seen": "2026-12-02T08:45:05.268Z",
-   "id": "40158420",
+   "first_seen": "2026-12-01T23:38:56.138Z",
+   "id": "40152251",
    "ids": [
-    "40158420",
-    "40143134"
+    "40152251",
+    "40148459"
    ],
-   "title": "Nvidia and SpaceX plan to put Vera Rubin AI servers in orbit",
-   "url": "https://dailyai.com/2026/12/nvidia-and-spacex-plan-to-put-vera-rubin-ai-servers-in-orbit/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-02 06:02:15",
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-01 23:25:16",
    "story_sources": 2,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Nvidia and SpaceX design Kyber Galaxy to put Vera Rubin AI chips in orbit",
-     "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-02T02:47:27.010Z",
-   "id": "40154768",
-   "ids": [
-    "40154768",
-    "40146315"
-   ],
-   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
-   "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source_id": "crypto-cointelegraph",
-   "published_ts": "2026-12-02 01:42:59",
-   "story_sources": 2,
-   "score_norm": 76,
+   "score_norm": 84,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "Amazon releases its first open-weight model, Ergo",
-     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+     "title": "Claude for Apple Watch",
+     "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
     }
    ]
   },
   {
-   "first_seen": "2026-12-02T08:19:34.015Z",
-   "id": "40158132",
+   "first_seen": "2026-12-01T23:38:56.138Z",
+   "id": "40152221",
    "ids": [
-    "40158132",
-    "40145990"
+    "40152221",
+    "40144675"
    ],
-   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-   "source_id": "in-marktechpost",
-   "published_ts": "2026-12-02 06:54:35",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-01 16:30:00",
    "story_sources": 2,
-   "score_norm": 75,
+   "score_norm": 84,
    "related_news": [
     {
-     "source_id": "x-thedefiant-io",
-     "title": "Google DeepMind Releases CellGemma for Drug Screening",
-     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
+     "source_id": "hn",
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
     }
    ]
   },
   {
-   "first_seen": "2026-12-01T18:45:42.889Z",
-   "id": "40146088",
+   "first_seen": "2026-12-01T19:12:26.580Z",
+   "id": "40147252",
    "ids": [
-    "40146088",
-    "40147031",
-    "40150819",
-    "40158133"
+    "40147252",
+    "40145907"
    ],
-   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-   "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
-   "source_id": "in-marktechpost",
-   "published_ts": "2026-12-02 06:25:46",
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source_id": "hf-blog",
+   "published_ts": "2026-12-01 15:56:55",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 81,
    "related_news": [
     {
-     "source_id": "eu-itpro",
-     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
-     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
+     "source_id": "hn",
+     "title": "DR Tulu 2: an open deep research agent",
+     "url": "https://allenai.org/blog/dr-tulu2"
     }
    ],
    "queries": [
-    "aws ergo adds open-weight"
+    "Introducing DR Tulu 2",
+    "introducing dr tulu open"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Jf5buUrG2y0",
-     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
-     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
-     "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:9YU-RjXbglc",
-     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
-     "title": "Amazon releases Ergo, a free open-weight AI model",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x_9KxwUokGM",
-     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
-     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:FtX-0rEBLC8",
-     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
-     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:20sNcPQV4uU",
-     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
-     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
-     "channel": "AIPopDB",
-     "views": 0,
-     "age_hours": 1,
-     "relevance": 0.56,
-     "velocity": null
+     "id": "youtube:mpDiq3DV1nQ",
+     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
+     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
+     "channel": "Nebula",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 4
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T20:16:15.588Z"
+   "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -588,28 +438,6 @@
    "searched_at": "2026-11-30T09:16:40.046Z"
   },
   {
-   "first_seen": "2026-12-02T01:33:53.708Z",
-   "id": "40153775",
-   "ids": [
-    "40153775",
-    "40138188",
-    "40157401"
-   ],
-   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
-   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-02 01:00:04",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
-     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -701,6 +529,48 @@
    "searched_at": "2026-12-01T13:16:44.401Z"
   },
   {
+   "first_seen": "2026-12-02T08:45:05.268Z",
+   "id": "40158420",
+   "ids": [
+    "40158420",
+    "40143134"
+   ],
+   "title": "Nvidia and SpaceX plan to put Vera Rubin AI servers in orbit",
+   "url": "https://dailyai.com/2026/12/nvidia-and-spacex-plan-to-put-vera-rubin-ai-servers-in-orbit/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-02 06:02:15",
+   "story_sources": 2,
+   "score_norm": 68,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Nvidia and SpaceX design Kyber Galaxy to put Vera Rubin AI chips in orbit",
+     "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-02T02:47:27.010Z",
+   "id": "40154768",
+   "ids": [
+    "40154768",
+    "40146315"
+   ],
+   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+   "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-02 01:42:59",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Amazon releases its first open-weight model, Ergo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-01T07:23:08.415Z",
    "id": "40125871",
    "ids": [
@@ -742,6 +612,120 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T07:23:12.412Z"
+  },
+  {
+   "first_seen": "2026-12-02T08:19:34.015Z",
+   "id": "40158132",
+   "ids": [
+    "40158132",
+    "40145990"
+   ],
+   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-02 06:54:35",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Google DeepMind Releases CellGemma for Drug Screening",
+     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-01T18:45:42.889Z",
+   "id": "40146088",
+   "ids": [
+    "40146088",
+    "40147031",
+    "40150819",
+    "40158133"
+   ],
+   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
+   "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-02 06:25:46",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "eu-itpro",
+     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
+     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
+    }
+   ],
+   "queries": [
+    "aws ergo adds open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Jf5buUrG2y0",
+     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
+     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9YU-RjXbglc",
+     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
+     "title": "Amazon releases Ergo, a free open-weight AI model",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x_9KxwUokGM",
+     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
+     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:FtX-0rEBLC8",
+     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
+     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:20sNcPQV4uU",
+     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
+     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
+     "channel": "AIPopDB",
+     "views": 0,
+     "age_hours": 1,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:15.588Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -1164,6 +1148,28 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T01:36:31.693Z"
+  },
+  {
+   "first_seen": "2026-12-02T01:33:53.708Z",
+   "id": "40153775",
+   "ids": [
+    "40153775",
+    "40138188",
+    "40157401"
+   ],
+   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
+   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-02 01:00:04",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    }
+   ]
   },
   {
    "first_seen": "2026-12-01T15:52:02.187Z",
