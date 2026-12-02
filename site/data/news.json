@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T22:41:52.968Z",
+ "generated_at": "2026-12-02T23:41:42.798Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,44 +9,21 @@
  },
  "search_report": [
   {
-   "source": "youtube: Eternal Launches Enterprise",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Eternal Launches Enterprise",
-   "ok": true
-  },
-  {
-   "source": "youtube: eternal launches enterprise platform",
+   "source": "youtube: Nvidia’s Huang",
    "ok": false,
    "error": "fetch failed"
   },
   {
-   "source": "tiktok: eternal launches enterprise platform",
+   "source": "tiktok: Nvidia’s Huang",
    "ok": true
   },
   {
-   "source": "youtube: Nudification Apps Takes Effect",
-   "ok": true
+   "source": "youtube: nvidia huang china concedes",
+   "ok": false,
+   "error": "fetch failed"
   },
   {
-   "source": "tiktok: Nudification Apps Takes Effect",
-   "ok": true
-  },
-  {
-   "source": "youtube: eu ban apps takes",
-   "ok": true
-  },
-  {
-   "source": "tiktok: eu ban apps takes",
-   "ok": true
-  },
-  {
-   "source": "youtube: amazon ergo released open",
-   "ok": true
-  },
-  {
-   "source": "tiktok: amazon ergo released open",
+   "source": "tiktok: nvidia huang china concedes",
    "ok": true
   }
  ],
@@ -368,6 +345,115 @@
    "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
+   "first_seen": "2026-12-02T12:48:56.168Z",
+   "id": "40158418",
+   "ids": [
+    "40158418",
+    "40161838",
+    "40163463"
+   ],
+   "title": "Parents sue Google to pull Gemini out of US schools",
+   "url": "https://dailyai.com/2026/12/parents-sue-google-to-pull-gemini-out-of-us-schools/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-02 08:02:35",
+   "story_sources": 3,
+   "score_norm": 78,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Parents sue Google to force Gemini out of US classrooms",
+     "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
+    },
+    {
+     "source_id": "hn",
+     "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
+     "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+    }
+   ],
+   "queries": [
+    "parents google gemini us"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qXC1_wgGDqg",
+     "url": "https://www.youtube.com/watch?v=qXC1_wgGDqg",
+     "title": "Parents in the US sue Google over AI implementation",
+     "channel": "Телеканал 24kz",
+     "views": 53,
+     "age_hours": 1,
+     "relevance": 0.67,
+     "velocity": 53
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:6Yc5MalzWbU",
+     "url": "https://www.youtube.com/watch?v=6Yc5MalzWbU",
+     "title": "Parents Sue Google to Remove Gemini From U.S. Schools",
+     "channel": "CANAL MUTUO",
+     "views": 235,
+     "age_hours": 19,
+     "relevance": 0.71,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7rbrX-bywpI",
+     "url": "https://www.youtube.com/watch?v=7rbrX-bywpI",
+     "title": "Parents Sue Google to Pull Gemini AI From Schools 🏫 #shorts",
+     "channel": "Bolt Daily",
+     "views": 69,
+     "age_hours": 8,
+     "relevance": 0.75,
+     "velocity": 9
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5mUUi-Itw9k",
+     "url": "https://www.youtube.com/watch?v=5mUUi-Itw9k",
+     "title": "Parents SUE Google to Pull Gemini From Classrooms",
+     "channel": "Alignment Addict",
+     "views": 25,
+     "age_hours": 13,
+     "relevance": 0.83,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:FDy1Bzlrsco",
+     "url": "https://www.youtube.com/watch?v=FDy1Bzlrsco",
+     "title": "Parents Sue Google Over Gemini AI in Classrooms: Key Lessons for Edtech Founders",
+     "channel": "BEAMSTART",
+     "views": 34,
+     "age_hours": 21,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:jTYQ2R-v2I8",
+     "url": "https://www.youtube.com/watch?v=jTYQ2R-v2I8",
+     "title": "Parents Sue Google to Pull Gemini AI Out of US Classrooms",
+     "channel": "12 AM Update",
+     "views": 16,
+     "age_hours": 17,
+     "relevance": 0.88,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-02T22:14:41.866Z"
+  },
+  {
    "first_seen": "2026-12-02T17:51:15.564Z",
    "id": "40167965",
    "ids": [
@@ -470,115 +556,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-02T22:14:38.305Z"
-  },
-  {
-   "first_seen": "2026-12-02T12:48:56.168Z",
-   "id": "40158418",
-   "ids": [
-    "40158418",
-    "40161838",
-    "40163463"
-   ],
-   "title": "Parents sue Google to pull Gemini out of US schools",
-   "url": "https://dailyai.com/2026/12/parents-sue-google-to-pull-gemini-out-of-us-schools/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-02 08:02:35",
-   "story_sources": 3,
-   "score_norm": 77,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Parents sue Google to force Gemini out of US classrooms",
-     "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
-    },
-    {
-     "source_id": "hn",
-     "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
-     "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
-    }
-   ],
-   "queries": [
-    "parents google gemini us"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:qXC1_wgGDqg",
-     "url": "https://www.youtube.com/watch?v=qXC1_wgGDqg",
-     "title": "Parents in the US sue Google over AI implementation",
-     "channel": "Телеканал 24kz",
-     "views": 53,
-     "age_hours": 1,
-     "relevance": 0.67,
-     "velocity": 53
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:6Yc5MalzWbU",
-     "url": "https://www.youtube.com/watch?v=6Yc5MalzWbU",
-     "title": "Parents Sue Google to Remove Gemini From U.S. Schools",
-     "channel": "CANAL MUTUO",
-     "views": 235,
-     "age_hours": 19,
-     "relevance": 0.71,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7rbrX-bywpI",
-     "url": "https://www.youtube.com/watch?v=7rbrX-bywpI",
-     "title": "Parents Sue Google to Pull Gemini AI From Schools 🏫 #shorts",
-     "channel": "Bolt Daily",
-     "views": 69,
-     "age_hours": 8,
-     "relevance": 0.75,
-     "velocity": 9
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5mUUi-Itw9k",
-     "url": "https://www.youtube.com/watch?v=5mUUi-Itw9k",
-     "title": "Parents SUE Google to Pull Gemini From Classrooms",
-     "channel": "Alignment Addict",
-     "views": 25,
-     "age_hours": 13,
-     "relevance": 0.83,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:FDy1Bzlrsco",
-     "url": "https://www.youtube.com/watch?v=FDy1Bzlrsco",
-     "title": "Parents Sue Google Over Gemini AI in Classrooms: Key Lessons for Edtech Founders",
-     "channel": "BEAMSTART",
-     "views": 34,
-     "age_hours": 21,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:jTYQ2R-v2I8",
-     "url": "https://www.youtube.com/watch?v=jTYQ2R-v2I8",
-     "title": "Parents Sue Google to Pull Gemini AI Out of US Classrooms",
-     "channel": "12 AM Update",
-     "views": 16,
-     "age_hours": 17,
-     "relevance": 0.88,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-02T22:14:41.866Z"
   },
   {
    "first_seen": "2026-12-02T18:47:01.276Z",
@@ -975,6 +952,37 @@
    "searched_at": "2026-12-01T07:23:12.412Z"
   },
   {
+   "first_seen": "2026-12-02T17:14:10.967Z",
+   "id": "40167019",
+   "ids": [
+    "40167019",
+    "40166127"
+   ],
+   "title": "Eternal Launches Enterprise AI Platform Ether",
+   "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+   "source_id": "in-inc42",
+   "published_ts": "2026-12-02 15:50:35",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Eternal opens enterprise AI platform Ether for external businesses",
+     "url": "https://www.thehindubusinessline.com/info-tech/eternal-opens-enterprise-ai-platform-ether-for-external-businesses/article71770316.ece"
+    }
+   ],
+   "queries": [
+    "Eternal Launches Enterprise",
+    "eternal launches enterprise platform"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-02T22:42:00.373Z"
+  },
+  {
    "first_seen": "2026-12-02T08:19:34.015Z",
    "id": "40158132",
    "ids": [
@@ -996,37 +1004,6 @@
    ]
   },
   {
-   "first_seen": "2026-12-02T17:14:10.967Z",
-   "id": "40167019",
-   "ids": [
-    "40167019",
-    "40166127"
-   ],
-   "title": "Eternal Launches Enterprise AI Platform Ether",
-   "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
-   "source_id": "in-inc42",
-   "published_ts": "2026-12-02 15:50:35",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Eternal opens enterprise AI platform Ether for external businesses",
-     "url": "https://www.thehindubusinessline.com/info-tech/eternal-opens-enterprise-ai-platform-ether-for-external-businesses/article71770316.ece"
-    }
-   ],
-   "queries": [
-    "Eternal Launches Enterprise",
-    "eternal launches enterprise platform"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-02T22:42:00.373Z"
-  },
-  {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40161210",
    "ids": [
@@ -1038,7 +1015,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-02 11:52:51",
    "story_sources": 2,
-   "score_norm": 64,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1129,6 +1106,27 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-02T22:42:07.480Z"
+  },
+  {
+   "first_seen": "2026-12-02T23:41:42.798Z",
+   "id": "40160741",
+   "ids": [
+    "40160741",
+    "40173939"
+   ],
+   "title": "Nvidia’s Huang concedes AI chips reached China, lawmakers say",
+   "url": "https://dailyai.com/2026/12/nvidias-huang-concedes-ai-chips-reached-china-lawmakers-say/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-02 11:02:34",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
+     "url": "https://www.rnz.co.nz/news/world/2972950/nvidia-ceo-jensen-huang-concedes-ai-chips-being-smuggled-to-china"
+    }
+   ]
   },
   {
    "first_seen": "2026-12-02T18:47:01.276Z",
