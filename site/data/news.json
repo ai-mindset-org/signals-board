@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:51:15.564Z",
+ "generated_at": "2026-12-02T18:47:01.276Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -36,12 +36,21 @@
    "ok": true
   },
   {
-   "source": "youtube: amazon ergo 1.1 releases",
+   "source": "youtube: ChatGPT Plus",
    "ok": false,
    "error": "fetch failed"
   },
   {
-   "source": "tiktok: amazon ergo 1.1 releases",
+   "source": "tiktok: ChatGPT Plus",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai chatgpt plus europe",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: openai chatgpt plus europe",
    "ok": true
   },
   {
@@ -98,7 +107,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-02 08:02:35",
    "story_sources": 3,
-   "score_norm": 95,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -109,6 +118,27 @@
      "source_id": "hn",
      "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-02T18:47:01.276Z",
+   "id": "40169008",
+   "ids": [
+    "40169008",
+    "40164191"
+   ],
+   "title": "OpenAI brings its dots agents to all ChatGPT Plus users, Europe included",
+   "url": "https://thenextweb.com/news/openai-dots-chatgpt-plus-worldwide-europe-wallet",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-02 18:15:09",
+   "story_sources": 2,
+   "score_norm": 94,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "OpenAI Brings Its Dots AI Agents to ChatGPT Plus",
+     "url": "https://thedefiant.io/frontier/ai/openai-brings-its-dots-ai-agents-to-chatgpt-plus"
     }
    ]
   },
@@ -281,6 +311,27 @@
    ]
   },
   {
+   "first_seen": "2026-12-01T23:38:56.138Z",
+   "id": "40152251",
+   "ids": [
+    "40152251",
+    "40148459"
+   ],
+   "title": "You can now use Claude by talking to your Apple Watch",
+   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-01 23:25:16",
+   "story_sources": 2,
+   "score_norm": 82,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Claude for Apple Watch",
+     "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40161210",
    "ids": [
@@ -298,27 +349,6 @@
      "source_id": "eu-tnw",
      "title": "EU ban on AI nudification apps takes effect with fines up to €35M",
      "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-01T23:38:56.138Z",
-   "id": "40152251",
-   "ids": [
-    "40152251",
-    "40148459"
-   ],
-   "title": "You can now use Claude by talking to your Apple Watch",
-   "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-01 23:25:16",
-   "story_sources": 2,
-   "score_norm": 81,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Claude for Apple Watch",
-     "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
     }
    ]
   },
@@ -365,6 +395,27 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T20:16:12.031Z"
+  },
+  {
+   "first_seen": "2026-12-02T18:47:01.276Z",
+   "id": "40163166",
+   "ids": [
+    "40163166",
+    "40168905"
+   ],
+   "title": "Amazon released the open AI model Ergo: what it can do",
+   "url": "https://en.ain.ua/2026/12/02/amazon-released-the-open-ai-model-ergo-what-it-can-do/",
+   "source_id": "cee-ain",
+   "published_ts": "2026-12-02 14:00:26",
+   "story_sources": 2,
+   "score_norm": 80,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/"
+    }
+   ]
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -1193,6 +1244,28 @@
    "searched_at": "2026-12-01T01:36:31.693Z"
   },
   {
+   "first_seen": "2026-12-02T01:33:53.708Z",
+   "id": "40153775",
+   "ids": [
+    "40153775",
+    "40138188",
+    "40157401"
+   ],
+   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
+   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-02 01:00:04",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-01T15:52:02.187Z",
    "id": "40141349",
    "ids": [
@@ -1417,28 +1490,6 @@
      "source_id": "hn",
      "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
      "url": "https://2tinteractive.com/watch/episodes/5789/"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-02T01:33:53.708Z",
-   "id": "40153775",
-   "ids": [
-    "40153775",
-    "40138188",
-    "40157401"
-   ],
-   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
-   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-02 01:00:04",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
-     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
     }
    ]
   },
