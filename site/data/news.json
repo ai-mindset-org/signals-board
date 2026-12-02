@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T12:22:21.926Z",
+ "generated_at": "2026-12-02T12:48:56.168Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -8,6 +8,33 @@
   "min_sources": 2
  },
  "search_report": [
+  {
+   "source": "youtube: Nudification Apps Takes Effect",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: Nudification Apps Takes Effect",
+   "ok": true
+  },
+  {
+   "source": "youtube: eu ban apps takes",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: eu ban apps takes",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai aws expand partnership",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: openai aws expand partnership",
+   "ok": true
+  },
   {
    "source": "youtube: Apple Watch",
    "ok": false,
@@ -27,15 +54,6 @@
    "ok": true
   },
   {
-   "source": "youtube: openai aws expand partnership",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: openai aws expand partnership",
-   "ok": true
-  },
-  {
    "source": "youtube: google allow opt out",
    "ok": false,
    "error": "fetch failed"
@@ -43,27 +61,30 @@
   {
    "source": "tiktok: google allow opt out",
    "ok": true
-  },
-  {
-   "source": "youtube: Introducing DR Tulu 2",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: Introducing DR Tulu 2",
-   "ok": true
-  },
-  {
-   "source": "youtube: introducing dr tulu open",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: introducing dr tulu open",
-   "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-02T12:48:56.168Z",
+   "id": "40161210",
+   "ids": [
+    "40161210",
+    "40161829"
+   ],
+   "title": "EU Ban on AI 'Nudification' Apps Takes Effect",
+   "url": "https://thedefiant.io/frontier/regulation/eu-ban-on-ai-nudification-apps-takes-effect",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-02 11:52:51",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "EU ban on AI nudification apps takes effect with fines up to €35M",
+     "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
+    }
+   ]
+  },
   {
    "first_seen": "2026-12-01T23:38:56.138Z",
    "id": "40152251",
@@ -76,7 +97,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-01 23:25:16",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 95,
    "related_news": [
     {
      "source_id": "hn",
@@ -97,7 +118,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-01 16:30:00",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 95,
    "related_news": [
     {
      "source_id": "hn",
@@ -118,7 +139,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-01 15:56:55",
    "story_sources": 2,
-   "score_norm": 96,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "hn",
@@ -163,7 +184,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-01 22:15:33",
    "story_sources": 2,
-   "score_norm": 96,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "africa-techcityng",
@@ -255,6 +276,27 @@
    "searched_at": "2026-12-01T18:45:50.368Z"
   },
   {
+   "first_seen": "2026-12-02T12:48:56.168Z",
+   "id": "40158418",
+   "ids": [
+    "40158418",
+    "40161838"
+   ],
+   "title": "Parents sue Google to pull Gemini out of US schools",
+   "url": "https://dailyai.com/2026/12/parents-sue-google-to-pull-gemini-out-of-us-schools/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-02 08:02:35",
+   "story_sources": 2,
+   "score_norm": 86,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Parents sue Google to force Gemini out of US classrooms",
+     "url": "https://thenextweb.com/news/google-gemini-classrooms-lawsuit-injunction"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-02T08:45:05.268Z",
    "id": "40158420",
    "ids": [
@@ -266,7 +308,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-02 06:02:15",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 78,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -287,7 +329,7 @@
    "source_id": "crypto-cointelegraph",
    "published_ts": "2026-12-02 01:42:59",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 76,
    "related_news": [
     {
      "source_id": "hn",
@@ -308,7 +350,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-02 06:54:35",
    "story_sources": 2,
-   "score_norm": 79,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -331,7 +373,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-02 06:25:46",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "eu-itpro",
@@ -409,28 +451,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T20:16:15.588Z"
-  },
-  {
-   "first_seen": "2026-12-02T01:33:53.708Z",
-   "id": "40153775",
-   "ids": [
-    "40153775",
-    "40138188",
-    "40157401"
-   ],
-   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
-   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-02 01:00:04",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
-     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-    }
-   ]
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -566,6 +586,28 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-11-30T09:16:40.046Z"
+  },
+  {
+   "first_seen": "2026-12-02T01:33:53.708Z",
+   "id": "40153775",
+   "ids": [
+    "40153775",
+    "40138188",
+    "40157401"
+   ],
+   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
+   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-02 01:00:04",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    }
+   ]
   },
   {
    "first_seen": "2026-11-30T18:38:02.307Z",
@@ -1124,27 +1166,6 @@
    "searched_at": "2026-12-01T01:36:31.693Z"
   },
   {
-   "first_seen": "2026-12-02T08:19:34.015Z",
-   "id": "40158177",
-   "ids": [
-    "40158177",
-    "40148209"
-   ],
-   "title": "Amazon is back in the LLM race with open-weights Ergo",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-   "source_id": "theregister",
-   "published_ts": "2026-12-02 00:19:27",
-   "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Amazon Ergo Open-Weights License",
-     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-01T15:52:02.187Z",
    "id": "40141349",
    "ids": [
@@ -1529,6 +1550,27 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-11-30T23:50:04.285Z"
+  },
+  {
+   "first_seen": "2026-12-02T08:19:34.015Z",
+   "id": "40158177",
+   "ids": [
+    "40158177",
+    "40148209"
+   ],
+   "title": "Amazon is back in the LLM race with open-weights Ergo",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
+   "source_id": "theregister",
+   "published_ts": "2026-12-02 00:19:27",
+   "story_sources": 2,
+   "score_norm": 58,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Amazon Ergo Open-Weights License",
+     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
+    }
+   ]
   },
   {
    "first_seen": "2026-12-01T09:18:05.356Z",
