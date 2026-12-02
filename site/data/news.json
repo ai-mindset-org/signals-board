@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T01:33:53.708Z",
+ "generated_at": "2026-12-02T02:47:27.010Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -45,12 +45,21 @@
    "ok": true
   },
   {
-   "source": "youtube: nvidia cerebras partner accelerate",
+   "source": "youtube: Introducing DR Tulu 2",
    "ok": false,
    "error": "fetch failed"
   },
   {
-   "source": "tiktok: nvidia cerebras partner accelerate",
+   "source": "tiktok: Introducing DR Tulu 2",
+   "ok": true
+  },
+  {
+   "source": "youtube: introducing dr tulu open",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: introducing dr tulu open",
    "ok": true
   }
  ],
@@ -73,6 +82,27 @@
      "source_id": "hn",
      "title": "Claude for Apple Watch",
      "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-01T23:38:56.138Z",
+   "id": "40152221",
+   "ids": [
+    "40152221",
+    "40144675"
+   ],
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-01 16:30:00",
+   "story_sources": 2,
+   "score_norm": 95,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI and AWS expand partnership at re:Invent",
+     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
     }
    ]
   },
@@ -181,27 +211,6 @@
    "searched_at": "2026-12-01T18:45:50.368Z"
   },
   {
-   "first_seen": "2026-12-01T23:38:56.138Z",
-   "id": "40152221",
-   "ids": [
-    "40152221",
-    "40144675"
-   ],
-   "title": "OpenAI and AWS expand partnership at re:Invent",
-   "url": "https://openai.com/index/openai-aws-reinvent-2026",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-01 16:30:00",
-   "story_sources": 2,
-   "score_norm": 94,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI and AWS expand partnership at re:Invent",
-     "url": "https://openai.com/index/openai-aws-reinvent-2026/"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-01T19:12:26.580Z",
    "id": "40147252",
    "ids": [
@@ -213,7 +222,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-01 15:56:55",
    "story_sources": 2,
-   "score_norm": 90,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "hn",
@@ -246,6 +255,27 @@
    "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
+   "first_seen": "2026-12-02T02:47:27.010Z",
+   "id": "40154768",
+   "ids": [
+    "40154768",
+    "40146315"
+   ],
+   "title": "Amazon enters open-weight AI race with first frontier model, Ergo",
+   "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-02 01:42:59",
+   "story_sources": 2,
+   "score_norm": 82,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Amazon releases its first open-weight model, Ergo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-02T01:33:53.708Z",
    "id": "40153775",
    "ids": [
@@ -257,7 +287,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-02 01:00:04",
    "story_sources": 2,
-   "score_norm": 75,
+   "score_norm": 74,
    "related_news": [
     {
      "source_id": "hn",
@@ -946,6 +976,110 @@
    "searched_at": "2026-12-01T01:36:31.693Z"
   },
   {
+   "first_seen": "2026-12-01T15:52:02.187Z",
+   "id": "40143361",
+   "ids": [
+    "40143361",
+    "40139182"
+   ],
+   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-12-01 14:05:47",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
+    }
+   ],
+   "queries": [
+    "Las Vegas",
+    "las vegas 12 24"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wPVylHcnMLY",
+     "url": "https://www.youtube.com/shorts/wPVylHcnMLY",
+     "title": "Las Vegas culture #standupcomedy",
+     "channel": "",
+     "views": 44000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tn3W8oMfA5k",
+     "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
+     "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
+     "channel": "United States Attorneys",
+     "views": 2760,
+     "age_hours": 8,
+     "relevance": 0.62,
+     "velocity": 345
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LyptLlynAqU",
+     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
+     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
+     "channel": "",
+     "views": 11000,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UHfAt9C9CZE",
+     "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
+     "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
+     "channel": "News 3 Las Vegas",
+     "views": 2279,
+     "age_hours": 16,
+     "relevance": 0.64,
+     "velocity": 142
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:hMAym7OIfsY",
+     "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
+     "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
+     "channel": "8 News Now — Las Vegas",
+     "views": 1907,
+     "age_hours": 21,
+     "relevance": 0.73,
+     "velocity": 91
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oE3VgdzBtQo",
+     "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
+     "title": "Enchant Christmas in Las Vegas 🎄✨",
+     "channel": "",
+     "views": 1400,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T22:29:41.626Z"
+  },
+  {
    "first_seen": "2026-11-30T22:12:36.973Z",
    "id": "40128934",
    "ids": [
@@ -1048,110 +1182,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T10:41:23.059Z"
-  },
-  {
-   "first_seen": "2026-12-01T15:52:02.187Z",
-   "id": "40143361",
-   "ids": [
-    "40143361",
-    "40139182"
-   ],
-   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-12-01 14:05:47",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "crypto-decrypt",
-     "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
-    }
-   ],
-   "queries": [
-    "Las Vegas",
-    "las vegas 12 24"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wPVylHcnMLY",
-     "url": "https://www.youtube.com/shorts/wPVylHcnMLY",
-     "title": "Las Vegas culture #standupcomedy",
-     "channel": "",
-     "views": 44000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tn3W8oMfA5k",
-     "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
-     "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
-     "channel": "United States Attorneys",
-     "views": 2760,
-     "age_hours": 8,
-     "relevance": 0.62,
-     "velocity": 345
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LyptLlynAqU",
-     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
-     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
-     "channel": "",
-     "views": 11000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UHfAt9C9CZE",
-     "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
-     "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
-     "channel": "News 3 Las Vegas",
-     "views": 2279,
-     "age_hours": 16,
-     "relevance": 0.64,
-     "velocity": 142
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:hMAym7OIfsY",
-     "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
-     "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
-     "channel": "8 News Now — Las Vegas",
-     "views": 1907,
-     "age_hours": 21,
-     "relevance": 0.73,
-     "velocity": 91
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:oE3VgdzBtQo",
-     "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
-     "title": "Enchant Christmas in Las Vegas 🎄✨",
-     "channel": "",
-     "views": 1400,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T22:29:41.626Z"
   },
   {
    "first_seen": "2026-11-30T13:37:25.585Z",
@@ -1323,7 +1353,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-12-01 12:11:49",
    "story_sources": 2,
-   "score_norm": 55,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -1427,7 +1457,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-01 08:03:31",
    "story_sources": 3,
-   "score_norm": 54,
+   "score_norm": 55,
    "related_news": [
     {
      "source_id": "eu-tnw",
