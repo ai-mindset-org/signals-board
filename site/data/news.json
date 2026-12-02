@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:41:42.798Z",
+ "generated_at": "2026-12-02T23:51:48.591Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -19,8 +19,7 @@
   },
   {
    "source": "youtube: nvidia huang china concedes",
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true
   },
   {
    "source": "tiktok: nvidia huang china concedes",
@@ -1126,7 +1125,90 @@
      "title": "Nvidia CEO Jensen Huang concedes AI chips being smuggled to China",
      "url": "https://www.rnz.co.nz/news/world/2972950/nvidia-ceo-jensen-huang-concedes-ai-chips-being-smuggled-to-china"
     }
-   ]
+   ],
+   "queries": [
+    "Nvidia’s Huang",
+    "nvidia huang china concedes"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0ZhV8FuINWw",
+     "url": "https://www.youtube.com/watch?v=0ZhV8FuINWw",
+     "title": "Nvidia CEO Jensen Huang admits AI chips were diverted to China",
+     "channel": "CNA",
+     "views": 13903,
+     "age_hours": 11,
+     "relevance": 0.63,
+     "velocity": 1264
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XXtdmIkVJ-Q",
+     "url": "https://www.youtube.com/shorts/XXtdmIkVJ-Q",
+     "title": "Nvidia CEO Jensen Huang admits chips were diverted to China",
+     "channel": "",
+     "views": 14000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:H2m0XQFbyTs",
+     "url": "https://www.youtube.com/shorts/H2m0XQFbyTs",
+     "title": "Nvidia CEO Jensen Huang admitted some chips were diverted to China: Congressman",
+     "channel": "",
+     "views": 12000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:B5QaL530fPQ",
+     "url": "https://www.youtube.com/watch?v=B5QaL530fPQ",
+     "title": "JUST IN: Huang Forced To Admit What He Long Denied - Nvidia’s Advanced AI Chips Did Reach China?",
+     "channel": "Times Now World",
+     "views": 380,
+     "age_hours": 7,
+     "relevance": 0.63,
+     "velocity": 54
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:CPifnIuff98",
+     "url": "https://www.youtube.com/watch?v=CPifnIuff98",
+     "title": "What Jensen Huang Told Congress About AI Chips Reaching China",
+     "channel": "AI Daily Inference",
+     "views": 9,
+     "age_hours": 11,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yy9qioLbgAo",
+     "url": "https://www.youtube.com/shorts/yy9qioLbgAo",
+     "title": "Huang Tells Congress: No Nvidia Chips Went to China",
+     "channel": "",
+     "views": 11,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-02T23:51:55.950Z"
   },
   {
    "first_seen": "2026-12-02T18:47:01.276Z",
