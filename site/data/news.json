@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:28:29.908Z",
+ "generated_at": "2026-12-02T17:51:15.564Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -8,6 +8,24 @@
   "min_sources": 2
  },
  "search_report": [
+  {
+   "source": "youtube: Stop Recommending Realistic",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: Stop Recommending Realistic",
+   "ok": true
+  },
+  {
+   "source": "youtube: instagram stop recommending realistic",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: instagram stop recommending realistic",
+   "ok": true
+  },
   {
    "source": "youtube: parents google gemini us",
    "ok": false,
@@ -43,27 +61,30 @@
   {
    "source": "tiktok: eternal launches enterprise platform",
    "ok": true
-  },
-  {
-   "source": "youtube: Nudification Apps Takes Effect",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: Nudification Apps Takes Effect",
-   "ok": true
-  },
-  {
-   "source": "youtube: eu ban apps takes",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: eu ban apps takes",
-   "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-02T17:51:15.564Z",
+   "id": "40167965",
+   "ids": [
+    "40167965",
+    "40167448"
+   ],
+   "title": "Instagram to Stop Recommending Realistic AI Posts It Flags as Unlabeled",
+   "url": "https://thedefiant.io/frontier/ai/instagram-to-stop-recommending-realistic-ai-posts-it-flags-as-unlabeled",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-02 17:37:38",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Instagram will stop recommending unlabelled realistic AI posts",
+     "url": "https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations"
+    }
+   ]
+  },
   {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40158418",
@@ -77,7 +98,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-02 08:02:35",
    "story_sources": 3,
-   "score_norm": 97,
+   "score_norm": 95,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -88,28 +109,6 @@
      "source_id": "hn",
      "title": "US parents sue Google to 'eliminate' Gemini AI technology from schools",
      "url": "https://www.theguardian.com/us-news/2026/dec/01/parents-sue-google-ai-schools"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-02T02:47:27.010Z",
-   "id": "40154768",
-   "ids": [
-    "40154768",
-    "40146315",
-    "40167444"
-   ],
-   "title": "Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model",
-   "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-02 17:09:19",
-   "story_sources": 2,
-   "score_norm": 92,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Amazon releases its first open-weight model, Ergo",
-     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
     }
    ]
   },
@@ -218,6 +217,28 @@
    "searched_at": "2026-12-01T18:45:50.368Z"
   },
   {
+   "first_seen": "2026-12-02T02:47:27.010Z",
+   "id": "40154768",
+   "ids": [
+    "40154768",
+    "40146315",
+    "40167444"
+   ],
+   "title": "Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model",
+   "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-02 17:09:19",
+   "story_sources": 2,
+   "score_norm": 90,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Amazon releases its first open-weight model, Ergo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-02T17:14:10.967Z",
    "id": "40167019",
    "ids": [
@@ -229,7 +250,7 @@
    "source_id": "in-inc42",
    "published_ts": "2026-12-02 15:50:35",
    "story_sources": 2,
-   "score_norm": 86,
+   "score_norm": 84,
    "related_news": [
     {
      "source_id": "in-businessline",
@@ -271,7 +292,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-02 11:52:51",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -292,7 +313,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-01 23:25:16",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "hn",
@@ -1172,28 +1193,6 @@
    "searched_at": "2026-12-01T01:36:31.693Z"
   },
   {
-   "first_seen": "2026-12-02T01:33:53.708Z",
-   "id": "40153775",
-   "ids": [
-    "40153775",
-    "40138188",
-    "40157401"
-   ],
-   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
-   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-02 01:00:04",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
-     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-01T15:52:02.187Z",
    "id": "40141349",
    "ids": [
@@ -1418,6 +1417,28 @@
      "source_id": "hn",
      "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
      "url": "https://2tinteractive.com/watch/episodes/5789/"
+    }
+   ]
+  },
+  {
+   "first_seen": "2026-12-02T01:33:53.708Z",
+   "id": "40153775",
+   "ids": [
+    "40153775",
+    "40138188",
+    "40157401"
+   ],
+   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
+   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-02 01:00:04",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
     }
    ]
   },
