@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T14:43:22.617Z",
+ "generated_at": "2026-12-02T17:14:10.967Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -18,6 +18,24 @@
    "ok": true
   },
   {
+   "source": "youtube: Eternal Launches Enterprise",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: Eternal Launches Enterprise",
+   "ok": true
+  },
+  {
+   "source": "youtube: eternal launches enterprise platform",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: eternal launches enterprise platform",
+   "ok": true
+  },
+  {
    "source": "youtube: Nudification Apps Takes Effect",
    "ok": false,
    "error": "fetch failed"
@@ -33,15 +51,6 @@
   },
   {
    "source": "tiktok: eu ban apps takes",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai aws expand partnership",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: openai aws expand partnership",
    "ok": true
   },
   {
@@ -196,6 +205,27 @@
    "searched_at": "2026-12-01T18:45:50.368Z"
   },
   {
+   "first_seen": "2026-12-02T17:14:10.967Z",
+   "id": "40167019",
+   "ids": [
+    "40167019",
+    "40166127"
+   ],
+   "title": "Eternal Launches Enterprise AI Platform Ether",
+   "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+   "source_id": "in-inc42",
+   "published_ts": "2026-12-02 15:50:35",
+   "story_sources": 2,
+   "score_norm": 89,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Eternal opens enterprise AI platform Ether for external businesses",
+     "url": "https://www.thehindubusinessline.com/info-tech/eternal-opens-enterprise-ai-platform-ether-for-external-businesses/article71770316.ece"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40161210",
    "ids": [
@@ -207,7 +237,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-02 11:52:51",
    "story_sources": 2,
-   "score_norm": 86,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -228,7 +258,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-01 23:25:16",
    "story_sources": 2,
-   "score_norm": 84,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "hn",
@@ -991,6 +1021,28 @@
    "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
+   "first_seen": "2026-12-02T01:33:53.708Z",
+   "id": "40153775",
+   "ids": [
+    "40153775",
+    "40138188",
+    "40157401"
+   ],
+   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
+   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-02 01:00:04",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-01T15:52:02.187Z",
    "id": "40143361",
    "ids": [
@@ -1148,28 +1200,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T01:36:31.693Z"
-  },
-  {
-   "first_seen": "2026-12-02T01:33:53.708Z",
-   "id": "40153775",
-   "ids": [
-    "40153775",
-    "40138188",
-    "40157401"
-   ],
-   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
-   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-02 01:00:04",
-   "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
-     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
-    }
-   ]
   },
   {
    "first_seen": "2026-12-01T15:52:02.187Z",
