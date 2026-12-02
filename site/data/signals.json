@@ -1,14 +1,10 @@
 {
- "generated_at": "2026-12-01T06:48:14.125Z",
+ "generated_at": "2026-12-02T06:46:22.700Z",
  "window_days": 7,
  "theme": "обучение AI",
  "digest": [
-  "youtube:1jPdehG3Hms",
-  "youtube:hW-DwhEY8FA",
   "tiktok:7713764754308877599",
-  "youtube:MkeKXJzJo98",
-  "tiktok:7713688018053303583",
-  "youtube:FYlWuZApV8s"
+  "tiktok:7713688018053303583"
  ],
  "formats": {
   "shapes": [
@@ -17,84 +13,242 @@
     "count": 2
    }
   ],
-  "of": 6
+  "of": 2
  },
  "source_report": [
   {
    "source": "tiktok/rileybrown.ai",
    "ok": true,
    "scanned": 13,
-   "fresh": 2
+   "fresh": 1
   },
   {
    "source": "tiktok/nate.b.jones",
    "ok": true,
    "scanned": 13,
-   "fresh": 7
+   "fresh": 6
   },
   {
    "source": "youtube/deeplearningai",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/TwoMinutePapers",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 3
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/aiexplained-official",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/mreflow",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 0
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/matthew_berman",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/NateBJones",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/futurepedia_io",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 1
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/mattvidpro",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 2
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/WesRoth",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 4
+   "ok": false,
+   "error": "fetch failed"
   },
   {
    "source": "youtube/AllAboutAI",
-   "ok": true,
-   "scanned": 30,
-   "fresh": 2
+   "ok": false,
+   "error": "fetch failed"
   }
  ],
  "summary": "За 7 дней на YouTube в теме AI лидируют форматы тревожных заголовков и дайджестов новостей: видео про проблемы контроля моделей OpenAI набрало ≈260000 просмотров, обзор новых моделей (GPT-6.1, Sonnet 5.5, Gemini 4) – ≈153000, а тема исчезающего преимущества крупных игроков в AI – ≈146000. Узкая тема про данные и покупку старых писем Google собрала значительно меньше – ≈12000, что заметно ниже остальных в этой подборке.",
  "signals": [
+  {
+   "id": "tiktok:7713764754308877599",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7713764754308877599",
+   "title": "If you're the person your family or community goes to for AI, this might be your chance. #openai #ai #ainews #sidehustle ",
+   "posted_at": "2026-11-30T01:06:52.000Z",
+   "popularity": 206400,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 504600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-91f2bee71e0e.jpg",
+   "first_seen": "2026-11-30T06:47:36.843Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7713688018053303583",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7713688018053303583",
+   "title": "Introducing v2.video, the GitHub for agentic video editing.",
+   "posted_at": "2026-11-29T20:09:06.000Z",
+   "popularity": 33300,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 639400
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-77a616531c99.jpg",
+   "first_seen": "2026-11-30T06:47:36.843Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7714506193942646047",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7714506193942646047",
+   "title": "The end of vibe coding? #claude #ai #mac #ainews #vibecoding",
+   "posted_at": "2026-12-02T01:04:02.000Z",
+   "popularity": 9244,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 504600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-36efadb8083e.jpg",
+   "first_seen": "2026-12-02T06:46:22.700Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7714136421149265183",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7714136421149265183",
+   "title": "Google says they'll fix it. We've heard that before. #google #gemini #ai #ainews #coding ",
+   "posted_at": "2026-12-01T01:09:08.000Z",
+   "popularity": 64800,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 504600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-565398a50f7b.jpg",
+   "first_seen": "2026-12-01T06:48:14.125Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7713291763221368095",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7713291763221368095",
+   "title": "what you put in a chatbot should stay private.  #characterai #privacy #ai #ainews #learnontiktok",
+   "posted_at": "2026-11-28T18:31:25.000Z",
+   "popularity": 40100,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 504600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-f8d8a903dc05.jpg",
+   "first_seen": "2026-11-29T06:33:46.435Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7713020580949134622",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7713020580949134622",
+   "title": "If companies want honesty, they have to be honest about protecting our jobs first. Are you doing this? What's the fix? Tell me below. #AI #FutureOfWork #AINews #Work #Productivity",
+   "posted_at": "2026-11-28T00:59:06.000Z",
+   "popularity": 48300,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 504600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-9fa521559c5a.jpg",
+   "first_seen": "2026-11-28T06:37:19.147Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7712239420858043679",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7712239420858043679",
+   "title": "Heading into Thanksgiving travel, this isn’t over: L3Harris isn’t fully rolled out. It’s a mess waiting to happen. Stay safe out there. #FAA #AIExplained #LearnOnTikTok #thanksgiving ",
+   "posted_at": "2026-11-25T22:27:48.000Z",
+   "popularity": 28700,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 504600
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-fc1cf2fadb89.jpg",
+   "first_seen": "2026-11-26T06:41:34.866Z",
+   "picked": false
+  },
   {
    "id": "youtube:1jPdehG3Hms",
    "platform": "youtube",
@@ -142,30 +296,6 @@
    "picked": true
   },
   {
-   "id": "tiktok:7713764754308877599",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7713764754308877599",
-   "title": "If you're the person your family or community goes to for AI, this might be your chance. #openai #ai #ainews #sidehustle ",
-   "posted_at": "2026-11-30T01:06:52.000Z",
-   "popularity": 186800,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 504400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-91f2bee71e0e.jpg",
-   "first_seen": "2026-11-30T06:47:36.843Z",
-   "picked": true
-  },
-  {
    "id": "youtube:MkeKXJzJo98",
    "platform": "youtube",
    "source": "@matthew_berman",
@@ -186,30 +316,6 @@
    },
    "media": "data/media/youtube-a16ddc5a22cc.jpg",
    "first_seen": "2026-11-24T06:36:01.448Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7713688018053303583",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7713688018053303583",
-   "title": "Introducing v2.video, the GitHub for agentic video editing.",
-   "posted_at": "2026-11-29T20:09:06.000Z",
-   "popularity": 30700,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 639500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-77a616531c99.jpg",
-   "first_seen": "2026-11-30T06:47:36.843Z",
    "picked": true
   },
   {
@@ -236,126 +342,6 @@
    "picked": true
   },
   {
-   "id": "tiktok:7711794170263866654",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7711794170263866654",
-   "title": "Every company has the same AI problem: everyone uses agents alone, so nothing gets shared or improved. I fixed it for my team in under 30 minutes with Grok Bot, which is now out of beta: 1. Make a tea",
-   "posted_at": "2026-11-24T17:40:00.000Z",
-   "popularity": 5334,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 639500
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-99e51b65963d.jpg",
-   "first_seen": "2026-11-25T06:36:51.998Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7714136421149265183",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7714136421149265183",
-   "title": "Google says they'll fix it. We've heard that before. #google #gemini #ai #ainews #coding ",
-   "posted_at": "2026-12-01T01:09:08.000Z",
-   "popularity": 31600,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 504400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-565398a50f7b.jpg",
-   "first_seen": "2026-12-01T06:48:14.125Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7713291763221368095",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7713291763221368095",
-   "title": "what you put in a chatbot should stay private.  #characterai #privacy #ai #ainews #learnontiktok",
-   "posted_at": "2026-11-28T18:31:25.000Z",
-   "popularity": 37400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 504400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-f8d8a903dc05.jpg",
-   "first_seen": "2026-11-29T06:33:46.435Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7713020580949134622",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7713020580949134622",
-   "title": "If companies want honesty, they have to be honest about protecting our jobs first. Are you doing this? What's the fix? Tell me below. #AI #FutureOfWork #AINews #Work #Productivity",
-   "posted_at": "2026-11-28T00:59:06.000Z",
-   "popularity": 46500,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 504400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-9fa521559c5a.jpg",
-   "first_seen": "2026-11-28T06:37:19.147Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7712239420858043679",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7712239420858043679",
-   "title": "Heading into Thanksgiving travel, this isn’t over: L3Harris isn’t fully rolled out. It’s a mess waiting to happen. Stay safe out there. #FAA #AIExplained #LearnOnTikTok #thanksgiving ",
-   "posted_at": "2026-11-25T22:27:48.000Z",
-   "popularity": 28500,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 504400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-fc1cf2fadb89.jpg",
-   "first_seen": "2026-11-26T06:41:34.866Z",
-   "picked": false
-  },
-  {
    "id": "tiktok:7711907580884389150",
    "platform": "tiktok",
    "source": "@nate.b.jones",
@@ -378,30 +364,6 @@
    "media": "data/media/tiktok-b8114d058343.jpg",
    "first_seen": "2026-11-25T06:36:51.998Z",
    "picked": true
-  },
-  {
-   "id": "tiktok:7711845311529979167",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7711845311529979167",
-   "title": "Do your part for a safer internet.  #Cybersecurity #AITips #AI #OnlineSafety #TechTips",
-   "posted_at": "2026-11-24T20:58:27.000Z",
-   "popularity": 25700,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 504400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-bd7d460bf2e5.jpg",
-   "first_seen": "2026-11-25T06:36:51.998Z",
-   "picked": false
   },
   {
    "id": "youtube:u6UYsl-KEoc",
@@ -542,29 +504,6 @@
    "picked": false
   },
   {
-   "id": "youtube:y0WVOisJ6Js",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=y0WVOisJ6Js",
-   "title": "You're Judging the AI Race Wrong. OpenAI, Google and Anthropic aren't Building the Same AI Anymore.",
-   "posted_at": "2026-11-24T06:47:37.660Z",
-   "popularity": 103000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-a0cf7cdcd27e.jpg",
-   "first_seen": "2026-11-24T06:36:01.448Z",
-   "picked": false
-  },
-  {
    "id": "youtube:s7PLMG_CKX8",
    "platform": "youtube",
    "source": "@mattvidpro",
@@ -701,29 +640,6 @@
    "media": "data/media/youtube-51aba9525517.jpg",
    "first_seen": "2026-11-27T06:36:25.938Z",
    "picked": true
-  },
-  {
-   "id": "youtube:YCvKoOE0X1w",
-   "platform": "youtube",
-   "source": "@AllAboutAI",
-   "person": "allaboutai",
-   "url": "https://www.youtube.com/watch?v=YCvKoOE0X1w",
-   "title": "Can AI Predict the Unpredictable? (the black swan event)",
-   "posted_at": "2026-11-24T06:48:10.807Z",
-   "popularity": 3400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-34a43283ba32.jpg",
-   "first_seen": "2026-11-24T06:36:01.448Z",
-   "picked": false
   },
   {
    "id": "tiktok:7711425865669791007",
