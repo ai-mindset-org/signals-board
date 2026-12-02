@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T10:41:08.505Z",
+ "generated_at": "2026-12-02T12:22:21.926Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -97,7 +97,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-01 16:30:00",
    "story_sources": 2,
-   "score_norm": 99,
+   "score_norm": 100,
    "related_news": [
     {
      "source_id": "hn",
@@ -105,6 +105,50 @@
      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
     }
    ]
+  },
+  {
+   "first_seen": "2026-12-01T19:12:26.580Z",
+   "id": "40147252",
+   "ids": [
+    "40147252",
+    "40145907"
+   ],
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source_id": "hf-blog",
+   "published_ts": "2026-12-01 15:56:55",
+   "story_sources": 2,
+   "score_norm": 96,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "DR Tulu 2: an open deep research agent",
+     "url": "https://allenai.org/blog/dr-tulu2"
+    }
+   ],
+   "queries": [
+    "Introducing DR Tulu 2",
+    "introducing dr tulu open"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mpDiq3DV1nQ",
+     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
+     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
+     "channel": "Nebula",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 4
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
    "first_seen": "2026-12-01T18:19:06.263Z",
@@ -211,50 +255,6 @@
    "searched_at": "2026-12-01T18:45:50.368Z"
   },
   {
-   "first_seen": "2026-12-01T19:12:26.580Z",
-   "id": "40147252",
-   "ids": [
-    "40147252",
-    "40145907"
-   ],
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source_id": "hf-blog",
-   "published_ts": "2026-12-01 15:56:55",
-   "story_sources": 2,
-   "score_norm": 95,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "DR Tulu 2: an open deep research agent",
-     "url": "https://allenai.org/blog/dr-tulu2"
-    }
-   ],
-   "queries": [
-    "Introducing DR Tulu 2",
-    "introducing dr tulu open"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mpDiq3DV1nQ",
-     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
-     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
-     "channel": "Nebula",
-     "views": 8,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 4
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T20:16:12.031Z"
-  },
-  {
    "first_seen": "2026-12-02T08:45:05.268Z",
    "id": "40158420",
    "ids": [
@@ -266,33 +266,12 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-02 06:02:15",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "eu-tnw",
      "title": "Nvidia and SpaceX design Kyber Galaxy to put Vera Rubin AI chips in orbit",
      "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"
-    }
-   ]
-  },
-  {
-   "first_seen": "2026-12-02T08:19:34.015Z",
-   "id": "40158132",
-   "ids": [
-    "40158132",
-    "40145990"
-   ],
-   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-   "source_id": "in-marktechpost",
-   "published_ts": "2026-12-02 06:54:35",
-   "story_sources": 2,
-   "score_norm": 80,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Google DeepMind Releases CellGemma for Drug Screening",
-     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
     }
    ]
   },
@@ -318,6 +297,27 @@
    ]
   },
   {
+   "first_seen": "2026-12-02T08:19:34.015Z",
+   "id": "40158132",
+   "ids": [
+    "40158132",
+    "40145990"
+   ],
+   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-02 06:54:35",
+   "story_sources": 2,
+   "score_norm": 79,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Google DeepMind Releases CellGemma for Drug Screening",
+     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-01T18:45:42.889Z",
    "id": "40146088",
    "ids": [
@@ -331,7 +331,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-02 06:25:46",
    "story_sources": 2,
-   "score_norm": 78,
+   "score_norm": 77,
    "related_news": [
     {
      "source_id": "eu-itpro",
@@ -1350,6 +1350,27 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T10:41:23.059Z"
+  },
+  {
+   "first_seen": "2026-12-02T12:22:21.926Z",
+   "id": "40161452",
+   "ids": [
+    "40161452",
+    "40147747"
+   ],
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-01 18:59:25",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
+     "url": "https://2tinteractive.com/watch/episodes/5789/"
+    }
+   ]
   },
   {
    "first_seen": "2026-11-30T13:37:25.585Z",
