@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T23:38:56.138Z",
+ "generated_at": "2026-12-02T01:33:53.708Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -27,12 +27,30 @@
    "ok": true
   },
   {
+   "source": "youtube: google allow opt out",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: google allow opt out",
+   "ok": true
+  },
+  {
    "source": "youtube: openai aws expand partnership",
    "ok": false,
    "error": "fetch failed"
   },
   {
    "source": "tiktok: openai aws expand partnership",
+   "ok": true
+  },
+  {
+   "source": "youtube: nvidia cerebras partner accelerate",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: nvidia cerebras partner accelerate",
    "ok": true
   }
  ],
@@ -174,7 +192,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-01 16:30:00",
    "story_sources": 2,
-   "score_norm": 92,
+   "score_norm": 94,
    "related_news": [
     {
      "source_id": "hn",
@@ -195,7 +213,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-01 15:56:55",
    "story_sources": 2,
-   "score_norm": 88,
+   "score_norm": 90,
    "related_news": [
     {
      "source_id": "hn",
@@ -226,6 +244,27 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T20:16:12.031Z"
+  },
+  {
+   "first_seen": "2026-12-02T01:33:53.708Z",
+   "id": "40153775",
+   "ids": [
+    "40153775",
+    "40138188"
+   ],
+   "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
+   "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-02 01:00:04",
+   "story_sources": 2,
+   "score_norm": 75,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+     "url": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-and-nvidia-collaborate-accelerate-agentic-inference"
+    }
+   ]
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -1011,6 +1050,110 @@
    "searched_at": "2026-12-01T10:41:23.059Z"
   },
   {
+   "first_seen": "2026-12-01T15:52:02.187Z",
+   "id": "40143361",
+   "ids": [
+    "40143361",
+    "40139182"
+   ],
+   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+   "source_id": "crypto-coindesk",
+   "published_ts": "2026-12-01 14:05:47",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
+     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
+    }
+   ],
+   "queries": [
+    "Las Vegas",
+    "las vegas 12 24"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wPVylHcnMLY",
+     "url": "https://www.youtube.com/shorts/wPVylHcnMLY",
+     "title": "Las Vegas culture #standupcomedy",
+     "channel": "",
+     "views": 44000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tn3W8oMfA5k",
+     "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
+     "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
+     "channel": "United States Attorneys",
+     "views": 2760,
+     "age_hours": 8,
+     "relevance": 0.62,
+     "velocity": 345
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LyptLlynAqU",
+     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
+     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
+     "channel": "",
+     "views": 11000,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UHfAt9C9CZE",
+     "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
+     "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
+     "channel": "News 3 Las Vegas",
+     "views": 2279,
+     "age_hours": 16,
+     "relevance": 0.64,
+     "velocity": 142
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:hMAym7OIfsY",
+     "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
+     "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
+     "channel": "8 News Now — Las Vegas",
+     "views": 1907,
+     "age_hours": 21,
+     "relevance": 0.73,
+     "velocity": 91
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oE3VgdzBtQo",
+     "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
+     "title": "Enchant Christmas in Las Vegas 🎄✨",
+     "channel": "",
+     "views": 1400,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-01T22:29:41.626Z"
+  },
+  {
    "first_seen": "2026-11-30T13:37:25.585Z",
    "id": "40119639",
    "ids": [
@@ -1170,110 +1313,6 @@
   },
   {
    "first_seen": "2026-12-01T15:52:02.187Z",
-   "id": "40143361",
-   "ids": [
-    "40143361",
-    "40139182"
-   ],
-   "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
-   "url": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-12-01 14:05:47",
-   "story_sources": 2,
-   "score_norm": 58,
-   "related_news": [
-    {
-     "source_id": "crypto-decrypt",
-     "title": "Las Vegas Man Gets 12 Years for $24M Ponzi Built on Fake AI Crypto Mining",
-     "url": "https://decrypt.co/384290/las-vegas-man-gets-12-years-for-24m-ponzi-built-on-fake-ai-crypto-mining"
-    }
-   ],
-   "queries": [
-    "Las Vegas",
-    "las vegas 12 24"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wPVylHcnMLY",
-     "url": "https://www.youtube.com/shorts/wPVylHcnMLY",
-     "title": "Las Vegas culture #standupcomedy",
-     "channel": "",
-     "views": 44000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tn3W8oMfA5k",
-     "url": "https://www.youtube.com/watch?v=tn3W8oMfA5k",
-     "title": "Las Vegas Business Owner Sentenced to 12 Years in Prison for $24 Million Cryptocurrency Ponzi Scheme",
-     "channel": "United States Attorneys",
-     "views": 2760,
-     "age_hours": 8,
-     "relevance": 0.62,
-     "velocity": 345
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LyptLlynAqU",
-     "url": "https://www.youtube.com/shorts/LyptLlynAqU",
-     "title": "12 New Things In Las Vegas #Vegas #LasVegas",
-     "channel": "",
-     "views": 11000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UHfAt9C9CZE",
-     "url": "https://www.youtube.com/watch?v=UHfAt9C9CZE",
-     "title": "Las Vegas businessman sentenced to 12 years for $24 million cryptocurrency Ponzi scheme",
-     "channel": "News 3 Las Vegas",
-     "views": 2279,
-     "age_hours": 16,
-     "relevance": 0.64,
-     "velocity": 142
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:hMAym7OIfsY",
-     "url": "https://www.youtube.com/watch?v=hMAym7OIfsY",
-     "title": "Las Vegas man sentenced to 12 years in prison in $24 million Ponzi scheme",
-     "channel": "8 News Now — Las Vegas",
-     "views": 1907,
-     "age_hours": 21,
-     "relevance": 0.73,
-     "velocity": 91
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:oE3VgdzBtQo",
-     "url": "https://www.youtube.com/shorts/oE3VgdzBtQo",
-     "title": "Enchant Christmas in Las Vegas 🎄✨",
-     "channel": "",
-     "views": 1400,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T22:29:41.626Z"
-  },
-  {
-   "first_seen": "2026-12-01T15:52:02.187Z",
    "id": "40141349",
    "ids": [
     "40141349",
@@ -1284,7 +1323,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-12-01 12:11:49",
    "story_sources": 2,
-   "score_norm": 54,
+   "score_norm": 55,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -1374,6 +1413,115 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T22:29:45.343Z"
+  },
+  {
+   "first_seen": "2026-12-01T09:18:05.356Z",
+   "id": "40136986",
+   "ids": [
+    "40136986",
+    "40135774",
+    "40139379"
+   ],
+   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
+   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-01 08:03:31",
+   "story_sources": 3,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
+     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
+    },
+    {
+     "source_id": "hn",
+     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
+     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
+    }
+   ],
+   "queries": [
+    "anthropic ai finds theoretical"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rKPfqKrcS2c",
+     "url": "https://www.youtube.com/shorts/rKPfqKrcS2c",
+     "title": "What Anthropic's AI Really Found in Encryption",
+     "channel": "",
+     "views": 848,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:USeIznuU-qk",
+     "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
+     "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
+     "channel": "US Trends Daily",
+     "views": 59,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EWa01ZQltIA",
+     "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
+     "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
+     "channel": "Toravo",
+     "views": 34,
+     "age_hours": 17,
+     "relevance": 0.57,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LKmQey2Macw",
+     "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
+     "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
+     "channel": "Chista AI News",
+     "views": 7,
+     "age_hours": 7,
+     "relevance": 0.86,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fE4frm0T9GM",
+     "url": "https://www.youtube.com/shorts/fE4frm0T9GM",
+     "title": "Anthropic's AI finds theoretical encryption attack | 4 papers out",
+     "channel": "",
+     "views": 33,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2LCgW2nukAQ",
+     "url": "https://www.youtube.com/shorts/2LCgW2nukAQ",
+     "title": "Anthropic AI Finds Theoretical Quantum Attack On Lattice Problem",
+     "channel": "",
+     "views": 26,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T22:29:48.984Z"
   },
   {
    "first_seen": "2026-12-01T05:18:18.264Z",
@@ -1523,115 +1671,6 @@
    "searched_at": "2026-11-30T21:11:25.008Z"
   },
   {
-   "first_seen": "2026-12-01T09:18:05.356Z",
-   "id": "40136986",
-   "ids": [
-    "40136986",
-    "40135774",
-    "40139379"
-   ],
-   "title": "Anthropic AI finds a theoretical attack on post-quantum encryption",
-   "url": "https://dailyai.com/2026/12/anthropic-ai-finds-a-theoretical-attack-on-post-quantum-encryption/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-01 08:03:31",
-   "story_sources": 3,
-   "score_norm": 53,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic says Claude found theoretical attack on post-quantum encryption",
-     "url": "https://thenextweb.com/news/anthropic-claude-theoretical-attack-post-quantum-encryption"
-    },
-    {
-     "source_id": "hn",
-     "title": "Anthropic Says AI Found Theoretical Crack in Post-Quantum Encryption Standards",
-     "url": "https://www.archyde.com/anthropic-says-ai-found-theoretical-crack-in-post-quantum-encryption-standards/"
-    }
-   ],
-   "queries": [
-    "anthropic ai finds theoretical"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rKPfqKrcS2c",
-     "url": "https://www.youtube.com/shorts/rKPfqKrcS2c",
-     "title": "What Anthropic's AI Really Found in Encryption",
-     "channel": "",
-     "views": 848,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:USeIznuU-qk",
-     "url": "https://www.youtube.com/watch?v=USeIznuU-qk",
-     "title": "Anthropic finds theoretical path to break post-quantum encryption | US Trends Daily",
-     "channel": "US Trends Daily",
-     "views": 59,
-     "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:EWa01ZQltIA",
-     "url": "https://www.youtube.com/watch?v=EWa01ZQltIA",
-     "title": "Did AI Crack Post-Quantum Encryption? What Anthropic's Claude Really Found (ML-KEM, ML-DSA)",
-     "channel": "Toravo",
-     "views": 34,
-     "age_hours": 17,
-     "relevance": 0.57,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LKmQey2Macw",
-     "url": "https://www.youtube.com/watch?v=LKmQey2Macw",
-     "title": "AI News Today (Dec 1): Anthropic finds theoretical quantum attack on encryption standards",
-     "channel": "Chista AI News",
-     "views": 7,
-     "age_hours": 7,
-     "relevance": 0.86,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:fE4frm0T9GM",
-     "url": "https://www.youtube.com/shorts/fE4frm0T9GM",
-     "title": "Anthropic's AI finds theoretical encryption attack | 4 papers out",
-     "channel": "",
-     "views": 33,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:2LCgW2nukAQ",
-     "url": "https://www.youtube.com/shorts/2LCgW2nukAQ",
-     "title": "Anthropic AI Finds Theoretical Quantum Attack On Lattice Problem",
-     "channel": "",
-     "views": 26,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T22:29:48.984Z"
-  },
-  {
    "first_seen": "2026-12-01T11:50:54.447Z",
    "id": "40139126",
    "ids": [
@@ -1643,7 +1682,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-01 07:37:54",
    "story_sources": 2,
-   "score_norm": 42,
+   "score_norm": 44,
    "related_news": [
     {
      "source_id": "eu-tnw",
