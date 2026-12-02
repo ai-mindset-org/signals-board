@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T02:47:27.010Z",
+ "generated_at": "2026-12-02T06:56:00.350Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -27,21 +27,21 @@
    "ok": true
   },
   {
-   "source": "youtube: google allow opt out",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: google allow opt out",
-   "ok": true
-  },
-  {
    "source": "youtube: openai aws expand partnership",
    "ok": false,
    "error": "fetch failed"
   },
   {
    "source": "tiktok: openai aws expand partnership",
+   "ok": true
+  },
+  {
+   "source": "youtube: google allow opt out",
+   "ok": false,
+   "error": "fetch failed"
+  },
+  {
+   "source": "tiktok: google allow opt out",
    "ok": true
   },
   {
@@ -97,7 +97,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-01 16:30:00",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 97,
    "related_news": [
     {
      "source_id": "hn",
@@ -119,7 +119,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-01 22:15:33",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "africa-techcityng",
@@ -222,7 +222,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-01 15:56:55",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "hn",
@@ -266,7 +266,7 @@
    "source_id": "crypto-cointelegraph",
    "published_ts": "2026-12-02 01:42:59",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "hn",
@@ -280,7 +280,8 @@
    "id": "40153775",
    "ids": [
     "40153775",
-    "40138188"
+    "40138188",
+    "40157401"
    ],
    "title": "Nvidia, Cerebras partner to accelerate agentic AI inference",
    "url": "https://www.techinasia.com/news/nvidia-cerebras-partner-accelerate-agentic-ai-inference",
@@ -289,6 +290,11 @@
    "story_sources": 2,
    "score_norm": 74,
    "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
+     "url": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+    },
     {
      "source_id": "hn",
      "title": "Cerebras and Nvidia Collaborate to Accelerate Agentic Inference",
@@ -523,49 +529,6 @@
    "searched_at": "2026-12-01T13:16:44.401Z"
   },
   {
-   "first_seen": "2026-12-01T07:23:08.415Z",
-   "id": "40125871",
-   "ids": [
-    "40125871",
-    "40135391"
-   ],
-   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-   "source_id": "import-ai",
-   "published_ts": "2026-11-30 13:31:36",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "x-importai-substack",
-     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
-    }
-   ],
-   "queries": [
-    "import 483 google ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GPI2-vF50bI",
-     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
-     "title": "Google's New AI Just Broke the Record",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T07:23:12.412Z"
-  },
-  {
    "first_seen": "2026-12-01T18:45:42.889Z",
    "id": "40146088",
    "ids": [
@@ -578,7 +541,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-12-01 21:46:03",
    "story_sources": 2,
-   "score_norm": 66,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "eu-itpro",
@@ -656,6 +619,49 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T20:16:15.588Z"
+  },
+  {
+   "first_seen": "2026-12-01T07:23:08.415Z",
+   "id": "40125871",
+   "ids": [
+    "40125871",
+    "40135391"
+   ],
+   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
+   "source_id": "import-ai",
+   "published_ts": "2026-11-30 13:31:36",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "x-importai-substack",
+     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
+     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
+    }
+   ],
+   "queries": [
+    "import 483 google ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GPI2-vF50bI",
+     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
+     "title": "Google's New AI Just Broke the Record",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T07:23:12.412Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -921,61 +927,6 @@
    "searched_at": "2026-11-30T14:13:20.489Z"
   },
   {
-   "first_seen": "2026-11-30T19:35:36.993Z",
-   "id": "40126518",
-   "ids": [
-    "40126518",
-    "40125188"
-   ],
-   "title": "AWS and Salesforce bring trusted business data and AI agents together",
-   "url": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
-   "source_id": "siliconangle-ai",
-   "published_ts": "2026-11-30 17:00:03",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Salesforce and AWS Bring Trusted Business Context to AI",
-     "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/?bc=HL"
-    }
-   ],
-   "queries": [
-    "aws salesforce bring trusted"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:VynUp13J66c",
-     "url": "https://www.youtube.com/shorts/VynUp13J66c",
-     "title": "What If AI Agents Ran Your Salesforce Delivery?",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:whLyjj1C7FA",
-     "url": "https://www.youtube.com/shorts/whLyjj1C7FA",
-     "title": "AI Becomes the New UI in Salesforce",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T01:36:31.693Z"
-  },
-  {
    "first_seen": "2026-12-01T15:52:02.187Z",
    "id": "40143361",
    "ids": [
@@ -987,7 +938,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-12-01 14:05:47",
    "story_sources": 2,
-   "score_norm": 60,
+   "score_norm": 62,
    "related_news": [
     {
      "source_id": "crypto-decrypt",
@@ -1078,6 +1029,61 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T22:29:41.626Z"
+  },
+  {
+   "first_seen": "2026-11-30T19:35:36.993Z",
+   "id": "40126518",
+   "ids": [
+    "40126518",
+    "40125188"
+   ],
+   "title": "AWS and Salesforce bring trusted business data and AI agents together",
+   "url": "https://siliconangle.com/2026/11/30/aws-and-salesforce-bring-trusted-business-data-and-ai-agents-together/",
+   "source_id": "siliconangle-ai",
+   "published_ts": "2026-11-30 17:00:03",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Salesforce and AWS Bring Trusted Business Context to AI",
+     "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/?bc=HL"
+    }
+   ],
+   "queries": [
+    "aws salesforce bring trusted"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VynUp13J66c",
+     "url": "https://www.youtube.com/shorts/VynUp13J66c",
+     "title": "What If AI Agents Ran Your Salesforce Delivery?",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:whLyjj1C7FA",
+     "url": "https://www.youtube.com/shorts/whLyjj1C7FA",
+     "title": "AI Becomes the New UI in Salesforce",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T01:36:31.693Z"
   },
   {
    "first_seen": "2026-11-30T22:12:36.973Z",
@@ -1353,7 +1359,7 @@
    "source_id": "crypto-coindesk",
    "published_ts": "2026-12-01 12:11:49",
    "story_sources": 2,
-   "score_norm": 56,
+   "score_norm": 58,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -1457,7 +1463,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-01 08:03:31",
    "story_sources": 3,
-   "score_norm": 55,
+   "score_norm": 58,
    "related_news": [
     {
      "source_id": "eu-tnw",
