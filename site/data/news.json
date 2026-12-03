@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:13:00.776Z",
+ "generated_at": "2026-12-03T21:27:14.896Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Salesforce Expand Partnership",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Salesforce Expand Partnership",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai salesforce expand partnership",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai salesforce expand partnership",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -1552,110 +1535,6 @@
    "searched_at": "2026-12-01T22:29:45.343Z"
   },
   {
-   "first_seen": "2026-11-30T22:12:36.973Z",
-   "id": "40128934",
-   "ids": [
-    "40128934",
-    "40128563"
-   ],
-   "title": "Anthropic Delays Its Next AI Model’s Training, Puts Speed Limit on Self-Improving AI",
-   "url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-11-30 21:26:02",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic delays its next model and asks Congress for an AI speed limit",
-     "url": "https://thenextweb.com/news/anthropic-next-model-delay-amodei-speed-limit-congress"
-    }
-   ],
-   "queries": [
-    "Anthropic Delays Its Next",
-    "anthropic delays next training"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8FZPXup49MQ",
-     "url": "https://www.youtube.com/watch?v=8FZPXup49MQ",
-     "title": "Anthropic Just Delayed the Next Claude",
-     "channel": "Nate Herk | AI Automation",
-     "views": 33226,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 1846
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vQx0NAkGtnQ",
-     "url": "https://www.youtube.com/shorts/vQx0NAkGtnQ",
-     "title": "Anthropic Just Delayed the Next Claude Model",
-     "channel": "",
-     "views": 30000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:dCJoYpJRCQE",
-     "url": "https://www.youtube.com/watch?v=dCJoYpJRCQE",
-     "title": "Anthropic delays next AI model for safety reasons",
-     "channel": "CBS News",
-     "views": 7107,
-     "age_hours": 11,
-     "relevance": 0.71,
-     "velocity": 646
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UTwPxguWziY",
-     "url": "https://www.youtube.com/watch?v=UTwPxguWziY",
-     "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
-     "channel": "Bloomberg Podcasts",
-     "views": 5263,
-     "age_hours": 12,
-     "relevance": 0.5,
-     "velocity": 439
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SXTZ59aQ8cI",
-     "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
-     "title": "Anthropic delays model for safety: What you need to know",
-     "channel": "CNBC Television",
-     "views": 5237,
-     "age_hours": 15,
-     "relevance": 0.5,
-     "velocity": 349
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:udIB2OVQPOM",
-     "url": "https://www.youtube.com/watch?v=udIB2OVQPOM",
-     "title": "Anthropic Pauses New AI Model Release, Delays Next Model's Pre-Training To January | N18G",
-     "channel": "CNBC-TV18",
-     "views": 333,
-     "age_hours": 6,
-     "relevance": 0.5,
-     "velocity": 56
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-01T10:41:23.059Z"
-  },
-  {
    "first_seen": "2026-12-02T12:22:21.926Z",
    "id": "40161452",
    "ids": [
@@ -2223,6 +2102,116 @@
    "searched_at": "2026-12-03T05:44:49.219Z"
   },
   {
+   "first_seen": "2026-12-03T04:44:47.987Z",
+   "id": "40177459",
+   "ids": [
+    "40177459",
+    "40176991",
+    "40179773"
+   ],
+   "title": "Google launches Gemini 4 Live for voice, AI translation",
+   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-03 02:39:18",
+   "story_sources": 3,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "in-techgenyz",
+     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
+     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
+     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
+    }
+   ],
+   "queries": [
+    "Gemini 4 Live",
+    "google gemini live launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:J9ATZajHujo",
+     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
+     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
+     "channel": "AI with Surya",
+     "views": 7799,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 557
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:t2P8dasC3aU",
+     "url": "https://www.youtube.com/shorts/t2P8dasC3aU",
+     "title": "Gemini 4 Live Translate: Google Translate Now Works Live",
+     "channel": "",
+     "views": 340,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-h9--kDVtwU",
+     "url": "https://www.youtube.com/shorts/-h9--kDVtwU",
+     "title": "Google Gemini 4 Live Replies in 0.39 Seconds",
+     "channel": "",
+     "views": 268,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ag5NoQ2ukuI",
+     "url": "https://www.youtube.com/shorts/ag5NoQ2ukuI",
+     "title": "Google launches Gemini 4 Live with real-time voice at lower cost",
+     "channel": "",
+     "views": 231,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:YtSDPTegELE",
+     "url": "https://www.youtube.com/watch?v=YtSDPTegELE",
+     "title": "Gemini 4 Live: Google's Real-Time Voice AI Gets 3x Faster",
+     "channel": "Smart AI Tips",
+     "views": 118,
+     "age_hours": 23,
+     "relevance": 0.71,
+     "velocity": 5
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3T4h9WcjJi0",
+     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
+     "title": "Gemini 4 Live Explained! Google's New Voice AI",
+     "channel": "",
+     "views": 173,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T16:54:14.529Z"
+  },
+  {
    "first_seen": "2026-12-01T05:18:18.264Z",
    "id": "40134175",
    "ids": [
@@ -2326,116 +2315,6 @@
    "searched_at": "2026-12-01T11:51:13.507Z"
   },
   {
-   "first_seen": "2026-12-03T04:44:47.987Z",
-   "id": "40177459",
-   "ids": [
-    "40177459",
-    "40176991",
-    "40179773"
-   ],
-   "title": "Google launches Gemini 4 Live for voice, AI translation",
-   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-03 02:39:18",
-   "story_sources": 3,
-   "score_norm": 53,
-   "related_news": [
-    {
-     "source_id": "in-techgenyz",
-     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
-     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
-     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
-    }
-   ],
-   "queries": [
-    "Gemini 4 Live",
-    "google gemini live launches"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:J9ATZajHujo",
-     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
-     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
-     "channel": "AI with Surya",
-     "views": 7799,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 557
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:t2P8dasC3aU",
-     "url": "https://www.youtube.com/shorts/t2P8dasC3aU",
-     "title": "Gemini 4 Live Translate: Google Translate Now Works Live",
-     "channel": "",
-     "views": 340,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-h9--kDVtwU",
-     "url": "https://www.youtube.com/shorts/-h9--kDVtwU",
-     "title": "Google Gemini 4 Live Replies in 0.39 Seconds",
-     "channel": "",
-     "views": 268,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ag5NoQ2ukuI",
-     "url": "https://www.youtube.com/shorts/ag5NoQ2ukuI",
-     "title": "Google launches Gemini 4 Live with real-time voice at lower cost",
-     "channel": "",
-     "views": 231,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YtSDPTegELE",
-     "url": "https://www.youtube.com/watch?v=YtSDPTegELE",
-     "title": "Gemini 4 Live: Google's Real-Time Voice AI Gets 3x Faster",
-     "channel": "Smart AI Tips",
-     "views": 118,
-     "age_hours": 23,
-     "relevance": 0.71,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3T4h9WcjJi0",
-     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
-     "title": "Gemini 4 Live Explained! Google's New Voice AI",
-     "channel": "",
-     "views": 173,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T16:54:14.529Z"
-  },
-  {
    "first_seen": "2026-12-03T13:15:32.441Z",
    "id": "40182140",
    "ids": [
@@ -2447,7 +2326,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-03 11:28:35",
    "story_sources": 2,
-   "score_norm": 52,
+   "score_norm": 53,
    "related_news": [
     {
      "source_id": "hn",
