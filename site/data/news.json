@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:51:12.604Z",
+ "generated_at": "2026-12-03T23:14:20.902Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: openai slapped human rights",
+   "source": "youtube: Gemini 4 Live",
    "ok": true
   },
   {
-   "source": "tiktok: openai slapped human rights",
+   "source": "tiktok: Gemini 4 Live",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini live launches",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini live launches",
    "ok": true
   }
  ],
@@ -1540,6 +1548,109 @@
    ]
   },
   {
+   "first_seen": "2026-12-03T13:42:29.052Z",
+   "id": "40177199",
+   "ids": [
+    "40177199",
+    "40183782"
+   ],
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-03 02:10:36",
+   "story_sources": 2,
+   "score_norm": 58,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
+     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
+    }
+   ],
+   "queries": [
+    "openai cursor spacex reverses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GU9-p9ptYxE",
+     "url": "https://www.youtube.com/shorts/GU9-p9ptYxE",
+     "title": "OpenAI Reverses Cursor Cutoff — GPT-6 Astra Stays in Elon Musk's Grok Build #shorts",
+     "channel": "",
+     "views": 176,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KfVc1oGYpuY",
+     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
+     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
+     "channel": "",
+     "views": 40,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:57SzXBvzEjE",
+     "url": "https://www.youtube.com/watch?v=57SzXBvzEjE",
+     "title": "OpenAI Reverses Cursor Cutoff—Its Models Stay in SpaceX's Grok Build",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.83,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5eHg1Fcx-Uk",
+     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
+     "title": "OpenAI reverses its planned Cursor cutoff",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tEZB2S2NUPk",
+     "url": "https://www.youtube.com/shorts/tEZB2S2NUPk",
+     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qbQErS0lo0Y",
+     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T19:51:15.324Z"
+  },
+  {
    "first_seen": "2026-12-02T08:19:34.015Z",
    "id": "40158177",
    "ids": [
@@ -1668,109 +1779,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T22:29:48.984Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:42:29.052Z",
-   "id": "40177199",
-   "ids": [
-    "40177199",
-    "40183782"
-   ],
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-03 02:10:36",
-   "story_sources": 2,
-   "score_norm": 57,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
-     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
-    }
-   ],
-   "queries": [
-    "openai cursor spacex reverses"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GU9-p9ptYxE",
-     "url": "https://www.youtube.com/shorts/GU9-p9ptYxE",
-     "title": "OpenAI Reverses Cursor Cutoff — GPT-6 Astra Stays in Elon Musk's Grok Build #shorts",
-     "channel": "",
-     "views": 176,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KfVc1oGYpuY",
-     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
-     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
-     "channel": "",
-     "views": 40,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:57SzXBvzEjE",
-     "url": "https://www.youtube.com/watch?v=57SzXBvzEjE",
-     "title": "OpenAI Reverses Cursor Cutoff—Its Models Stay in SpaceX's Grok Build",
-     "channel": "Superpower ChatGPT",
-     "views": 12,
-     "age_hours": 10,
-     "relevance": 0.83,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5eHg1Fcx-Uk",
-     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
-     "title": "OpenAI reverses its planned Cursor cutoff",
-     "channel": "Superpower ChatGPT",
-     "views": 12,
-     "age_hours": 10,
-     "relevance": 0.8,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tEZB2S2NUPk",
-     "url": "https://www.youtube.com/shorts/tEZB2S2NUPk",
-     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
-     "channel": "",
-     "views": 23,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qbQErS0lo0Y",
-     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
-     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-     "channel": "",
-     "views": 22,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T19:51:15.324Z"
   },
   {
    "first_seen": "2026-12-02T18:47:01.276Z",
@@ -2014,62 +2022,62 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:J9ATZajHujo",
-     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
-     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
-     "channel": "AI with Surya",
-     "views": 7799,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 557
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:t2P8dasC3aU",
-     "url": "https://www.youtube.com/shorts/t2P8dasC3aU",
-     "title": "Gemini 4 Live Translate: Google Translate Now Works Live",
-     "channel": "",
-     "views": 340,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-h9--kDVtwU",
-     "url": "https://www.youtube.com/shorts/-h9--kDVtwU",
-     "title": "Google Gemini 4 Live Replies in 0.39 Seconds",
-     "channel": "",
-     "views": 268,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ag5NoQ2ukuI",
-     "url": "https://www.youtube.com/shorts/ag5NoQ2ukuI",
-     "title": "Google launches Gemini 4 Live with real-time voice at lower cost",
-     "channel": "",
-     "views": 231,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
+     "id": "youtube:-oFOjS2ukgc",
+     "url": "https://www.youtube.com/watch?v=-oFOjS2ukgc",
+     "title": "😮 Google launches Gemini 4 Live and the evolution is impressive!",
+     "channel": "Onde eu Clico",
+     "views": 9305,
+     "age_hours": 7,
+     "relevance": 0.67,
+     "velocity": 1329
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:YtSDPTegELE",
-     "url": "https://www.youtube.com/watch?v=YtSDPTegELE",
-     "title": "Gemini 4 Live: Google's Real-Time Voice AI Gets 3x Faster",
-     "channel": "Smart AI Tips",
-     "views": 118,
-     "age_hours": 23,
+     "id": "youtube:J9ATZajHujo",
+     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
+     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
+     "channel": "AI with Surya",
+     "views": 9776,
+     "age_hours": 20,
+     "relevance": 0.5,
+     "velocity": 489
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WVNoaL5lGuI",
+     "url": "https://www.youtube.com/watch?v=WVNoaL5lGuI",
+     "title": "[Incredible] A Thorough Review of Gemini 4 Live! Testing the Live Translation Model and Voice AI",
+     "channel": "まさおAIじっくり解説ch",
+     "views": 9295,
+     "age_hours": 20,
      "relevance": 0.71,
-     "velocity": 5
+     "velocity": 465
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:j32tWUQnNI8",
+     "url": "https://www.youtube.com/watch?v=j32tWUQnNI8",
+     "title": "Gemini 4 Live: Real-time AI, 2,000 voices, and live translation",
+     "channel": "LLM Master",
+     "views": 4343,
+     "age_hours": 24,
+     "relevance": 0.57,
+     "velocity": 181
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:dcg-8g46yvU",
+     "url": "https://www.youtube.com/watch?v=dcg-8g46yvU",
+     "title": "7 分钟看懂 Gemini 4 Live，谷歌新一代实时语音和智能眼镜能做什么？",
+     "channel": "NiceKate AI",
+     "views": 1860,
+     "age_hours": 22,
+     "relevance": 0.5,
+     "velocity": 85
     },
     {
      "platform": "youtube",
@@ -2078,7 +2086,7 @@
      "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
      "title": "Gemini 4 Live Explained! Google's New Voice AI",
      "channel": "",
-     "views": 173,
+     "views": 409,
      "age_hours": null,
      "relevance": 0.83,
      "velocity": null
@@ -2088,7 +2096,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-03T16:54:14.529Z"
+   "searched_at": "2026-12-03T23:14:28.840Z"
   },
   {
    "first_seen": "2026-12-03T05:44:40.998Z",
