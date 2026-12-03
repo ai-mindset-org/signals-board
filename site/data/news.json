@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T10:53:10.866Z",
+ "generated_at": "2026-12-03T11:51:52.264Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,57 +7,39 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Gemini 4 Live",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Gemini 4 Live",
-   "ok": true
-  },
-  {
-   "source": "youtube: google gemini live launches",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google gemini live launches",
-   "ok": true
-  },
-  {
-   "source": "youtube: ChatGPT Plus",
-   "ok": true
-  },
-  {
-   "source": "tiktok: ChatGPT Plus",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai dots chatgpt plus",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai dots chatgpt plus",
-   "ok": true
-  },
-  {
-   "source": "youtube: OpenAI Brings Its Dots",
-   "ok": true
-  },
-  {
-   "source": "tiktok: OpenAI Brings Its Dots",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai brings dots chatgpt",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai brings dots chatgpt",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
+  {
+   "first_seen": "2026-12-03T10:41:45.882Z",
+   "id": "40167569",
+   "ids": [
+    "40167569",
+    "40181216"
+   ],
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "url": "https://huggingface.co/blog/allenai/molmoweb2",
+   "source_id": "hf-blog",
+   "published_ts": "2026-12-02 15:59:23",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "in-marktechpost",
+     "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
+     "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
+    }
+   ],
+   "queries": [
+    "Introducing MolmoWeb 2",
+    "introducing molmoweb advancing open"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-03T10:41:52.923Z"
+  },
   {
    "first_seen": "2026-12-03T04:44:47.987Z",
    "id": "40177459",
@@ -167,37 +149,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:53:18.714Z"
-  },
-  {
-   "first_seen": "2026-12-03T10:41:45.882Z",
-   "id": "40167569",
-   "ids": [
-    "40167569",
-    "40181216"
-   ],
-   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-   "url": "https://huggingface.co/blog/allenai/molmoweb2",
-   "source_id": "hf-blog",
-   "published_ts": "2026-12-02 15:59:23",
-   "story_sources": 2,
-   "score_norm": 99,
-   "related_news": [
-    {
-     "source_id": "in-marktechpost",
-     "title": "Ai2 Releases MolmoWeb 2: Open Visual Web Agents Trained With Reinforcement Learning RL",
-     "url": "https://www.marktechpost.com/2026/12/02/ai2-molmoweb-2-open-visual-web-agent/"
-    }
-   ],
-   "queries": [
-    "Introducing MolmoWeb 2",
-    "introducing molmoweb advancing open"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-03T10:41:52.923Z"
   },
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -2139,61 +2090,6 @@
      "url": "https://2tinteractive.com/watch/episodes/5789/"
     }
    ]
-  },
-  {
-   "first_seen": "2026-11-30T13:37:25.585Z",
-   "id": "40119639",
-   "ids": [
-    "40119639",
-    "40118031"
-   ],
-   "title": "AI to become GCSE subject under national curriculum overhaul",
-   "url": "https://www.itpro.com/business/careers-training/ai-to-become-gcse-subject-under-national-curriculum-overhaul",
-   "source_id": "eu-itpro",
-   "published_ts": "2026-11-30 11:31:12",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "'Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject",
-     "url": "https://www.bbc.co.uk/news/articles/cqn8340xvvxlo"
-    }
-   ],
-   "queries": [
-    "gcse ai become subject"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qobNDutNLkM",
-     "url": "https://www.youtube.com/shorts/qobNDutNLkM",
-     "title": "Curriculum overhaul to include AI GCSE",
-     "channel": "",
-     "views": 700,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tbKtQ7Q2m1I",
-     "url": "https://www.youtube.com/shorts/tbKtQ7Q2m1I",
-     "title": "AI to Become a GCSE Subject? Schools in England Face Huge Shake-Up",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-30T13:37:29.546Z"
   },
   {
    "first_seen": "2026-12-02T08:19:34.015Z",
