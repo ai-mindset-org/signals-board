@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T11:51:52.264Z",
+ "generated_at": "2026-12-03T12:22:21.057Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic india set up",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic india set up",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -149,6 +158,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:53:18.714Z"
+  },
+  {
+   "first_seen": "2026-12-03T12:22:21.057Z",
+   "id": "40182256",
+   "ids": [
+    "40182256",
+    "40182034"
+   ],
+   "title": "Anthropic to set up applied frontier AI lab in India",
+   "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india",
+   "source_id": "in-yourstory",
+   "published_ts": "2026-12-03 11:32:04",
+   "story_sources": 2,
+   "score_norm": 97,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
+     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+    }
+   ],
+   "queries": [
+    "anthropic india set up"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-03T12:22:25.552Z"
   },
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -387,50 +426,6 @@
    ]
   },
   {
-   "first_seen": "2026-12-01T19:12:26.580Z",
-   "id": "40147252",
-   "ids": [
-    "40147252",
-    "40145907"
-   ],
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source_id": "hf-blog",
-   "published_ts": "2026-12-01 15:56:55",
-   "story_sources": 2,
-   "score_norm": 81,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "DR Tulu 2: an open deep research agent",
-     "url": "https://allenai.org/blog/dr-tulu2"
-    }
-   ],
-   "queries": [
-    "Introducing DR Tulu 2",
-    "introducing dr tulu open"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mpDiq3DV1nQ",
-     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
-     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
-     "channel": "Nebula",
-     "views": 8,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 4
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T20:16:12.031Z"
-  },
-  {
    "first_seen": "2026-12-03T04:44:47.987Z",
    "id": "40164581",
    "ids": [
@@ -442,7 +437,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-02 14:35:00",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -533,6 +528,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:53:25.858Z"
+  },
+  {
+   "first_seen": "2026-12-01T19:12:26.580Z",
+   "id": "40147252",
+   "ids": [
+    "40147252",
+    "40145907"
+   ],
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source_id": "hf-blog",
+   "published_ts": "2026-12-01 15:56:55",
+   "story_sources": 2,
+   "score_norm": 81,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "DR Tulu 2: an open deep research agent",
+     "url": "https://allenai.org/blog/dr-tulu2"
+    }
+   ],
+   "queries": [
+    "Introducing DR Tulu 2",
+    "introducing dr tulu open"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mpDiq3DV1nQ",
+     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
+     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
+     "channel": "Nebula",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 4
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
