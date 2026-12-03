@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T14:43:29.747Z",
+ "generated_at": "2026-12-03T16:43:14.648Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Human Rights Complaint Targets OpenAI’s Emissions",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Human Rights Complaint Targets OpenAI’s Emissions",
+   "ok": true
+  },
+  {
+   "source": "youtube: human rights complaint targets",
+   "ok": true
+  },
+  {
+   "source": "tiktok: human rights complaint targets",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T12:22:21.057Z",
@@ -258,6 +275,109 @@
    "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
+   "first_seen": "2026-12-03T13:42:29.052Z",
+   "id": "40177199",
+   "ids": [
+    "40177199",
+    "40183782"
+   ],
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-03 02:10:36",
+   "story_sources": 2,
+   "score_norm": 79,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
+     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
+    }
+   ],
+   "queries": [
+    "openai cursor spacex reverses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XuvL0S3SdcU",
+     "url": "https://www.youtube.com/shorts/XuvL0S3SdcU",
+     "title": "SpaceX Renames Cursor GrokBuild",
+     "channel": "",
+     "views": 53,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5eHg1Fcx-Uk",
+     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
+     "title": "OpenAI reverses its planned Cursor cutoff",
+     "channel": "Superpower ChatGPT",
+     "views": 3,
+     "age_hours": 4,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Xe5LHSTCQCE",
+     "url": "https://www.youtube.com/watch?v=Xe5LHSTCQCE",
+     "title": "Plato's Key, Seedance 3.0 Leaks, Gemini 4 Live, OpenAI Cursor Deal, Claude FBI Tip! AI NEWS",
+     "channel": "Max Context",
+     "views": 8,
+     "age_hours": 6,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KfVc1oGYpuY",
+     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
+     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qbQErS0lo0Y",
+     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6sKjLxokERM",
+     "url": "https://www.youtube.com/shorts/6sKjLxokERM",
+     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal #Shorts",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T13:42:33.417Z"
+  },
+  {
    "first_seen": "2026-12-03T04:44:47.987Z",
    "id": "40164581",
    "ids": [
@@ -362,109 +482,6 @@
    "searched_at": "2026-12-03T10:53:25.858Z"
   },
   {
-   "first_seen": "2026-12-03T13:42:29.052Z",
-   "id": "40177199",
-   "ids": [
-    "40177199",
-    "40183782"
-   ],
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-03 02:10:36",
-   "story_sources": 2,
-   "score_norm": 77,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
-     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
-    }
-   ],
-   "queries": [
-    "openai cursor spacex reverses"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XuvL0S3SdcU",
-     "url": "https://www.youtube.com/shorts/XuvL0S3SdcU",
-     "title": "SpaceX Renames Cursor GrokBuild",
-     "channel": "",
-     "views": 53,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5eHg1Fcx-Uk",
-     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
-     "title": "OpenAI reverses its planned Cursor cutoff",
-     "channel": "Superpower ChatGPT",
-     "views": 3,
-     "age_hours": 4,
-     "relevance": 0.8,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Xe5LHSTCQCE",
-     "url": "https://www.youtube.com/watch?v=Xe5LHSTCQCE",
-     "title": "Plato's Key, Seedance 3.0 Leaks, Gemini 4 Live, OpenAI Cursor Deal, Claude FBI Tip! AI NEWS",
-     "channel": "Max Context",
-     "views": 8,
-     "age_hours": 6,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KfVc1oGYpuY",
-     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
-     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qbQErS0lo0Y",
-     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
-     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:6sKjLxokERM",
-     "url": "https://www.youtube.com/shorts/6sKjLxokERM",
-     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal #Shorts",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T13:42:33.417Z"
-  },
-  {
    "first_seen": "2026-12-03T13:15:32.441Z",
    "id": "40182140",
    "ids": [
@@ -476,7 +493,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-03 11:28:35",
    "story_sources": 2,
-   "score_norm": 76,
+   "score_norm": 77,
    "related_news": [
     {
      "source_id": "hn",
@@ -612,7 +629,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-03 02:39:18",
    "story_sources": 3,
-   "score_norm": 74,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "in-techgenyz",
@@ -721,7 +738,7 @@
    "source_id": "wired",
    "published_ts": "2026-12-03 00:00:00",
    "story_sources": 2,
-   "score_norm": 71,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "hn",
@@ -736,15 +753,15 @@
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:w9iKfZgirIk",
-     "url": "https://www.youtube.com/watch?v=w9iKfZgirIk",
-     "title": "AI News: OpenAI Faces UN Emissions Complaint, Salesforce Adds ChatGPT Voice",
-     "channel": "BriefReplay AI",
-     "views": 1,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 1
+     "kind": "shorts",
+     "id": "youtube:wUD-I_m525U",
+     "url": "https://www.youtube.com/shorts/wUD-I_m525U",
+     "title": "New Human Rights Complaint Targets OpenAI’s Emissions (DEC 03, 2026) #Shorts",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
     },
     {
      "platform": "youtube",
@@ -753,7 +770,7 @@
      "url": "https://www.youtube.com/shorts/czB_S_6ycyQ",
      "title": "AI News: OpenAI Faces UN Emissions Complaint, Salesforce Adds ChatGPT Voice",
      "channel": "",
-     "views": 1,
+     "views": 4,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -765,17 +782,41 @@
      "url": "https://www.youtube.com/shorts/17lyrex-hpI",
      "title": "OpenAI faces a complaint at the UN over its climate footprint and alleged human rights violations.",
      "channel": "",
-     "views": 0,
+     "views": 2,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KGFCxykLfyg",
+     "url": "https://www.youtube.com/shorts/KGFCxykLfyg",
+     "title": "ClientEarth files UN complaint against OpenAI over greenhouse gas emissions",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:w9iKfZgirIk",
+     "url": "https://www.youtube.com/watch?v=w9iKfZgirIk",
+     "title": "AI News: OpenAI Faces UN Emissions Complaint, Salesforce Adds ChatGPT Voice",
+     "channel": "BriefReplay AI",
+     "views": 3,
+     "age_hours": 8,
+     "relevance": 0.5,
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-03T10:41:59.791Z"
+   "searched_at": "2026-12-03T16:43:23.610Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -1731,6 +1772,37 @@
    "searched_at": "2026-12-03T10:42:13.514Z"
   },
   {
+   "first_seen": "2026-12-03T13:15:32.441Z",
+   "id": "40179543",
+   "ids": [
+    "40179543",
+    "40183333"
+   ],
+   "title": "ByteDance opens Doubao Work’s AI coworkers to enterprise customers",
+   "url": "https://technode.com/2026/12/03/bytedance-opens-doubao-works-ai-coworkers-to-enterprise-customers/",
+   "source_id": "cn-technode",
+   "published_ts": "2026-12-03 07:13:06",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "cn-pandaily",
+     "title": "Doubao Work Formally Opens AI Coworker to All Enterprise Customers",
+     "url": "https://pandaily.com/doubao-work-ai-coworker-formal-opening-enterprise"
+    }
+   ],
+   "queries": [
+    "Doubao Work’s",
+    "bytedance doubao work opens"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-03T13:15:47.823Z"
+  },
+  {
    "first_seen": "2026-12-02T01:33:53.708Z",
    "id": "40153775",
    "ids": [
@@ -1958,37 +2030,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-01T10:41:23.059Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:15:32.441Z",
-   "id": "40179543",
-   "ids": [
-    "40179543",
-    "40183333"
-   ],
-   "title": "ByteDance opens Doubao Work’s AI coworkers to enterprise customers",
-   "url": "https://technode.com/2026/12/03/bytedance-opens-doubao-works-ai-coworkers-to-enterprise-customers/",
-   "source_id": "cn-technode",
-   "published_ts": "2026-12-03 07:13:06",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "cn-pandaily",
-     "title": "Doubao Work Formally Opens AI Coworker to All Enterprise Customers",
-     "url": "https://pandaily.com/doubao-work-ai-coworker-formal-opening-enterprise"
-    }
-   ],
-   "queries": [
-    "Doubao Work’s",
-    "bytedance doubao work opens"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-03T13:15:47.823Z"
   },
   {
    "first_seen": "2026-12-02T12:22:21.926Z",
