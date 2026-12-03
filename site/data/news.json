@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:27:14.896Z",
+ "generated_at": "2026-12-03T22:51:12.604Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai slapped human rights",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai slapped human rights",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -31,8 +40,7 @@
     }
    ],
    "queries": [
-    "Human Rights Complaint Targets OpenAI’s Emissions",
-    "human rights complaint targets"
+    "openai slapped human rights"
    ],
    "videos": [
     {
@@ -42,21 +50,9 @@
      "url": "https://www.youtube.com/shorts/wUD-I_m525U",
      "title": "New Human Rights Complaint Targets OpenAI’s Emissions (DEC 03, 2026) #Shorts",
      "channel": "",
-     "views": 6,
+     "views": 7,
      "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:czB_S_6ycyQ",
-     "url": "https://www.youtube.com/shorts/czB_S_6ycyQ",
-     "title": "AI News: OpenAI Faces UN Emissions Complaint, Salesforce Adds ChatGPT Voice",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.57,
      "velocity": null
     },
     {
@@ -66,41 +62,59 @@
      "url": "https://www.youtube.com/shorts/17lyrex-hpI",
      "title": "OpenAI faces a complaint at the UN over its climate footprint and alleged human rights violations.",
      "channel": "",
-     "views": 2,
+     "views": 3,
      "age_hours": null,
-     "relevance": 0.67,
+     "relevance": 0.71,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:KGFCxykLfyg",
-     "url": "https://www.youtube.com/shorts/KGFCxykLfyg",
-     "title": "ClientEarth files UN complaint against OpenAI over greenhouse gas emissions",
+     "id": "youtube:Ib2w31NlARk",
+     "url": "https://www.youtube.com/shorts/Ib2w31NlARk",
+     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
      "channel": "",
      "views": 1,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 1,
      "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:w9iKfZgirIk",
-     "url": "https://www.youtube.com/watch?v=w9iKfZgirIk",
-     "title": "AI News: OpenAI Faces UN Emissions Complaint, Salesforce Adds ChatGPT Voice",
-     "channel": "BriefReplay AI",
-     "views": 3,
-     "age_hours": 8,
-     "relevance": 0.5,
-     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-03T16:43:23.610Z"
+   "searched_at": "2026-12-03T22:51:16.877Z"
+  },
+  {
+   "first_seen": "2026-12-03T19:25:49.214Z",
+   "id": "40191107",
+   "ids": [
+    "40191107",
+    "40190357"
+   ],
+   "title": "How we measure alignment",
+   "url": "https://openai.com/index/how-we-measure-alignment",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-03 12:00:00",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI: We Measure Alignment",
+     "url": "https://openai.com/index/how-we-measure-alignment/"
+    }
+   ],
+   "queries": [
+    "we measure alignment"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-03T19:25:53.704Z"
   },
   {
    "first_seen": "2026-12-01T18:19:06.263Z",
@@ -227,36 +241,6 @@
      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
     }
    ]
-  },
-  {
-   "first_seen": "2026-12-03T19:25:49.214Z",
-   "id": "40191107",
-   "ids": [
-    "40191107",
-    "40190357"
-   ],
-   "title": "How we measure alignment",
-   "url": "https://openai.com/index/how-we-measure-alignment",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-03 12:00:00",
-   "story_sources": 2,
-   "score_norm": 89,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI: We Measure Alignment",
-     "url": "https://openai.com/index/how-we-measure-alignment/"
-    }
-   ],
-   "queries": [
-    "we measure alignment"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-03T19:25:53.704Z"
   },
   {
    "first_seen": "2026-12-01T23:38:56.138Z",
@@ -705,7 +689,7 @@
    "source_id": "in-inc42",
    "published_ts": "2026-12-03 13:49:21",
    "story_sources": 3,
-   "score_norm": 68,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "in-yourstory",
@@ -1686,6 +1670,109 @@
    "searched_at": "2026-12-01T22:29:48.984Z"
   },
   {
+   "first_seen": "2026-12-03T13:42:29.052Z",
+   "id": "40177199",
+   "ids": [
+    "40177199",
+    "40183782"
+   ],
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-03 02:10:36",
+   "story_sources": 2,
+   "score_norm": 57,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
+     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
+    }
+   ],
+   "queries": [
+    "openai cursor spacex reverses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GU9-p9ptYxE",
+     "url": "https://www.youtube.com/shorts/GU9-p9ptYxE",
+     "title": "OpenAI Reverses Cursor Cutoff — GPT-6 Astra Stays in Elon Musk's Grok Build #shorts",
+     "channel": "",
+     "views": 176,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KfVc1oGYpuY",
+     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
+     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
+     "channel": "",
+     "views": 40,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:57SzXBvzEjE",
+     "url": "https://www.youtube.com/watch?v=57SzXBvzEjE",
+     "title": "OpenAI Reverses Cursor Cutoff—Its Models Stay in SpaceX's Grok Build",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.83,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5eHg1Fcx-Uk",
+     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
+     "title": "OpenAI reverses its planned Cursor cutoff",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tEZB2S2NUPk",
+     "url": "https://www.youtube.com/shorts/tEZB2S2NUPk",
+     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qbQErS0lo0Y",
+     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T19:51:15.324Z"
+  },
+  {
    "first_seen": "2026-12-02T18:47:01.276Z",
    "id": "40169008",
    "ids": [
@@ -1788,109 +1875,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:53:32.837Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:42:29.052Z",
-   "id": "40177199",
-   "ids": [
-    "40177199",
-    "40183782"
-   ],
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-03 02:10:36",
-   "story_sources": 2,
-   "score_norm": 56,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
-     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
-    }
-   ],
-   "queries": [
-    "openai cursor spacex reverses"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GU9-p9ptYxE",
-     "url": "https://www.youtube.com/shorts/GU9-p9ptYxE",
-     "title": "OpenAI Reverses Cursor Cutoff — GPT-6 Astra Stays in Elon Musk's Grok Build #shorts",
-     "channel": "",
-     "views": 176,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KfVc1oGYpuY",
-     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
-     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
-     "channel": "",
-     "views": 40,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:57SzXBvzEjE",
-     "url": "https://www.youtube.com/watch?v=57SzXBvzEjE",
-     "title": "OpenAI Reverses Cursor Cutoff—Its Models Stay in SpaceX's Grok Build",
-     "channel": "Superpower ChatGPT",
-     "views": 12,
-     "age_hours": 10,
-     "relevance": 0.83,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5eHg1Fcx-Uk",
-     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
-     "title": "OpenAI reverses its planned Cursor cutoff",
-     "channel": "Superpower ChatGPT",
-     "views": 12,
-     "age_hours": 10,
-     "relevance": 0.8,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tEZB2S2NUPk",
-     "url": "https://www.youtube.com/shorts/tEZB2S2NUPk",
-     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
-     "channel": "",
-     "views": 23,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qbQErS0lo0Y",
-     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
-     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-     "channel": "",
-     "views": 22,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T19:51:15.324Z"
   },
   {
    "first_seen": "2026-12-02T12:48:56.168Z",
@@ -1997,6 +1981,116 @@
    "searched_at": "2026-12-03T04:45:09.888Z"
   },
   {
+   "first_seen": "2026-12-03T04:44:47.987Z",
+   "id": "40177459",
+   "ids": [
+    "40177459",
+    "40176991",
+    "40179773"
+   ],
+   "title": "Google launches Gemini 4 Live for voice, AI translation",
+   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-03 02:39:18",
+   "story_sources": 3,
+   "score_norm": 55,
+   "related_news": [
+    {
+     "source_id": "in-techgenyz",
+     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
+     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
+     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
+    }
+   ],
+   "queries": [
+    "Gemini 4 Live",
+    "google gemini live launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:J9ATZajHujo",
+     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
+     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
+     "channel": "AI with Surya",
+     "views": 7799,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 557
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:t2P8dasC3aU",
+     "url": "https://www.youtube.com/shorts/t2P8dasC3aU",
+     "title": "Gemini 4 Live Translate: Google Translate Now Works Live",
+     "channel": "",
+     "views": 340,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-h9--kDVtwU",
+     "url": "https://www.youtube.com/shorts/-h9--kDVtwU",
+     "title": "Google Gemini 4 Live Replies in 0.39 Seconds",
+     "channel": "",
+     "views": 268,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ag5NoQ2ukuI",
+     "url": "https://www.youtube.com/shorts/ag5NoQ2ukuI",
+     "title": "Google launches Gemini 4 Live with real-time voice at lower cost",
+     "channel": "",
+     "views": 231,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:YtSDPTegELE",
+     "url": "https://www.youtube.com/watch?v=YtSDPTegELE",
+     "title": "Gemini 4 Live: Google's Real-Time Voice AI Gets 3x Faster",
+     "channel": "Smart AI Tips",
+     "views": 118,
+     "age_hours": 23,
+     "relevance": 0.71,
+     "velocity": 5
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3T4h9WcjJi0",
+     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
+     "title": "Gemini 4 Live Explained! Google's New Voice AI",
+     "channel": "",
+     "views": 173,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T16:54:14.529Z"
+  },
+  {
    "first_seen": "2026-12-03T05:44:40.998Z",
    "id": "40178022",
    "ids": [
@@ -2100,116 +2194,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T05:44:49.219Z"
-  },
-  {
-   "first_seen": "2026-12-03T04:44:47.987Z",
-   "id": "40177459",
-   "ids": [
-    "40177459",
-    "40176991",
-    "40179773"
-   ],
-   "title": "Google launches Gemini 4 Live for voice, AI translation",
-   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-03 02:39:18",
-   "story_sources": 3,
-   "score_norm": 54,
-   "related_news": [
-    {
-     "source_id": "in-techgenyz",
-     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
-     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
-     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
-    }
-   ],
-   "queries": [
-    "Gemini 4 Live",
-    "google gemini live launches"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:J9ATZajHujo",
-     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
-     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
-     "channel": "AI with Surya",
-     "views": 7799,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 557
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:t2P8dasC3aU",
-     "url": "https://www.youtube.com/shorts/t2P8dasC3aU",
-     "title": "Gemini 4 Live Translate: Google Translate Now Works Live",
-     "channel": "",
-     "views": 340,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-h9--kDVtwU",
-     "url": "https://www.youtube.com/shorts/-h9--kDVtwU",
-     "title": "Google Gemini 4 Live Replies in 0.39 Seconds",
-     "channel": "",
-     "views": 268,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ag5NoQ2ukuI",
-     "url": "https://www.youtube.com/shorts/ag5NoQ2ukuI",
-     "title": "Google launches Gemini 4 Live with real-time voice at lower cost",
-     "channel": "",
-     "views": 231,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YtSDPTegELE",
-     "url": "https://www.youtube.com/watch?v=YtSDPTegELE",
-     "title": "Gemini 4 Live: Google's Real-Time Voice AI Gets 3x Faster",
-     "channel": "Smart AI Tips",
-     "views": 118,
-     "age_hours": 23,
-     "relevance": 0.71,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3T4h9WcjJi0",
-     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
-     "title": "Gemini 4 Live Explained! Google's New Voice AI",
-     "channel": "",
-     "views": 173,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T16:54:14.529Z"
   },
   {
    "first_seen": "2026-12-01T05:18:18.264Z",
