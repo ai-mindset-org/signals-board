@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T23:51:48.591Z",
+ "generated_at": "2026-12-03T01:11:35.459Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,25 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Nvidia’s Huang",
-   "ok": false,
-   "error": "fetch failed"
-  },
-  {
-   "source": "tiktok: Nvidia’s Huang",
-   "ok": true
-  },
-  {
-   "source": "youtube: nvidia huang china concedes",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nvidia huang china concedes",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-01T18:19:06.263Z",
@@ -356,7 +338,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-02 08:02:35",
    "story_sources": 3,
-   "score_norm": 78,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -464,7 +446,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-02 17:37:38",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 78,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -765,37 +747,6 @@
    "searched_at": "2026-12-01T11:50:59.697Z"
   },
   {
-   "first_seen": "2026-11-30T03:16:11.807Z",
-   "id": "40112213",
-   "ids": [
-    "40112213",
-    "40104530"
-   ],
-   "title": "Accel-backed Indian AI app builder Rocket to shut down",
-   "url": "https://www.techinasia.com/news/accelbacked-indian-ai-app-builder-rocket-shut",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-11-30 00:40:28",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "AI app builder Rocket.new to shut down on December 31",
-     "url": "https://yourstory.com/2026/11/ai-app-builder-rocketnew-to-shut-down-december-31"
-    }
-   ],
-   "queries": [
-    "Accel-backed Indian",
-    "accel-backed indian rocket ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-11-30T09:16:40.046Z"
-  },
-  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -982,27 +933,6 @@
    "searched_at": "2026-12-02T22:42:00.373Z"
   },
   {
-   "first_seen": "2026-12-02T08:19:34.015Z",
-   "id": "40158132",
-   "ids": [
-    "40158132",
-    "40145990"
-   ],
-   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-   "source_id": "in-marktechpost",
-   "published_ts": "2026-12-02 06:54:35",
-   "story_sources": 2,
-   "score_norm": 66,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Google DeepMind Releases CellGemma for Drug Screening",
-     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40161210",
    "ids": [
@@ -1014,7 +944,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-02 11:52:51",
    "story_sources": 2,
-   "score_norm": 65,
+   "score_norm": 66,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1107,6 +1037,27 @@
    "searched_at": "2026-12-02T22:42:07.480Z"
   },
   {
+   "first_seen": "2026-12-02T08:19:34.015Z",
+   "id": "40158132",
+   "ids": [
+    "40158132",
+    "40145990"
+   ],
+   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
+   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-02 06:54:35",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Google DeepMind Releases CellGemma for Drug Screening",
+     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-02T23:41:42.798Z",
    "id": "40160741",
    "ids": [
@@ -1118,7 +1069,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-02 11:02:34",
    "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "hn",
@@ -1222,7 +1173,7 @@
    "source_id": "cee-ain",
    "published_ts": "2026-12-02 14:00:26",
    "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "in-express-tech",
