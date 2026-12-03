@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T12:22:21.057Z",
+ "generated_at": "2026-12-03T13:15:32.441Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,15 +9,151 @@
  },
  "search_report": [
   {
-   "source": "youtube: anthropic india set up",
+   "source": "youtube: Nvidia Chips Trained",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic india set up",
+   "source": "tiktok: Nvidia Chips Trained",
+   "ok": true
+  },
+  {
+   "source": "youtube: nvidia chips trained chinese",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nvidia chips trained chinese",
+   "ok": true
+  },
+  {
+   "source": "youtube: Doubao Work’s",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Doubao Work’s",
+   "ok": true
+  },
+  {
+   "source": "youtube: bytedance doubao work opens",
+   "ok": true
+  },
+  {
+   "source": "tiktok: bytedance doubao work opens",
+   "ok": true
+  },
+  {
+   "source": "youtube: aws ergo unveils open-weight",
+   "ok": true
+  },
+  {
+   "source": "tiktok: aws ergo unveils open-weight",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-03T13:15:32.441Z",
+   "id": "40182140",
+   "ids": [
+    "40182140",
+    "40183316"
+   ],
+   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
+   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-03 11:28:35",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    }
+   ],
+   "queries": [
+    "Nvidia Chips Trained",
+    "nvidia chips trained chinese"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:l9RS2P6UjQg",
+     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
+     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
+     "channel": "CNBC Television",
+     "views": 2742,
+     "age_hours": 1,
+     "relevance": 0.71,
+     "velocity": 2742
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Rea1Y8sMxrc",
+     "url": "https://www.youtube.com/shorts/Rea1Y8sMxrc",
+     "title": "Nvidia Now Tracking Its Own Chips",
+     "channel": "",
+     "views": 118,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OMTnztOrvwU",
+     "url": "https://www.youtube.com/shorts/OMTnztOrvwU",
+     "title": "Nvidia Is Now Tracking Its AI Chips. Here's Why",
+     "channel": "",
+     "views": 70,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1Fwh6Tt1G3s",
+     "url": "https://www.youtube.com/shorts/1Fwh6Tt1G3s",
+     "title": "Why Almost Every AI Runs on Nvidia Chips",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8pN4Aq021GY",
+     "url": "https://www.youtube.com/shorts/8pN4Aq021GY",
+     "title": "Nvidia A800 Chips Trained AI on Satellite Iran Used Against U.S. Bases",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Xtgr5EjHzv8",
+     "url": "https://www.youtube.com/shorts/Xtgr5EjHzv8",
+     "title": "NVIDIA's New AI Is 5 Times Faster",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T13:15:40.814Z"
+  },
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
    "id": "40167569",
@@ -30,7 +166,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-02 15:59:23",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "in-marktechpost",
@@ -62,7 +198,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-03 02:39:18",
    "story_sources": 3,
-   "score_norm": 100,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "in-techgenyz",
@@ -171,7 +307,7 @@
    "source_id": "in-yourstory",
    "published_ts": "2026-12-03 11:32:04",
    "story_sources": 2,
-   "score_norm": 97,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "in-businessline",
@@ -201,7 +337,7 @@
    "source_id": "wired",
    "published_ts": "2026-12-03 00:00:00",
    "story_sources": 2,
-   "score_norm": 96,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "hn",
@@ -426,6 +562,50 @@
    ]
   },
   {
+   "first_seen": "2026-12-01T19:12:26.580Z",
+   "id": "40147252",
+   "ids": [
+    "40147252",
+    "40145907"
+   ],
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source_id": "hf-blog",
+   "published_ts": "2026-12-01 15:56:55",
+   "story_sources": 2,
+   "score_norm": 81,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "DR Tulu 2: an open deep research agent",
+     "url": "https://allenai.org/blog/dr-tulu2"
+    }
+   ],
+   "queries": [
+    "Introducing DR Tulu 2",
+    "introducing dr tulu open"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mpDiq3DV1nQ",
+     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
+     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
+     "channel": "Nebula",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 4
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:12.031Z"
+  },
+  {
    "first_seen": "2026-12-03T04:44:47.987Z",
    "id": "40164581",
    "ids": [
@@ -437,7 +617,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-02 14:35:00",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 78,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -530,48 +710,35 @@
    "searched_at": "2026-12-03T10:53:25.858Z"
   },
   {
-   "first_seen": "2026-12-01T19:12:26.580Z",
-   "id": "40147252",
+   "first_seen": "2026-12-03T13:15:32.441Z",
+   "id": "40179543",
    "ids": [
-    "40147252",
-    "40145907"
+    "40179543",
+    "40183333"
    ],
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source_id": "hf-blog",
-   "published_ts": "2026-12-01 15:56:55",
+   "title": "ByteDance opens Doubao Work’s AI coworkers to enterprise customers",
+   "url": "https://technode.com/2026/12/03/bytedance-opens-doubao-works-ai-coworkers-to-enterprise-customers/",
+   "source_id": "cn-technode",
+   "published_ts": "2026-12-03 07:13:06",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 77,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "DR Tulu 2: an open deep research agent",
-     "url": "https://allenai.org/blog/dr-tulu2"
+     "source_id": "cn-pandaily",
+     "title": "Doubao Work Formally Opens AI Coworker to All Enterprise Customers",
+     "url": "https://pandaily.com/doubao-work-ai-coworker-formal-opening-enterprise"
     }
    ],
    "queries": [
-    "Introducing DR Tulu 2",
-    "introducing dr tulu open"
+    "Doubao Work’s",
+    "bytedance doubao work opens"
    ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mpDiq3DV1nQ",
-     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
-     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
-     "channel": "Nebula",
-     "views": 8,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 4
-    }
-   ],
+   "videos": [],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-01T20:16:12.031Z"
+   "searched_at": "2026-12-03T13:15:47.823Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
@@ -785,6 +952,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T04:17:46.464Z"
+  },
+  {
+   "first_seen": "2026-12-02T18:47:01.276Z",
+   "id": "40163166",
+   "ids": [
+    "40163166",
+    "40168905",
+    "40183540"
+   ],
+   "title": "AWS unveils open-weight AI model Ergo",
+   "url": "https://www.itweb.co.za/article/aws-unveils-open-weight-ai-model-ergo/kLgB1MezQ26q59N4",
+   "source_id": "africa-itweb",
+   "published_ts": "2026-12-03 08:37:00",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/"
+    }
+   ],
+   "queries": [
+    "aws ergo unveils open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:gJLgLYLwI30",
+     "url": "https://www.youtube.com/shorts/gJLgLYLwI30",
+     "title": "Meet Amazon Ergo | 1.1 Trillion Parameter Open-Weights AI Model",
+     "channel": "",
+     "views": 6900,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cqopuvD8FNU",
+     "url": "https://www.youtube.com/watch?v=cqopuvD8FNU",
+     "title": "Amazon Unveils Its Ergo Model",
+     "channel": "TWiT Tech Podcast Network",
+     "views": 1075,
+     "age_hours": 7,
+     "relevance": 0.75,
+     "velocity": 154
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mou0iGEh-jI",
+     "url": "https://www.youtube.com/shorts/mou0iGEh-jI",
+     "title": "Amazon Ergo: AWS Releases a 1.1 Trillion Parameter Open-Weights Coding Model #shorts",
+     "channel": "",
+     "views": 398,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:EdaY8Mx_EoY",
+     "url": "https://www.youtube.com/shorts/EdaY8Mx_EoY",
+     "title": "Amazon Unveils Ergo: 1.1T Open-Weight AI Model!",
+     "channel": "",
+     "views": 83,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0Fi4FqDk7to",
+     "url": "https://www.youtube.com/watch?v=0Fi4FqDk7to",
+     "title": "Amazon Launches Ergo With Downloadable AI Model Weights | Developing Update",
+     "channel": "Forever Desk",
+     "views": 51,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LIL_oNy727Y",
+     "url": "https://www.youtube.com/shorts/LIL_oNy727Y",
+     "title": "What open-weight AI means: Amazon Ergo explained",
+     "channel": "",
+     "views": 65,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T13:15:51.421Z"
   },
   {
    "first_seen": "2026-11-30T18:38:02.307Z",
@@ -1109,213 +1380,6 @@
      "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
     }
    ]
-  },
-  {
-   "first_seen": "2026-12-02T18:47:01.276Z",
-   "id": "40163166",
-   "ids": [
-    "40163166",
-    "40168905"
-   ],
-   "title": "Amazon released the open AI model Ergo: what it can do",
-   "url": "https://en.ain.ua/2026/12/02/amazon-released-the-open-ai-model-ergo-what-it-can-do/",
-   "source_id": "cee-ain",
-   "published_ts": "2026-12-02 14:00:26",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "in-express-tech",
-     "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
-     "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/"
-    }
-   ],
-   "queries": [
-    "amazon ergo released open"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Mz3Gb_3kvIE",
-     "url": "https://www.youtube.com/watch?v=Mz3Gb_3kvIE",
-     "title": "Amazon Just Released a FRONTIER Open Model – Ergo First Test!",
-     "channel": "Bijan Bowen",
-     "views": 64462,
-     "age_hours": 21,
-     "relevance": 0.63,
-     "velocity": 3070
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:vwdh_onCF44",
-     "url": "https://www.youtube.com/watch?v=vwdh_onCF44",
-     "title": "Jeff Bezos releases an open-source AI model out of nowhere (Amazon Ergo)",
-     "channel": "fantadmin",
-     "views": 26333,
-     "age_hours": 16,
-     "relevance": 0.5,
-     "velocity": 1646
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JRuiyhIWnu8",
-     "url": "https://www.youtube.com/watch?v=JRuiyhIWnu8",
-     "title": "Amazon’s New AI Model is Exactly What The US Needs",
-     "channel": "BetterWay",
-     "views": 11657,
-     "age_hours": 10,
-     "relevance": 0.5,
-     "velocity": 1166
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:DrXf0UppVEA",
-     "url": "https://www.youtube.com/watch?v=DrXf0UppVEA",
-     "title": "New Amazon AI Model Just Dropped",
-     "channel": "Amine AI",
-     "views": 2322,
-     "age_hours": 24,
-     "relevance": 0.75,
-     "velocity": 97
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:bcFMM5d_X-4",
-     "url": "https://www.youtube.com/shorts/bcFMM5d_X-4",
-     "title": "Amazon Ergo Is Here: Amazon's Open AI for Coding",
-     "channel": "",
-     "views": 1000,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:JZrT5fLEvpc",
-     "url": "https://www.youtube.com/shorts/JZrT5fLEvpc",
-     "title": "Amazon releases Ergo, an open-weights model it says leads US open models on coding",
-     "channel": "",
-     "views": 446,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-02T22:42:11.102Z"
-  },
-  {
-   "first_seen": "2026-12-02T20:16:02.406Z",
-   "id": "40170513",
-   "ids": [
-    "40170513",
-    "40166471"
-   ],
-   "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
-   "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-12-02 19:18:03",
-   "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Bernie Sanders to declare AI a national emergency",
-     "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency"
-    }
-   ],
-   "queries": [
-    "Bernie Sanders Calls",
-    "bernie sanders calls emergency"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OK7RkvJrY9Q",
-     "url": "https://www.youtube.com/watch?v=OK7RkvJrY9Q",
-     "title": "‘The Five’: Bernie Sanders calls AI a ‘NATIONAL EMERGENCY’",
-     "channel": "Fox News",
-     "views": 221691,
-     "age_hours": 11,
-     "relevance": 0.86,
-     "velocity": 20154
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:g6J4hMXnRlA",
-     "url": "https://www.youtube.com/watch?v=g6J4hMXnRlA",
-     "title": "Sanders declares AI a \"national emergency\"",
-     "channel": "C-SPAN",
-     "views": 56122,
-     "age_hours": 13,
-     "relevance": 0.8,
-     "velocity": 4317
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2h7Rq5P-jJY",
-     "url": "https://www.youtube.com/watch?v=2h7Rq5P-jJY",
-     "title": "Bernie Sanders Calls for AI National Emergency, Warns of Catastrophe | English Subtitles",
-     "channel": "BNC Now",
-     "views": 7157,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 1789
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LwiNPtmpdM4",
-     "url": "https://www.youtube.com/watch?v=LwiNPtmpdM4",
-     "title": "Sen. Bernie Sanders Declares AI a National Emergency",
-     "channel": "C-SPAN",
-     "views": 21180,
-     "age_hours": 15,
-     "relevance": 0.71,
-     "velocity": 1412
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:_rELMRmmAAE",
-     "url": "https://www.youtube.com/watch?v=_rELMRmmAAE",
-     "title": "Bernie Sanders calls for AI state of emergency in the US",
-     "channel": "OE24.TV",
-     "views": 20888,
-     "age_hours": 18,
-     "relevance": 0.71,
-     "velocity": 1160
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8aDi4XfYxCI",
-     "url": "https://www.youtube.com/watch?v=8aDi4XfYxCI",
-     "title": "Bernie Sanders calls AI a 'national emergency' on Senate floor",
-     "channel": "NewsNation",
-     "views": 3834,
-     "age_hours": 11,
-     "relevance": 0.75,
-     "velocity": 349
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-03T10:42:06.621Z"
   },
   {
    "first_seen": "2026-12-01T06:27:26.878Z",
@@ -1775,6 +1839,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T01:36:31.693Z"
+  },
+  {
+   "first_seen": "2026-12-02T20:16:02.406Z",
+   "id": "40170513",
+   "ids": [
+    "40170513",
+    "40166471"
+   ],
+   "title": "Bernie Sanders Calls AI a ‘National Emergency’, Demands Ban on Superintelligence",
+   "url": "https://decrypt.co/384441/bernie-sanders-ai-national-emergency-demands-ban-superintelligence",
+   "source_id": "crypto-decrypt",
+   "published_ts": "2026-12-02 19:18:03",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Bernie Sanders to declare AI a national emergency",
+     "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency"
+    }
+   ],
+   "queries": [
+    "Bernie Sanders Calls",
+    "bernie sanders calls emergency"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OK7RkvJrY9Q",
+     "url": "https://www.youtube.com/watch?v=OK7RkvJrY9Q",
+     "title": "‘The Five’: Bernie Sanders calls AI a ‘NATIONAL EMERGENCY’",
+     "channel": "Fox News",
+     "views": 221691,
+     "age_hours": 11,
+     "relevance": 0.86,
+     "velocity": 20154
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:g6J4hMXnRlA",
+     "url": "https://www.youtube.com/watch?v=g6J4hMXnRlA",
+     "title": "Sanders declares AI a \"national emergency\"",
+     "channel": "C-SPAN",
+     "views": 56122,
+     "age_hours": 13,
+     "relevance": 0.8,
+     "velocity": 4317
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2h7Rq5P-jJY",
+     "url": "https://www.youtube.com/watch?v=2h7Rq5P-jJY",
+     "title": "Bernie Sanders Calls for AI National Emergency, Warns of Catastrophe | English Subtitles",
+     "channel": "BNC Now",
+     "views": 7157,
+     "age_hours": 4,
+     "relevance": 0.67,
+     "velocity": 1789
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LwiNPtmpdM4",
+     "url": "https://www.youtube.com/watch?v=LwiNPtmpdM4",
+     "title": "Sen. Bernie Sanders Declares AI a National Emergency",
+     "channel": "C-SPAN",
+     "views": 21180,
+     "age_hours": 15,
+     "relevance": 0.71,
+     "velocity": 1412
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:_rELMRmmAAE",
+     "url": "https://www.youtube.com/watch?v=_rELMRmmAAE",
+     "title": "Bernie Sanders calls for AI state of emergency in the US",
+     "channel": "OE24.TV",
+     "views": 20888,
+     "age_hours": 18,
+     "relevance": 0.71,
+     "velocity": 1160
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:8aDi4XfYxCI",
+     "url": "https://www.youtube.com/watch?v=8aDi4XfYxCI",
+     "title": "Bernie Sanders calls AI a 'national emergency' on Senate floor",
+     "channel": "NewsNation",
+     "views": 3834,
+     "age_hours": 11,
+     "relevance": 0.75,
+     "velocity": 349
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-03T10:42:06.621Z"
   },
   {
    "first_seen": "2026-12-02T17:51:15.564Z",
