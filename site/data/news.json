@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:25:49.214Z",
+ "generated_at": "2026-12-03T19:51:07.560Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,27 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: we measure alignment",
+   "source": "youtube: anthropic india plans applied",
    "ok": true
   },
   {
-   "source": "tiktok: we measure alignment",
+   "source": "tiktok: anthropic india plans applied",
    "ok": true
   },
   {
-   "source": "youtube: Nvidia Chips Trained",
+   "source": "youtube: openai cursor spacex reverses",
    "ok": true
   },
   {
-   "source": "tiktok: Nvidia Chips Trained",
-   "ok": true
-  },
-  {
-   "source": "youtube: nvidia chips trained chinese",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nvidia chips trained chinese",
+   "source": "tiktok: openai cursor spacex reverses",
    "ok": true
   }
  ],
@@ -683,6 +675,61 @@
    ]
   },
   {
+   "first_seen": "2026-12-03T19:51:07.560Z",
+   "id": "40191919",
+   "ids": [
+    "40191919",
+    "40183774"
+   ],
+   "title": "Anthropic plans an applied AI lab in India to work with government",
+   "url": "https://dailyai.com/2026/12/anthropic-plans-an-applied-ai-lab-in-india-to-work-with-government/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-03 17:02:07",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic plans applied AI lab in India for public services by 2027",
+     "url": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027"
+    }
+   ],
+   "queries": [
+    "anthropic india plans applied"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:XBIIAxf0lLE",
+     "url": "https://www.youtube.com/watch?v=XBIIAxf0lLE",
+     "title": "Anthropic Ka India Lab! Indian Developers Ke Liye Iska Kya Matlab Hai? | Claude AI News",
+     "channel": "SCITECHE",
+     "views": 279,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 140
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9Sdm8iedons",
+     "url": "https://www.youtube.com/watch?v=9Sdm8iedons",
+     "title": "Anthropic's New India AI Lab Explained #shorts #Anthropic",
+     "channel": "Daily Print News",
+     "views": 3,
+     "age_hours": 0.75,
+     "relevance": 0.67,
+     "velocity": 3
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T19:51:11.795Z"
+  },
+  {
    "first_seen": "2026-12-02T23:41:42.798Z",
    "id": "40160741",
    "ids": [
@@ -981,38 +1028,14 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:XuvL0S3SdcU",
-     "url": "https://www.youtube.com/shorts/XuvL0S3SdcU",
-     "title": "SpaceX Renames Cursor GrokBuild",
+     "id": "youtube:GU9-p9ptYxE",
+     "url": "https://www.youtube.com/shorts/GU9-p9ptYxE",
+     "title": "OpenAI Reverses Cursor Cutoff — GPT-6 Astra Stays in Elon Musk's Grok Build #shorts",
      "channel": "",
-     "views": 53,
+     "views": 176,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.67,
      "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5eHg1Fcx-Uk",
-     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
-     "title": "OpenAI reverses its planned Cursor cutoff",
-     "channel": "Superpower ChatGPT",
-     "views": 3,
-     "age_hours": 4,
-     "relevance": 0.8,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Xe5LHSTCQCE",
-     "url": "https://www.youtube.com/watch?v=Xe5LHSTCQCE",
-     "title": "Plato's Key, Seedance 3.0 Leaks, Gemini 4 Live, OpenAI Cursor Deal, Claude FBI Tip! AI NEWS",
-     "channel": "Max Context",
-     "views": 8,
-     "age_hours": 6,
-     "relevance": 0.5,
-     "velocity": 1
     },
     {
      "platform": "youtube",
@@ -1021,9 +1044,45 @@
      "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
      "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
      "channel": "",
-     "views": 20,
+     "views": 40,
      "age_hours": null,
      "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:57SzXBvzEjE",
+     "url": "https://www.youtube.com/watch?v=57SzXBvzEjE",
+     "title": "OpenAI Reverses Cursor Cutoff—Its Models Stay in SpaceX's Grok Build",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.83,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5eHg1Fcx-Uk",
+     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
+     "title": "OpenAI reverses its planned Cursor cutoff",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tEZB2S2NUPk",
+     "url": "https://www.youtube.com/shorts/tEZB2S2NUPk",
+     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 1,
      "velocity": null
     },
     {
@@ -1033,19 +1092,7 @@
      "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
      "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:6sKjLxokERM",
-     "url": "https://www.youtube.com/shorts/6sKjLxokERM",
-     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal #Shorts",
-     "channel": "",
-     "views": 12,
+     "views": 22,
      "age_hours": null,
      "relevance": 1,
      "velocity": null
@@ -1055,7 +1102,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-03T13:42:33.417Z"
+   "searched_at": "2026-12-03T19:51:15.324Z"
   },
   {
    "first_seen": "2026-12-01T18:45:42.889Z",
