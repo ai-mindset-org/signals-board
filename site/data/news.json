@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T13:15:32.441Z",
+ "generated_at": "2026-12-03T13:42:29.052Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,47 +9,118 @@
  },
  "search_report": [
   {
-   "source": "youtube: Nvidia Chips Trained",
+   "source": "youtube: openai cursor spacex reverses",
    "ok": true
   },
   {
-   "source": "tiktok: Nvidia Chips Trained",
-   "ok": true
-  },
-  {
-   "source": "youtube: nvidia chips trained chinese",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nvidia chips trained chinese",
-   "ok": true
-  },
-  {
-   "source": "youtube: Doubao Work’s",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Doubao Work’s",
-   "ok": true
-  },
-  {
-   "source": "youtube: bytedance doubao work opens",
-   "ok": true
-  },
-  {
-   "source": "tiktok: bytedance doubao work opens",
-   "ok": true
-  },
-  {
-   "source": "youtube: aws ergo unveils open-weight",
-   "ok": true
-  },
-  {
-   "source": "tiktok: aws ergo unveils open-weight",
+   "source": "tiktok: openai cursor spacex reverses",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-03T13:42:29.052Z",
+   "id": "40177199",
+   "ids": [
+    "40177199",
+    "40183782"
+   ],
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-03 02:10:36",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
+     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
+    }
+   ],
+   "queries": [
+    "openai cursor spacex reverses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XuvL0S3SdcU",
+     "url": "https://www.youtube.com/shorts/XuvL0S3SdcU",
+     "title": "SpaceX Renames Cursor GrokBuild",
+     "channel": "",
+     "views": 53,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5eHg1Fcx-Uk",
+     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
+     "title": "OpenAI reverses its planned Cursor cutoff",
+     "channel": "Superpower ChatGPT",
+     "views": 3,
+     "age_hours": 4,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Xe5LHSTCQCE",
+     "url": "https://www.youtube.com/watch?v=Xe5LHSTCQCE",
+     "title": "Plato's Key, Seedance 3.0 Leaks, Gemini 4 Live, OpenAI Cursor Deal, Claude FBI Tip! AI NEWS",
+     "channel": "Max Context",
+     "views": 8,
+     "age_hours": 6,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KfVc1oGYpuY",
+     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
+     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qbQErS0lo0Y",
+     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6sKjLxokERM",
+     "url": "https://www.youtube.com/shorts/6sKjLxokERM",
+     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal #Shorts",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T13:42:33.417Z"
+  },
   {
    "first_seen": "2026-12-03T13:15:32.441Z",
    "id": "40182140",
@@ -166,7 +237,7 @@
    "source_id": "hf-blog",
    "published_ts": "2026-12-02 15:59:23",
    "story_sources": 2,
-   "score_norm": 96,
+   "score_norm": 97,
    "related_news": [
     {
      "source_id": "in-marktechpost",
@@ -296,36 +367,6 @@
    "searched_at": "2026-12-03T10:53:18.714Z"
   },
   {
-   "first_seen": "2026-12-03T12:22:21.057Z",
-   "id": "40182256",
-   "ids": [
-    "40182256",
-    "40182034"
-   ],
-   "title": "Anthropic to set up applied frontier AI lab in India",
-   "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india",
-   "source_id": "in-yourstory",
-   "published_ts": "2026-12-03 11:32:04",
-   "story_sources": 2,
-   "score_norm": 92,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
-     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
-    }
-   ],
-   "queries": [
-    "anthropic india set up"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-03T12:22:25.552Z"
-  },
-  {
    "first_seen": "2026-12-03T10:41:45.882Z",
    "id": "40174586",
    "ids": [
@@ -392,6 +433,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:41:59.791Z"
+  },
+  {
+   "first_seen": "2026-12-03T12:22:21.057Z",
+   "id": "40182256",
+   "ids": [
+    "40182256",
+    "40182034"
+   ],
+   "title": "Anthropic to set up applied frontier AI lab in India",
+   "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india",
+   "source_id": "in-yourstory",
+   "published_ts": "2026-12-03 11:32:04",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
+     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+    }
+   ],
+   "queries": [
+    "anthropic india set up"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-03T12:22:25.552Z"
   },
   {
    "first_seen": "2026-12-01T18:19:06.263Z",
@@ -954,110 +1025,6 @@
    "searched_at": "2026-12-03T04:17:46.464Z"
   },
   {
-   "first_seen": "2026-12-02T18:47:01.276Z",
-   "id": "40163166",
-   "ids": [
-    "40163166",
-    "40168905",
-    "40183540"
-   ],
-   "title": "AWS unveils open-weight AI model Ergo",
-   "url": "https://www.itweb.co.za/article/aws-unveils-open-weight-ai-model-ergo/kLgB1MezQ26q59N4",
-   "source_id": "africa-itweb",
-   "published_ts": "2026-12-03 08:37:00",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "in-express-tech",
-     "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
-     "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/"
-    }
-   ],
-   "queries": [
-    "aws ergo unveils open-weight"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:gJLgLYLwI30",
-     "url": "https://www.youtube.com/shorts/gJLgLYLwI30",
-     "title": "Meet Amazon Ergo | 1.1 Trillion Parameter Open-Weights AI Model",
-     "channel": "",
-     "views": 6900,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cqopuvD8FNU",
-     "url": "https://www.youtube.com/watch?v=cqopuvD8FNU",
-     "title": "Amazon Unveils Its Ergo Model",
-     "channel": "TWiT Tech Podcast Network",
-     "views": 1075,
-     "age_hours": 7,
-     "relevance": 0.75,
-     "velocity": 154
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mou0iGEh-jI",
-     "url": "https://www.youtube.com/shorts/mou0iGEh-jI",
-     "title": "Amazon Ergo: AWS Releases a 1.1 Trillion Parameter Open-Weights Coding Model #shorts",
-     "channel": "",
-     "views": 398,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:EdaY8Mx_EoY",
-     "url": "https://www.youtube.com/shorts/EdaY8Mx_EoY",
-     "title": "Amazon Unveils Ergo: 1.1T Open-Weight AI Model!",
-     "channel": "",
-     "views": 83,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0Fi4FqDk7to",
-     "url": "https://www.youtube.com/watch?v=0Fi4FqDk7to",
-     "title": "Amazon Launches Ergo With Downloadable AI Model Weights | Developing Update",
-     "channel": "Forever Desk",
-     "views": 51,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LIL_oNy727Y",
-     "url": "https://www.youtube.com/shorts/LIL_oNy727Y",
-     "title": "What open-weight AI means: Amazon Ergo explained",
-     "channel": "",
-     "views": 65,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T13:15:51.421Z"
-  },
-  {
    "first_seen": "2026-11-30T18:38:02.307Z",
    "id": "40125533",
    "ids": [
@@ -1149,6 +1116,110 @@
    "searched_at": "2026-12-01T13:16:44.401Z"
   },
   {
+   "first_seen": "2026-12-02T18:47:01.276Z",
+   "id": "40163166",
+   "ids": [
+    "40163166",
+    "40168905",
+    "40183540"
+   ],
+   "title": "AWS unveils open-weight AI model Ergo",
+   "url": "https://www.itweb.co.za/article/aws-unveils-open-weight-ai-model-ergo/kLgB1MezQ26q59N4",
+   "source_id": "africa-itweb",
+   "published_ts": "2026-12-03 08:37:00",
+   "story_sources": 2,
+   "score_norm": 68,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "What is Amazon Ergo? Amazon’s new open-weight AI model for businesses",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-amazon-ergo-amazons-new-open-weight-ai-model-for-businesses-10988813/"
+    }
+   ],
+   "queries": [
+    "aws ergo unveils open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:gJLgLYLwI30",
+     "url": "https://www.youtube.com/shorts/gJLgLYLwI30",
+     "title": "Meet Amazon Ergo | 1.1 Trillion Parameter Open-Weights AI Model",
+     "channel": "",
+     "views": 6900,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cqopuvD8FNU",
+     "url": "https://www.youtube.com/watch?v=cqopuvD8FNU",
+     "title": "Amazon Unveils Its Ergo Model",
+     "channel": "TWiT Tech Podcast Network",
+     "views": 1075,
+     "age_hours": 7,
+     "relevance": 0.75,
+     "velocity": 154
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mou0iGEh-jI",
+     "url": "https://www.youtube.com/shorts/mou0iGEh-jI",
+     "title": "Amazon Ergo: AWS Releases a 1.1 Trillion Parameter Open-Weights Coding Model #shorts",
+     "channel": "",
+     "views": 398,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:EdaY8Mx_EoY",
+     "url": "https://www.youtube.com/shorts/EdaY8Mx_EoY",
+     "title": "Amazon Unveils Ergo: 1.1T Open-Weight AI Model!",
+     "channel": "",
+     "views": 83,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0Fi4FqDk7to",
+     "url": "https://www.youtube.com/watch?v=0Fi4FqDk7to",
+     "title": "Amazon Launches Ergo With Downloadable AI Model Weights | Developing Update",
+     "channel": "Forever Desk",
+     "views": 51,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LIL_oNy727Y",
+     "url": "https://www.youtube.com/shorts/LIL_oNy727Y",
+     "title": "What open-weight AI means: Amazon Ergo explained",
+     "channel": "",
+     "views": 65,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T13:15:51.421Z"
+  },
+  {
    "first_seen": "2026-12-02T08:45:05.268Z",
    "id": "40158420",
    "ids": [
@@ -1168,49 +1239,6 @@
      "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"
     }
    ]
-  },
-  {
-   "first_seen": "2026-12-01T07:23:08.415Z",
-   "id": "40125871",
-   "ids": [
-    "40125871",
-    "40135391"
-   ],
-   "title": "Import AI 483: Google’s self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-   "url": "https://jack-clark.net/2026/11/30/import-ai-483-googles-self-healing-datacenter-autonomous-electrical-engineering-ai-and-the-scientific-method/",
-   "source_id": "import-ai",
-   "published_ts": "2026-11-30 13:31:36",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "x-importai-substack",
-     "title": "Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI and the scientific method",
-     "url": "https://importai.substack.com/p/import-ai-483-googles-self-healing"
-    }
-   ],
-   "queries": [
-    "import 483 google ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GPI2-vF50bI",
-     "url": "https://www.youtube.com/shorts/GPI2-vF50bI",
-     "title": "Google's New AI Just Broke the Record",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T07:23:12.412Z"
   },
   {
    "first_seen": "2026-12-02T23:41:42.798Z",
@@ -2843,50 +2871,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T11:51:13.507Z"
-  },
-  {
-   "first_seen": "2026-11-30T21:11:17.568Z",
-   "id": "40128097",
-   "ids": [
-    "40128097",
-    "40120095"
-   ],
-   "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-   "url": "https://thezvi.substack.com/p/openai-shares-perplexity-as-measure",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-11-30 13:32:04",
-   "story_sources": 2,
-   "score_norm": 54,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-     "url": "https://www.lesswrong.com/posts/63Jz9KEikesjYXqjS/openai-shares-perplexity-as-measure-of-intelligence"
-    }
-   ],
-   "queries": [
-    "OpenAI Shares Perplexity As Measure",
-    "openai shares perplexity measure"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Xq_XoaNAi_c",
-     "url": "https://www.youtube.com/watch?v=Xq_XoaNAi_c",
-     "title": "OpenAI Shares Perplexity As Measure of Intelligence",
-     "channel": "AskwhoCasts AI",
-     "views": 34,
-     "age_hours": 7,
-     "relevance": 1,
-     "velocity": 5
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-11-30T21:11:25.008Z"
   },
   {
    "first_seen": "2026-12-01T11:50:54.447Z",
