@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T17:29:08.977Z",
+ "generated_at": "2026-12-03T18:45:58.504Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,40 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Anthropic To Set Up A Frontier",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Anthropic To Set Up A Frontier",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic set up frontier",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic set up frontier",
+   "ok": true
+  },
+  {
+   "source": "youtube: Business Insider",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Business Insider",
+   "ok": true
+  },
+  {
+   "source": "youtube: business insider 25 cut",
+   "ok": true
+  },
+  {
+   "source": "tiktok: business insider 25 cut",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T12:22:21.057Z",
@@ -36,14 +69,15 @@
     }
    ],
    "queries": [
-    "anthropic india set up"
+    "Anthropic To Set Up A Frontier",
+    "anthropic set up frontier"
    ],
    "videos": [],
    "verdict": {
     "code": "gap",
     "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-03T12:22:25.552Z"
+   "searched_at": "2026-12-03T18:46:06.400Z"
   },
   {
    "first_seen": "2026-12-01T18:19:06.263Z",
@@ -214,50 +248,6 @@
    ]
   },
   {
-   "first_seen": "2026-12-01T19:12:26.580Z",
-   "id": "40147252",
-   "ids": [
-    "40147252",
-    "40145907"
-   ],
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source_id": "hf-blog",
-   "published_ts": "2026-12-01 15:56:55",
-   "story_sources": 2,
-   "score_norm": 81,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "DR Tulu 2: an open deep research agent",
-     "url": "https://allenai.org/blog/dr-tulu2"
-    }
-   ],
-   "queries": [
-    "Introducing DR Tulu 2",
-    "introducing dr tulu open"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mpDiq3DV1nQ",
-     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
-     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
-     "channel": "Nebula",
-     "views": 8,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 4
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T20:16:12.031Z"
-  },
-  {
    "first_seen": "2026-12-03T13:42:29.052Z",
    "id": "40177199",
    "ids": [
@@ -269,7 +259,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-03 02:10:36",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -359,6 +349,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T13:42:33.417Z"
+  },
+  {
+   "first_seen": "2026-12-01T19:12:26.580Z",
+   "id": "40147252",
+   "ids": [
+    "40147252",
+    "40145907"
+   ],
+   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+   "source_id": "hf-blog",
+   "published_ts": "2026-12-01 15:56:55",
+   "story_sources": 2,
+   "score_norm": 81,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "DR Tulu 2: an open deep research agent",
+     "url": "https://allenai.org/blog/dr-tulu2"
+    }
+   ],
+   "queries": [
+    "Introducing DR Tulu 2",
+    "introducing dr tulu open"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mpDiq3DV1nQ",
+     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
+     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
+     "channel": "Nebula",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 4
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
    "first_seen": "2026-12-03T04:44:47.987Z",
@@ -581,7 +615,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-03 02:39:18",
    "story_sources": 3,
-   "score_norm": 76,
+   "score_norm": 77,
    "related_news": [
     {
      "source_id": "in-techgenyz",
@@ -721,7 +755,7 @@
    "source_id": "wired",
    "published_ts": "2026-12-03 00:00:00",
    "story_sources": 2,
-   "score_norm": 74,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "hn",
@@ -1034,6 +1068,110 @@
      "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"
     }
    ]
+  },
+  {
+   "first_seen": "2026-12-03T18:45:58.504Z",
+   "id": "40183780",
+   "ids": [
+    "40183780",
+    "40190036"
+   ],
+   "title": "Business Insider to cut 25% of staff as AI answers shrink its traffic",
+   "url": "https://thenextweb.com/news/business-insider-cuts-25-percent-staff-ai",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-03 10:54:49",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Business Insider to cut around 25% of staff as AI upends web traffic",
+     "url": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/"
+    }
+   ],
+   "queries": [
+    "Business Insider",
+    "business insider 25 cut"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kMrp2z9n2jw",
+     "url": "https://www.youtube.com/shorts/kMrp2z9n2jw",
+     "title": "AI answers cut Business Insider traffic and 25% of staff",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ucutTos8yak",
+     "url": "https://www.youtube.com/shorts/ucutTos8yak",
+     "title": "Business Insider Cuts 25% Staff, AI Hits Traffic",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2mXTEUm-qWI",
+     "url": "https://www.youtube.com/shorts/2mXTEUm-qWI",
+     "title": "Business Insider cut 1 in 4. Blame AI answers.",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qPgMigXyeeI",
+     "url": "https://www.youtube.com/shorts/qPgMigXyeeI",
+     "title": "Layoff Watch: Business Insider Cut 25% of Staff, Fourth Round This Year",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5SdGa9P6eCE",
+     "url": "https://www.youtube.com/shorts/5SdGa9P6eCE",
+     "title": "Business Insider cuts a quarter of its staff #Shorts",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oGN5vlCUefo",
+     "url": "https://www.youtube.com/shorts/oGN5vlCUefo",
+     "title": "Business Insider cut 25% of staff. AI was 1 in 100. #Shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T18:46:18.362Z"
   },
   {
    "first_seen": "2026-12-02T23:41:42.798Z",
