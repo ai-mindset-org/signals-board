@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T19:51:07.560Z",
+ "generated_at": "2026-12-03T20:43:51.046Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic india plans applied",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic india plans applied",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai cursor spacex reverses",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai cursor spacex reverses",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -899,6 +882,109 @@
    ]
   },
   {
+   "first_seen": "2026-12-03T13:42:29.052Z",
+   "id": "40177199",
+   "ids": [
+    "40177199",
+    "40183782"
+   ],
+   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-03 02:10:36",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
+     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
+    }
+   ],
+   "queries": [
+    "openai cursor spacex reverses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GU9-p9ptYxE",
+     "url": "https://www.youtube.com/shorts/GU9-p9ptYxE",
+     "title": "OpenAI Reverses Cursor Cutoff — GPT-6 Astra Stays in Elon Musk's Grok Build #shorts",
+     "channel": "",
+     "views": 176,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KfVc1oGYpuY",
+     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
+     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
+     "channel": "",
+     "views": 40,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:57SzXBvzEjE",
+     "url": "https://www.youtube.com/watch?v=57SzXBvzEjE",
+     "title": "OpenAI Reverses Cursor Cutoff—Its Models Stay in SpaceX's Grok Build",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.83,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5eHg1Fcx-Uk",
+     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
+     "title": "OpenAI reverses its planned Cursor cutoff",
+     "channel": "Superpower ChatGPT",
+     "views": 12,
+     "age_hours": 10,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tEZB2S2NUPk",
+     "url": "https://www.youtube.com/shorts/tEZB2S2NUPk",
+     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qbQErS0lo0Y",
+     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
+     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T19:51:15.324Z"
+  },
+  {
    "first_seen": "2026-12-01T06:27:26.878Z",
    "id": "40134820",
    "ids": [
@@ -1000,109 +1086,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T06:56:29.997Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:42:29.052Z",
-   "id": "40177199",
-   "ids": [
-    "40177199",
-    "40183782"
-   ],
-   "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-   "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-03 02:10:36",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI reverses Cursor cutoff and keeps its models in SpaceX’s Grok Build",
-     "url": "https://thenextweb.com/news/openai-spacex-deal-grok-build-cursor"
-    }
-   ],
-   "queries": [
-    "openai cursor spacex reverses"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GU9-p9ptYxE",
-     "url": "https://www.youtube.com/shorts/GU9-p9ptYxE",
-     "title": "OpenAI Reverses Cursor Cutoff — GPT-6 Astra Stays in Elon Musk's Grok Build #shorts",
-     "channel": "",
-     "views": 176,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KfVc1oGYpuY",
-     "url": "https://www.youtube.com/shorts/KfVc1oGYpuY",
-     "title": "OpenAI Caves: GPT-6 Stays in Cursor After the SpaceX Deal",
-     "channel": "",
-     "views": 40,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:57SzXBvzEjE",
-     "url": "https://www.youtube.com/watch?v=57SzXBvzEjE",
-     "title": "OpenAI Reverses Cursor Cutoff—Its Models Stay in SpaceX's Grok Build",
-     "channel": "Superpower ChatGPT",
-     "views": 12,
-     "age_hours": 10,
-     "relevance": 0.83,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5eHg1Fcx-Uk",
-     "url": "https://www.youtube.com/watch?v=5eHg1Fcx-Uk",
-     "title": "OpenAI reverses its planned Cursor cutoff",
-     "channel": "Superpower ChatGPT",
-     "views": 12,
-     "age_hours": 10,
-     "relevance": 0.8,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tEZB2S2NUPk",
-     "url": "https://www.youtube.com/shorts/tEZB2S2NUPk",
-     "title": "OpenAI Reverses Cursor Cutoff After New SpaceX Deal",
-     "channel": "",
-     "views": 23,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qbQErS0lo0Y",
-     "url": "https://www.youtube.com/shorts/qbQErS0lo0Y",
-     "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-     "channel": "",
-     "views": 22,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T19:51:15.324Z"
   },
   {
    "first_seen": "2026-12-01T18:45:42.889Z",
@@ -1437,6 +1420,116 @@
    "searched_at": "2026-12-03T13:15:47.823Z"
   },
   {
+   "first_seen": "2026-12-03T04:44:47.987Z",
+   "id": "40177459",
+   "ids": [
+    "40177459",
+    "40176991",
+    "40179773"
+   ],
+   "title": "Google launches Gemini 4 Live for voice, AI translation",
+   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-03 02:39:18",
+   "story_sources": 3,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "in-techgenyz",
+     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
+     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
+     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
+    }
+   ],
+   "queries": [
+    "Gemini 4 Live",
+    "google gemini live launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:J9ATZajHujo",
+     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
+     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
+     "channel": "AI with Surya",
+     "views": 7799,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 557
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:t2P8dasC3aU",
+     "url": "https://www.youtube.com/shorts/t2P8dasC3aU",
+     "title": "Gemini 4 Live Translate: Google Translate Now Works Live",
+     "channel": "",
+     "views": 340,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-h9--kDVtwU",
+     "url": "https://www.youtube.com/shorts/-h9--kDVtwU",
+     "title": "Google Gemini 4 Live Replies in 0.39 Seconds",
+     "channel": "",
+     "views": 268,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ag5NoQ2ukuI",
+     "url": "https://www.youtube.com/shorts/ag5NoQ2ukuI",
+     "title": "Google launches Gemini 4 Live with real-time voice at lower cost",
+     "channel": "",
+     "views": 231,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:YtSDPTegELE",
+     "url": "https://www.youtube.com/watch?v=YtSDPTegELE",
+     "title": "Gemini 4 Live: Google's Real-Time Voice AI Gets 3x Faster",
+     "channel": "Smart AI Tips",
+     "views": 118,
+     "age_hours": 23,
+     "relevance": 0.71,
+     "velocity": 5
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3T4h9WcjJi0",
+     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
+     "title": "Gemini 4 Live Explained! Google's New Voice AI",
+     "channel": "",
+     "views": 173,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T16:54:14.529Z"
+  },
+  {
    "first_seen": "2026-12-02T01:33:53.708Z",
    "id": "40153775",
    "ids": [
@@ -1732,116 +1825,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-03T19:26:01.033Z"
-  },
-  {
-   "first_seen": "2026-12-03T04:44:47.987Z",
-   "id": "40177459",
-   "ids": [
-    "40177459",
-    "40176991",
-    "40179773"
-   ],
-   "title": "Google launches Gemini 4 Live for voice, AI translation",
-   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-03 02:39:18",
-   "story_sources": 3,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "in-techgenyz",
-     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
-     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
-     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
-    }
-   ],
-   "queries": [
-    "Gemini 4 Live",
-    "google gemini live launches"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:J9ATZajHujo",
-     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
-     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
-     "channel": "AI with Surya",
-     "views": 7799,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 557
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:t2P8dasC3aU",
-     "url": "https://www.youtube.com/shorts/t2P8dasC3aU",
-     "title": "Gemini 4 Live Translate: Google Translate Now Works Live",
-     "channel": "",
-     "views": 340,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-h9--kDVtwU",
-     "url": "https://www.youtube.com/shorts/-h9--kDVtwU",
-     "title": "Google Gemini 4 Live Replies in 0.39 Seconds",
-     "channel": "",
-     "views": 268,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ag5NoQ2ukuI",
-     "url": "https://www.youtube.com/shorts/ag5NoQ2ukuI",
-     "title": "Google launches Gemini 4 Live with real-time voice at lower cost",
-     "channel": "",
-     "views": 231,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YtSDPTegELE",
-     "url": "https://www.youtube.com/watch?v=YtSDPTegELE",
-     "title": "Gemini 4 Live: Google's Real-Time Voice AI Gets 3x Faster",
-     "channel": "Smart AI Tips",
-     "views": 118,
-     "age_hours": 23,
-     "relevance": 0.71,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3T4h9WcjJi0",
-     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
-     "title": "Gemini 4 Live Explained! Google's New Voice AI",
-     "channel": "",
-     "views": 173,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T16:54:14.529Z"
   },
   {
    "first_seen": "2026-12-02T12:22:21.926Z",
@@ -2905,110 +2888,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T17:53:22.132Z"
-  },
-  {
-   "first_seen": "2026-12-01T04:56:31.389Z",
-   "id": "40127579",
-   "ids": [
-    "40127579",
-    "40133996"
-   ],
-   "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
-   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe",
-   "source_id": "crypto-coindesk",
-   "published_ts": "2026-11-30 20:38:01",
-   "story_sources": 2,
-   "score_norm": 42,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough",
-     "url": "https://2tinteractive.com/watch/episodes/5785/"
-    }
-   ],
-   "queries": [
-    "Anthropic's Claude",
-    "anthropic claude bitcoin ethereum"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zl5_KzBZHsY",
-     "url": "https://www.youtube.com/shorts/zl5_KzBZHsY",
-     "title": "Anthropic Is Replacing Its Software With Claude",
-     "channel": "",
-     "views": 469,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:EPhJ9VSLya4",
-     "url": "https://www.youtube.com/shorts/EPhJ9VSLya4",
-     "title": "Anthropic Breaks Bitcoin?! 💀 #Shorts",
-     "channel": "",
-     "views": 276,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:euNGZjGEPdY",
-     "url": "https://www.youtube.com/shorts/euNGZjGEPdY",
-     "title": "Anthropic denies Claude sabotage",
-     "channel": "",
-     "views": 153,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5od494KODZk",
-     "url": "https://www.youtube.com/watch?v=5od494KODZk",
-     "title": "Is Bitcoin Safe?! New Anthropic findings suggest the opposite..",
-     "channel": "Altcoin Media",
-     "views": 44,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:D5lmhKlaJJw",
-     "url": "https://www.youtube.com/shorts/D5lmhKlaJJw",
-     "title": "Anthropic AI Crypto Breakthrough: Is Bitcoin Safe?",
-     "channel": "",
-     "views": 16,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:beau-iSECZ4",
-     "url": "https://www.youtube.com/shorts/beau-iSECZ4",
-     "title": "Anthropic's Claude discovers major cryptography breakthrough, but… #Shorts",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T17:29:35.737Z"
   },
   {
    "first_seen": "2026-12-01T11:50:54.447Z",
