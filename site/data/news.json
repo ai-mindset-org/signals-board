@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:36:45.870Z",
+ "generated_at": "2026-12-04T16:13:15.292Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: bankenverband ki betrüger warnt",
-   "ok": true
-  },
-  {
-   "source": "tiktok: bankenverband ki betrüger warnt",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-04T14:36:29.353Z",
@@ -509,50 +500,6 @@
      "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
     }
    ]
-  },
-  {
-   "first_seen": "2026-12-01T19:12:26.580Z",
-   "id": "40147252",
-   "ids": [
-    "40147252",
-    "40145907"
-   ],
-   "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-   "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-   "source_id": "hf-blog",
-   "published_ts": "2026-12-01 15:56:55",
-   "story_sources": 2,
-   "score_norm": 81,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "DR Tulu 2: an open deep research agent",
-     "url": "https://allenai.org/blog/dr-tulu2"
-    }
-   ],
-   "queries": [
-    "Introducing DR Tulu 2",
-    "introducing dr tulu open"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mpDiq3DV1nQ",
-     "url": "https://www.youtube.com/watch?v=mpDiq3DV1nQ",
-     "title": "DR Tulu 2: The AI Agent Trained Offline for $17.52",
-     "channel": "Nebula",
-     "views": 8,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 4
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T20:16:12.031Z"
   },
   {
    "first_seen": "2026-12-03T04:44:47.987Z",
