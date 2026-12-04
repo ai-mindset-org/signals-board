@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T23:14:20.902Z",
+ "generated_at": "2026-12-04T00:43:09.163Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: Gemini 4 Live",
+   "source": "youtube: Google Releases MedGemma 2",
    "ok": true
   },
   {
-   "source": "tiktok: Gemini 4 Live",
+   "source": "tiktok: Google Releases MedGemma 2",
    "ok": true
   },
   {
-   "source": "youtube: google gemini live launches",
+   "source": "youtube: google releases medgemma local",
    "ok": true
   },
   {
-   "source": "tiktok: google gemini live launches",
+   "source": "tiktok: google releases medgemma local",
+   "ok": true
+  },
+  {
+   "source": "youtube: VMs Are More Essential Than Ever",
+   "ok": true
+  },
+  {
+   "source": "tiktok: VMs Are More Essential Than Ever",
+   "ok": true
+  },
+  {
+   "source": "youtube: survey data confirms vms",
+   "ok": true
+  },
+  {
+   "source": "tiktok: survey data confirms vms",
    "ok": true
   }
  ],
@@ -106,7 +122,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-03 12:00:00",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "hn",
@@ -291,6 +307,62 @@
      "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch"
     }
    ]
+  },
+  {
+   "first_seen": "2026-12-03T19:51:07.560Z",
+   "id": "40191919",
+   "ids": [
+    "40191919",
+    "40183774",
+    "40196022"
+   ],
+   "title": "Anthropic plans India AI lab for public services in 2027",
+   "url": "https://www.techinasia.com/news/anthropic-plans-india-ai-lab-public-services-2027",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-03 23:49:18",
+   "story_sources": 2,
+   "score_norm": 81,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic plans applied AI lab in India for public services by 2027",
+     "url": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027"
+    }
+   ],
+   "queries": [
+    "anthropic india plans applied"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:XBIIAxf0lLE",
+     "url": "https://www.youtube.com/watch?v=XBIIAxf0lLE",
+     "title": "Anthropic Ka India Lab! Indian Developers Ke Liye Iska Kya Matlab Hai? | Claude AI News",
+     "channel": "SCITECHE",
+     "views": 279,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 140
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9Sdm8iedons",
+     "url": "https://www.youtube.com/watch?v=9Sdm8iedons",
+     "title": "Anthropic's New India AI Lab Explained #shorts #Anthropic",
+     "channel": "Daily Print News",
+     "views": 3,
+     "age_hours": 0.75,
+     "relevance": 0.67,
+     "velocity": 3
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T19:51:11.795Z"
   },
   {
    "first_seen": "2026-12-01T19:12:26.580Z",
@@ -576,6 +648,43 @@
    "searched_at": "2026-12-01T11:50:59.697Z"
   },
   {
+   "first_seen": "2026-12-03T12:22:21.057Z",
+   "id": "40182256",
+   "ids": [
+    "40182256",
+    "40182034",
+    "40185457"
+   ],
+   "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
+   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
+   "source_id": "in-inc42",
+   "published_ts": "2026-12-03 13:49:21",
+   "story_sources": 3,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "in-yourstory",
+     "title": "Anthropic to set up applied frontier AI lab in India",
+     "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
+     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+    }
+   ],
+   "queries": [
+    "Anthropic To Set Up A Frontier",
+    "anthropic set up frontier"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-03T18:46:06.400Z"
+  },
+  {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40158418",
    "ids": [
@@ -685,43 +794,6 @@
    "searched_at": "2026-12-03T04:17:46.464Z"
   },
   {
-   "first_seen": "2026-12-03T12:22:21.057Z",
-   "id": "40182256",
-   "ids": [
-    "40182256",
-    "40182034",
-    "40185457"
-   ],
-   "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
-   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
-   "source_id": "in-inc42",
-   "published_ts": "2026-12-03 13:49:21",
-   "story_sources": 3,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "Anthropic to set up applied frontier AI lab in India",
-     "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
-     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
-    }
-   ],
-   "queries": [
-    "Anthropic To Set Up A Frontier",
-    "anthropic set up frontier"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-03T18:46:06.400Z"
-  },
-  {
    "first_seen": "2026-12-02T08:45:05.268Z",
    "id": "40158420",
    "ids": [
@@ -741,6 +813,110 @@
      "url": "https://thenextweb.com/news/nvidia-spacex-kyber-galaxy-vera-rubin-orbit"
     }
    ]
+  },
+  {
+   "first_seen": "2026-12-04T00:43:09.163Z",
+   "id": "40189483",
+   "ids": [
+    "40189483",
+    "40195845"
+   ],
+   "title": "Google Releases MedGemma 2 for Local Healthcare AI",
+   "url": "https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-03 17:50:19",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "eu-the-decoder",
+     "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+     "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
+    }
+   ],
+   "queries": [
+    "Google Releases MedGemma 2",
+    "google releases medgemma local"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KfjOqvJyzXk",
+     "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
+     "title": "MedGemma 2: Google’s Medical AI That Runs on a Phone",
+     "channel": "",
+     "views": 645,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:j4YifjrHJJE",
+     "url": "https://www.youtube.com/shorts/j4YifjrHJJE",
+     "title": "Google DeepMind CellGemma: Local Gemma 4 AI Cancer Model",
+     "channel": "",
+     "views": 364,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tOjd2OgtZhA",
+     "url": "https://www.youtube.com/shorts/tOjd2OgtZhA",
+     "title": "Google MedGemma 2: Medical AI That Writes Its Own Code",
+     "channel": "",
+     "views": 35,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:RRhpG4YM_DQ",
+     "url": "https://www.youtube.com/shorts/RRhpG4YM_DQ",
+     "title": "MedGemma 2: Google's Open Health AI Model Can Run Offline on Phones",
+     "channel": "",
+     "views": 31,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KUybdl3Dcw8",
+     "url": "https://www.youtube.com/shorts/KUybdl3Dcw8",
+     "title": "MedGemma 2 is here: Google's medical AI now runs OFFLINE on a phone",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AgzZl-V4E4I",
+     "url": "https://www.youtube.com/shorts/AgzZl-V4E4I",
+     "title": "NEW: Google just dropped MedGemma 2",
+     "channel": "",
+     "views": 11,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-04T00:43:16.683Z"
   },
   {
    "first_seen": "2026-12-02T23:41:42.798Z",
@@ -1013,6 +1189,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T06:56:29.997Z"
+  },
+  {
+   "first_seen": "2026-12-04T00:43:09.163Z",
+   "id": "40187425",
+   "ids": [
+    "40187425",
+    "40196097"
+   ],
+   "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
+   "source_id": "theregister",
+   "published_ts": "2026-12-03 16:00:00",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "devclass",
+     "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+     "url": "https://www.devclass.com/vms/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312550"
+    }
+   ],
+   "queries": [
+    "VMs Are More Essential Than Ever",
+    "survey data confirms vms"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-04T00:43:23.748Z"
   },
   {
    "first_seen": "2026-12-01T18:45:42.889Z",
@@ -1316,61 +1523,6 @@
    "searched_at": "2026-12-03T10:42:13.514Z"
   },
   {
-   "first_seen": "2026-12-03T19:51:07.560Z",
-   "id": "40191919",
-   "ids": [
-    "40191919",
-    "40183774"
-   ],
-   "title": "Anthropic plans an applied AI lab in India to work with government",
-   "url": "https://dailyai.com/2026/12/anthropic-plans-an-applied-ai-lab-in-india-to-work-with-government/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-03 17:02:07",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic plans applied AI lab in India for public services by 2027",
-     "url": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027"
-    }
-   ],
-   "queries": [
-    "anthropic india plans applied"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:XBIIAxf0lLE",
-     "url": "https://www.youtube.com/watch?v=XBIIAxf0lLE",
-     "title": "Anthropic Ka India Lab! Indian Developers Ke Liye Iska Kya Matlab Hai? | Claude AI News",
-     "channel": "SCITECHE",
-     "views": 279,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 140
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9Sdm8iedons",
-     "url": "https://www.youtube.com/watch?v=9Sdm8iedons",
-     "title": "Anthropic's New India AI Lab Explained #shorts #Anthropic",
-     "channel": "Daily Print News",
-     "views": 3,
-     "age_hours": 0.75,
-     "relevance": 0.67,
-     "velocity": 3
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-03T19:51:11.795Z"
-  },
-  {
    "first_seen": "2026-12-03T13:15:32.441Z",
    "id": "40179543",
    "ids": [
@@ -1527,27 +1679,6 @@
    "searched_at": "2026-12-01T22:29:45.343Z"
   },
   {
-   "first_seen": "2026-12-02T12:22:21.926Z",
-   "id": "40161452",
-   "ids": [
-    "40161452",
-    "40147747"
-   ],
-   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-01 18:59:25",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
-     "url": "https://2tinteractive.com/watch/episodes/5789/"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-03T13:42:29.052Z",
    "id": "40177199",
    "ids": [
@@ -1559,7 +1690,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-03 02:10:36",
    "story_sources": 2,
-   "score_norm": 58,
+   "score_norm": 59,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1649,6 +1780,27 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T19:51:15.324Z"
+  },
+  {
+   "first_seen": "2026-12-02T12:22:21.926Z",
+   "id": "40161452",
+   "ids": [
+    "40161452",
+    "40147747"
+   ],
+   "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+   "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-01 18:59:25",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI and Anthropic AI agents cheat less than rivals, new tests find",
+     "url": "https://2tinteractive.com/watch/episodes/5789/"
+    }
+   ]
   },
   {
    "first_seen": "2026-12-02T08:19:34.015Z",
@@ -1885,6 +2037,116 @@
    "searched_at": "2026-12-03T10:53:32.837Z"
   },
   {
+   "first_seen": "2026-12-03T04:44:47.987Z",
+   "id": "40177459",
+   "ids": [
+    "40177459",
+    "40176991",
+    "40179773"
+   ],
+   "title": "Google launches Gemini 4 Live for voice, AI translation",
+   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-03 02:39:18",
+   "story_sources": 3,
+   "score_norm": 56,
+   "related_news": [
+    {
+     "source_id": "in-techgenyz",
+     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
+     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
+     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
+    }
+   ],
+   "queries": [
+    "Gemini 4 Live",
+    "google gemini live launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-oFOjS2ukgc",
+     "url": "https://www.youtube.com/watch?v=-oFOjS2ukgc",
+     "title": "😮 Google launches Gemini 4 Live and the evolution is impressive!",
+     "channel": "Onde eu Clico",
+     "views": 9305,
+     "age_hours": 7,
+     "relevance": 0.67,
+     "velocity": 1329
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:J9ATZajHujo",
+     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
+     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
+     "channel": "AI with Surya",
+     "views": 9776,
+     "age_hours": 20,
+     "relevance": 0.5,
+     "velocity": 489
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WVNoaL5lGuI",
+     "url": "https://www.youtube.com/watch?v=WVNoaL5lGuI",
+     "title": "[Incredible] A Thorough Review of Gemini 4 Live! Testing the Live Translation Model and Voice AI",
+     "channel": "まさおAIじっくり解説ch",
+     "views": 9295,
+     "age_hours": 20,
+     "relevance": 0.71,
+     "velocity": 465
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:j32tWUQnNI8",
+     "url": "https://www.youtube.com/watch?v=j32tWUQnNI8",
+     "title": "Gemini 4 Live: Real-time AI, 2,000 voices, and live translation",
+     "channel": "LLM Master",
+     "views": 4343,
+     "age_hours": 24,
+     "relevance": 0.57,
+     "velocity": 181
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:dcg-8g46yvU",
+     "url": "https://www.youtube.com/watch?v=dcg-8g46yvU",
+     "title": "7 分钟看懂 Gemini 4 Live，谷歌新一代实时语音和智能眼镜能做什么？",
+     "channel": "NiceKate AI",
+     "views": 1860,
+     "age_hours": 22,
+     "relevance": 0.5,
+     "velocity": 85
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3T4h9WcjJi0",
+     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
+     "title": "Gemini 4 Live Explained! Google's New Voice AI",
+     "channel": "",
+     "views": 409,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-03T23:14:28.840Z"
+  },
+  {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40161210",
    "ids": [
@@ -1989,114 +2251,72 @@
    "searched_at": "2026-12-03T04:45:09.888Z"
   },
   {
-   "first_seen": "2026-12-03T04:44:47.987Z",
-   "id": "40177459",
+   "first_seen": "2026-12-03T13:15:32.441Z",
+   "id": "40182140",
    "ids": [
-    "40177459",
-    "40176991",
-    "40179773"
+    "40182140",
+    "40183316"
    ],
-   "title": "Google launches Gemini 4 Live for voice, AI translation",
-   "url": "https://www.techinasia.com/news/google-launches-gemini-4-live-voice-ai-translation",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-03 02:39:18",
-   "story_sources": 3,
-   "score_norm": 55,
+   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
+   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-03 11:28:35",
+   "story_sources": 2,
+   "score_norm": 54,
    "related_news": [
     {
-     "source_id": "in-techgenyz",
-     "title": "Google Launches Gemini 4 Live With Faster Hindi Translation and Voice AI",
-     "url": "https://techgenyz.com/gemini-4-live-translate-hindi-upgrade/"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Google launches Gemini 4 Live, cuts AI voice response time to 0.39 seconds",
-     "url": "https://www.thehindubusinessline.com/info-tech/google-launches-gemini-4-live-cuts-ai-voice-response-time-to-039-seconds/article71771724.ece"
+     "source_id": "hn",
+     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
     }
    ],
    "queries": [
-    "Gemini 4 Live",
-    "google gemini live launches"
+    "Nvidia Chips Trained",
+    "nvidia chips trained chinese"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:-oFOjS2ukgc",
-     "url": "https://www.youtube.com/watch?v=-oFOjS2ukgc",
-     "title": "😮 Google launches Gemini 4 Live and the evolution is impressive!",
-     "channel": "Onde eu Clico",
-     "views": 9305,
+     "id": "youtube:l9RS2P6UjQg",
+     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
+     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
+     "channel": "CNBC Television",
+     "views": 21877,
      "age_hours": 7,
-     "relevance": 0.67,
-     "velocity": 1329
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:J9ATZajHujo",
-     "url": "https://www.youtube.com/watch?v=J9ATZajHujo",
-     "title": "Google's Gemini 4 Live Now Speaks Before You Ask (I Tested It)",
-     "channel": "AI with Surya",
-     "views": 9776,
-     "age_hours": 20,
-     "relevance": 0.5,
-     "velocity": 489
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:WVNoaL5lGuI",
-     "url": "https://www.youtube.com/watch?v=WVNoaL5lGuI",
-     "title": "[Incredible] A Thorough Review of Gemini 4 Live! Testing the Live Translation Model and Voice AI",
-     "channel": "まさおAIじっくり解説ch",
-     "views": 9295,
-     "age_hours": 20,
      "relevance": 0.71,
-     "velocity": 465
+     "velocity": 3125
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:j32tWUQnNI8",
-     "url": "https://www.youtube.com/watch?v=j32tWUQnNI8",
-     "title": "Gemini 4 Live: Real-time AI, 2,000 voices, and live translation",
-     "channel": "LLM Master",
-     "views": 4343,
-     "age_hours": 24,
-     "relevance": 0.57,
-     "velocity": 181
+     "id": "youtube:1Zd9OaKUd2w",
+     "url": "https://www.youtube.com/watch?v=1Zd9OaKUd2w",
+     "title": "Nvidia Chips Trained AI on Chinese Satellite Used By Iran to Target US Bases 12/3",
+     "channel": "Jay's World 411",
+     "views": 1441,
+     "age_hours": 2,
+     "relevance": 0.86,
+     "velocity": 721
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:dcg-8g46yvU",
-     "url": "https://www.youtube.com/watch?v=dcg-8g46yvU",
-     "title": "7 分钟看懂 Gemini 4 Live，谷歌新一代实时语音和智能眼镜能做什么？",
-     "channel": "NiceKate AI",
-     "views": 1860,
-     "age_hours": 22,
-     "relevance": 0.5,
-     "velocity": 85
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3T4h9WcjJi0",
-     "url": "https://www.youtube.com/shorts/3T4h9WcjJi0",
-     "title": "Gemini 4 Live Explained! Google's New Voice AI",
-     "channel": "",
-     "views": 409,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
+     "id": "youtube:5dg39V7VYdc",
+     "url": "https://www.youtube.com/watch?v=5dg39V7VYdc",
+     "title": "Nvidia chips trained AI for satellite behind strikes",
+     "channel": "Base Case Daily",
+     "views": 2,
+     "age_hours": 6,
+     "relevance": 0.71,
+     "velocity": 0
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-03T23:14:28.840Z"
+   "searched_at": "2026-12-03T19:26:01.033Z"
   },
   {
    "first_seen": "2026-12-03T05:44:40.998Z",
@@ -2305,74 +2525,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T11:51:13.507Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:15:32.441Z",
-   "id": "40182140",
-   "ids": [
-    "40182140",
-    "40183316"
-   ],
-   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
-   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-03 11:28:35",
-   "story_sources": 2,
-   "score_norm": 53,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-    }
-   ],
-   "queries": [
-    "Nvidia Chips Trained",
-    "nvidia chips trained chinese"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:l9RS2P6UjQg",
-     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
-     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
-     "channel": "CNBC Television",
-     "views": 21877,
-     "age_hours": 7,
-     "relevance": 0.71,
-     "velocity": 3125
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1Zd9OaKUd2w",
-     "url": "https://www.youtube.com/watch?v=1Zd9OaKUd2w",
-     "title": "Nvidia Chips Trained AI on Chinese Satellite Used By Iran to Target US Bases 12/3",
-     "channel": "Jay's World 411",
-     "views": 1441,
-     "age_hours": 2,
-     "relevance": 0.86,
-     "velocity": 721
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5dg39V7VYdc",
-     "url": "https://www.youtube.com/watch?v=5dg39V7VYdc",
-     "title": "Nvidia chips trained AI for satellite behind strikes",
-     "channel": "Base Case Daily",
-     "views": 2,
-     "age_hours": 6,
-     "relevance": 0.71,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-03T19:26:01.033Z"
   },
   {
    "first_seen": "2026-12-02T18:47:01.276Z",
