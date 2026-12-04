@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T03:14:29.983Z",
+ "generated_at": "2026-12-04T05:11:55.200Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai slapped human rights",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai slapped human rights",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -49,6 +58,18 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:x-dgep2lsXU",
+     "url": "https://www.youtube.com/shorts/x-dgep2lsXU",
+     "title": "UN Human Rights Complaint Targets OpenAI Over Climate Pollution",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:17lyrex-hpI",
      "url": "https://www.youtube.com/shorts/17lyrex-hpI",
      "title": "OpenAI faces a complaint at the UN over its climate footprint and alleged human rights violations.",
@@ -75,7 +96,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-03T22:51:16.877Z"
+   "searched_at": "2026-12-04T05:11:59.271Z"
   },
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -89,7 +110,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-03 12:00:00",
    "story_sources": 2,
-   "score_norm": 94,
+   "score_norm": 95,
    "related_news": [
     {
      "source_id": "hn",
@@ -332,7 +353,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-03 23:49:18",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1115,7 +1136,7 @@
    "source_id": "theregister",
    "published_ts": "2026-12-03 16:00:00",
    "story_sources": 2,
-   "score_norm": 62,
+   "score_norm": 63,
    "related_news": [
     {
      "source_id": "devclass",
@@ -2060,6 +2081,110 @@
    "searched_at": "2026-12-03T10:53:32.837Z"
   },
   {
+   "first_seen": "2026-12-03T13:15:32.441Z",
+   "id": "40182140",
+   "ids": [
+    "40182140",
+    "40183316"
+   ],
+   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
+   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-03 11:28:35",
+   "story_sources": 2,
+   "score_norm": 56,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    }
+   ],
+   "queries": [
+    "Nvidia Chips Trained",
+    "nvidia chips trained chinese"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:l9RS2P6UjQg",
+     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
+     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
+     "channel": "CNBC Television",
+     "views": 29164,
+     "age_hours": 13,
+     "relevance": 0.71,
+     "velocity": 2243
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1Zd9OaKUd2w",
+     "url": "https://www.youtube.com/watch?v=1Zd9OaKUd2w",
+     "title": "Nvidia Chips Trained AI on Chinese Satellite Used By Iran to Target US Bases 12/3",
+     "channel": "Jay's World 411",
+     "views": 3866,
+     "age_hours": 9,
+     "relevance": 0.86,
+     "velocity": 430
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:VMuh2HW9COQ",
+     "url": "https://www.youtube.com/watch?v=VMuh2HW9COQ",
+     "title": "12/3/26 • Market Open: Stocks Lower, Nvidia Chips Trained Chinese Satellite, Huang Testifies",
+     "channel": "CNBC Television",
+     "views": 4007,
+     "age_hours": 10,
+     "relevance": 0.71,
+     "velocity": 401
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:CLMEh4UypM4",
+     "url": "https://www.youtube.com/watch?v=CLMEh4UypM4",
+     "title": "NVIDIA CHIPS HELPED TRAIN AI FOR CHINESE SATELLITE NETWORK THAT IRAN USED TO TARGET U.S. BASES",
+     "channel": "Devin",
+     "views": 1197,
+     "age_hours": 3,
+     "relevance": 0.71,
+     "velocity": 399
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sSh_LQb1CrA",
+     "url": "https://www.youtube.com/watch?v=sSh_LQb1CrA",
+     "title": "Nvidia's chips helped train a Chinese satellite's AI. Then Iran used it to attack the U.S.",
+     "channel": "CNBC Television",
+     "views": 2021,
+     "age_hours": 11,
+     "relevance": 0.71,
+     "velocity": 184
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:m_4hWvUiluA",
+     "url": "https://www.youtube.com/watch?v=m_4hWvUiluA",
+     "title": "CNBC: Nvidia Chips Trained AI for a Satellite Network Linked to Iran Strikes 🛰️ #Shorts",
+     "channel": "The Tech Pits",
+     "views": 175,
+     "age_hours": 9,
+     "relevance": 0.71,
+     "velocity": 19
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-04T01:49:45.185Z"
+  },
+  {
    "first_seen": "2026-12-02T12:48:56.168Z",
    "id": "40161210",
    "ids": [
@@ -2162,110 +2287,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T04:45:09.888Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:15:32.441Z",
-   "id": "40182140",
-   "ids": [
-    "40182140",
-    "40183316"
-   ],
-   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
-   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-03 11:28:35",
-   "story_sources": 2,
-   "score_norm": 55,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-    }
-   ],
-   "queries": [
-    "Nvidia Chips Trained",
-    "nvidia chips trained chinese"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:l9RS2P6UjQg",
-     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
-     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
-     "channel": "CNBC Television",
-     "views": 29164,
-     "age_hours": 13,
-     "relevance": 0.71,
-     "velocity": 2243
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1Zd9OaKUd2w",
-     "url": "https://www.youtube.com/watch?v=1Zd9OaKUd2w",
-     "title": "Nvidia Chips Trained AI on Chinese Satellite Used By Iran to Target US Bases 12/3",
-     "channel": "Jay's World 411",
-     "views": 3866,
-     "age_hours": 9,
-     "relevance": 0.86,
-     "velocity": 430
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:VMuh2HW9COQ",
-     "url": "https://www.youtube.com/watch?v=VMuh2HW9COQ",
-     "title": "12/3/26 • Market Open: Stocks Lower, Nvidia Chips Trained Chinese Satellite, Huang Testifies",
-     "channel": "CNBC Television",
-     "views": 4007,
-     "age_hours": 10,
-     "relevance": 0.71,
-     "velocity": 401
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CLMEh4UypM4",
-     "url": "https://www.youtube.com/watch?v=CLMEh4UypM4",
-     "title": "NVIDIA CHIPS HELPED TRAIN AI FOR CHINESE SATELLITE NETWORK THAT IRAN USED TO TARGET U.S. BASES",
-     "channel": "Devin",
-     "views": 1197,
-     "age_hours": 3,
-     "relevance": 0.71,
-     "velocity": 399
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:sSh_LQb1CrA",
-     "url": "https://www.youtube.com/watch?v=sSh_LQb1CrA",
-     "title": "Nvidia's chips helped train a Chinese satellite's AI. Then Iran used it to attack the U.S.",
-     "channel": "CNBC Television",
-     "views": 2021,
-     "age_hours": 11,
-     "relevance": 0.71,
-     "velocity": 184
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:m_4hWvUiluA",
-     "url": "https://www.youtube.com/watch?v=m_4hWvUiluA",
-     "title": "CNBC: Nvidia Chips Trained AI for a Satellite Network Linked to Iran Strikes 🛰️ #Shorts",
-     "channel": "The Tech Pits",
-     "views": 175,
-     "age_hours": 9,
-     "relevance": 0.71,
-     "velocity": 19
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-04T01:49:45.185Z"
   },
   {
    "first_seen": "2026-12-03T05:44:40.998Z",
