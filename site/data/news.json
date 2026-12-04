@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T06:43:32.488Z",
+ "generated_at": "2026-12-04T07:12:27.924Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,40 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Google Releases MedGemma 2",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Google Releases MedGemma 2",
-   "ok": true
-  },
-  {
-   "source": "youtube: google releases medgemma local",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google releases medgemma local",
-   "ok": true
-  },
-  {
-   "source": "youtube: VMs Are More Essential Than Ever",
-   "ok": true
-  },
-  {
-   "source": "tiktok: VMs Are More Essential Than Ever",
-   "ok": true
-  },
-  {
-   "source": "youtube: survey data confirms vms",
-   "ok": true
-  },
-  {
-   "source": "tiktok: survey data confirms vms",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -3003,36 +2970,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T17:53:25.554Z"
-  },
-  {
-   "first_seen": "2026-12-01T10:15:43.031Z",
-   "id": "40137672",
-   "ids": [
-    "40137672",
-    "40136988"
-   ],
-   "title": "Reonic raises €40M to put AI agents to work for installers",
-   "url": "https://thenextweb.com/news/reonic-40m-series-b-ai-installers",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-01 07:00:27",
-   "story_sources": 2,
-   "score_norm": 41,
-   "related_news": [
-    {
-     "source_id": "eu-tech-eu",
-     "title": "AI operating system for installers Reonic raises €40M",
-     "url": "https://tech.eu/2026/12/01/ai-operating-system-for-installers-reonic-raises-40m/"
-    }
-   ],
-   "queries": [
-    "reonic 40m raises put"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-01T16:52:22.618Z"
   }
  ]
 }
