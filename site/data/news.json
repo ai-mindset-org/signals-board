@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:12:27.924Z",
+ "generated_at": "2026-12-04T07:25:50.497Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Anthropic To Set Up A Frontier",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Anthropic To Set Up A Frontier",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic set up frontier",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic set up frontier",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -592,13 +609,37 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:HbZPxCcCHlU",
-     "url": "https://www.youtube.com/shorts/HbZPxCcCHlU",
-     "title": "Why anthropic nerfed AI research",
+     "id": "youtube:dY7sxmmqW0I",
+     "url": "https://www.youtube.com/shorts/dY7sxmmqW0I",
+     "title": "ANTHROPIC & Pacing the Frontier",
      "channel": "",
-     "views": 504,
+     "views": 5,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ir9BAPn6ONU",
+     "url": "https://www.youtube.com/shorts/ir9BAPn6ONU",
+     "title": "Anthropic's Blueprint to Pace the AI Frontier",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:RaVUI4hSxjo",
+     "url": "https://www.youtube.com/shorts/RaVUI4hSxjo",
+     "title": "Anthropic to open frontier AI applications lab in India in 2027",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.75,
      "velocity": null
     }
    ],
@@ -606,7 +647,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-04T01:22:55.581Z"
+   "searched_at": "2026-12-04T07:25:58.359Z"
   },
   {
    "first_seen": "2026-11-30T17:21:02.909Z",
