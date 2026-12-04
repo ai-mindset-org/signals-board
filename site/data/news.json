@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T12:16:33.040Z",
+ "generated_at": "2026-12-04T13:23:31.136Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,40 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Google Releases MedGemma 2",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Google Releases MedGemma 2",
+   "ok": true
+  },
+  {
+   "source": "youtube: google releases medgemma local",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google releases medgemma local",
+   "ok": true
+  },
+  {
+   "source": "youtube: VMs Are More Essential Than Ever",
+   "ok": true
+  },
+  {
+   "source": "tiktok: VMs Are More Essential Than Ever",
+   "ok": true
+  },
+  {
+   "source": "youtube: survey data confirms vms",
+   "ok": true
+  },
+  {
+   "source": "tiktok: survey data confirms vms",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-04T11:49:41.194Z",
@@ -881,7 +914,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-03 17:50:19",
    "story_sources": 2,
-   "score_norm": 72,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -901,7 +934,7 @@
      "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
      "title": "MedGemma 2: Google’s Medical AI That Runs on a Phone",
      "channel": "",
-     "views": 1500,
+     "views": 2200,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -909,23 +942,11 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:j4YifjrHJJE",
-     "url": "https://www.youtube.com/shorts/j4YifjrHJJE",
-     "title": "Google DeepMind CellGemma: Local Gemma 4 AI Cancer Model",
+     "id": "youtube:AZSeSLhuAlQ",
+     "url": "https://www.youtube.com/shorts/AZSeSLhuAlQ",
+     "title": "What Google's MedGemma 2 can do #shorts #ai #healthai",
      "channel": "",
-     "views": 373,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tOjd2OgtZhA",
-     "url": "https://www.youtube.com/shorts/tOjd2OgtZhA",
-     "title": "Google MedGemma 2: Medical AI That Writes Its Own Code",
-     "channel": "",
-     "views": 65,
+     "views": 272,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -937,7 +958,7 @@
      "url": "https://www.youtube.com/shorts/xkGRlMEIsnE",
      "title": "MedGemma 2: Google's Offline Medical AI",
      "channel": "",
-     "views": 58,
+     "views": 148,
      "age_hours": null,
      "relevance": 0.6,
      "velocity": null
@@ -949,9 +970,21 @@
      "url": "https://www.youtube.com/shorts/AgzZl-V4E4I",
      "title": "NEW: Google just dropped MedGemma 2",
      "channel": "",
-     "views": 55,
+     "views": 107,
      "age_hours": null,
      "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:we8rXRgxHXI",
+     "url": "https://www.youtube.com/shorts/we8rXRgxHXI",
+     "title": "Google’s Medical AI Can Run on Your Phone (MedGemma 2)",
+     "channel": "",
+     "views": 98,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -961,7 +994,7 @@
      "url": "https://www.youtube.com/shorts/RRhpG4YM_DQ",
      "title": "MedGemma 2: Google's Open Health AI Model Can Run Offline on Phones",
      "channel": "",
-     "views": 51,
+     "views": 91,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -971,7 +1004,38 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-04T06:43:40.212Z"
+   "searched_at": "2026-12-04T13:23:38.751Z"
+  },
+  {
+   "first_seen": "2026-12-04T00:43:09.163Z",
+   "id": "40187425",
+   "ids": [
+    "40187425",
+    "40196097"
+   ],
+   "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
+   "source_id": "theregister",
+   "published_ts": "2026-12-03 16:00:00",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "devclass",
+     "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+     "url": "https://www.devclass.com/vms/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312550"
+    }
+   ],
+   "queries": [
+    "VMs Are More Essential Than Ever",
+    "survey data confirms vms"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-04T13:23:46.007Z"
   },
   {
    "first_seen": "2026-12-02T12:48:56.168Z",
@@ -1081,37 +1145,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T04:17:46.464Z"
-  },
-  {
-   "first_seen": "2026-12-04T00:43:09.163Z",
-   "id": "40187425",
-   "ids": [
-    "40187425",
-    "40196097"
-   ],
-   "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
-   "source_id": "theregister",
-   "published_ts": "2026-12-03 16:00:00",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "devclass",
-     "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
-     "url": "https://www.devclass.com/vms/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312550"
-    }
-   ],
-   "queries": [
-    "VMs Are More Essential Than Ever",
-    "survey data confirms vms"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-04T06:43:47.188Z"
   },
   {
    "first_seen": "2026-12-02T08:45:05.268Z",
