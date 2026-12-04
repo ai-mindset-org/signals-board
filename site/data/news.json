@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:11:55.200Z",
+ "generated_at": "2026-12-04T06:43:32.488Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: openai slapped human rights",
+   "source": "youtube: Google Releases MedGemma 2",
    "ok": true
   },
   {
-   "source": "tiktok: openai slapped human rights",
+   "source": "tiktok: Google Releases MedGemma 2",
+   "ok": true
+  },
+  {
+   "source": "youtube: google releases medgemma local",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google releases medgemma local",
+   "ok": true
+  },
+  {
+   "source": "youtube: VMs Are More Essential Than Ever",
+   "ok": true
+  },
+  {
+   "source": "tiktok: VMs Are More Essential Than Ever",
+   "ok": true
+  },
+  {
+   "source": "youtube: survey data confirms vms",
+   "ok": true
+  },
+  {
+   "source": "tiktok: survey data confirms vms",
    "ok": true
   }
  ],
@@ -110,7 +134,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-03 12:00:00",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "hn",
@@ -580,7 +604,7 @@
    "source_id": "in-inc42",
    "published_ts": "2026-12-03 13:49:21",
    "story_sources": 3,
-   "score_norm": 71,
+   "score_norm": 72,
    "related_news": [
     {
      "source_id": "in-yourstory",
@@ -863,7 +887,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-03 17:50:19",
    "story_sources": 2,
-   "score_norm": 66,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -883,7 +907,7 @@
      "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
      "title": "MedGemma 2: Google’s Medical AI That Runs on a Phone",
      "channel": "",
-     "views": 645,
+     "views": 1500,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -895,7 +919,7 @@
      "url": "https://www.youtube.com/shorts/j4YifjrHJJE",
      "title": "Google DeepMind CellGemma: Local Gemma 4 AI Cancer Model",
      "channel": "",
-     "views": 364,
+     "views": 373,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -907,7 +931,7 @@
      "url": "https://www.youtube.com/shorts/tOjd2OgtZhA",
      "title": "Google MedGemma 2: Medical AI That Writes Its Own Code",
      "channel": "",
-     "views": 35,
+     "views": 65,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -915,25 +939,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:RRhpG4YM_DQ",
-     "url": "https://www.youtube.com/shorts/RRhpG4YM_DQ",
-     "title": "MedGemma 2: Google's Open Health AI Model Can Run Offline on Phones",
+     "id": "youtube:xkGRlMEIsnE",
+     "url": "https://www.youtube.com/shorts/xkGRlMEIsnE",
+     "title": "MedGemma 2: Google's Offline Medical AI",
      "channel": "",
-     "views": 31,
+     "views": 58,
      "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KUybdl3Dcw8",
-     "url": "https://www.youtube.com/shorts/KUybdl3Dcw8",
-     "title": "MedGemma 2 is here: Google's medical AI now runs OFFLINE on a phone",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.6,
      "velocity": null
     },
     {
@@ -943,9 +955,21 @@
      "url": "https://www.youtube.com/shorts/AgzZl-V4E4I",
      "title": "NEW: Google just dropped MedGemma 2",
      "channel": "",
-     "views": 11,
+     "views": 55,
      "age_hours": null,
      "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:RRhpG4YM_DQ",
+     "url": "https://www.youtube.com/shorts/RRhpG4YM_DQ",
+     "title": "MedGemma 2: Google's Open Health AI Model Can Run Offline on Phones",
+     "channel": "",
+     "views": 51,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -953,7 +977,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-04T00:43:16.683Z"
+   "searched_at": "2026-12-04T06:43:40.212Z"
   },
   {
    "first_seen": "2026-12-02T23:41:42.798Z",
@@ -1153,7 +1177,7 @@
     "code": "gap",
     "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-04T00:43:23.748Z"
+   "searched_at": "2026-12-04T06:43:47.188Z"
   },
   {
    "first_seen": "2026-12-01T18:45:42.889Z",
@@ -1867,6 +1891,110 @@
    "searched_at": "2026-12-01T22:29:48.984Z"
   },
   {
+   "first_seen": "2026-12-03T13:15:32.441Z",
+   "id": "40182140",
+   "ids": [
+    "40182140",
+    "40183316"
+   ],
+   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
+   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-03 11:28:35",
+   "story_sources": 2,
+   "score_norm": 57,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
+     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
+    }
+   ],
+   "queries": [
+    "Nvidia Chips Trained",
+    "nvidia chips trained chinese"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:l9RS2P6UjQg",
+     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
+     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
+     "channel": "CNBC Television",
+     "views": 29164,
+     "age_hours": 13,
+     "relevance": 0.71,
+     "velocity": 2243
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1Zd9OaKUd2w",
+     "url": "https://www.youtube.com/watch?v=1Zd9OaKUd2w",
+     "title": "Nvidia Chips Trained AI on Chinese Satellite Used By Iran to Target US Bases 12/3",
+     "channel": "Jay's World 411",
+     "views": 3866,
+     "age_hours": 9,
+     "relevance": 0.86,
+     "velocity": 430
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:VMuh2HW9COQ",
+     "url": "https://www.youtube.com/watch?v=VMuh2HW9COQ",
+     "title": "12/3/26 • Market Open: Stocks Lower, Nvidia Chips Trained Chinese Satellite, Huang Testifies",
+     "channel": "CNBC Television",
+     "views": 4007,
+     "age_hours": 10,
+     "relevance": 0.71,
+     "velocity": 401
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:CLMEh4UypM4",
+     "url": "https://www.youtube.com/watch?v=CLMEh4UypM4",
+     "title": "NVIDIA CHIPS HELPED TRAIN AI FOR CHINESE SATELLITE NETWORK THAT IRAN USED TO TARGET U.S. BASES",
+     "channel": "Devin",
+     "views": 1197,
+     "age_hours": 3,
+     "relevance": 0.71,
+     "velocity": 399
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sSh_LQb1CrA",
+     "url": "https://www.youtube.com/watch?v=sSh_LQb1CrA",
+     "title": "Nvidia's chips helped train a Chinese satellite's AI. Then Iran used it to attack the U.S.",
+     "channel": "CNBC Television",
+     "views": 2021,
+     "age_hours": 11,
+     "relevance": 0.71,
+     "velocity": 184
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:m_4hWvUiluA",
+     "url": "https://www.youtube.com/watch?v=m_4hWvUiluA",
+     "title": "CNBC: Nvidia Chips Trained AI for a Satellite Network Linked to Iran Strikes 🛰️ #Shorts",
+     "channel": "The Tech Pits",
+     "views": 175,
+     "age_hours": 9,
+     "relevance": 0.71,
+     "velocity": 19
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-04T01:49:45.185Z"
+  },
+  {
    "first_seen": "2026-12-03T04:44:47.987Z",
    "id": "40177459",
    "ids": [
@@ -2079,110 +2207,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:53:32.837Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:15:32.441Z",
-   "id": "40182140",
-   "ids": [
-    "40182140",
-    "40183316"
-   ],
-   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
-   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-03 11:28:35",
-   "story_sources": 2,
-   "score_norm": 56,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-    }
-   ],
-   "queries": [
-    "Nvidia Chips Trained",
-    "nvidia chips trained chinese"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:l9RS2P6UjQg",
-     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
-     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
-     "channel": "CNBC Television",
-     "views": 29164,
-     "age_hours": 13,
-     "relevance": 0.71,
-     "velocity": 2243
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1Zd9OaKUd2w",
-     "url": "https://www.youtube.com/watch?v=1Zd9OaKUd2w",
-     "title": "Nvidia Chips Trained AI on Chinese Satellite Used By Iran to Target US Bases 12/3",
-     "channel": "Jay's World 411",
-     "views": 3866,
-     "age_hours": 9,
-     "relevance": 0.86,
-     "velocity": 430
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:VMuh2HW9COQ",
-     "url": "https://www.youtube.com/watch?v=VMuh2HW9COQ",
-     "title": "12/3/26 • Market Open: Stocks Lower, Nvidia Chips Trained Chinese Satellite, Huang Testifies",
-     "channel": "CNBC Television",
-     "views": 4007,
-     "age_hours": 10,
-     "relevance": 0.71,
-     "velocity": 401
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CLMEh4UypM4",
-     "url": "https://www.youtube.com/watch?v=CLMEh4UypM4",
-     "title": "NVIDIA CHIPS HELPED TRAIN AI FOR CHINESE SATELLITE NETWORK THAT IRAN USED TO TARGET U.S. BASES",
-     "channel": "Devin",
-     "views": 1197,
-     "age_hours": 3,
-     "relevance": 0.71,
-     "velocity": 399
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:sSh_LQb1CrA",
-     "url": "https://www.youtube.com/watch?v=sSh_LQb1CrA",
-     "title": "Nvidia's chips helped train a Chinese satellite's AI. Then Iran used it to attack the U.S.",
-     "channel": "CNBC Television",
-     "views": 2021,
-     "age_hours": 11,
-     "relevance": 0.71,
-     "velocity": 184
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:m_4hWvUiluA",
-     "url": "https://www.youtube.com/watch?v=m_4hWvUiluA",
-     "title": "CNBC: Nvidia Chips Trained AI for a Satellite Network Linked to Iran Strikes 🛰️ #Shorts",
-     "channel": "The Tech Pits",
-     "views": 175,
-     "age_hours": 9,
-     "relevance": 0.71,
-     "velocity": 19
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-04T01:49:45.185Z"
   },
   {
    "first_seen": "2026-12-02T12:48:56.168Z",
