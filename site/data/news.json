@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T02:17:44.244Z",
+ "generated_at": "2026-12-04T03:14:29.983Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic india 2027 plans",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic india 2027 plans",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -98,7 +89,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-03 12:00:00",
    "story_sources": 2,
-   "score_norm": 93,
+   "score_norm": 94,
    "related_news": [
     {
      "source_id": "hn",
@@ -556,6 +547,56 @@
    "searched_at": "2026-12-03T10:41:52.923Z"
   },
   {
+   "first_seen": "2026-12-03T12:22:21.057Z",
+   "id": "40182256",
+   "ids": [
+    "40182256",
+    "40182034",
+    "40185457"
+   ],
+   "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
+   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
+   "source_id": "in-inc42",
+   "published_ts": "2026-12-03 13:49:21",
+   "story_sources": 3,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "in-yourstory",
+     "title": "Anthropic to set up applied frontier AI lab in India",
+     "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
+     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
+    }
+   ],
+   "queries": [
+    "Anthropic To Set Up A Frontier",
+    "anthropic set up frontier"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HbZPxCcCHlU",
+     "url": "https://www.youtube.com/shorts/HbZPxCcCHlU",
+     "title": "Why anthropic nerfed AI research",
+     "channel": "",
+     "views": 504,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-04T01:22:55.581Z"
+  },
+  {
    "first_seen": "2026-11-30T17:21:02.909Z",
    "id": "40123973",
    "ids": [
@@ -658,56 +699,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-01T11:50:59.697Z"
-  },
-  {
-   "first_seen": "2026-12-03T12:22:21.057Z",
-   "id": "40182256",
-   "ids": [
-    "40182256",
-    "40182034",
-    "40185457"
-   ],
-   "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
-   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
-   "source_id": "in-inc42",
-   "published_ts": "2026-12-03 13:49:21",
-   "story_sources": 3,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "Anthropic to set up applied frontier AI lab in India",
-     "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
-     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
-    }
-   ],
-   "queries": [
-    "Anthropic To Set Up A Frontier",
-    "anthropic set up frontier"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HbZPxCcCHlU",
-     "url": "https://www.youtube.com/shorts/HbZPxCcCHlU",
-     "title": "Why anthropic nerfed AI research",
-     "channel": "",
-     "views": 504,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-04T01:22:55.581Z"
   },
   {
    "first_seen": "2026-12-02T12:48:56.168Z",
@@ -1111,109 +1102,6 @@
      "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
     }
    ]
-  },
-  {
-   "first_seen": "2026-12-01T06:27:26.878Z",
-   "id": "40134820",
-   "ids": [
-    "40134820",
-    "40122563"
-   ],
-   "title": "Anthropic delays next model until January, calls for safer AI development",
-   "url": "https://indianexpress.com/article/technology/tech-news-technology/anthropic-delays-its-next-generation-ai-model-over-safety-concerns-10985804/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-01 02:50:45",
-   "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic delays next AI model pretraining until January",
-     "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
-    }
-   ],
-   "queries": [
-    "anthropic january delays next"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UTwPxguWziY",
-     "url": "https://www.youtube.com/watch?v=UTwPxguWziY",
-     "title": "Anthropic Delays New Model, Urges Rules to Slow AI Development",
-     "channel": "Bloomberg Podcasts",
-     "views": 4666,
-     "age_hours": 8,
-     "relevance": 0.63,
-     "velocity": 583
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SXTZ59aQ8cI",
-     "url": "https://www.youtube.com/watch?v=SXTZ59aQ8cI",
-     "title": "Anthropic delays model for safety: What you need to know",
-     "channel": "CNBC Television",
-     "views": 4901,
-     "age_hours": 12,
-     "relevance": 0.5,
-     "velocity": 408
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:a-wg8497qMU",
-     "url": "https://www.youtube.com/watch?v=a-wg8497qMU",
-     "title": "Anthropic Delaying Next Model By At Least 6 Weeks",
-     "channel": "Forbes",
-     "views": 3224,
-     "age_hours": 8,
-     "relevance": 0.5,
-     "velocity": 403
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:udIB2OVQPOM",
-     "url": "https://www.youtube.com/watch?v=udIB2OVQPOM",
-     "title": "Anthropic Pauses New AI Model Release, Delays Next Model's Pre-Training To January | N18G",
-     "channel": "CNBC-TV18",
-     "views": 235,
-     "age_hours": 2,
-     "relevance": 0.6,
-     "velocity": 118
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:bXOh4nPjrO4",
-     "url": "https://www.youtube.com/shorts/bXOh4nPjrO4",
-     "title": "Anthropic Delays Its Next AI Model by 6+ Weeks #Shorts",
-     "channel": "",
-     "views": 162,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:p1GsxaHcKmo",
-     "url": "https://www.youtube.com/shorts/p1GsxaHcKmo",
-     "title": "Anthropic delays its next AI model: why it hit the brakes until January",
-     "channel": "",
-     "views": 73,
-     "age_hours": null,
-     "relevance": 0.78,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-01T06:56:29.997Z"
   },
   {
    "first_seen": "2026-12-04T00:43:09.163Z",
