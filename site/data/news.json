@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:09:55.002Z",
+ "generated_at": "2026-12-04T23:20:16.785Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Releases MedGemma 2",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Releases MedGemma 2",
+   "ok": true
+  },
+  {
+   "source": "youtube: google releases medgemma open",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google releases medgemma open",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-04T18:39:11.203Z",
@@ -1390,7 +1407,7 @@
      "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
      "title": "MedGemma 2: Google’s Medical AI That Runs on a Phone",
      "channel": "",
-     "views": 2500,
+     "views": 3100,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -1402,7 +1419,7 @@
      "url": "https://www.youtube.com/shorts/we8rXRgxHXI",
      "title": "Google’s Medical AI Can Run on Your Phone (MedGemma 2)",
      "channel": "",
-     "views": 405,
+     "views": 1000,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -1414,10 +1431,22 @@
      "url": "https://www.youtube.com/shorts/xkGRlMEIsnE",
      "title": "MedGemma 2: Google's Offline Medical AI",
      "channel": "",
-     "views": 184,
+     "views": 260,
      "age_hours": null,
      "relevance": 0.8,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MjqtmSKPKzs",
+     "url": "https://www.youtube.com/watch?v=MjqtmSKPKzs",
+     "title": "Google's New Medical AI Shows Its Sources. Can You Trust It? (MedGemma 2)",
+     "channel": "AI John",
+     "views": 21,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 4
     },
     {
      "platform": "youtube",
@@ -1426,7 +1455,7 @@
      "url": "https://www.youtube.com/shorts/AgzZl-V4E4I",
      "title": "NEW: Google just dropped MedGemma 2",
      "channel": "",
-     "views": 114,
+     "views": 137,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -1438,21 +1467,9 @@
      "url": "https://www.youtube.com/shorts/RRhpG4YM_DQ",
      "title": "MedGemma 2: Google's Open Health AI Model Can Run Offline on Phones",
      "channel": "",
-     "views": 104,
+     "views": 134,
      "age_hours": null,
      "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tOjd2OgtZhA",
-     "url": "https://www.youtube.com/shorts/tOjd2OgtZhA",
-     "title": "Google MedGemma 2: Medical AI That Writes Its Own Code",
-     "channel": "",
-     "views": 93,
-     "age_hours": null,
-     "relevance": 0.57,
      "velocity": null
     }
    ],
@@ -1460,7 +1477,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-04T17:10:32.361Z"
+   "searched_at": "2026-12-04T23:20:24.989Z"
   },
   {
    "first_seen": "2026-12-03T13:42:29.052Z",
