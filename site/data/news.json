@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:20:26.020Z",
+ "generated_at": "2026-12-05T14:35:58.746Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,63 +7,8 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic openai eu bloomberg",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic openai eu bloomberg",
-   "ok": true
-  },
-  {
-   "source": "youtube: Standard Chartered",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Standard Chartered",
-   "ok": true
-  },
-  {
-   "source": "youtube: standard chartered 2030 halves",
-   "ok": true
-  },
-  {
-   "source": "tiktok: standard chartered 2030 halves",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
-  {
-   "first_seen": "2026-12-05T07:11:17.586Z",
-   "id": "40220448",
-   "ids": [
-    "40220448",
-    "40210966"
-   ],
-   "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
-   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-05 06:46:20",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
-    }
-   ],
-   "queries": [
-    "anthropic openai eu bloomberg"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-05T13:20:30.396Z"
-  },
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
    "id": "40191107",
@@ -175,86 +120,6 @@
    "searched_at": "2026-12-04T05:11:59.271Z"
   },
   {
-   "first_seen": "2026-12-05T10:35:43.401Z",
-   "id": "40222343",
-   "ids": [
-    "40222343",
-    "40214603"
-   ],
-   "title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
-   "url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-05 07:02:46",
-   "story_sources": 2,
-   "score_norm": 95,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
-    }
-   ],
-   "queries": [
-    "North Star",
-    "openai star ipo tells"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JuSRyuPzWy4",
-     "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
-     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-     "channel": "Bloomberg Podcasts",
-     "views": 4963,
-     "age_hours": 14,
-     "relevance": 1,
-     "velocity": 355
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:HNzo12BKHxI",
-     "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
-     "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
-     "channel": "Bloomberg Podcasts",
-     "views": 1532,
-     "age_hours": 10,
-     "relevance": 0.63,
-     "velocity": 153
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tJ8-gxVd8nY",
-     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
-     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
-     "channel": "Bloomberg Podcasts",
-     "views": 1024,
-     "age_hours": 9,
-     "relevance": 0.88,
-     "velocity": 114
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:27XikQlUaLo",
-     "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
-     "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
-     "channel": "Bloomberg Podcasts",
-     "views": 1047,
-     "age_hours": 10,
-     "relevance": 0.63,
-     "velocity": 105
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-05T10:35:51.101Z"
-  },
-  {
    "first_seen": "2026-12-05T00:28:25.477Z",
    "id": "40216572",
    "ids": [
@@ -359,74 +224,6 @@
    "searched_at": "2026-12-05T06:41:14.961Z"
   },
   {
-   "first_seen": "2026-12-04T18:39:11.203Z",
-   "id": "40211611",
-   "ids": [
-    "40211611",
-    "40208868"
-   ],
-   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-   "source_id": "crypto-theblock",
-   "published_ts": "2026-12-04 18:22:11",
-   "story_sources": 2,
-   "score_norm": 92,
-   "related_news": [
-    {
-     "source_id": "crypto-decrypt",
-     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
-    }
-   ],
-   "queries": [
-    "Standard Chartered",
-    "standard chartered 2030 halves"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:b2vQHLvFwX8",
-     "url": "https://www.youtube.com/shorts/b2vQHLvFwX8",
-     "title": "Standard Chartered halves its bitcoin price targets",
-     "channel": "",
-     "views": 312,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Dmb_xy2twEc",
-     "url": "https://www.youtube.com/shorts/Dmb_xy2twEc",
-     "title": "Standard Chartered Halves Its Bitcoin Targets Over Quantum Risk",
-     "channel": "",
-     "views": 227,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZPYjYTU3Y1k",
-     "url": "https://www.youtube.com/shorts/ZPYjYTU3Y1k",
-     "title": "Standard Chartered Cuts Bitcoin Forecasts, Citing Quantum and AI Security Risks",
-     "channel": "",
-     "views": 43,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-05T13:20:37.268Z"
-  },
-  {
    "first_seen": "2026-12-02T02:47:27.010Z",
    "id": "40154768",
    "ids": [
@@ -447,6 +244,36 @@
      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
     }
    ]
+  },
+  {
+   "first_seen": "2026-12-05T07:11:17.586Z",
+   "id": "40220448",
+   "ids": [
+    "40220448",
+    "40210966"
+   ],
+   "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-05 06:46:20",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    }
+   ],
+   "queries": [
+    "anthropic openai eu bloomberg"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-05T13:20:30.396Z"
   },
   {
    "first_seen": "2026-12-03T19:51:07.560Z",
@@ -553,108 +380,152 @@
    "searched_at": "2026-12-04T08:38:18.859Z"
   },
   {
-   "first_seen": "2026-12-03T04:44:47.987Z",
-   "id": "40164581",
+   "first_seen": "2026-12-05T10:35:43.401Z",
+   "id": "40222343",
    "ids": [
-    "40164581",
-    "40177470"
+    "40222343",
+    "40214603"
    ],
-   "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-02 14:35:00",
+   "title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-05 07:02:46",
    "story_sources": 2,
    "score_norm": 78,
    "related_news": [
     {
-     "source_id": "sea-techinasia",
-     "title": "OpenAI rolls out Dots assistant to ChatGPT Plus globally",
-     "url": "https://www.techinasia.com/news/openai-rolls-dots-assistant-chatgpt-globally"
+     "source_id": "hn",
+     "title": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
     }
    ],
    "queries": [
-    "ChatGPT Plus",
-    "openai dots chatgpt plus"
+    "North Star",
+    "openai star ipo tells"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:D6sQsI553-I",
-     "url": "https://www.youtube.com/watch?v=D6sQsI553-I",
-     "title": "Dots Comes To ChatGPT Plus",
-     "channel": "Tech Brew Ride Home Podcast",
-     "views": 1885,
-     "age_hours": 15,
-     "relevance": 0.75,
-     "velocity": 126
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8a5kFYF2rHQ",
-     "url": "https://www.youtube.com/shorts/8a5kFYF2rHQ",
-     "title": "ChatGPT Plus and EU users now have access to Dots, OpenAI's flagship product",
-     "channel": "",
-     "views": 1000,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:do1OhCGlmkk",
-     "url": "https://www.youtube.com/shorts/do1OhCGlmkk",
-     "title": "ChatGPT Plus Just Got an AI Agent | OpenAI Dots Explained",
-     "channel": "",
-     "views": 570,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
+     "id": "youtube:JuSRyuPzWy4",
+     "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+     "channel": "Bloomberg Podcasts",
+     "views": 4963,
+     "age_hours": 14,
+     "relevance": 1,
+     "velocity": 355
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:qNldZ1nKrQk",
-     "url": "https://www.youtube.com/watch?v=qNldZ1nKrQk",
-     "title": "OpenAI Increases Availability of ChatGPT Dots - DTH",
-     "channel": "Daily Tech News Show",
-     "views": 219,
-     "age_hours": 17,
-     "relevance": 0.5,
-     "velocity": 13
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8KqohRNbXy8",
-     "url": "https://www.youtube.com/shorts/8KqohRNbXy8",
-     "title": "🔥 OpenAI Dots Arrive on ChatGPT Plus; Pro and Business Included #AINews",
-     "channel": "",
-     "views": 189,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
+     "id": "youtube:HNzo12BKHxI",
+     "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
+     "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 1532,
+     "age_hours": 10,
+     "relevance": 0.63,
+     "velocity": 153
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:bJxKBclmLic",
-     "url": "https://www.youtube.com/watch?v=bJxKBclmLic",
-     "title": "OpenAI's Dots Agent Lands on ChatGPT Plus for $20 a Month",
-     "channel": "Midnight Signal AI",
-     "views": 31,
-     "age_hours": 11,
-     "relevance": 0.71,
-     "velocity": 3
+     "id": "youtube:tJ8-gxVd8nY",
+     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
+     "channel": "Bloomberg Podcasts",
+     "views": 1024,
+     "age_hours": 9,
+     "relevance": 0.88,
+     "velocity": 114
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:27XikQlUaLo",
+     "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
+     "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 1047,
+     "age_hours": 10,
+     "relevance": 0.63,
+     "velocity": 105
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-03T10:53:25.858Z"
+   "searched_at": "2026-12-05T10:35:51.101Z"
+  },
+  {
+   "first_seen": "2026-12-04T18:39:11.203Z",
+   "id": "40211611",
+   "ids": [
+    "40211611",
+    "40208868"
+   ],
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+   "source_id": "crypto-theblock",
+   "published_ts": "2026-12-04 18:22:11",
+   "story_sources": 2,
+   "score_norm": 77,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+    }
+   ],
+   "queries": [
+    "Standard Chartered",
+    "standard chartered 2030 halves"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:b2vQHLvFwX8",
+     "url": "https://www.youtube.com/shorts/b2vQHLvFwX8",
+     "title": "Standard Chartered halves its bitcoin price targets",
+     "channel": "",
+     "views": 312,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Dmb_xy2twEc",
+     "url": "https://www.youtube.com/shorts/Dmb_xy2twEc",
+     "title": "Standard Chartered Halves Its Bitcoin Targets Over Quantum Risk",
+     "channel": "",
+     "views": 227,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZPYjYTU3Y1k",
+     "url": "https://www.youtube.com/shorts/ZPYjYTU3Y1k",
+     "title": "Standard Chartered Cuts Bitcoin Forecasts, Citing Quantum and AI Security Risks",
+     "channel": "",
+     "views": 43,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T13:20:37.268Z"
   },
   {
    "first_seen": "2026-12-03T12:22:21.057Z",
