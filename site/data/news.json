@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:09:23.504Z",
+ "generated_at": "2026-12-05T23:20:15.645Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: North Star",
+   "source": "youtube: Quoting Joint",
    "ok": true
   },
   {
-   "source": "tiktok: North Star",
+   "source": "tiktok: Quoting Joint",
    "ok": true
   },
   {
-   "source": "youtube: openai north star ipo",
+   "source": "youtube: quoting joint openai anthropic",
    "ok": true
   },
   {
-   "source": "tiktok: openai north star ipo",
+   "source": "tiktok: quoting joint openai anthropic",
    "ok": true
   }
  ],
@@ -476,6 +476,62 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-04T08:38:18.859Z"
+  },
+  {
+   "first_seen": "2026-12-05T23:20:15.645Z",
+   "id": "40230690",
+   "ids": [
+    "40230690",
+    "40226937"
+   ],
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source_id": "simonw",
+   "published_ts": "2026-12-05 18:13:53",
+   "story_sources": 2,
+   "score_norm": 81,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ],
+   "queries": [
+    "Quoting Joint",
+    "quoting joint openai anthropic"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Eiq6cBzW59M",
+     "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:69VmYlVvTos",
+     "url": "https://www.youtube.com/shorts/69VmYlVvTos",
+     "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T23:20:23.470Z"
   },
   {
    "first_seen": "2026-12-04T18:39:11.203Z",
