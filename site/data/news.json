@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:49:39.734Z",
+ "generated_at": "2026-12-05T20:35:41.329Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,134 +9,117 @@
  },
  "search_report": [
   {
-   "source": "youtube: MI6 Chief Warns",
+   "source": "youtube: openai anthropic found weaknesses",
    "ok": true
   },
   {
-   "source": "tiktok: MI6 Chief Warns",
-   "ok": true
-  },
-  {
-   "source": "youtube: mi6 chief warns risks",
-   "ok": true
-  },
-  {
-   "source": "tiktok: mi6 chief warns risks",
-   "ok": true
-  },
-  {
-   "source": "youtube: youtube cutting off fully",
-   "ok": true
-  },
-  {
-   "source": "tiktok: youtube cutting off fully",
+   "source": "tiktok: openai anthropic found weaknesses",
    "ok": true
   }
  ],
  "stories": [
   {
-   "first_seen": "2026-12-05T19:49:39.734Z",
-   "id": "40228371",
+   "first_seen": "2026-12-05T20:35:41.329Z",
+   "id": "40228825",
    "ids": [
-    "40228371",
-    "40225162"
+    "40228825",
+    "40228624"
    ],
-   "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
-   "url": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-05 18:58:16",
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source_id": "theverge",
+   "published_ts": "2026-12-05 19:49:32",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "MI6 chief warns of catastrophic risks of AI",
-     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+     "source_id": "engadget",
+     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
     }
    ],
    "queries": [
-    "MI6 Chief Warns",
-    "mi6 chief warns risks"
+    "openai anthropic found weaknesses"
    ],
    "videos": [
     {
      "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yb838Ec7e0E",
+     "url": "https://www.youtube.com/shorts/yb838Ec7e0E",
+     "title": "Both OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption",
+     "channel": "",
+     "views": 8800,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:wvEwltS9ebI",
-     "url": "https://www.youtube.com/watch?v=wvEwltS9ebI",
-     "title": "MI6 CHIEF WARNS OF CATASTROPHIC AI RISKS, IRAN CLAIMS U.S. NAVY DRONE CAPTURE AFTER F-16 CRASH",
-     "channel": "Mario Nawfal",
-     "views": 25145,
+     "id": "youtube:wkWErk9S0qg",
+     "url": "https://www.youtube.com/watch?v=wkWErk9S0qg",
+     "title": "Anthropic and OpenAI Found an Encryption Weakness. Now They’re Moving Years Early.",
+     "channel": "The Anthropic Thesis",
+     "views": 1,
      "age_hours": 2,
-     "relevance": 0.71,
-     "velocity": 12573
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:TLtVoMH6ZIY",
-     "url": "https://www.youtube.com/watch?v=TLtVoMH6ZIY",
-     "title": "MI6 chief warns of ‘potentially catastrophic’ impact of AI",
-     "channel": "LBC",
-     "views": 17528,
-     "age_hours": 3,
-     "relevance": 0.57,
-     "velocity": 5843
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:XUzbD5ImTyA",
-     "url": "https://www.youtube.com/watch?v=XUzbD5ImTyA",
-     "title": "WATCH! MI6 Chief Warns of AI Risks, Russia’s Escalating Operations At Doha Forum 2026",
-     "channel": "ANI News",
-     "views": 7184,
-     "age_hours": 3,
-     "relevance": 0.71,
-     "velocity": 2395
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:FNWo6WQr3bU",
-     "url": "https://www.youtube.com/watch?v=FNWo6WQr3bU",
-     "title": "Britain’s MI6 chief warns of “potentially catastrophic risks” from AI",
-     "channel": "Global News",
-     "views": 3014,
-     "age_hours": 2,
-     "relevance": 0.71,
-     "velocity": 1507
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5wZSpC1SXjU",
-     "url": "https://www.youtube.com/watch?v=5wZSpC1SXjU",
-     "title": "MI6 chief: Brace for more AI attacks from Russia",
-     "channel": "The Telegraph",
-     "views": 10184,
-     "age_hours": 9,
      "relevance": 0.5,
-     "velocity": 1132
+     "velocity": 1
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:rQxg0_2pIc4",
-     "url": "https://www.youtube.com/watch?v=rQxg0_2pIc4",
-     "title": "MI6 Chief warns of Russian sabotage, disinformation and growing AI-powered risks",
-     "channel": "ANI News",
-     "views": 2534,
-     "age_hours": 5,
-     "relevance": 0.57,
-     "velocity": 507
+     "id": "youtube:xwHRZQpry80",
+     "url": "https://www.youtube.com/watch?v=xwHRZQpry80",
+     "title": "OpenAI & Anthropic: AI Found Real Encryption Flaws #Shorts",
+     "channel": "Everest Technologies",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:exZi5Eudlac",
+     "url": "https://www.youtube.com/shorts/exZi5Eudlac",
+     "title": "OpenAI and Anthropic want to slam…",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XjA5phpNnhI",
+     "url": "https://www.youtube.com/shorts/XjA5phpNnhI",
+     "title": "Anthropic, OpenAI say they found weaknesses in some internet cryptography | Breaking news Dec 5",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0NnWn7HDTog",
+     "url": "https://www.youtube.com/shorts/0NnWn7HDTog",
+     "title": "OpenAI and Anthropic Found Weaknesses in Encryption Math",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
     }
    ],
    "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T19:49:47.181Z"
+   "searched_at": "2026-12-05T20:35:45.743Z"
   },
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -247,36 +230,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-04T05:11:59.271Z"
-  },
-  {
-   "first_seen": "2026-12-05T19:49:39.734Z",
-   "id": "40228414",
-   "ids": [
-    "40228414",
-    "40216194"
-   ],
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "source_id": "x-techcrunch",
-   "published_ts": "2026-12-05 18:51:03",
-   "story_sources": 2,
-   "score_norm": 99,
-   "related_news": [
-    {
-     "source_id": "engadget",
-     "title": "YouTube is cutting off AI music from subscription revenue",
-     "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
-    }
-   ],
-   "queries": [
-    "youtube cutting off fully"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-05T19:49:50.830Z"
   },
   {
    "first_seen": "2026-12-05T00:28:25.477Z",
@@ -411,6 +364,116 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-05T13:20:30.396Z"
+  },
+  {
+   "first_seen": "2026-12-05T10:35:43.401Z",
+   "id": "40222343",
+   "ids": [
+    "40222343",
+    "40214603",
+    "40228832"
+   ],
+   "title": "OpenAI tells staff revenue is now its North Star before IPO",
+   "url": "https://dailyai.com/2026/12/openai-tells-staff-revenue-is-now-its-north-star-before-ipo/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-05 18:02:04",
+   "story_sources": 3,
+   "score_norm": 84,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+    }
+   ],
+   "queries": [
+    "North Star",
+    "openai star ipo tells"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JuSRyuPzWy4",
+     "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+     "channel": "Bloomberg Podcasts",
+     "views": 6559,
+     "age_hours": 20,
+     "relevance": 1,
+     "velocity": 328
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HNzo12BKHxI",
+     "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
+     "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 1715,
+     "age_hours": 17,
+     "relevance": 0.63,
+     "velocity": 101
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tJ8-gxVd8nY",
+     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
+     "channel": "Bloomberg Podcasts",
+     "views": 1150,
+     "age_hours": 15,
+     "relevance": 0.88,
+     "velocity": 77
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:27XikQlUaLo",
+     "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
+     "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 1214,
+     "age_hours": 17,
+     "relevance": 0.63,
+     "velocity": 71
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:H7z5XcurT8Q",
+     "url": "https://www.youtube.com/watch?v=H7z5XcurT8Q",
+     "title": "OpenAI Missed Its Own Revenue Target by 20% Ahead of Its IPO",
+     "channel": "TechPastWeek",
+     "views": 105,
+     "age_hours": 4,
+     "relevance": 0.5,
+     "velocity": 26
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9a7nHL_T01w",
+     "url": "https://www.youtube.com/watch?v=9a7nHL_T01w",
+     "title": "Ahead of IPO, revenue replaces user growth as North Star - OpenAI | Dec 5, 2026",
+     "channel": "Stocks News Daily",
+     "views": 0,
+     "age_hours": 2,
+     "relevance": 0.63,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T16:49:43.635Z"
   },
   {
    "first_seen": "2026-12-03T19:51:07.560Z",
@@ -688,6 +751,140 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-04T13:23:46.007Z"
+  },
+  {
+   "first_seen": "2026-12-05T19:49:39.734Z",
+   "id": "40228371",
+   "ids": [
+    "40228371",
+    "40225162"
+   ],
+   "title": "MI6 Chief Warns of AI Risks to Infrastructure and Cryptography",
+   "url": "https://thedefiant.io/frontier/ai/mi6-chief-warns-of-ai-risks-to-infrastructure-and-cryptography",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-05 18:58:16",
+   "story_sources": 2,
+   "score_norm": 68,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "MI6 chief warns of catastrophic risks of AI",
+     "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+    }
+   ],
+   "queries": [
+    "MI6 Chief Warns",
+    "mi6 chief warns risks"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:wvEwltS9ebI",
+     "url": "https://www.youtube.com/watch?v=wvEwltS9ebI",
+     "title": "MI6 CHIEF WARNS OF CATASTROPHIC AI RISKS, IRAN CLAIMS U.S. NAVY DRONE CAPTURE AFTER F-16 CRASH",
+     "channel": "Mario Nawfal",
+     "views": 25145,
+     "age_hours": 2,
+     "relevance": 0.71,
+     "velocity": 12573
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TLtVoMH6ZIY",
+     "url": "https://www.youtube.com/watch?v=TLtVoMH6ZIY",
+     "title": "MI6 chief warns of ‘potentially catastrophic’ impact of AI",
+     "channel": "LBC",
+     "views": 17528,
+     "age_hours": 3,
+     "relevance": 0.57,
+     "velocity": 5843
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:XUzbD5ImTyA",
+     "url": "https://www.youtube.com/watch?v=XUzbD5ImTyA",
+     "title": "WATCH! MI6 Chief Warns of AI Risks, Russia’s Escalating Operations At Doha Forum 2026",
+     "channel": "ANI News",
+     "views": 7184,
+     "age_hours": 3,
+     "relevance": 0.71,
+     "velocity": 2395
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:FNWo6WQr3bU",
+     "url": "https://www.youtube.com/watch?v=FNWo6WQr3bU",
+     "title": "Britain’s MI6 chief warns of “potentially catastrophic risks” from AI",
+     "channel": "Global News",
+     "views": 3014,
+     "age_hours": 2,
+     "relevance": 0.71,
+     "velocity": 1507
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5wZSpC1SXjU",
+     "url": "https://www.youtube.com/watch?v=5wZSpC1SXjU",
+     "title": "MI6 chief: Brace for more AI attacks from Russia",
+     "channel": "The Telegraph",
+     "views": 10184,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 1132
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rQxg0_2pIc4",
+     "url": "https://www.youtube.com/watch?v=rQxg0_2pIc4",
+     "title": "MI6 Chief warns of Russian sabotage, disinformation and growing AI-powered risks",
+     "channel": "ANI News",
+     "views": 2534,
+     "age_hours": 5,
+     "relevance": 0.57,
+     "velocity": 507
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-05T19:49:47.181Z"
+  },
+  {
+   "first_seen": "2026-12-05T19:49:39.734Z",
+   "id": "40228414",
+   "ids": [
+    "40228414",
+    "40216194"
+   ],
+   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+   "source_id": "x-techcrunch",
+   "published_ts": "2026-12-05 18:51:03",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "engadget",
+     "title": "YouTube is cutting off AI music from subscription revenue",
+     "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
+    }
+   ],
+   "queries": [
+    "youtube cutting off fully"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-05T19:49:50.830Z"
   },
   {
    "first_seen": "2026-12-04T11:49:41.194Z",
@@ -1240,49 +1437,6 @@
    "searched_at": "2026-12-03T13:15:47.823Z"
   },
   {
-   "first_seen": "2026-12-05T15:49:28.995Z",
-   "id": "40219482",
-   "ids": [
-    "40219482",
-    "40225954"
-   ],
-   "title": "US chip curbs slow Asia AI data center financing",
-   "url": "https://www.techinasia.com/news/chip-curbs-slow-asia-ai-data-center-financing",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-05 02:11:26",
-   "story_sources": 2,
-   "score_norm": 57,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
-     "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
-    }
-   ],
-   "queries": [
-    "us asia chip curbs"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OWwpI3Flvxc",
-     "url": "https://www.youtube.com/watch?v=OWwpI3Flvxc",
-     "title": "Analyst warns US chip curbs could complicate data centre projects in Southeast Asia",
-     "channel": "CNA",
-     "views": 11200,
-     "age_hours": 72,
-     "relevance": 0.56,
-     "velocity": 156
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-05T15:49:33.043Z"
-  },
-  {
    "first_seen": "2026-12-03T13:15:32.441Z",
    "id": "40182140",
    "ids": [
@@ -1643,110 +1797,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T05:44:49.219Z"
-  },
-  {
-   "first_seen": "2026-12-05T10:35:43.401Z",
-   "id": "40222343",
-   "ids": [
-    "40222343",
-    "40214603"
-   ],
-   "title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
-   "url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-05 07:02:46",
-   "story_sources": 2,
-   "score_norm": 53,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
-    }
-   ],
-   "queries": [
-    "North Star",
-    "openai star ipo tells"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JuSRyuPzWy4",
-     "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
-     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-     "channel": "Bloomberg Podcasts",
-     "views": 6559,
-     "age_hours": 20,
-     "relevance": 1,
-     "velocity": 328
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:HNzo12BKHxI",
-     "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
-     "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
-     "channel": "Bloomberg Podcasts",
-     "views": 1715,
-     "age_hours": 17,
-     "relevance": 0.63,
-     "velocity": 101
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tJ8-gxVd8nY",
-     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
-     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
-     "channel": "Bloomberg Podcasts",
-     "views": 1150,
-     "age_hours": 15,
-     "relevance": 0.88,
-     "velocity": 77
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:27XikQlUaLo",
-     "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
-     "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
-     "channel": "Bloomberg Podcasts",
-     "views": 1214,
-     "age_hours": 17,
-     "relevance": 0.63,
-     "velocity": 71
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:H7z5XcurT8Q",
-     "url": "https://www.youtube.com/watch?v=H7z5XcurT8Q",
-     "title": "OpenAI Missed Its Own Revenue Target by 20% Ahead of Its IPO",
-     "channel": "TechPastWeek",
-     "views": 105,
-     "age_hours": 4,
-     "relevance": 0.5,
-     "velocity": 26
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9a7nHL_T01w",
-     "url": "https://www.youtube.com/watch?v=9a7nHL_T01w",
-     "title": "Ahead of IPO, revenue replaces user growth as North Star - OpenAI | Dec 5, 2026",
-     "channel": "Stocks News Daily",
-     "views": 0,
-     "age_hours": 2,
-     "relevance": 0.63,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-05T16:49:43.635Z"
   },
   {
    "first_seen": "2026-12-04T00:43:09.163Z",
@@ -2163,6 +2213,49 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T18:46:18.362Z"
+  },
+  {
+   "first_seen": "2026-12-05T15:49:28.995Z",
+   "id": "40219482",
+   "ids": [
+    "40219482",
+    "40225954"
+   ],
+   "title": "US chip curbs slow Asia AI data center financing",
+   "url": "https://www.techinasia.com/news/chip-curbs-slow-asia-ai-data-center-financing",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-05 02:11:26",
+   "story_sources": 2,
+   "score_norm": 39,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+     "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
+    }
+   ],
+   "queries": [
+    "us asia chip curbs"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OWwpI3Flvxc",
+     "url": "https://www.youtube.com/watch?v=OWwpI3Flvxc",
+     "title": "Analyst warns US chip curbs could complicate data centre projects in Southeast Asia",
+     "channel": "CNA",
+     "views": 11200,
+     "age_hours": 72,
+     "relevance": 0.56,
+     "velocity": 156
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-05T15:49:33.043Z"
   }
  ]
 }
