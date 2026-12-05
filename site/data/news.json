@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:50:39.911Z",
+ "generated_at": "2026-12-05T07:11:17.586Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,126 +9,57 @@
  },
  "search_report": [
   {
-   "source": "youtube: Standard Chartered",
+   "source": "youtube: anthropic openai eu bloomberg",
    "ok": true
   },
   {
-   "source": "tiktok: Standard Chartered",
-   "ok": true
-  },
-  {
-   "source": "youtube: standard chartered 2030 halves",
-   "ok": true
-  },
-  {
-   "source": "tiktok: standard chartered 2030 halves",
+   "source": "tiktok: anthropic openai eu bloomberg",
    "ok": true
   }
  ],
  "stories": [
   {
-   "first_seen": "2026-12-05T00:28:25.477Z",
-   "id": "40216572",
+   "first_seen": "2026-12-05T07:11:17.586Z",
+   "id": "40220448",
    "ids": [
-    "40216572",
-    "40205719"
+    "40220448",
+    "40210966"
    ],
-   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
-   "url": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-04 23:28:54",
+   "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-05 06:46:20",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "in-marktechpost",
-     "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+     "source_id": "hn",
+     "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
     }
    ],
    "queries": [
-    "Alibaba Releases Its First Open-Weight Qwen4",
-    "alibaba releases first open-weight"
+    "anthropic openai eu bloomberg"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:89cKduAEt6E",
-     "url": "https://www.youtube.com/shorts/89cKduAEt6E",
-     "title": "Amazon's First Open-Weight Model - Ergo, 1.1 Trillion Parameters",
-     "channel": "",
-     "views": 129,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hjC_XiN98Dk",
-     "url": "https://www.youtube.com/shorts/hjC_XiN98Dk",
-     "title": "Alibaba releases Qwen4-35B-A3B open-weight multimodal model",
-     "channel": "",
-     "views": 83,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XjXRYGa55Lg",
-     "url": "https://www.youtube.com/shorts/XjXRYGa55Lg",
-     "title": "Alibaba Releases Qwen4-35B-A3B, an Open 35B Model With 3B Active #Shorts",
-     "channel": "",
-     "views": 52,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hhWINmFWrjY",
-     "url": "https://www.youtube.com/shorts/hhWINmFWrjY",
-     "title": "Qwen4 Just Dropped — Alibaba's New AI Model Is 100% FREE (Even for Business)",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yZz32dkrlkI",
-     "url": "https://www.youtube.com/shorts/yZz32dkrlkI",
-     "title": "Alibaba releases open Qwen4-35B model, about 6x cheaper",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nAWVYlIIq6k",
-     "url": "https://www.youtube.com/shorts/nAWVYlIIq6k",
-     "title": "Alibaba Releases Open Qwen 4 AI Model You Can Run Locally",
-     "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:zVBKqqUZSi4",
+     "url": "https://www.youtube.com/watch?v=zVBKqqUZSi4",
+     "title": "EU plans AI Act probes into Anthropic and OpenAI",
+     "channel": "daily dev",
+     "views": 48,
+     "age_hours": 6,
+     "relevance": 0.71,
+     "velocity": 8
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T06:41:14.961Z"
+   "searched_at": "2026-12-05T07:11:21.605Z"
   },
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -241,6 +172,132 @@
    "searched_at": "2026-12-04T05:11:59.271Z"
   },
   {
+   "first_seen": "2026-12-05T00:28:25.477Z",
+   "id": "40216572",
+   "ids": [
+    "40216572",
+    "40205719"
+   ],
+   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
+   "url": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-04 23:28:54",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "in-marktechpost",
+     "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
+    }
+   ],
+   "queries": [
+    "Alibaba Releases Its First Open-Weight Qwen4",
+    "alibaba releases first open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:89cKduAEt6E",
+     "url": "https://www.youtube.com/shorts/89cKduAEt6E",
+     "title": "Amazon's First Open-Weight Model - Ergo, 1.1 Trillion Parameters",
+     "channel": "",
+     "views": 129,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hjC_XiN98Dk",
+     "url": "https://www.youtube.com/shorts/hjC_XiN98Dk",
+     "title": "Alibaba releases Qwen4-35B-A3B open-weight multimodal model",
+     "channel": "",
+     "views": 83,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XjXRYGa55Lg",
+     "url": "https://www.youtube.com/shorts/XjXRYGa55Lg",
+     "title": "Alibaba Releases Qwen4-35B-A3B, an Open 35B Model With 3B Active #Shorts",
+     "channel": "",
+     "views": 52,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hhWINmFWrjY",
+     "url": "https://www.youtube.com/shorts/hhWINmFWrjY",
+     "title": "Qwen4 Just Dropped — Alibaba's New AI Model Is 100% FREE (Even for Business)",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yZz32dkrlkI",
+     "url": "https://www.youtube.com/shorts/yZz32dkrlkI",
+     "title": "Alibaba releases open Qwen4-35B model, about 6x cheaper",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nAWVYlIIq6k",
+     "url": "https://www.youtube.com/shorts/nAWVYlIIq6k",
+     "title": "Alibaba Releases Open Qwen 4 AI Model You Can Run Locally",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T06:41:14.961Z"
+  },
+  {
+   "first_seen": "2026-12-02T02:47:27.010Z",
+   "id": "40154768",
+   "ids": [
+    "40154768",
+    "40146315",
+    "40167444"
+   ],
+   "title": "Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model",
+   "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-02 17:09:19",
+   "story_sources": 2,
+   "score_norm": 90,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Amazon releases its first open-weight model, Ergo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
+  },
+  {
    "first_seen": "2026-12-04T18:39:11.203Z",
    "id": "40211611",
    "ids": [
@@ -252,7 +309,7 @@
    "source_id": "crypto-theblock",
    "published_ts": "2026-12-04 18:22:11",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 86,
    "related_news": [
     {
      "source_id": "crypto-decrypt",
@@ -295,28 +352,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T06:50:47.317Z"
-  },
-  {
-   "first_seen": "2026-12-02T02:47:27.010Z",
-   "id": "40154768",
-   "ids": [
-    "40154768",
-    "40146315",
-    "40167444"
-   ],
-   "title": "Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model",
-   "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-02 17:09:19",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Amazon releases its first open-weight model, Ergo",
-     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-    }
-   ]
   },
   {
    "first_seen": "2026-12-03T19:51:07.560Z",
@@ -772,110 +807,6 @@
    "searched_at": "2026-12-03T04:17:46.464Z"
   },
   {
-   "first_seen": "2026-12-04T18:49:38.296Z",
-   "id": "40203822",
-   "ids": [
-    "40203822",
-    "40211747"
-   ],
-   "title": "If Character.AI is sold, who protects the private chats of its global users?",
-   "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "source_id": "gl-restofworld",
-   "published_ts": "2026-12-04 11:00:00",
-   "story_sources": 2,
-   "score_norm": 66,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "If Character.AI is sold, who protects the private chats of its global users?",
-     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
-    }
-   ],
-   "queries": [
-    "If Character.AI",
-    "if character.ai sold protects"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:raqWCaHeCr8",
-     "url": "https://www.youtube.com/shorts/raqWCaHeCr8",
-     "title": "Character.AI Sold Out Of Bankruptcy",
-     "channel": "",
-     "views": 138,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NUvWb1Zh42I",
-     "url": "https://www.youtube.com/shorts/NUvWb1Zh42I",
-     "title": "Character.AI Was Just Sold for $32M. Your Chats Go With It #characterai",
-     "channel": "",
-     "views": 125,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OmdI0DxEOBk",
-     "url": "https://www.youtube.com/shorts/OmdI0DxEOBk",
-     "title": "Character.AI's Auctioning Private Chats",
-     "channel": "",
-     "views": 26,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ndbimkwII88",
-     "url": "https://www.youtube.com/shorts/ndbimkwII88",
-     "title": "Character.AI Sold 21M Private Chats for $0.47",
-     "channel": "",
-     "views": 24,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Qu9K9QFi_7E",
-     "url": "https://www.youtube.com/shorts/Qu9K9QFi_7E",
-     "title": "Bankrupt Character.AI Just Auctioned 21M Private Chats",
-     "channel": "",
-     "views": 18,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:CKcftl7hDK8",
-     "url": "https://www.youtube.com/shorts/CKcftl7hDK8",
-     "title": "Character.AI sold for $32M+ — and your chats go with it #Shorts",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-05T01:11:57.998Z"
-  },
-  {
    "first_seen": "2026-12-02T23:41:42.798Z",
    "id": "40160741",
    "ids": [
@@ -1022,27 +953,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T04:45:16.930Z"
-  },
-  {
-   "first_seen": "2026-12-02T08:19:34.015Z",
-   "id": "40158132",
-   "ids": [
-    "40158132",
-    "40145990"
-   ],
-   "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response",
-   "url": "https://www.marktechpost.com/2026/12/01/google-deepmind-cellgemma-open-model-cell-response/",
-   "source_id": "in-marktechpost",
-   "published_ts": "2026-12-02 06:54:35",
-   "story_sources": 2,
-   "score_norm": 66,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Google DeepMind Releases CellGemma for Drug Screening",
-     "url": "https://thedefiant.io/frontier/ai/google-deepmind-releases-cellgemma-for-drug-screening"
-    }
-   ]
   },
   {
    "first_seen": "2026-12-04T11:49:41.194Z",
@@ -1355,6 +1265,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:42:13.514Z"
+  },
+  {
+   "first_seen": "2026-12-04T18:49:38.296Z",
+   "id": "40203822",
+   "ids": [
+    "40203822",
+    "40211747"
+   ],
+   "title": "If Character.AI is sold, who protects the private chats of its global users?",
+   "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "source_id": "gl-restofworld",
+   "published_ts": "2026-12-04 11:00:00",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "If Character.AI is sold, who protects the private chats of its global users?",
+     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
+    }
+   ],
+   "queries": [
+    "If Character.AI",
+    "if character.ai sold protects"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:raqWCaHeCr8",
+     "url": "https://www.youtube.com/shorts/raqWCaHeCr8",
+     "title": "Character.AI Sold Out Of Bankruptcy",
+     "channel": "",
+     "views": 138,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NUvWb1Zh42I",
+     "url": "https://www.youtube.com/shorts/NUvWb1Zh42I",
+     "title": "Character.AI Was Just Sold for $32M. Your Chats Go With It #characterai",
+     "channel": "",
+     "views": 125,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OmdI0DxEOBk",
+     "url": "https://www.youtube.com/shorts/OmdI0DxEOBk",
+     "title": "Character.AI's Auctioning Private Chats",
+     "channel": "",
+     "views": 26,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ndbimkwII88",
+     "url": "https://www.youtube.com/shorts/ndbimkwII88",
+     "title": "Character.AI Sold 21M Private Chats for $0.47",
+     "channel": "",
+     "views": 24,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Qu9K9QFi_7E",
+     "url": "https://www.youtube.com/shorts/Qu9K9QFi_7E",
+     "title": "Bankrupt Character.AI Just Auctioned 21M Private Chats",
+     "channel": "",
+     "views": 18,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CKcftl7hDK8",
+     "url": "https://www.youtube.com/shorts/CKcftl7hDK8",
+     "title": "Character.AI sold for $32M+ — and your chats go with it #Shorts",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T01:11:57.998Z"
   },
   {
    "first_seen": "2026-12-04T10:49:41.011Z",
