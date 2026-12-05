@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T08:13:37.675Z",
+ "generated_at": "2026-12-05T10:35:43.401Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: North Star",
+   "ok": true
+  },
+  {
+   "source": "tiktok: North Star",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai star ipo tells",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai star ipo tells",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-05T07:11:17.586Z",
@@ -163,6 +180,86 @@
    "searched_at": "2026-12-04T05:11:59.271Z"
   },
   {
+   "first_seen": "2026-12-05T10:35:43.401Z",
+   "id": "40222343",
+   "ids": [
+    "40222343",
+    "40214603"
+   ],
+   "title": "OpenAI tells staff to target revenue as ‘North Star’ before IPO",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-tells-staff-to-target-revenue-as-north-star-before-ipo/article71780012.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-05 07:02:46",
+   "story_sources": 2,
+   "score_norm": 95,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI Tells Staff to Target Revenue as 'North Star' Before IPO",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo"
+    }
+   ],
+   "queries": [
+    "North Star",
+    "openai star ipo tells"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JuSRyuPzWy4",
+     "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
+     "channel": "Bloomberg Podcasts",
+     "views": 4963,
+     "age_hours": 14,
+     "relevance": 1,
+     "velocity": 355
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HNzo12BKHxI",
+     "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
+     "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 1532,
+     "age_hours": 10,
+     "relevance": 0.63,
+     "velocity": 153
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tJ8-gxVd8nY",
+     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
+     "channel": "Bloomberg Podcasts",
+     "views": 1024,
+     "age_hours": 9,
+     "relevance": 0.88,
+     "velocity": 114
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:27XikQlUaLo",
+     "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
+     "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
+     "channel": "Bloomberg Podcasts",
+     "views": 1047,
+     "age_hours": 10,
+     "relevance": 0.63,
+     "velocity": 105
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T10:35:51.101Z"
+  },
+  {
    "first_seen": "2026-12-05T00:28:25.477Z",
    "id": "40216572",
    "ids": [
@@ -174,7 +271,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-04 23:28:54",
    "story_sources": 2,
-   "score_norm": 92,
+   "score_norm": 94,
    "related_news": [
     {
      "source_id": "in-marktechpost",
@@ -267,28 +364,6 @@
    "searched_at": "2026-12-05T06:41:14.961Z"
   },
   {
-   "first_seen": "2026-12-02T02:47:27.010Z",
-   "id": "40154768",
-   "ids": [
-    "40154768",
-    "40146315",
-    "40167444"
-   ],
-   "title": "Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model",
-   "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-02 17:09:19",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Amazon releases its first open-weight model, Ergo",
-     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
-    }
-   ]
-  },
-  {
    "first_seen": "2026-12-04T18:39:11.203Z",
    "id": "40211611",
    "ids": [
@@ -300,7 +375,7 @@
    "source_id": "crypto-theblock",
    "published_ts": "2026-12-04 18:22:11",
    "story_sources": 2,
-   "score_norm": 87,
+   "score_norm": 90,
    "related_news": [
     {
      "source_id": "crypto-decrypt",
@@ -343,6 +418,28 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T06:50:47.317Z"
+  },
+  {
+   "first_seen": "2026-12-02T02:47:27.010Z",
+   "id": "40154768",
+   "ids": [
+    "40154768",
+    "40146315",
+    "40167444"
+   ],
+   "title": "Amazon releases Ergo, a free 1.1 trillion-parameter open-weight model",
+   "url": "https://thenextweb.com/news/amazon-ergo-open-weight-model-trainium",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-02 17:09:19",
+   "story_sources": 2,
+   "score_norm": 90,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Amazon releases its first open-weight model, Ergo",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    }
+   ]
   },
   {
    "first_seen": "2026-12-03T19:51:07.560Z",
