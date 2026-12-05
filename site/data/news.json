@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T23:35:41.386Z",
+ "generated_at": "2026-12-05T00:28:25.477Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,55 +7,128 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Alibaba Releases Its First Open-Weight Qwen4",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Alibaba Releases Its First Open-Weight Qwen4",
+   "ok": true
+  },
+  {
+   "source": "youtube: alibaba releases first open-weight",
+   "ok": true
+  },
+  {
+   "source": "tiktok: alibaba releases first open-weight",
+   "ok": true
+  },
+  {
+   "source": "youtube: nsa openai anthropic asked",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nsa openai anthropic asked",
+   "ok": true
+  }
+ ],
  "stories": [
   {
-   "first_seen": "2026-12-04T18:39:11.203Z",
-   "id": "40211611",
+   "first_seen": "2026-12-05T00:28:25.477Z",
+   "id": "40216572",
    "ids": [
-    "40211611",
-    "40208868"
+    "40216572",
+    "40205719"
    ],
-   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
-   "source_id": "crypto-theblock",
-   "published_ts": "2026-12-04 18:22:11",
+   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
+   "url": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-04 23:28:54",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "crypto-decrypt",
-     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
-     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+     "source_id": "in-marktechpost",
+     "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
+     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
     }
    ],
    "queries": [
-    "Standard Chartered",
-    "standard chartered 2030 halves"
+    "Alibaba Releases Its First Open-Weight Qwen4",
+    "alibaba releases first open-weight"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:Dmb_xy2twEc",
-     "url": "https://www.youtube.com/shorts/Dmb_xy2twEc",
-     "title": "Standard Chartered Halves Its Bitcoin Targets Over Quantum Risk",
+     "id": "youtube:eyRSkRuM_wc",
+     "url": "https://www.youtube.com/shorts/eyRSkRuM_wc",
+     "title": "Qwen4's first open model is out: 35B parameters, only 3B active — but it's not Qwen4-Max",
      "channel": "",
-     "views": 21,
+     "views": 214,
      "age_hours": null,
-     "relevance": 0.86,
+     "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:ZPYjYTU3Y1k",
-     "url": "https://www.youtube.com/shorts/ZPYjYTU3Y1k",
-     "title": "Standard Chartered Cuts Bitcoin Forecasts, Citing Quantum and AI Security Risks",
+     "id": "youtube:89cKduAEt6E",
+     "url": "https://www.youtube.com/shorts/89cKduAEt6E",
+     "title": "Amazon's First Open-Weight Model - Ergo, 1.1 Trillion Parameters",
      "channel": "",
-     "views": 2,
+     "views": 129,
      "age_hours": null,
-     "relevance": 0.6,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hjC_XiN98Dk",
+     "url": "https://www.youtube.com/shorts/hjC_XiN98Dk",
+     "title": "Alibaba releases Qwen4-35B-A3B open-weight multimodal model",
+     "channel": "",
+     "views": 78,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XjXRYGa55Lg",
+     "url": "https://www.youtube.com/shorts/XjXRYGa55Lg",
+     "title": "Alibaba Releases Qwen4-35B-A3B, an Open 35B Model With 3B Active #Shorts",
+     "channel": "",
+     "views": 42,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:y6CVIh-L6wI",
+     "url": "https://www.youtube.com/shorts/y6CVIh-L6wI",
+     "title": "Amazon Releases Ergo, a U.S.-Built Open-Weight AI Model | AWS re:Invent",
+     "channel": "",
+     "views": 38,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yZz32dkrlkI",
+     "url": "https://www.youtube.com/shorts/yZz32dkrlkI",
+     "title": "Alibaba releases open Qwen4-35B model, about 6x cheaper",
+     "channel": "",
+     "views": 19,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -63,7 +136,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-04T18:39:18.951Z"
+   "searched_at": "2026-12-05T00:28:33.774Z"
   },
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -174,6 +247,62 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-04T05:11:59.271Z"
+  },
+  {
+   "first_seen": "2026-12-04T18:39:11.203Z",
+   "id": "40211611",
+   "ids": [
+    "40211611",
+    "40208868"
+   ],
+   "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+   "source_id": "crypto-theblock",
+   "published_ts": "2026-12-04 18:22:11",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Standard Chartered Halves Long-Term Bitcoin Forecasts Over AI, Quantum Risks",
+     "url": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks"
+    }
+   ],
+   "queries": [
+    "Standard Chartered",
+    "standard chartered 2030 halves"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Dmb_xy2twEc",
+     "url": "https://www.youtube.com/shorts/Dmb_xy2twEc",
+     "title": "Standard Chartered Halves Its Bitcoin Targets Over Quantum Risk",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZPYjYTU3Y1k",
+     "url": "https://www.youtube.com/shorts/ZPYjYTU3Y1k",
+     "title": "Standard Chartered Cuts Bitcoin Forecasts, Citing Quantum and AI Security Risks",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-04T18:39:18.951Z"
   },
   {
    "first_seen": "2026-12-02T02:47:27.010Z",
@@ -672,110 +801,6 @@
    ]
   },
   {
-   "first_seen": "2026-12-04T18:49:38.296Z",
-   "id": "40203822",
-   "ids": [
-    "40203822",
-    "40211747"
-   ],
-   "title": "If Character.AI is sold, who protects the private chats of its global users?",
-   "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
-   "source_id": "gl-restofworld",
-   "published_ts": "2026-12-04 11:00:00",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "If Character.AI is sold, who protects the private chats of its global users?",
-     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
-    }
-   ],
-   "queries": [
-    "If Character.AI",
-    "if character.ai sold protects"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:raqWCaHeCr8",
-     "url": "https://www.youtube.com/shorts/raqWCaHeCr8",
-     "title": "Character.AI Sold Out Of Bankruptcy",
-     "channel": "",
-     "views": 127,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NUvWb1Zh42I",
-     "url": "https://www.youtube.com/shorts/NUvWb1Zh42I",
-     "title": "Character.AI Was Just Sold for $32M. Your Chats Go With It #characterai",
-     "channel": "",
-     "views": 108,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:BW5HWw4Gl3w",
-     "url": "https://www.youtube.com/watch?v=BW5HWw4Gl3w",
-     "title": "Your Character.AI Chats Could Be Sold in Bankruptcy",
-     "channel": "AVERO 09",
-     "views": 7,
-     "age_hours": 12,
-     "relevance": 0.6,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ndbimkwII88",
-     "url": "https://www.youtube.com/shorts/ndbimkwII88",
-     "title": "Character.AI Sold 21M Private Chats for $0.47",
-     "channel": "",
-     "views": 23,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HMxrs5YMPi4",
-     "url": "https://www.youtube.com/shorts/HMxrs5YMPi4",
-     "title": "Who just bought Character.AI (and your chats).",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OmdI0DxEOBk",
-     "url": "https://www.youtube.com/shorts/OmdI0DxEOBk",
-     "title": "Character.AI's Auctioning Private Chats",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-04T18:49:45.903Z"
-  },
-  {
    "first_seen": "2026-12-02T23:41:42.798Z",
    "id": "40160741",
    "ids": [
@@ -945,200 +970,108 @@
    ]
   },
   {
-   "first_seen": "2026-12-04T14:36:29.353Z",
-   "id": "40206578",
+   "first_seen": "2026-12-04T18:49:38.296Z",
+   "id": "40203822",
    "ids": [
-    "40206578",
-    "40201055",
-    "40195531"
+    "40203822",
+    "40211747"
    ],
-   "title": "Google Pillowfort: Create 2D and 3D Games With AI",
-   "url": "https://techgenyz.com/pillowfort-ai-game-creation/",
-   "source_id": "in-techgenyz",
-   "published_ts": "2026-12-04 12:58:17",
+   "title": "If Character.AI is sold, who protects the private chats of its global users?",
+   "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "source_id": "gl-restofworld",
+   "published_ts": "2026-12-04 11:00:00",
    "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "cee-ain",
-     "title": "Google launched AI tool Pillowfort for creating 2D and 3D games: how it works",
-     "url": "https://en.ain.ua/2026/12/04/google-launched-ai-tool-pillowfort-for-creating-2d-and-3d-games/"
-    }
-   ],
-   "queries": [
-    "3D Games With",
-    "google pillowfort create 2d"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:18NJUEWksx4",
-     "url": "https://www.youtube.com/watch?v=18NJUEWksx4",
-     "title": "Google Pillowfort: Create 2D & 3D Games with AI in Minutes!",
-     "channel": "IT Support",
-     "views": 502,
-     "age_hours": 24,
-     "relevance": 1,
-     "velocity": 21
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-cSoeheynPg",
-     "url": "https://www.youtube.com/shorts/-cSoeheynPg",
-     "title": "Google Pillowfort: Make a Game With AI",
-     "channel": "",
-     "views": 670,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:UG2cG2IYnak",
-     "url": "https://www.youtube.com/shorts/UG2cG2IYnak",
-     "title": "Google's New AI Game Builder Pillowfort Lets You Make 2D and 3D Games With Prompts",
-     "channel": "",
-     "views": 561,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QR97OsC24kc",
-     "url": "https://www.youtube.com/shorts/QR97OsC24kc",
-     "title": "🔥 Google Pillowfort Turns Sketches Into Playable 2D and 3D Games #AINews",
-     "channel": "",
-     "views": 152,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:uGaFUwTfuVA",
-     "url": "https://www.youtube.com/watch?v=uGaFUwTfuVA",
-     "title": "Google's Pillowfort: Build 2D and 3D Games With AI in Your Browser",
-     "channel": "Smart AI Tips",
-     "views": 84,
-     "age_hours": 23,
-     "relevance": 0.86,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:PlCjMhLO4Os",
-     "url": "https://www.youtube.com/shorts/PlCjMhLO4Os",
-     "title": "Google’s Pillowfort: Make Games With AI",
-     "channel": "",
-     "views": 55,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-04T20:49:47.517Z"
-  },
-  {
-   "first_seen": "2026-12-04T11:49:41.194Z",
-   "id": "40203924",
-   "ids": [
-    "40203924",
-    "40200810"
-   ],
-   "title": "NSA asked OpenAI and Anthropic to pause cryptography research",
-   "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-04 08:03:13",
-   "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 62,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
-     "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d"
+     "title": "If Character.AI is sold, who protects the private chats of its global users?",
+     "url": "https://restofworld.org/2026/character-ai-bankruptcy-auction-user-data-privacy/"
     }
    ],
    "queries": [
-    "nsa openai anthropic asked"
+    "If Character.AI",
+    "if character.ai sold protects"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:kRysIpj70lI",
-     "url": "https://www.youtube.com/shorts/kRysIpj70lI",
-     "title": "The NSA asked OpenAI and Anthropic to pause crypto research",
+     "id": "youtube:raqWCaHeCr8",
+     "url": "https://www.youtube.com/shorts/raqWCaHeCr8",
+     "title": "Character.AI Sold Out Of Bankruptcy",
      "channel": "",
-     "views": 165,
+     "views": 127,
      "age_hours": null,
-     "relevance": 0.86,
+     "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:iddUYctI2HI",
-     "url": "https://www.youtube.com/shorts/iddUYctI2HI",
-     "title": "NSA Reportedly Told OpenAI and Anthropic to Pause Encryption Research",
+     "id": "youtube:NUvWb1Zh42I",
+     "url": "https://www.youtube.com/shorts/NUvWb1Zh42I",
+     "title": "Character.AI Was Just Sold for $32M. Your Chats Go With It #characterai",
      "channel": "",
-     "views": 12,
+     "views": 108,
      "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XIQoqd-wlDk",
-     "url": "https://www.youtube.com/shorts/XIQoqd-wlDk",
-     "title": "The NSA asked AI labs to pause codebreaking research",
-     "channel": "",
-     "views": 7,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-849NbFTP0k",
-     "url": "https://www.youtube.com/shorts/-849NbFTP0k",
-     "title": "Google Microsoft Anthropic and OpenAI join NSA to push Post-Quantum Cryptography",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.57,
+     "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:qkTx82SVO6A",
-     "url": "https://www.youtube.com/watch?v=qkTx82SVO6A",
-     "title": "[2026-12-04] NSA Asked OpenAI, Anthropic to Pause Crypto Research: NYT | Daily_Daily",
-     "channel": "Daily_Daily",
-     "views": 3,
-     "age_hours": 19,
-     "relevance": 0.86,
-     "velocity": 0
+     "id": "youtube:BW5HWw4Gl3w",
+     "url": "https://www.youtube.com/watch?v=BW5HWw4Gl3w",
+     "title": "Your Character.AI Chats Could Be Sold in Bankruptcy",
+     "channel": "AVERO 09",
+     "views": 7,
+     "age_hours": 12,
+     "relevance": 0.6,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ndbimkwII88",
+     "url": "https://www.youtube.com/shorts/ndbimkwII88",
+     "title": "Character.AI Sold 21M Private Chats for $0.47",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HMxrs5YMPi4",
+     "url": "https://www.youtube.com/shorts/HMxrs5YMPi4",
+     "title": "Who just bought Character.AI (and your chats).",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OmdI0DxEOBk",
+     "url": "https://www.youtube.com/shorts/OmdI0DxEOBk",
+     "title": "Character.AI's Auctioning Private Chats",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-04T18:14:03.474Z"
+   "searched_at": "2026-12-04T18:49:45.903Z"
   },
   {
    "first_seen": "2026-12-01T18:45:42.889Z",
@@ -1598,25 +1531,200 @@
    ]
   },
   {
-   "first_seen": "2026-12-02T08:19:34.015Z",
-   "id": "40158177",
+   "first_seen": "2026-12-04T14:36:29.353Z",
+   "id": "40206578",
    "ids": [
-    "40158177",
-    "40148209"
+    "40206578",
+    "40201055",
+    "40195531"
    ],
-   "title": "Amazon is back in the LLM race with open-weights Ergo",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/amazon-is-back-in-the-llm-race-with-open-weights-ergo/5313855",
-   "source_id": "theregister",
-   "published_ts": "2026-12-02 00:19:27",
+   "title": "Google Pillowfort: Create 2D and 3D Games With AI",
+   "url": "https://techgenyz.com/pillowfort-ai-game-creation/",
+   "source_id": "in-techgenyz",
+   "published_ts": "2026-12-04 12:58:17",
+   "story_sources": 2,
+   "score_norm": 58,
+   "related_news": [
+    {
+     "source_id": "cee-ain",
+     "title": "Google launched AI tool Pillowfort for creating 2D and 3D games: how it works",
+     "url": "https://en.ain.ua/2026/12/04/google-launched-ai-tool-pillowfort-for-creating-2d-and-3d-games/"
+    }
+   ],
+   "queries": [
+    "3D Games With",
+    "google pillowfort create 2d"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:18NJUEWksx4",
+     "url": "https://www.youtube.com/watch?v=18NJUEWksx4",
+     "title": "Google Pillowfort: Create 2D & 3D Games with AI in Minutes!",
+     "channel": "IT Support",
+     "views": 502,
+     "age_hours": 24,
+     "relevance": 1,
+     "velocity": 21
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-cSoeheynPg",
+     "url": "https://www.youtube.com/shorts/-cSoeheynPg",
+     "title": "Google Pillowfort: Make a Game With AI",
+     "channel": "",
+     "views": 670,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UG2cG2IYnak",
+     "url": "https://www.youtube.com/shorts/UG2cG2IYnak",
+     "title": "Google's New AI Game Builder Pillowfort Lets You Make 2D and 3D Games With Prompts",
+     "channel": "",
+     "views": 561,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QR97OsC24kc",
+     "url": "https://www.youtube.com/shorts/QR97OsC24kc",
+     "title": "🔥 Google Pillowfort Turns Sketches Into Playable 2D and 3D Games #AINews",
+     "channel": "",
+     "views": 152,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:uGaFUwTfuVA",
+     "url": "https://www.youtube.com/watch?v=uGaFUwTfuVA",
+     "title": "Google's Pillowfort: Build 2D and 3D Games With AI in Your Browser",
+     "channel": "Smart AI Tips",
+     "views": 84,
+     "age_hours": 23,
+     "relevance": 0.86,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:PlCjMhLO4Os",
+     "url": "https://www.youtube.com/shorts/PlCjMhLO4Os",
+     "title": "Google’s Pillowfort: Make Games With AI",
+     "channel": "",
+     "views": 55,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-04T20:49:47.517Z"
+  },
+  {
+   "first_seen": "2026-12-04T11:49:41.194Z",
+   "id": "40203924",
+   "ids": [
+    "40203924",
+    "40200810"
+   ],
+   "title": "NSA asked OpenAI and Anthropic to pause cryptography research",
+   "url": "https://dailyai.com/2026/12/nsa-asked-openai-and-anthropic-to-pause-cryptography-research/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-04 08:03:13",
    "story_sources": 2,
    "score_norm": 58,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "Amazon Ergo Open-Weights License",
-     "url": "https://huggingface.co/Amazon-FMR/Ergo/blob/main/LICENSE.md"
+     "title": "NSA reportedly asks OpenAI and Anthropic to pause cryptography research",
+     "url": "https://vectorwire.ai/article/national-security-agency-reportedly-asks-openai-and-anthropic-to-pause-cryptogra-2bc64d"
     }
-   ]
+   ],
+   "queries": [
+    "nsa openai anthropic asked"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kRysIpj70lI",
+     "url": "https://www.youtube.com/shorts/kRysIpj70lI",
+     "title": "The NSA asked OpenAI and Anthropic to pause crypto research",
+     "channel": "",
+     "views": 183,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iddUYctI2HI",
+     "url": "https://www.youtube.com/shorts/iddUYctI2HI",
+     "title": "NSA Reportedly Told OpenAI and Anthropic to Pause Encryption Research",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-849NbFTP0k",
+     "url": "https://www.youtube.com/shorts/-849NbFTP0k",
+     "title": "Google Microsoft Anthropic and OpenAI join NSA to push Post-Quantum Cryptography",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jUbJSoiP_l4",
+     "url": "https://www.youtube.com/shorts/jUbJSoiP_l4",
+     "title": "NSA Asks OpenAI, Anthropic to Pause Encryption Research",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qkTx82SVO6A",
+     "url": "https://www.youtube.com/watch?v=qkTx82SVO6A",
+     "title": "[2026-12-04] NSA Asked OpenAI, Anthropic to Pause Crypto Research: NYT | Daily_Daily",
+     "channel": "Daily_Daily",
+     "views": 4,
+     "age_hours": 24,
+     "relevance": 0.86,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-05T00:28:37.395Z"
   },
   {
    "first_seen": "2026-12-03T13:15:32.441Z",
