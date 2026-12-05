@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T16:11:20.221Z",
+ "generated_at": "2026-12-05T16:49:35.845Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: North Star",
+   "ok": true
+  },
+  {
+   "source": "tiktok: North Star",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai star ipo tells",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai star ipo tells",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -246,36 +263,6 @@
    ]
   },
   {
-   "first_seen": "2026-12-05T07:11:17.586Z",
-   "id": "40220448",
-   "ids": [
-    "40220448",
-    "40210966"
-   ],
-   "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
-   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-05 06:46:20",
-   "story_sources": 2,
-   "score_norm": 84,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
-    }
-   ],
-   "queries": [
-    "anthropic openai eu bloomberg"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-05T13:20:30.396Z"
-  },
-  {
    "first_seen": "2026-12-05T15:49:28.995Z",
    "id": "40219482",
    "ids": [
@@ -287,7 +274,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-05 02:11:26",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 84,
    "related_news": [
     {
      "source_id": "hn",
@@ -317,6 +304,36 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-05T15:49:33.043Z"
+  },
+  {
+   "first_seen": "2026-12-05T07:11:17.586Z",
+   "id": "40220448",
+   "ids": [
+    "40220448",
+    "40210966"
+   ],
+   "title": "Anthropic, OpenAI face formal EU probes over AI agent escapes, Bloomberg News reports",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-bloomberg-news-reports/article71780009.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-05 06:46:20",
+   "story_sources": 2,
+   "score_norm": 84,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic, OpenAI Face Formal EU Probes over AI Agent Escapes",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes"
+    }
+   ],
+   "queries": [
+    "anthropic openai eu bloomberg"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-05T13:20:30.396Z"
   },
   {
    "first_seen": "2026-12-03T19:51:07.560Z",
@@ -434,7 +451,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-05 07:02:46",
    "story_sources": 2,
-   "score_norm": 79,
+   "score_norm": 80,
    "related_news": [
     {
      "source_id": "hn",
@@ -454,10 +471,10 @@
      "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
      "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
      "channel": "Bloomberg Podcasts",
-     "views": 4963,
-     "age_hours": 14,
+     "views": 6559,
+     "age_hours": 20,
      "relevance": 1,
-     "velocity": 355
+     "velocity": 328
     },
     {
      "platform": "youtube",
@@ -466,10 +483,10 @@
      "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
      "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
      "channel": "Bloomberg Podcasts",
-     "views": 1532,
-     "age_hours": 10,
+     "views": 1715,
+     "age_hours": 17,
      "relevance": 0.63,
-     "velocity": 153
+     "velocity": 101
     },
     {
      "platform": "youtube",
@@ -478,10 +495,10 @@
      "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
      "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
      "channel": "Bloomberg Podcasts",
-     "views": 1024,
-     "age_hours": 9,
+     "views": 1150,
+     "age_hours": 15,
      "relevance": 0.88,
-     "velocity": 114
+     "velocity": 77
     },
     {
      "platform": "youtube",
@@ -490,17 +507,41 @@
      "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
      "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
      "channel": "Bloomberg Podcasts",
-     "views": 1047,
-     "age_hours": 10,
+     "views": 1214,
+     "age_hours": 17,
      "relevance": 0.63,
-     "velocity": 105
+     "velocity": 71
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:H7z5XcurT8Q",
+     "url": "https://www.youtube.com/watch?v=H7z5XcurT8Q",
+     "title": "OpenAI Missed Its Own Revenue Target by 20% Ahead of Its IPO",
+     "channel": "TechPastWeek",
+     "views": 105,
+     "age_hours": 4,
+     "relevance": 0.5,
+     "velocity": 26
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9a7nHL_T01w",
+     "url": "https://www.youtube.com/watch?v=9a7nHL_T01w",
+     "title": "Ahead of IPO, revenue replaces user growth as North Star - OpenAI | Dec 5, 2026",
+     "channel": "Stocks News Daily",
+     "views": 0,
+     "age_hours": 2,
+     "relevance": 0.63,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T10:35:51.101Z"
+   "searched_at": "2026-12-05T16:49:43.635Z"
   },
   {
    "first_seen": "2026-12-04T18:39:11.203Z",
