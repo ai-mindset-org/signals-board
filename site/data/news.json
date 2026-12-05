@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T14:49:38.018Z",
+ "generated_at": "2026-12-05T15:49:28.995Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: us asia chip curbs",
+   "ok": true
+  },
+  {
+   "source": "tiktok: us asia chip curbs",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -257,7 +266,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-05 06:46:20",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 84,
    "related_news": [
     {
      "source_id": "hn",
@@ -274,6 +283,49 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-05T13:20:30.396Z"
+  },
+  {
+   "first_seen": "2026-12-05T15:49:28.995Z",
+   "id": "40219482",
+   "ids": [
+    "40219482",
+    "40225954"
+   ],
+   "title": "US chip curbs slow Asia AI data center financing",
+   "url": "https://www.techinasia.com/news/chip-curbs-slow-asia-ai-data-center-financing",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-05 02:11:26",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+     "url": "https://www.reuters.com/business/finance/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-2026-12-04/"
+    }
+   ],
+   "queries": [
+    "us asia chip curbs"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OWwpI3Flvxc",
+     "url": "https://www.youtube.com/watch?v=OWwpI3Flvxc",
+     "title": "Analyst warns US chip curbs could complicate data centre projects in Southeast Asia",
+     "channel": "CNA",
+     "views": 11200,
+     "age_hours": 72,
+     "relevance": 0.56,
+     "velocity": 156
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-05T15:49:33.043Z"
   },
   {
    "first_seen": "2026-12-03T19:51:07.560Z",
@@ -391,7 +443,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-05 07:02:46",
    "story_sources": 2,
-   "score_norm": 78,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "hn",
