@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:09:25.819Z",
+ "generated_at": "2026-12-05T23:09:23.504Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: us asia chip curbs",
+   "source": "youtube: North Star",
    "ok": true
   },
   {
-   "source": "tiktok: us asia chip curbs",
+   "source": "tiktok: North Star",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai north star ipo",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai north star ipo",
    "ok": true
   }
  ],
@@ -799,7 +807,7 @@
    ],
    "queries": [
     "North Star",
-    "openai star ipo tells"
+    "openai north star ipo"
    ],
    "videos": [
     {
@@ -809,10 +817,10 @@
      "url": "https://www.youtube.com/watch?v=JuSRyuPzWy4",
      "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
      "channel": "Bloomberg Podcasts",
-     "views": 6559,
-     "age_hours": 20,
+     "views": 8582,
+     "age_hours": 24,
      "relevance": 1,
-     "velocity": 328
+     "velocity": 358
     },
     {
      "platform": "youtube",
@@ -821,22 +829,10 @@
      "url": "https://www.youtube.com/watch?v=HNzo12BKHxI",
      "title": "US Stocks Tumble as OpenAI Tells Staff to Target Revenue",
      "channel": "Bloomberg Podcasts",
-     "views": 1715,
-     "age_hours": 17,
-     "relevance": 0.63,
-     "velocity": 101
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tJ8-gxVd8nY",
-     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
-     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
-     "channel": "Bloomberg Podcasts",
-     "views": 1150,
-     "age_hours": 15,
-     "relevance": 0.88,
-     "velocity": 77
+     "views": 2023,
+     "age_hours": 23,
+     "relevance": 0.57,
+     "velocity": 88
     },
     {
      "platform": "youtube",
@@ -845,22 +841,34 @@
      "url": "https://www.youtube.com/watch?v=27XikQlUaLo",
      "title": "Bloomberg Businessweek Daily Podcast: OpenAI Tells Staff to Target Revenue",
      "channel": "Bloomberg Podcasts",
-     "views": 1214,
-     "age_hours": 17,
-     "relevance": 0.63,
-     "velocity": 71
+     "views": 1487,
+     "age_hours": 23,
+     "relevance": 0.57,
+     "velocity": 65
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:H7z5XcurT8Q",
-     "url": "https://www.youtube.com/watch?v=H7z5XcurT8Q",
-     "title": "OpenAI Missed Its Own Revenue Target by 20% Ahead of Its IPO",
-     "channel": "TechPastWeek",
-     "views": 105,
-     "age_hours": 4,
-     "relevance": 0.5,
-     "velocity": 26
+     "id": "youtube:tJ8-gxVd8nY",
+     "url": "https://www.youtube.com/watch?v=tJ8-gxVd8nY",
+     "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ | Bloomberg Businessweek",
+     "channel": "Bloomberg Podcasts",
+     "views": 1210,
+     "age_hours": 21,
+     "relevance": 0.86,
+     "velocity": 58
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:svGbt0lGAXI",
+     "url": "https://www.youtube.com/watch?v=svGbt0lGAXI",
+     "title": "OpenAI's New North Star Is Revenue, Not Users — Inside the 2027 IPO Memo",
+     "channel": "Kamal Thakulla",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 0.71,
+     "velocity": 1
     },
     {
      "platform": "youtube",
@@ -869,17 +877,17 @@
      "url": "https://www.youtube.com/watch?v=9a7nHL_T01w",
      "title": "Ahead of IPO, revenue replaces user growth as North Star - OpenAI | Dec 5, 2026",
      "channel": "Stocks News Daily",
-     "views": 0,
-     "age_hours": 2,
-     "relevance": 0.63,
-     "velocity": null
+     "views": 2,
+     "age_hours": 8,
+     "relevance": 0.71,
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T16:49:43.635Z"
+   "searched_at": "2026-12-05T23:09:31.942Z"
   },
   {
    "first_seen": "2026-12-04T11:49:41.194Z",
@@ -2276,7 +2284,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-05 02:11:26",
    "story_sources": 2,
-   "score_norm": 40,
+   "score_norm": 41,
    "related_news": [
     {
      "source_id": "hn",
