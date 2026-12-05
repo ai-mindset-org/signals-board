@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T06:17:59.758Z",
+ "generated_at": "2026-12-05T06:41:07.408Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,32 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Alibaba Releases Its First Open-Weight Qwen4",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Alibaba Releases Its First Open-Weight Qwen4",
+   "ok": true
+  },
+  {
+   "source": "youtube: alibaba releases first open-weight",
+   "ok": true
+  },
+  {
+   "source": "tiktok: alibaba releases first open-weight",
+   "ok": true
+  },
+  {
+   "source": "youtube: nsa openai anthropic asked",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nsa openai anthropic asked",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-05T00:28:25.477Z",
@@ -37,18 +62,6 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:eyRSkRuM_wc",
-     "url": "https://www.youtube.com/shorts/eyRSkRuM_wc",
-     "title": "Qwen4's first open model is out: 35B parameters, only 3B active — but it's not Qwen4-Max",
-     "channel": "",
-     "views": 214,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
      "id": "youtube:89cKduAEt6E",
      "url": "https://www.youtube.com/shorts/89cKduAEt6E",
      "title": "Amazon's First Open-Weight Model - Ergo, 1.1 Trillion Parameters",
@@ -65,7 +78,7 @@
      "url": "https://www.youtube.com/shorts/hjC_XiN98Dk",
      "title": "Alibaba releases Qwen4-35B-A3B open-weight multimodal model",
      "channel": "",
-     "views": 78,
+     "views": 83,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -77,7 +90,7 @@
      "url": "https://www.youtube.com/shorts/XjXRYGa55Lg",
      "title": "Alibaba Releases Qwen4-35B-A3B, an Open 35B Model With 3B Active #Shorts",
      "channel": "",
-     "views": 42,
+     "views": 52,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -85,11 +98,11 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:y6CVIh-L6wI",
-     "url": "https://www.youtube.com/shorts/y6CVIh-L6wI",
-     "title": "Amazon Releases Ergo, a U.S.-Built Open-Weight AI Model | AWS re:Invent",
+     "id": "youtube:hhWINmFWrjY",
+     "url": "https://www.youtube.com/shorts/hhWINmFWrjY",
+     "title": "Qwen4 Just Dropped — Alibaba's New AI Model Is 100% FREE (Even for Business)",
      "channel": "",
-     "views": 38,
+     "views": 21,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -101,7 +114,19 @@
      "url": "https://www.youtube.com/shorts/yZz32dkrlkI",
      "title": "Alibaba releases open Qwen4-35B model, about 6x cheaper",
      "channel": "",
-     "views": 19,
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nAWVYlIIq6k",
+     "url": "https://www.youtube.com/shorts/nAWVYlIIq6k",
+     "title": "Alibaba Releases Open Qwen 4 AI Model You Can Run Locally",
+     "channel": "",
+     "views": 13,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -111,7 +136,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T00:28:33.774Z"
+   "searched_at": "2026-12-05T06:41:14.961Z"
   },
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -1058,7 +1083,7 @@
      "url": "https://www.youtube.com/shorts/kRysIpj70lI",
      "title": "The NSA asked OpenAI and Anthropic to pause crypto research",
      "channel": "",
-     "views": 183,
+     "views": 205,
      "age_hours": null,
      "relevance": 0.86,
      "velocity": null
@@ -1070,7 +1095,31 @@
      "url": "https://www.youtube.com/shorts/iddUYctI2HI",
      "title": "NSA Reportedly Told OpenAI and Anthropic to Pause Encryption Research",
      "channel": "",
-     "views": 22,
+     "views": 32,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:J5wiw3Y0uQc",
+     "url": "https://www.youtube.com/shorts/J5wiw3Y0uQc",
+     "title": "The NSA asked OpenAI and Anthropic to pause crypto research (NYT)",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jUbJSoiP_l4",
+     "url": "https://www.youtube.com/shorts/jUbJSoiP_l4",
+     "title": "NSA Asks OpenAI, Anthropic to Pause Encryption Research",
+     "channel": "",
+     "views": 7,
      "age_hours": null,
      "relevance": 0.71,
      "velocity": null
@@ -1090,118 +1139,118 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:jUbJSoiP_l4",
-     "url": "https://www.youtube.com/shorts/jUbJSoiP_l4",
-     "title": "NSA Asks OpenAI, Anthropic to Pause Encryption Research",
+     "id": "youtube:MDigLc6E2Fg",
+     "url": "https://www.youtube.com/shorts/MDigLc6E2Fg",
+     "title": "The NSA reportedly asked Anthropic and OpenAI to pause cryptography research",
      "channel": "",
-     "views": 2,
+     "views": 0,
      "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 1,
      "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:qkTx82SVO6A",
-     "url": "https://www.youtube.com/watch?v=qkTx82SVO6A",
-     "title": "[2026-12-04] NSA Asked OpenAI, Anthropic to Pause Crypto Research: NYT | Daily_Daily",
-     "channel": "Daily_Daily",
-     "views": 4,
-     "age_hours": 24,
-     "relevance": 0.86,
-     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T00:28:37.395Z"
+   "searched_at": "2026-12-05T06:41:18.489Z"
   },
   {
-   "first_seen": "2026-12-01T18:45:42.889Z",
-   "id": "40146088",
+   "first_seen": "2026-12-04T14:36:29.353Z",
+   "id": "40206578",
    "ids": [
-    "40146088",
-    "40147031",
-    "40150819",
-    "40158133"
+    "40206578",
+    "40201055",
+    "40195531"
    ],
-   "title": "Amazon Releases Ergo: 1.1T Open-Weight MoE Model for Agentic Coding",
-   "url": "https://www.marktechpost.com/2026/12/01/amazon-ergo-open-weight-coding-model/",
-   "source_id": "in-marktechpost",
-   "published_ts": "2026-12-02 06:25:46",
+   "title": "Google launched AI tool Pillowfort for creating 2D and 3D games: how it works",
+   "url": "https://en.ain.ua/2026/12/04/google-launched-ai-tool-pillowfort-for-creating-2d-and-3d-games/",
+   "source_id": "cee-ain",
+   "published_ts": "2026-12-04 07:56:17",
    "story_sources": 2,
    "score_norm": 62,
    "related_news": [
     {
-     "source_id": "eu-itpro",
-     "title": "AWS unveils Amazon Ergo, a new open-weight AI model for agentic coding tasks",
-     "url": "https://www.itpro.com/artificial-intelligence/generative-ai/aws-unveils-amazon-ergo-a-new-open-weight-ai-model-for-agentic-coding-tasks"
+     "source_id": "in-techgenyz",
+     "title": "Google Pillowfort: Create 2D and 3D Games With AI",
+     "url": "https://techgenyz.com/pillowfort-ai-game-creation/"
     }
    ],
    "queries": [
-    "aws ergo adds open-weight"
+    "3D Games With",
+    "google pillowfort create 2d"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:Jf5buUrG2y0",
-     "url": "https://www.youtube.com/shorts/Jf5buUrG2y0",
-     "title": "Amazon Ergo: 1.1-Trillion-Parameter Open-Weights Coding Model",
+     "id": "youtube:VwQQDwV4VPE",
+     "url": "https://www.youtube.com/shorts/VwQQDwV4VPE",
+     "title": "Why 3D is easier than 2D",
      "channel": "",
-     "views": 13,
+     "views": 2700,
      "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:9YU-RjXbglc",
-     "url": "https://www.youtube.com/shorts/9YU-RjXbglc",
-     "title": "Amazon releases Ergo, a free open-weight AI model",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x_9KxwUokGM",
-     "url": "https://www.youtube.com/shorts/x_9KxwUokGM",
-     "title": "Amazon Unveils Ergo: A Game-Changing Open-Weight AI Model",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:FtX-0rEBLC8",
-     "url": "https://www.youtube.com/shorts/FtX-0rEBLC8",
-     "title": "Amazon Launches Ergo, Its First Open-Weight AI Model",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.57,
+     "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:20sNcPQV4uU",
-     "url": "https://www.youtube.com/watch?v=20sNcPQV4uU",
-     "title": "Amazon Releases Ergo, Its First Open-Weight AI Model for Coding Agents",
-     "channel": "AIPopDB",
-     "views": 0,
-     "age_hours": 1,
-     "relevance": 0.56,
+     "id": "youtube:b-imrb79oUI",
+     "url": "https://www.youtube.com/watch?v=b-imrb79oUI",
+     "title": "รีวิว Google Pillowfort AI สร้างเกมใหม่จาก Google Labs ไม่ต้องเขียนโค้ดก็ทำเกม 3D ได้!",
+     "channel": "2noobs",
+     "views": 1133,
+     "age_hours": 17,
+     "relevance": 0.57,
+     "velocity": 67
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-cSoeheynPg",
+     "url": "https://www.youtube.com/shorts/-cSoeheynPg",
+     "title": "Google Pillowfort: Make a Game With AI",
+     "channel": "",
+     "views": 1200,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:18NJUEWksx4",
+     "url": "https://www.youtube.com/watch?v=18NJUEWksx4",
+     "title": "Google Pillowfort: Create 2D & 3D Games with AI in Minutes!",
+     "channel": "IT Support",
+     "views": 796,
+     "age_hours": 24,
+     "relevance": 1,
+     "velocity": 33
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UG2cG2IYnak",
+     "url": "https://www.youtube.com/shorts/UG2cG2IYnak",
+     "title": "Google's New AI Game Builder Pillowfort Lets You Make 2D and 3D Games With Prompts",
+     "channel": "",
+     "views": 825,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QR97OsC24kc",
+     "url": "https://www.youtube.com/shorts/QR97OsC24kc",
+     "title": "🔥 Google Pillowfort Turns Sketches Into Playable 2D and 3D Games #AINews",
+     "channel": "",
+     "views": 155,
+     "age_hours": null,
+     "relevance": 0.71,
      "velocity": null
     }
    ],
@@ -1209,7 +1258,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-01T20:16:15.588Z"
+   "searched_at": "2026-12-05T03:13:06.640Z"
   },
   {
    "first_seen": "2026-12-02T17:51:15.564Z",
@@ -1314,111 +1363,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-03T10:42:13.514Z"
-  },
-  {
-   "first_seen": "2026-12-04T14:36:29.353Z",
-   "id": "40206578",
-   "ids": [
-    "40206578",
-    "40201055",
-    "40195531"
-   ],
-   "title": "Google Pillowfort: Create 2D and 3D Games With AI",
-   "url": "https://techgenyz.com/pillowfort-ai-game-creation/",
-   "source_id": "in-techgenyz",
-   "published_ts": "2026-12-04 12:58:17",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "cee-ain",
-     "title": "Google launched AI tool Pillowfort for creating 2D and 3D games: how it works",
-     "url": "https://en.ain.ua/2026/12/04/google-launched-ai-tool-pillowfort-for-creating-2d-and-3d-games/"
-    }
-   ],
-   "queries": [
-    "3D Games With",
-    "google pillowfort create 2d"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:VwQQDwV4VPE",
-     "url": "https://www.youtube.com/shorts/VwQQDwV4VPE",
-     "title": "Why 3D is easier than 2D",
-     "channel": "",
-     "views": 2700,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:b-imrb79oUI",
-     "url": "https://www.youtube.com/watch?v=b-imrb79oUI",
-     "title": "รีวิว Google Pillowfort AI สร้างเกมใหม่จาก Google Labs ไม่ต้องเขียนโค้ดก็ทำเกม 3D ได้!",
-     "channel": "2noobs",
-     "views": 1133,
-     "age_hours": 17,
-     "relevance": 0.57,
-     "velocity": 67
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-cSoeheynPg",
-     "url": "https://www.youtube.com/shorts/-cSoeheynPg",
-     "title": "Google Pillowfort: Make a Game With AI",
-     "channel": "",
-     "views": 1200,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:18NJUEWksx4",
-     "url": "https://www.youtube.com/watch?v=18NJUEWksx4",
-     "title": "Google Pillowfort: Create 2D & 3D Games with AI in Minutes!",
-     "channel": "IT Support",
-     "views": 796,
-     "age_hours": 24,
-     "relevance": 1,
-     "velocity": 33
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:UG2cG2IYnak",
-     "url": "https://www.youtube.com/shorts/UG2cG2IYnak",
-     "title": "Google's New AI Game Builder Pillowfort Lets You Make 2D and 3D Games With Prompts",
-     "channel": "",
-     "views": 825,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QR97OsC24kc",
-     "url": "https://www.youtube.com/shorts/QR97OsC24kc",
-     "title": "🔥 Google Pillowfort Turns Sketches Into Playable 2D and 3D Games #AINews",
-     "channel": "",
-     "views": 155,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-05T03:13:06.640Z"
   },
   {
    "first_seen": "2026-12-04T10:49:41.011Z",
