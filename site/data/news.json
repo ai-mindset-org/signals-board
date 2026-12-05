@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T12:14:33.510Z",
+ "generated_at": "2026-12-05T13:20:26.020Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,32 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic openai eu bloomberg",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic openai eu bloomberg",
+   "ok": true
+  },
+  {
+   "source": "youtube: Standard Chartered",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Standard Chartered",
+   "ok": true
+  },
+  {
+   "source": "youtube: standard chartered 2030 halves",
+   "ok": true
+  },
+  {
+   "source": "tiktok: standard chartered 2030 halves",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-05T07:11:17.586Z",
@@ -32,25 +57,12 @@
    "queries": [
     "anthropic openai eu bloomberg"
    ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zVBKqqUZSi4",
-     "url": "https://www.youtube.com/watch?v=zVBKqqUZSi4",
-     "title": "EU plans AI Act probes into Anthropic and OpenAI",
-     "channel": "daily dev",
-     "views": 48,
-     "age_hours": 6,
-     "relevance": 0.71,
-     "velocity": 8
-    }
-   ],
+   "videos": [],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-05T07:11:21.605Z"
+   "searched_at": "2026-12-05T13:20:30.396Z"
   },
   {
    "first_seen": "2026-12-03T19:25:49.214Z",
@@ -358,7 +370,7 @@
    "source_id": "crypto-theblock",
    "published_ts": "2026-12-04 18:22:11",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "crypto-decrypt",
@@ -374,11 +386,23 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:b2vQHLvFwX8",
+     "url": "https://www.youtube.com/shorts/b2vQHLvFwX8",
+     "title": "Standard Chartered halves its bitcoin price targets",
+     "channel": "",
+     "views": 312,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:Dmb_xy2twEc",
      "url": "https://www.youtube.com/shorts/Dmb_xy2twEc",
      "title": "Standard Chartered Halves Its Bitcoin Targets Over Quantum Risk",
      "channel": "",
-     "views": 225,
+     "views": 227,
      "age_hours": null,
      "relevance": 0.86,
      "velocity": null
@@ -390,7 +414,7 @@
      "url": "https://www.youtube.com/shorts/ZPYjYTU3Y1k",
      "title": "Standard Chartered Cuts Bitcoin Forecasts, Citing Quantum and AI Security Risks",
      "channel": "",
-     "views": 38,
+     "views": 43,
      "age_hours": null,
      "relevance": 0.6,
      "velocity": null
@@ -400,7 +424,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T06:50:47.317Z"
+   "searched_at": "2026-12-05T13:20:37.268Z"
   },
   {
    "first_seen": "2026-12-02T02:47:27.010Z",
