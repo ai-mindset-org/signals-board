@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:49:25.991Z",
+ "generated_at": "2026-12-06T18:12:13.580Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Linkpost The NSA's",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Linkpost The NSA's",
-   "ok": true
-  },
-  {
-   "source": "youtube: nsa linkpost secret scramble",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nsa linkpost secret scramble",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-05T20:35:41.329Z",
@@ -136,6 +119,86 @@
    "searched_at": "2026-12-06T14:49:42.371Z"
   },
   {
+   "first_seen": "2026-12-03T10:41:45.882Z",
+   "id": "40174586",
+   "ids": [
+    "40174586",
+    "40181160",
+    "40193206"
+   ],
+   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+   "source_id": "theverge",
+   "published_ts": "2026-12-03 20:22:46",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI Faces Human Rights Complaint over Climate Emissions",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/openai-faces-human-rights-complaint-over-climate-emissions"
+    }
+   ],
+   "queries": [
+    "openai slapped human rights"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wUD-I_m525U",
+     "url": "https://www.youtube.com/shorts/wUD-I_m525U",
+     "title": "New Human Rights Complaint Targets OpenAI’s Emissions (DEC 03, 2026) #Shorts",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x-dgep2lsXU",
+     "url": "https://www.youtube.com/shorts/x-dgep2lsXU",
+     "title": "UN Human Rights Complaint Targets OpenAI Over Climate Pollution",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:17lyrex-hpI",
+     "url": "https://www.youtube.com/shorts/17lyrex-hpI",
+     "title": "OpenAI faces a complaint at the UN over its climate footprint and alleged human rights violations.",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Ib2w31NlARk",
+     "url": "https://www.youtube.com/shorts/Ib2w31NlARk",
+     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-04T05:11:59.271Z"
+  },
+  {
    "first_seen": "2026-12-05T19:49:39.734Z",
    "id": "40228414",
    "ids": [
@@ -148,7 +211,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-06 17:04:26",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 99,
    "related_news": [
     {
      "source_id": "x-techcrunch",
@@ -239,86 +302,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T17:20:15.267Z"
-  },
-  {
-   "first_seen": "2026-12-03T10:41:45.882Z",
-   "id": "40174586",
-   "ids": [
-    "40174586",
-    "40181160",
-    "40193206"
-   ],
-   "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
-   "source_id": "theverge",
-   "published_ts": "2026-12-03 20:22:46",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI Faces Human Rights Complaint over Climate Emissions",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-03/openai-faces-human-rights-complaint-over-climate-emissions"
-    }
-   ],
-   "queries": [
-    "openai slapped human rights"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wUD-I_m525U",
-     "url": "https://www.youtube.com/shorts/wUD-I_m525U",
-     "title": "New Human Rights Complaint Targets OpenAI’s Emissions (DEC 03, 2026) #Shorts",
-     "channel": "",
-     "views": 7,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x-dgep2lsXU",
-     "url": "https://www.youtube.com/shorts/x-dgep2lsXU",
-     "title": "UN Human Rights Complaint Targets OpenAI Over Climate Pollution",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:17lyrex-hpI",
-     "url": "https://www.youtube.com/shorts/17lyrex-hpI",
-     "title": "OpenAI faces a complaint at the UN over its climate footprint and alleged human rights violations.",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Ib2w31NlARk",
-     "url": "https://www.youtube.com/shorts/Ib2w31NlARk",
-     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-04T05:11:59.271Z"
   },
   {
    "first_seen": "2026-12-05T00:28:25.477Z",
@@ -466,7 +449,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-06 17:20:25",
    "story_sources": 2,
-   "score_norm": 84,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "hn",
@@ -1490,110 +1473,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-04T22:09:32.156Z"
-  },
-  {
-   "first_seen": "2026-12-04T00:43:09.163Z",
-   "id": "40189483",
-   "ids": [
-    "40189483",
-    "40195845"
-   ],
-   "title": "Google Releases MedGemma 2 for Local Healthcare AI",
-   "url": "https://thedefiant.io/frontier/ai/google-releases-medgemma-2-for-local-healthcare-ai",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-03 17:50:19",
-   "story_sources": 2,
-   "score_norm": 53,
-   "related_news": [
-    {
-     "source_id": "eu-the-decoder",
-     "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
-     "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/"
-    }
-   ],
-   "queries": [
-    "Google Releases MedGemma 2",
-    "google releases medgemma local"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KfjOqvJyzXk",
-     "url": "https://www.youtube.com/shorts/KfjOqvJyzXk",
-     "title": "MedGemma 2: Google’s Medical AI That Runs on a Phone",
-     "channel": "",
-     "views": 2200,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:AZSeSLhuAlQ",
-     "url": "https://www.youtube.com/shorts/AZSeSLhuAlQ",
-     "title": "What Google's MedGemma 2 can do #shorts #ai #healthai",
-     "channel": "",
-     "views": 272,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:xkGRlMEIsnE",
-     "url": "https://www.youtube.com/shorts/xkGRlMEIsnE",
-     "title": "MedGemma 2: Google's Offline Medical AI",
-     "channel": "",
-     "views": 148,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:AgzZl-V4E4I",
-     "url": "https://www.youtube.com/shorts/AgzZl-V4E4I",
-     "title": "NEW: Google just dropped MedGemma 2",
-     "channel": "",
-     "views": 107,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:we8rXRgxHXI",
-     "url": "https://www.youtube.com/shorts/we8rXRgxHXI",
-     "title": "Google’s Medical AI Can Run on Your Phone (MedGemma 2)",
-     "channel": "",
-     "views": 98,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:RRhpG4YM_DQ",
-     "url": "https://www.youtube.com/shorts/RRhpG4YM_DQ",
-     "title": "MedGemma 2: Google's Open Health AI Model Can Run Offline on Phones",
-     "channel": "",
-     "views": 91,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-04T13:23:38.751Z"
   },
   {
    "first_seen": "2026-12-06T01:12:56.368Z",
