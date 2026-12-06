@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T05:11:13.118Z",
+ "generated_at": "2026-12-06T05:21:39.382Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: North Star",
+   "source": "youtube: Quoting Joint",
    "ok": true
   },
   {
-   "source": "tiktok: North Star",
+   "source": "tiktok: Quoting Joint",
    "ok": true
   },
   {
-   "source": "youtube: openai north star ipo",
+   "source": "youtube: quoting joint openai anthropic",
    "ok": true
   },
   {
-   "source": "tiktok: openai north star ipo",
+   "source": "tiktok: quoting joint openai anthropic",
    "ok": true
   }
  ],
@@ -505,13 +505,49 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:6Y-_W8Uh_RU",
+     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
+     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pPbMpNTnkcA",
+     "url": "https://www.youtube.com/shorts/pPbMpNTnkcA",
+     "title": "Anthropic OpenAI and the RSA Situation",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:Eiq6cBzW59M",
      "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
      "channel": "",
-     "views": 1,
+     "views": 7,
      "age_hours": null,
      "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7L8F6j0GuSA",
+     "url": "https://www.youtube.com/shorts/7L8F6j0GuSA",
+     "title": "Anthropic & OpenAI Cryptography Statement + OpenSSH P-384 #Shorts",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.6,
      "velocity": null
     },
     {
@@ -531,7 +567,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-05T23:20:23.470Z"
+   "searched_at": "2026-12-06T05:21:46.926Z"
   },
   {
    "first_seen": "2026-12-04T18:39:11.203Z",
@@ -1802,7 +1838,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-05 13:10:52",
    "story_sources": 2,
-   "score_norm": 49,
+   "score_norm": 50,
    "related_news": [
     {
      "source_id": "x-thezvi-substack",
