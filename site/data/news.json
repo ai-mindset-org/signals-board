@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:12:13.580Z",
+ "generated_at": "2026-12-06T19:20:05.134Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: sabotage kriegsführung mi6-chefin risiken",
+   "ok": true
+  },
+  {
+   "source": "tiktok: sabotage kriegsführung mi6-chefin risiken",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-05T20:35:41.329Z",
@@ -438,37 +447,6 @@
    "searched_at": "2026-12-05T13:20:30.396Z"
   },
   {
-   "first_seen": "2026-12-06T17:49:25.991Z",
-   "id": "40240775",
-   "ids": [
-    "40240775",
-    "40240882"
-   ],
-   "title": "[Linkpost] The NSA's secret scramble to slow down AI",
-   "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-06 17:20:25",
-   "story_sources": 2,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "The NSA's scramble to slow down AI",
-     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
-    }
-   ],
-   "queries": [
-    "Linkpost The NSA's",
-    "nsa linkpost secret scramble"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-06T17:49:33.431Z"
-  },
-  {
    "first_seen": "2026-12-03T19:51:07.560Z",
    "id": "40191919",
    "ids": [
@@ -571,6 +549,67 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-04T08:38:18.859Z"
+  },
+  {
+   "first_seen": "2026-12-06T19:20:05.134Z",
+   "id": "40241974",
+   "ids": [
+    "40241974",
+    "40238617"
+   ],
+   "title": "Sabotage und kognitive Kriegsführung: MI6-Chefin warnt vor „potenziell katastrophalen Risiken“ durch KI",
+   "url": "https://t3n.de/news/sabotage-und-kognitive-kriegsfuehrung-mi6-chefin-warnt-vor-potenziell-katastrophalen-risiken-durch-ki-1777187/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed",
+   "source_id": "eu-t3n",
+   "published_ts": "2026-12-06 18:03:42",
+   "story_sources": 2,
+   "score_norm": 82,
+   "related_news": [
+    {
+     "source_id": "eu-golem",
+     "title": "Britischer Geheimdienst: MI6-Chefin warnt vor \"katastrophalen Risiken\" durch KI",
+     "url": "https://www.golem.de/news/britischer-geheimdienst-mi6-chefin-warnt-vor-katastrophalen-risiken-durch-ki-2612-216057.html"
+    }
+   ],
+   "queries": [
+    "sabotage kriegsführung mi6-chefin risiken"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-06T19:20:09.334Z"
+  },
+  {
+   "first_seen": "2026-12-06T17:49:25.991Z",
+   "id": "40240775",
+   "ids": [
+    "40240775",
+    "40240882"
+   ],
+   "title": "[Linkpost] The NSA's secret scramble to slow down AI",
+   "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-06 17:20:25",
+   "story_sources": 2,
+   "score_norm": 82,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "The NSA's scramble to slow down AI",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+    }
+   ],
+   "queries": [
+    "Linkpost The NSA's",
+    "nsa linkpost secret scramble"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-06T17:49:33.431Z"
   },
   {
    "first_seen": "2026-12-04T18:39:11.203Z",
