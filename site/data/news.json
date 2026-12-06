@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T23:20:15.645Z",
+ "generated_at": "2026-12-06T01:12:56.368Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Quoting Joint",
+   "source": "youtube: Makes Breakthroughs",
    "ok": true
   },
   {
-   "source": "tiktok: Quoting Joint",
+   "source": "tiktok: Makes Breakthroughs",
    "ok": true
   },
   {
-   "source": "youtube: quoting joint openai anthropic",
+   "source": "youtube: makes breakthroughs cryptography ai",
    "ok": true
   },
   {
-   "source": "tiktok: quoting joint openai anthropic",
+   "source": "tiktok: makes breakthroughs cryptography ai",
    "ok": true
   }
  ],
@@ -2121,6 +2121,110 @@
    "searched_at": "2026-12-03T13:15:51.421Z"
   },
   {
+   "first_seen": "2026-12-06T01:12:56.368Z",
+   "id": "40224329",
+   "ids": [
+    "40224329",
+    "40231842"
+   ],
+   "title": "AI Makes Breakthroughs in Cryptography",
+   "url": "https://www.lesswrong.com/posts/E8xAPWLcsemKeenMm/ai-makes-breakthroughs-in-cryptography",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-05 13:10:52",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "x-thezvi-substack",
+     "title": "AI Makes Breakthroughs in Cryptography",
+     "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"
+    }
+   ],
+   "queries": [
+    "Makes Breakthroughs",
+    "makes breakthroughs cryptography ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:-oA6oLxWpJg",
+     "url": "https://www.youtube.com/watch?v=-oA6oLxWpJg",
+     "title": "Insane AI Breakthroughs Nobody Is Talking About",
+     "channel": "@mreflow",
+     "views": 244000,
+     "age_hours": 402.6071333333333,
+     "relevance": 0.5,
+     "velocity": 606
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:umGZrkyTRtw",
+     "url": "https://www.youtube.com/watch?v=umGZrkyTRtw",
+     "title": "11 AI Breakthroughs You Didn’t Know Existed",
+     "channel": "@mreflow",
+     "views": 154000,
+     "age_hours": 1074.5994788888888,
+     "relevance": 0.5,
+     "velocity": 143
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:C4Sq3Rot8FU",
+     "url": "https://www.youtube.com/watch?v=C4Sq3Rot8FU",
+     "title": "AI Labs Warn Race Makes Breach ‘Inevitable’",
+     "channel": "@aiexplained-official",
+     "views": 148000,
+     "age_hours": 1290.4340225,
+     "relevance": 0.5,
+     "velocity": 115
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:11gHiyeJv4A",
+     "url": "https://www.youtube.com/shorts/11gHiyeJv4A",
+     "title": "Did Anthropic's AI Just Break Cryptography? 21 Experts Won't Say Yet",
+     "channel": "",
+     "views": 3500,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DfzSQ7V7pYU",
+     "url": "https://www.youtube.com/watch?v=DfzSQ7V7pYU",
+     "title": "AI Makes Breakthroughs in Cryptography",
+     "channel": "AskwhoCasts AI",
+     "views": 77,
+     "age_hours": 11,
+     "relevance": 1,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:UYV2sTCIpqQ",
+     "url": "https://www.youtube.com/shorts/UYV2sTCIpqQ",
+     "title": "AI Is Cracking Cryptography. What's Really at Risk?",
+     "channel": "",
+     "views": 164,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-06T01:13:03.913Z"
+  },
+  {
    "first_seen": "2026-12-03T21:13:00.776Z",
    "id": "40193065",
    "ids": [
@@ -2340,7 +2444,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-05 02:11:26",
    "story_sources": 2,
-   "score_norm": 41,
+   "score_norm": 42,
    "related_news": [
     {
      "source_id": "hn",
