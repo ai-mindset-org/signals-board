@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T12:14:29.700Z",
+ "generated_at": "2026-12-06T13:49:32.014Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -327,6 +327,86 @@
    "searched_at": "2026-12-05T13:20:30.396Z"
   },
   {
+   "first_seen": "2026-12-05T23:20:15.645Z",
+   "id": "40230690",
+   "ids": [
+    "40230690",
+    "40226937"
+   ],
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source_id": "simonw",
+   "published_ts": "2026-12-05 18:13:53",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ],
+   "queries": [
+    "Quoting Joint",
+    "quoting joint openai anthropic"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NTq6EuRSBW4",
+     "url": "https://www.youtube.com/shorts/NTq6EuRSBW4",
+     "title": "Anthropic + OpenAI's cryptography statement, explained in 3 minutes #shorts #anthropic #openai",
+     "channel": "",
+     "views": 180,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6Y-_W8Uh_RU",
+     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
+     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
+     "channel": "",
+     "views": 133,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Eiq6cBzW59M",
+     "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7L8F6j0GuSA",
+     "url": "https://www.youtube.com/shorts/7L8F6j0GuSA",
+     "title": "Anthropic & OpenAI Cryptography Statement + OpenSSH P-384 #Shorts",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T11:35:38.446Z"
+  },
+  {
    "first_seen": "2026-12-03T19:51:07.560Z",
    "id": "40191919",
    "ids": [
@@ -431,86 +511,6 @@
    "searched_at": "2026-12-04T08:38:18.859Z"
   },
   {
-   "first_seen": "2026-12-05T23:20:15.645Z",
-   "id": "40230690",
-   "ids": [
-    "40230690",
-    "40226937"
-   ],
-   "title": "Quoting Joint statement from OpenAI and Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-   "source_id": "simonw",
-   "published_ts": "2026-12-05 18:13:53",
-   "story_sources": 2,
-   "score_norm": 82,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    }
-   ],
-   "queries": [
-    "Quoting Joint",
-    "quoting joint openai anthropic"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NTq6EuRSBW4",
-     "url": "https://www.youtube.com/shorts/NTq6EuRSBW4",
-     "title": "Anthropic + OpenAI's cryptography statement, explained in 3 minutes #shorts #anthropic #openai",
-     "channel": "",
-     "views": 180,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:6Y-_W8Uh_RU",
-     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
-     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
-     "channel": "",
-     "views": 133,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Eiq6cBzW59M",
-     "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:7L8F6j0GuSA",
-     "url": "https://www.youtube.com/shorts/7L8F6j0GuSA",
-     "title": "Anthropic & OpenAI Cryptography Statement + OpenSSH P-384 #Shorts",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-06T11:35:38.446Z"
-  },
-  {
    "first_seen": "2026-12-04T18:39:11.203Z",
    "id": "40211611",
    "ids": [
@@ -577,80 +577,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T13:20:37.268Z"
-  },
-  {
-   "first_seen": "2026-12-03T12:22:21.057Z",
-   "id": "40182256",
-   "ids": [
-    "40182256",
-    "40182034",
-    "40185457"
-   ],
-   "title": "Anthropic To Set Up A Frontier AI Lab In India By Early 2027",
-   "url": "https://inc42.com/buzz/anthropic-to-set-up-a-frontier-ai-lab-in-india-by-early-2027/",
-   "source_id": "in-inc42",
-   "published_ts": "2026-12-03 13:49:21",
-   "story_sources": 3,
-   "score_norm": 75,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "Anthropic to set up applied frontier AI lab in India",
-     "url": "https://yourstory.com/2026/12/anthropic-to-set-up-applied-frontier-ai-lab-in-india"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Anthropic to start applied frontier AI lab in India, to be operational in early 2027",
-     "url": "https://www.thehindubusinessline.com/news/anthropic-to-start-applied-frontier-ai-lab-in-india-to-be-operational-in-early-2027/article71772792.ece"
-    }
-   ],
-   "queries": [
-    "Anthropic To Set Up A Frontier",
-    "anthropic set up frontier"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dY7sxmmqW0I",
-     "url": "https://www.youtube.com/shorts/dY7sxmmqW0I",
-     "title": "ANTHROPIC & Pacing the Frontier",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ir9BAPn6ONU",
-     "url": "https://www.youtube.com/shorts/ir9BAPn6ONU",
-     "title": "Anthropic's Blueprint to Pace the AI Frontier",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:RaVUI4hSxjo",
-     "url": "https://www.youtube.com/shorts/RaVUI4hSxjo",
-     "title": "Anthropic to open frontier AI applications lab in India in 2027",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-04T07:25:58.359Z"
   },
   {
    "first_seen": "2026-12-04T00:43:09.163Z",
