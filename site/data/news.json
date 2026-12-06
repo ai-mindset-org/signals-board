@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T21:20:14.017Z",
+ "generated_at": "2026-12-06T23:49:32.279Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: apple store could build",
-   "ok": true
-  },
-  {
-   "source": "tiktok: apple store could build",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-06T21:20:14.017Z",
@@ -323,110 +314,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-05T13:20:30.396Z"
-  },
-  {
-   "first_seen": "2026-12-03T19:51:07.560Z",
-   "id": "40191919",
-   "ids": [
-    "40191919",
-    "40183774",
-    "40196022"
-   ],
-   "title": "Anthropic plans India AI lab for public services in 2027",
-   "url": "https://www.techinasia.com/news/anthropic-plans-india-ai-lab-public-services-2027",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-03 23:49:18",
-   "story_sources": 2,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic plans applied AI lab in India for public services by 2027",
-     "url": "https://thenextweb.com/news/anthropic-india-applied-ai-lab-2027"
-    }
-   ],
-   "queries": [
-    "anthropic india 2027 plans"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:XBIIAxf0lLE",
-     "url": "https://www.youtube.com/watch?v=XBIIAxf0lLE",
-     "title": "Anthropic Ka India Lab! Indian Developers Ke Liye Iska Kya Matlab Hai? | Claude AI News",
-     "channel": "SCITECHE",
-     "views": 559,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 40
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:kf8Nh-cm4fY",
-     "url": "https://www.youtube.com/watch?v=kf8Nh-cm4fY",
-     "title": "Claude Is Betting on India: A New AI Lab for 2027  #claude  #claudecode #claudeai #technews #ai",
-     "channel": "AiPallikoodam",
-     "views": 95,
-     "age_hours": 17,
-     "relevance": 0.5,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:TvgzVHc_rx8",
-     "url": "https://www.youtube.com/watch?v=TvgzVHc_rx8",
-     "title": "Anthropic Applied Frontier AI Lab in India by Early 2027 | IndiaAI Mission Explained",
-     "channel": "Pawan Editing's",
-     "views": 7,
-     "age_hours": 2,
-     "relevance": 0.63,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:b56uWNQTwkM",
-     "url": "https://www.youtube.com/watch?v=b56uWNQTwkM",
-     "title": "Anthropic's New AI Lab in India Won't Build a New AI. Here's Why #Shorts",
-     "channel": "Elk K",
-     "views": 5,
-     "age_hours": 8,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:b4Pce4Jbpvw",
-     "url": "https://www.youtube.com/watch?v=b4Pce4Jbpvw",
-     "title": "Anthropic भारत में AI lab कहाँ खोलेगा?",
-     "channel": "AI Samachar",
-     "views": 1,
-     "age_hours": 4,
-     "relevance": 0.6,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:l-i9gv08uLU",
-     "url": "https://www.youtube.com/watch?v=l-i9gv08uLU",
-     "title": "Anthropic plans AI lab in India to work with government",
-     "channel": "delulublog",
-     "views": 1,
-     "age_hours": 6,
-     "relevance": 0.71,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-04T08:38:18.859Z"
   },
   {
    "first_seen": "2026-12-04T18:39:11.203Z",
@@ -1392,6 +1279,88 @@
    "searched_at": "2026-12-04T22:09:32.156Z"
   },
   {
+   "first_seen": "2026-12-05T20:35:41.329Z",
+   "id": "40228825",
+   "ids": [
+    "40228825",
+    "40228624",
+    "40240619",
+    "40237718"
+   ],
+   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
+   "source_id": "crypto-decrypt",
+   "published_ts": "2026-12-06 11:37:58",
+   "story_sources": 2,
+   "score_norm": 51,
+   "related_news": [
+    {
+     "source_id": "crypto-cointelegraph",
+     "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+     "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ],
+   "queries": [
+    "AI-Found Cryptography Weaknesses Not",
+    "ai-found cryptography weaknesses not"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:b4OZtPbKPFM",
+     "url": "https://www.youtube.com/shorts/b4OZtPbKPFM",
+     "title": "The Labs Confirm the Crypto Warning: Anthropic and OpenAI Found Weaknesses in Internet Cryptography",
+     "channel": "",
+     "views": 15,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:N1ZCWx-vbVw",
+     "url": "https://www.youtube.com/shorts/N1ZCWx-vbVw",
+     "title": "OpenAI and Anthropic Say They Found Weaknesses in Some Internet Cryptography",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:K809uYUl_i4",
+     "url": "https://www.youtube.com/shorts/K809uYUl_i4",
+     "title": "OpenAI and Anthropic Say They Found Weaknesses in Internet Cryptography",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:TjQyHH0_25s",
+     "url": "https://www.youtube.com/shorts/TjQyHH0_25s",
+     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found by",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T21:09:36.434Z"
+  },
+  {
    "first_seen": "2026-12-06T01:12:56.368Z",
    "id": "40224329",
    "ids": [
@@ -1494,88 +1463,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-06T07:21:40.951Z"
-  },
-  {
-   "first_seen": "2026-12-05T20:35:41.329Z",
-   "id": "40228825",
-   "ids": [
-    "40228825",
-    "40228624",
-    "40240619",
-    "40237718"
-   ],
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-12-06 11:37:58",
-   "story_sources": 2,
-   "score_norm": 50,
-   "related_news": [
-    {
-     "source_id": "crypto-cointelegraph",
-     "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-     "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-    }
-   ],
-   "queries": [
-    "AI-Found Cryptography Weaknesses Not",
-    "ai-found cryptography weaknesses not"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:b4OZtPbKPFM",
-     "url": "https://www.youtube.com/shorts/b4OZtPbKPFM",
-     "title": "The Labs Confirm the Crypto Warning: Anthropic and OpenAI Found Weaknesses in Internet Cryptography",
-     "channel": "",
-     "views": 15,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:N1ZCWx-vbVw",
-     "url": "https://www.youtube.com/shorts/N1ZCWx-vbVw",
-     "title": "OpenAI and Anthropic Say They Found Weaknesses in Some Internet Cryptography",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:K809uYUl_i4",
-     "url": "https://www.youtube.com/shorts/K809uYUl_i4",
-     "title": "OpenAI and Anthropic Say They Found Weaknesses in Internet Cryptography",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:TjQyHH0_25s",
-     "url": "https://www.youtube.com/shorts/TjQyHH0_25s",
-     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found by",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-06T21:09:36.434Z"
   },
   {
    "first_seen": "2026-12-05T15:49:28.995Z",
