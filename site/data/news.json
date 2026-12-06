@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:09:08.636Z",
+ "generated_at": "2026-12-06T11:35:30.911Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Quoting Joint",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Quoting Joint",
+   "ok": true
+  },
+  {
+   "source": "youtube: quoting joint openai anthropic",
+   "ok": true
+  },
+  {
+   "source": "tiktok: quoting joint openai anthropic",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-05T20:35:41.329Z",
@@ -488,25 +505,25 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:6Y-_W8Uh_RU",
-     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
-     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
+     "id": "youtube:NTq6EuRSBW4",
+     "url": "https://www.youtube.com/shorts/NTq6EuRSBW4",
+     "title": "Anthropic + OpenAI's cryptography statement, explained in 3 minutes #shorts #anthropic #openai",
      "channel": "",
-     "views": 8,
+     "views": 180,
      "age_hours": null,
-     "relevance": 0.8,
+     "relevance": 0.6,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:pPbMpNTnkcA",
-     "url": "https://www.youtube.com/shorts/pPbMpNTnkcA",
-     "title": "Anthropic OpenAI and the RSA Situation",
+     "id": "youtube:6Y-_W8Uh_RU",
+     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
+     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
      "channel": "",
-     "views": 8,
+     "views": 133,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.8,
      "velocity": null
     },
     {
@@ -516,7 +533,7 @@
      "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
      "channel": "",
-     "views": 7,
+     "views": 8,
      "age_hours": null,
      "relevance": 0.8,
      "velocity": null
@@ -528,21 +545,9 @@
      "url": "https://www.youtube.com/shorts/7L8F6j0GuSA",
      "title": "Anthropic & OpenAI Cryptography Statement + OpenSSH P-384 #Shorts",
      "channel": "",
-     "views": 3,
+     "views": 4,
      "age_hours": null,
      "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:69VmYlVvTos",
-     "url": "https://www.youtube.com/shorts/69VmYlVvTos",
-     "title": "OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.8,
      "velocity": null
     }
    ],
@@ -550,7 +555,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-06T05:21:46.926Z"
+   "searched_at": "2026-12-06T11:35:38.446Z"
   },
   {
    "first_seen": "2026-12-04T18:39:11.203Z",
@@ -1465,110 +1470,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T09:21:54.901Z"
-  },
-  {
-   "first_seen": "2026-12-03T13:15:32.441Z",
-   "id": "40182140",
-   "ids": [
-    "40182140",
-    "40183316"
-   ],
-   "title": "Nvidia Chips Trained AI for Chinese Satellite Imagery",
-   "url": "https://thedefiant.io/frontier/ai/nvidia-chips-trained-ai-for-chinese-satellite-imagery",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-03 11:28:35",
-   "story_sources": 2,
-   "score_norm": 57,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia's chips trained a Chinese satellite's AI. Iran used it to attack the U.S.",
-     "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html"
-    }
-   ],
-   "queries": [
-    "Nvidia Chips Trained",
-    "nvidia chips trained chinese"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:l9RS2P6UjQg",
-     "url": "https://www.youtube.com/watch?v=l9RS2P6UjQg",
-     "title": "Nvidia AI chips used to train an Iranian-owned Chinese satellite that targeted U.S. bases",
-     "channel": "CNBC Television",
-     "views": 33811,
-     "age_hours": 20,
-     "relevance": 0.71,
-     "velocity": 1691
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1Zd9OaKUd2w",
-     "url": "https://www.youtube.com/watch?v=1Zd9OaKUd2w",
-     "title": "Nvidia Chips Trained AI on Chinese Satellite Used By Iran to Target US Bases 12/3",
-     "channel": "Jay's World 411",
-     "views": 17274,
-     "age_hours": 15,
-     "relevance": 0.86,
-     "velocity": 1152
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CLMEh4UypM4",
-     "url": "https://www.youtube.com/watch?v=CLMEh4UypM4",
-     "title": "NVIDIA CHIPS HELPED TRAIN AI FOR CHINESE SATELLITE NETWORK THAT IRAN USED TO TARGET U.S. BASES",
-     "channel": "Devin",
-     "views": 2866,
-     "age_hours": 10,
-     "relevance": 0.71,
-     "velocity": 287
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:VMuh2HW9COQ",
-     "url": "https://www.youtube.com/watch?v=VMuh2HW9COQ",
-     "title": "12/3/26 • Market Open: Stocks Lower, Nvidia Chips Trained Chinese Satellite, Huang Testifies",
-     "channel": "CNBC Television",
-     "views": 4195,
-     "age_hours": 17,
-     "relevance": 0.71,
-     "velocity": 247
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:m29gZqgOfa4",
-     "url": "https://www.youtube.com/watch?v=m29gZqgOfa4",
-     "title": "Jensen Huang reacts to report of China Nvidia AI chips use tied to Iran satellite targeting US bases",
-     "channel": "USA TODAY",
-     "views": 2717,
-     "age_hours": 12,
-     "relevance": 0.57,
-     "velocity": 226
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:gFgiAwIKyW4",
-     "url": "https://www.youtube.com/watch?v=gFgiAwIKyW4",
-     "title": "🔴 BREAKING: Nvidia Chips Allegedly Trained an Iranian-Owned Chinese Satellite Targeting U.S. Bases",
-     "channel": "Tech Coach Ralph",
-     "views": 69,
-     "age_hours": 5,
-     "relevance": 0.71,
-     "velocity": 14
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-04T08:15:00.801Z"
   },
   {
    "first_seen": "2026-12-04T09:25:56.183Z",
