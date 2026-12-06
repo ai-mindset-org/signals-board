@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:49:37.027Z",
+ "generated_at": "2026-12-06T16:11:02.153Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: openai anthropic found weaknesses",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai anthropic found weaknesses",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-05T20:35:41.329Z",
@@ -586,37 +577,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T13:20:37.268Z"
-  },
-  {
-   "first_seen": "2026-12-04T00:43:09.163Z",
-   "id": "40187425",
-   "ids": [
-    "40187425",
-    "40196097"
-   ],
-   "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
-   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
-   "source_id": "theregister",
-   "published_ts": "2026-12-03 16:00:00",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "devclass",
-     "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
-     "url": "https://www.devclass.com/vms/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312550"
-    }
-   ],
-   "queries": [
-    "VMs Are More Essential Than Ever",
-    "survey data confirms vms"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-04T13:23:46.007Z"
   },
   {
    "first_seen": "2026-12-05T19:49:39.734Z",
