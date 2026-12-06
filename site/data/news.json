@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T17:20:07.433Z",
+ "generated_at": "2026-12-06T17:35:55.824Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,25 +7,117 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Cut Subscription Payouts",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Cut Subscription Payouts",
-   "ok": true
-  },
-  {
-   "source": "youtube: youtube cut subscription payouts",
-   "ok": true
-  },
-  {
-   "source": "tiktok: youtube cut subscription payouts",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
+  {
+   "first_seen": "2026-12-05T20:35:41.329Z",
+   "id": "40228825",
+   "ids": [
+    "40228825",
+    "40228624",
+    "40240619"
+   ],
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source_id": "theverge",
+   "published_ts": "2026-12-05 19:49:32",
+   "story_sources": 3,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+     "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
+    },
+    {
+     "source_id": "engadget",
+     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+    }
+   ],
+   "queries": [
+    "openai anthropic found weaknesses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:p1ED9ZSeQ1k",
+     "url": "https://www.youtube.com/watch?v=p1ED9ZSeQ1k",
+     "title": "OpenAI And Anthropic Just Sounded The Alarm",
+     "channel": "TheAIGRID",
+     "views": 47129,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 5237
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yb838Ec7e0E",
+     "url": "https://www.youtube.com/shorts/yb838Ec7e0E",
+     "title": "Both OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption",
+     "channel": "",
+     "views": 65000,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KEuoek40Qxc",
+     "url": "https://www.youtube.com/shorts/KEuoek40Qxc",
+     "title": "Anthropic and OpenAI Found Encryption Flaws. I Checked Mine",
+     "channel": "",
+     "views": 1200,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dUwkcnkXadw",
+     "url": "https://www.youtube.com/shorts/dUwkcnkXadw",
+     "title": "OpenAI and Anthropic: AI found the cracks",
+     "channel": "",
+     "views": 825,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pDFeziTiWrM",
+     "url": "https://www.youtube.com/shorts/pDFeziTiWrM",
+     "title": "OpenAI and Anthropic Found Encryption Flaws",
+     "channel": "",
+     "views": 521,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WNBcuQuq-ic",
+     "url": "https://www.youtube.com/watch?v=WNBcuQuq-ic",
+     "title": "Anthropic and OpenAI Disclose MASSIVE Internet Security Breakthroughs, Urge Post-Quantum Upgrades",
+     "channel": "Radio",
+     "views": 173,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 12
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-06T14:49:42.371Z"
+  },
   {
    "first_seen": "2026-12-05T19:49:39.734Z",
    "id": "40228414",
@@ -516,109 +608,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T13:20:37.268Z"
-  },
-  {
-   "first_seen": "2026-12-05T20:35:41.329Z",
-   "id": "40228825",
-   "ids": [
-    "40228825",
-    "40228624"
-   ],
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "source_id": "theverge",
-   "published_ts": "2026-12-05 19:49:32",
-   "story_sources": 2,
-   "score_norm": 75,
-   "related_news": [
-    {
-     "source_id": "engadget",
-     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
-    }
-   ],
-   "queries": [
-    "openai anthropic found weaknesses"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:p1ED9ZSeQ1k",
-     "url": "https://www.youtube.com/watch?v=p1ED9ZSeQ1k",
-     "title": "OpenAI And Anthropic Just Sounded The Alarm",
-     "channel": "TheAIGRID",
-     "views": 47129,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 5237
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yb838Ec7e0E",
-     "url": "https://www.youtube.com/shorts/yb838Ec7e0E",
-     "title": "Both OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption",
-     "channel": "",
-     "views": 65000,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KEuoek40Qxc",
-     "url": "https://www.youtube.com/shorts/KEuoek40Qxc",
-     "title": "Anthropic and OpenAI Found Encryption Flaws. I Checked Mine",
-     "channel": "",
-     "views": 1200,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dUwkcnkXadw",
-     "url": "https://www.youtube.com/shorts/dUwkcnkXadw",
-     "title": "OpenAI and Anthropic: AI found the cracks",
-     "channel": "",
-     "views": 825,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:pDFeziTiWrM",
-     "url": "https://www.youtube.com/shorts/pDFeziTiWrM",
-     "title": "OpenAI and Anthropic Found Encryption Flaws",
-     "channel": "",
-     "views": 521,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:WNBcuQuq-ic",
-     "url": "https://www.youtube.com/watch?v=WNBcuQuq-ic",
-     "title": "Anthropic and OpenAI Disclose MASSIVE Internet Security Breakthroughs, Urge Post-Quantum Upgrades",
-     "channel": "Radio",
-     "views": 173,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 12
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-06T14:49:42.371Z"
   },
   {
    "first_seen": "2026-12-05T19:49:39.734Z",
