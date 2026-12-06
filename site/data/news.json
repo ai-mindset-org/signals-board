@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T16:21:02.153Z",
+ "generated_at": "2026-12-06T17:20:07.433Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,110 +7,129 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Cut Subscription Payouts",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Cut Subscription Payouts",
+   "ok": true
+  },
+  {
+   "source": "youtube: youtube cut subscription payouts",
+   "ok": true
+  },
+  {
+   "source": "tiktok: youtube cut subscription payouts",
+   "ok": true
+  }
+ ],
  "stories": [
   {
-   "first_seen": "2026-12-05T20:35:41.329Z",
-   "id": "40228825",
+   "first_seen": "2026-12-05T19:49:39.734Z",
+   "id": "40228414",
    "ids": [
-    "40228825",
-    "40228624"
+    "40228414",
+    "40216194",
+    "40240506"
    ],
-   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
-   "source_id": "theverge",
-   "published_ts": "2026-12-05 19:49:32",
+   "title": "YouTube to Cut Subscription Payouts for Fully AI Music",
+   "url": "https://thedefiant.io/frontier/ai/youtube-to-cut-subscription-payouts-for-fully-ai-music",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-06 17:04:26",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "engadget",
-     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
-     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+     "source_id": "x-techcrunch",
+     "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+     "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     }
    ],
    "queries": [
-    "openai anthropic found weaknesses"
+    "Cut Subscription Payouts",
+    "youtube cut subscription payouts"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:p1ED9ZSeQ1k",
-     "url": "https://www.youtube.com/watch?v=p1ED9ZSeQ1k",
-     "title": "OpenAI And Anthropic Just Sounded The Alarm",
-     "channel": "TheAIGRID",
-     "views": 47129,
-     "age_hours": 9,
+     "id": "youtube:YhvvecSG35c",
+     "url": "https://www.youtube.com/watch?v=YhvvecSG35c",
+     "title": "YouTube Is Targeting AI Music: What You Need To Know",
+     "channel": "MoneOnDaBeat",
+     "views": 6338,
+     "age_hours": 15,
      "relevance": 0.5,
-     "velocity": 5237
+     "velocity": 423
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Jh3oDbH20nI",
+     "url": "https://www.youtube.com/watch?v=Jh3oDbH20nI",
+     "title": "It's Official: YouTube Cuts Fully AI Music From Premium Royalties",
+     "channel": "AI Guerrilla",
+     "views": 5259,
+     "age_hours": 15,
+     "relevance": 0.57,
+     "velocity": 351
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:utjXpyKv1JA",
+     "url": "https://www.youtube.com/watch?v=utjXpyKv1JA",
+     "title": "YouTube Just Cut Fully AI Music Out of Subscription Payouts! EMMA AI Argues",
+     "channel": "AI Creatives Connect",
+     "views": 778,
+     "age_hours": 4,
+     "relevance": 1,
+     "velocity": 195
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:yb838Ec7e0E",
-     "url": "https://www.youtube.com/shorts/yb838Ec7e0E",
-     "title": "Both OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption",
+     "id": "youtube:K2xZee5Ciec",
+     "url": "https://www.youtube.com/shorts/K2xZee5Ciec",
+     "title": "YouTube Cuts Fully AI Tracks Out of Music Subscription Payouts",
      "channel": "",
-     "views": 65000,
+     "views": 756,
      "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KEuoek40Qxc",
-     "url": "https://www.youtube.com/shorts/KEuoek40Qxc",
-     "title": "Anthropic and OpenAI Found Encryption Flaws. I Checked Mine",
-     "channel": "",
-     "views": 1200,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dUwkcnkXadw",
-     "url": "https://www.youtube.com/shorts/dUwkcnkXadw",
-     "title": "OpenAI and Anthropic: AI found the cracks",
-     "channel": "",
-     "views": 825,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:pDFeziTiWrM",
-     "url": "https://www.youtube.com/shorts/pDFeziTiWrM",
-     "title": "OpenAI and Anthropic Found Encryption Flaws",
-     "channel": "",
-     "views": 521,
-     "age_hours": null,
-     "relevance": 0.6,
+     "relevance": 0.86,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:WNBcuQuq-ic",
-     "url": "https://www.youtube.com/watch?v=WNBcuQuq-ic",
-     "title": "Anthropic and OpenAI Disclose MASSIVE Internet Security Breakthroughs, Urge Post-Quantum Upgrades",
-     "channel": "Radio",
-     "views": 173,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 12
+     "id": "youtube:Qcmb_Lmt5Vg",
+     "url": "https://www.youtube.com/watch?v=Qcmb_Lmt5Vg",
+     "title": "YouTube Just Cut AI Music Out of Subscription Royalties — What It Means for AI Creators",
+     "channel": "Kamal Thakulla",
+     "views": 419,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 17
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:q51Zqp_2emc",
+     "url": "https://www.youtube.com/shorts/q51Zqp_2emc",
+     "title": "YouTube Just Cut Fully AI Songs From Subscription Payouts #shorts",
+     "channel": "",
+     "views": 255,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
     }
    ],
    "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-06T14:49:42.371Z"
+   "searched_at": "2026-12-06T17:20:15.267Z"
   },
   {
    "first_seen": "2026-12-03T10:41:45.882Z",
@@ -327,86 +346,6 @@
    "searched_at": "2026-12-05T13:20:30.396Z"
   },
   {
-   "first_seen": "2026-12-05T23:20:15.645Z",
-   "id": "40230690",
-   "ids": [
-    "40230690",
-    "40226937"
-   ],
-   "title": "Quoting Joint statement from OpenAI and Anthropic",
-   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-   "source_id": "simonw",
-   "published_ts": "2026-12-05 18:13:53",
-   "story_sources": 2,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
-    }
-   ],
-   "queries": [
-    "Quoting Joint",
-    "quoting joint openai anthropic"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NTq6EuRSBW4",
-     "url": "https://www.youtube.com/shorts/NTq6EuRSBW4",
-     "title": "Anthropic + OpenAI's cryptography statement, explained in 3 minutes #shorts #anthropic #openai",
-     "channel": "",
-     "views": 180,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:6Y-_W8Uh_RU",
-     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
-     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
-     "channel": "",
-     "views": 133,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Eiq6cBzW59M",
-     "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
-     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:7L8F6j0GuSA",
-     "url": "https://www.youtube.com/shorts/7L8F6j0GuSA",
-     "title": "Anthropic & OpenAI Cryptography Statement + OpenSSH P-384 #Shorts",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-06T11:35:38.446Z"
-  },
-  {
    "first_seen": "2026-12-03T19:51:07.560Z",
    "id": "40191919",
    "ids": [
@@ -579,6 +518,109 @@
    "searched_at": "2026-12-05T13:20:37.268Z"
   },
   {
+   "first_seen": "2026-12-05T20:35:41.329Z",
+   "id": "40228825",
+   "ids": [
+    "40228825",
+    "40228624"
+   ],
+   "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+   "source_id": "theverge",
+   "published_ts": "2026-12-05 19:49:32",
+   "story_sources": 2,
+   "score_norm": 75,
+   "related_news": [
+    {
+     "source_id": "engadget",
+     "title": "OpenAI and Anthropic confirm their models found weaknesses in the internet's encryption",
+     "url": "https://www.engadget.com/2337128/openai-and-anthropic-confirm-their-models-found-weaknesses-in-the-internets-encryption/"
+    }
+   ],
+   "queries": [
+    "openai anthropic found weaknesses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:p1ED9ZSeQ1k",
+     "url": "https://www.youtube.com/watch?v=p1ED9ZSeQ1k",
+     "title": "OpenAI And Anthropic Just Sounded The Alarm",
+     "channel": "TheAIGRID",
+     "views": 47129,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 5237
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yb838Ec7e0E",
+     "url": "https://www.youtube.com/shorts/yb838Ec7e0E",
+     "title": "Both OpenAI and Anthropic confirm unreleased models found weaknesses in internet encryption",
+     "channel": "",
+     "views": 65000,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KEuoek40Qxc",
+     "url": "https://www.youtube.com/shorts/KEuoek40Qxc",
+     "title": "Anthropic and OpenAI Found Encryption Flaws. I Checked Mine",
+     "channel": "",
+     "views": 1200,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dUwkcnkXadw",
+     "url": "https://www.youtube.com/shorts/dUwkcnkXadw",
+     "title": "OpenAI and Anthropic: AI found the cracks",
+     "channel": "",
+     "views": 825,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pDFeziTiWrM",
+     "url": "https://www.youtube.com/shorts/pDFeziTiWrM",
+     "title": "OpenAI and Anthropic Found Encryption Flaws",
+     "channel": "",
+     "views": 521,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WNBcuQuq-ic",
+     "url": "https://www.youtube.com/watch?v=WNBcuQuq-ic",
+     "title": "Anthropic and OpenAI Disclose MASSIVE Internet Security Breakthroughs, Urge Post-Quantum Upgrades",
+     "channel": "Radio",
+     "views": 173,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 12
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-06T14:49:42.371Z"
+  },
+  {
    "first_seen": "2026-12-05T19:49:39.734Z",
    "id": "40228371",
    "ids": [
@@ -681,36 +723,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-06T14:35:33.968Z"
-  },
-  {
-   "first_seen": "2026-12-05T19:49:39.734Z",
-   "id": "40228414",
-   "ids": [
-    "40228414",
-    "40216194"
-   ],
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "source_id": "x-techcrunch",
-   "published_ts": "2026-12-05 18:51:03",
-   "story_sources": 2,
-   "score_norm": 68,
-   "related_news": [
-    {
-     "source_id": "engadget",
-     "title": "YouTube is cutting off AI music from subscription revenue",
-     "url": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/"
-    }
-   ],
-   "queries": [
-    "youtube cutting off fully"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-05T19:49:50.830Z"
   },
   {
    "first_seen": "2026-12-05T10:35:43.401Z",
@@ -919,6 +931,86 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T06:41:18.489Z"
+  },
+  {
+   "first_seen": "2026-12-05T23:20:15.645Z",
+   "id": "40230690",
+   "ids": [
+    "40230690",
+    "40226937"
+   ],
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source_id": "simonw",
+   "published_ts": "2026-12-05 18:13:53",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+     "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    }
+   ],
+   "queries": [
+    "Quoting Joint",
+    "quoting joint openai anthropic"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NTq6EuRSBW4",
+     "url": "https://www.youtube.com/shorts/NTq6EuRSBW4",
+     "title": "Anthropic + OpenAI's cryptography statement, explained in 3 minutes #shorts #anthropic #openai",
+     "channel": "",
+     "views": 180,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6Y-_W8Uh_RU",
+     "url": "https://www.youtube.com/shorts/6Y-_W8Uh_RU",
+     "title": "Anthropic and OpenAI find cryptography weaknesses: joint statement, post-quantum by 2027",
+     "channel": "",
+     "views": 133,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Eiq6cBzW59M",
+     "url": "https://www.youtube.com/shorts/Eiq6cBzW59M",
+     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography #Shorts",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7L8F6j0GuSA",
+     "url": "https://www.youtube.com/shorts/7L8F6j0GuSA",
+     "title": "Anthropic & OpenAI Cryptography Statement + OpenSSH P-384 #Shorts",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-06T11:35:38.446Z"
   },
   {
    "first_seen": "2026-12-04T14:36:29.353Z",
