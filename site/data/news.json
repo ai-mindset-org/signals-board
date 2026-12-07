@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T21:09:59.812Z",
+ "generated_at": "2026-12-07T22:11:06.902Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: nsa ai-powered reuters mulls",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nsa ai-powered reuters mulls",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-07T19:10:09.890Z",
@@ -380,7 +371,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-07 16:13:01",
    "story_sources": 3,
-   "score_norm": 82,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -484,68 +475,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-07T10:12:05.004Z"
-  },
-  {
-   "first_seen": "2026-12-07T02:38:14.938Z",
-   "id": "40245753",
-   "ids": [
-    "40245753",
-    "40243664",
-    "40243807",
-    "40242593",
-    "40249454",
-    "40262576"
-   ],
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source_id": "crypto-cointelegraph",
-   "published_ts": "2026-12-07 00:57:00",
-   "story_sources": 4,
-   "score_norm": 77,
-   "related_news": [
-    {
-     "source_id": "crypto-theblock",
-     "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-     "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
-    },
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "NSA is weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
-    },
-    {
-     "source_id": "hn",
-     "title": "NSA Mulls Curbs on AI Cryptography Research",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
-    }
-   ],
-   "queries": [
-    "nsa ai-powered reuters mulls"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:M0zAN8RGUO4",
-     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
-     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
-     "channel": "RB Tech Brief",
-     "views": 20,
-     "age_hours": 18,
-     "relevance": 0.57,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-07T21:10:03.856Z"
   },
   {
    "first_seen": "2026-12-05T19:49:39.734Z",
@@ -1014,6 +943,63 @@
    "searched_at": "2026-12-06T05:11:20.714Z"
   },
   {
+   "first_seen": "2026-12-07T02:38:14.938Z",
+   "id": "40245753",
+   "ids": [
+    "40245753",
+    "40243664",
+    "40243807",
+    "40242593",
+    "40249454",
+    "40262576"
+   ],
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-07 00:57:00",
+   "story_sources": 3,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "NSA is weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    },
+    {
+     "source_id": "hn",
+     "title": "NSA Mulls Curbs on AI Cryptography Research",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
+    }
+   ],
+   "queries": [
+    "nsa ai-powered reuters mulls"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:M0zAN8RGUO4",
+     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
+     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
+     "channel": "RB Tech Brief",
+     "views": 20,
+     "age_hours": 18,
+     "relevance": 0.57,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T21:10:03.856Z"
+  },
+  {
    "first_seen": "2026-12-05T23:20:15.645Z",
    "id": "40230690",
    "ids": [
@@ -1399,7 +1385,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-07 09:24:16",
    "story_sources": 2,
-   "score_norm": 55,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "in-inc42",
