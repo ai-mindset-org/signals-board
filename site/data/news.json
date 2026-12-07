@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T22:36:15.255Z",
+ "generated_at": "2026-12-07T23:20:12.940Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: california lawmaker wants ban",
+   "source": "youtube: import 484 semi-autonomous google",
    "ok": true
   },
   {
-   "source": "tiktok: california lawmaker wants ban",
+   "source": "tiktok: import 484 semi-autonomous google",
    "ok": true
   }
  ],
@@ -529,6 +529,128 @@
    "searched_at": "2026-12-07T22:36:19.214Z"
   },
   {
+   "first_seen": "2026-12-07T23:20:12.940Z",
+   "id": "40258137",
+   "ids": [
+    "40258137",
+    "40264495"
+   ],
+   "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+   "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+   "source_id": "import-ai",
+   "published_ts": "2026-12-07 14:02:45",
+   "story_sources": 2,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "x-importai-substack",
+     "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+     "url": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai"
+    }
+   ],
+   "queries": [
+    "import 484 semi-autonomous google"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T23:20:16.758Z"
+  },
+  {
+   "first_seen": "2026-12-07T18:14:01.183Z",
+   "id": "40256564",
+   "ids": [
+    "40256564",
+    "40258990"
+   ],
+   "title": "Google Doubles Standard API Token Prices for Gemini Carbon and Argon",
+   "url": "https://thedefiant.io/frontier/ai/google-doubles-standard-api-token-prices-for-gemini-carbon-and-argon",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-07 15:52:21",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Google doubles Gemini 4 Carbon and Argon API prices as launch discounts end",
+     "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
+    }
+   ],
+   "queries": [
+    "Google Doubles Standard API Token Prices",
+    "google doubles standard api"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:NL0yDYXAQ0E",
+     "url": "https://www.youtube.com/watch?v=NL0yDYXAQ0E",
+     "title": "GEMINI 4 ARGON IS WEIRD...",
+     "channel": "@WesRoth",
+     "views": 269000,
+     "age_hours": 1307.4404572222222,
+     "relevance": 0.67,
+     "velocity": 206
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:LWxX6vvHfrc",
+     "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc",
+     "title": "Gemini 4 Argon Is Not What I Expected",
+     "channel": "@TwoMinutePapers",
+     "views": 239000,
+     "age_hours": 1163.4088225,
+     "relevance": 0.5,
+     "velocity": 205
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:M8iqahFogtA",
+     "url": "https://www.youtube.com/watch?v=M8iqahFogtA",
+     "title": "Google just went FRONTIER (Gemini 4 Argon)",
+     "channel": "@matthew_berman",
+     "views": 108000,
+     "age_hours": 1307.4306033333332,
+     "relevance": 0.6,
+     "velocity": 83
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Zr8YEooutHY",
+     "url": "https://www.youtube.com/watch?v=Zr8YEooutHY",
+     "title": "Gemini 4 Argon API Price Doubles, Retires Dec 15",
+     "channel": "Elias Bounenni",
+     "views": 7,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:MUsWTKUVg-A",
+     "url": "https://www.youtube.com/shorts/MUsWTKUVg-A",
+     "title": "Gemini API prices just doubled. Here's the fix",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-07T18:14:09.296Z"
+  },
+  {
    "first_seen": "2026-12-05T19:49:39.734Z",
    "id": "40228371",
    "ids": [
@@ -665,98 +787,6 @@
   },
   {
    "first_seen": "2026-12-07T18:14:01.183Z",
-   "id": "40256564",
-   "ids": [
-    "40256564",
-    "40258990"
-   ],
-   "title": "Google Doubles Standard API Token Prices for Gemini Carbon and Argon",
-   "url": "https://thedefiant.io/frontier/ai/google-doubles-standard-api-token-prices-for-gemini-carbon-and-argon",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-07 15:52:21",
-   "story_sources": 2,
-   "score_norm": 68,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Google doubles Gemini 4 Carbon and Argon API prices as launch discounts end",
-     "url": "https://thenextweb.com/news/gemini-api-prices-double-carbon-argon-flash"
-    }
-   ],
-   "queries": [
-    "Google Doubles Standard API Token Prices",
-    "google doubles standard api"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:NL0yDYXAQ0E",
-     "url": "https://www.youtube.com/watch?v=NL0yDYXAQ0E",
-     "title": "GEMINI 4 ARGON IS WEIRD...",
-     "channel": "@WesRoth",
-     "views": 269000,
-     "age_hours": 1307.4404572222222,
-     "relevance": 0.67,
-     "velocity": 206
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:LWxX6vvHfrc",
-     "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc",
-     "title": "Gemini 4 Argon Is Not What I Expected",
-     "channel": "@TwoMinutePapers",
-     "views": 239000,
-     "age_hours": 1163.4088225,
-     "relevance": 0.5,
-     "velocity": 205
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:M8iqahFogtA",
-     "url": "https://www.youtube.com/watch?v=M8iqahFogtA",
-     "title": "Google just went FRONTIER (Gemini 4 Argon)",
-     "channel": "@matthew_berman",
-     "views": 108000,
-     "age_hours": 1307.4306033333332,
-     "relevance": 0.6,
-     "velocity": 83
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Zr8YEooutHY",
-     "url": "https://www.youtube.com/watch?v=Zr8YEooutHY",
-     "title": "Gemini 4 Argon API Price Doubles, Retires Dec 15",
-     "channel": "Elias Bounenni",
-     "views": 7,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:MUsWTKUVg-A",
-     "url": "https://www.youtube.com/shorts/MUsWTKUVg-A",
-     "title": "Gemini API prices just doubled. Here's the fix",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-07T18:14:09.296Z"
-  },
-  {
-   "first_seen": "2026-12-07T18:14:01.183Z",
    "id": "40258018",
    "ids": [
     "40258018",
@@ -890,6 +920,58 @@
    "searched_at": "2026-12-07T18:39:04.012Z"
   },
   {
+   "first_seen": "2026-12-07T02:38:14.938Z",
+   "id": "40245753",
+   "ids": [
+    "40245753",
+    "40243664",
+    "40243807",
+    "40242593",
+    "40249454",
+    "40262576"
+   ],
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-07 00:57:00",
+   "story_sources": 3,
+   "score_norm": 65,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "NSA is weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+    }
+   ],
+   "queries": [
+    "nsa ai-powered reuters mulls"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:M0zAN8RGUO4",
+     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
+     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
+     "channel": "RB Tech Brief",
+     "views": 20,
+     "age_hours": 18,
+     "relevance": 0.57,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T21:10:03.856Z"
+  },
+  {
    "first_seen": "2026-12-05T10:35:43.401Z",
    "id": "40222343",
    "ids": [
@@ -993,58 +1075,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T05:11:20.714Z"
-  },
-  {
-   "first_seen": "2026-12-07T02:38:14.938Z",
-   "id": "40245753",
-   "ids": [
-    "40245753",
-    "40243664",
-    "40243807",
-    "40242593",
-    "40249454",
-    "40262576"
-   ],
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source_id": "crypto-cointelegraph",
-   "published_ts": "2026-12-07 00:57:00",
-   "story_sources": 3,
-   "score_norm": 64,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "NSA is weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
-    }
-   ],
-   "queries": [
-    "nsa ai-powered reuters mulls"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:M0zAN8RGUO4",
-     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
-     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
-     "channel": "RB Tech Brief",
-     "views": 20,
-     "age_hours": 18,
-     "relevance": 0.57,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-07T21:10:03.856Z"
   },
   {
    "first_seen": "2026-12-05T23:20:15.645Z",
@@ -1274,6 +1304,36 @@
    "searched_at": "2026-12-07T19:10:25.531Z"
   },
   {
+   "first_seen": "2026-12-07T11:36:15.512Z",
+   "id": "40249860",
+   "ids": [
+    "40249860",
+    "40251425"
+   ],
+   "title": "Lenskart invests in AI customer engagement startup Comify",
+   "url": "https://www.techinasia.com/news/lenskart-invests-in-ai-customer-engagement-startup-comify",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-07 09:24:16",
+   "story_sources": 2,
+   "score_norm": 57,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
+    }
+   ],
+   "queries": [
+    "lenskart comify invests ai"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T17:49:31.313Z"
+  },
+  {
    "first_seen": "2026-12-06T21:20:14.017Z",
    "id": "40242846",
    "ids": [
@@ -1419,36 +1479,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T09:21:54.901Z"
-  },
-  {
-   "first_seen": "2026-12-07T11:36:15.512Z",
-   "id": "40249860",
-   "ids": [
-    "40249860",
-    "40251425"
-   ],
-   "title": "Lenskart invests in AI customer engagement startup Comify",
-   "url": "https://www.techinasia.com/news/lenskart-invests-in-ai-customer-engagement-startup-comify",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-07 09:24:16",
-   "story_sources": 2,
-   "score_norm": 56,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
-     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
-    }
-   ],
-   "queries": [
-    "lenskart comify invests ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-07T17:49:31.313Z"
   },
   {
    "first_seen": "2026-12-07T12:40:17.690Z",
