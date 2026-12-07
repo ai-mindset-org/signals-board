@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T06:27:15.705Z",
+ "generated_at": "2026-12-07T06:54:06.338Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Linkpost The NSA's",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Linkpost The NSA's",
+   "ok": true
+  },
+  {
+   "source": "youtube: nsa linkpost secret scramble",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nsa linkpost secret scramble",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-07T02:38:14.938Z",
@@ -315,7 +332,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-06 19:11:59",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "x-dailyai",
@@ -1370,6 +1387,37 @@
    "searched_at": "2026-12-06T07:21:40.951Z"
   },
   {
+   "first_seen": "2026-12-06T17:49:25.991Z",
+   "id": "40240775",
+   "ids": [
+    "40240775",
+    "40240882"
+   ],
+   "title": "[Linkpost] The NSA's secret scramble to slow down AI",
+   "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-06 17:20:25",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "The NSA's scramble to slow down AI",
+     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+    }
+   ],
+   "queries": [
+    "Linkpost The NSA's",
+    "nsa linkpost secret scramble"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T06:54:13.675Z"
+  },
+  {
    "first_seen": "2026-12-06T19:20:05.134Z",
    "id": "40241974",
    "ids": [
@@ -1398,37 +1446,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-07T01:39:37.063Z"
-  },
-  {
-   "first_seen": "2026-12-06T17:49:25.991Z",
-   "id": "40240775",
-   "ids": [
-    "40240775",
-    "40240882"
-   ],
-   "title": "[Linkpost] The NSA's secret scramble to slow down AI",
-   "url": "https://www.lesswrong.com/posts/8YLBJRg7iJGcwGXb3/linkpost-the-nsa-s-secret-scramble-to-slow-down-ai",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-06 17:20:25",
-   "story_sources": 2,
-   "score_norm": 47,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "The NSA's scramble to slow down AI",
-     "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
-    }
-   ],
-   "queries": [
-    "Linkpost The NSA's",
-    "nsa linkpost secret scramble"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-07T00:30:45.780Z"
   },
   {
    "first_seen": "2026-12-05T20:35:41.329Z",
