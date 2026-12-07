@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T03:39:39.836Z",
+ "generated_at": "2026-12-07T05:13:46.648Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: apple store could build",
-   "ok": true
-  },
-  {
-   "source": "tiktok: apple store could build",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-07T02:38:14.938Z",
@@ -324,7 +315,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-06 19:11:59",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "x-dailyai",
@@ -1433,7 +1424,7 @@
    "source_id": "eu-t3n",
    "published_ts": "2026-12-06 18:03:42",
    "story_sources": 2,
-   "score_norm": 46,
+   "score_norm": 47,
    "related_news": [
     {
      "source_id": "eu-golem",
@@ -1463,7 +1454,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-06 17:20:25",
    "story_sources": 2,
-   "score_norm": 46,
+   "score_norm": 47,
    "related_news": [
     {
      "source_id": "hn",
@@ -1491,17 +1482,17 @@
     "40240619",
     "40237718"
    ],
-   "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
-   "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-12-06 11:37:58",
+   "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+   "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-06 07:40:00",
    "story_sources": 2,
-   "score_norm": 42,
+   "score_norm": 43,
    "related_news": [
     {
-     "source_id": "crypto-cointelegraph",
-     "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-     "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+     "source_id": "crypto-decrypt",
+     "title": "AI-Found Cryptography Weaknesses Not an 'Immediate Threat,' Say Anthropic and OpenAI",
+     "url": "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai"
     }
    ],
    "queries": [
