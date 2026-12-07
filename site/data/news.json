@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T18:27:59.665Z",
+ "generated_at": "2026-12-07T18:38:59.762Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: polish viktor 100m 2bn",
+   "ok": true
+  },
+  {
+   "source": "tiktok: polish viktor 100m 2bn",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-07T17:20:51.173Z",
@@ -731,6 +740,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-07T10:12:05.004Z"
+  },
+  {
+   "first_seen": "2026-12-07T18:38:59.762Z",
+   "id": "40257962",
+   "ids": [
+    "40257962",
+    "40259917"
+   ],
+   "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
+   "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-07 16:59:47",
+   "story_sources": 2,
+   "score_norm": 79,
+   "related_news": [
+    {
+     "source_id": "eu-sifted",
+     "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
+     "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
+    }
+   ],
+   "queries": [
+    "polish viktor 100m 2bn"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T18:39:04.012Z"
   },
   {
    "first_seen": "2026-12-05T19:49:39.734Z",
