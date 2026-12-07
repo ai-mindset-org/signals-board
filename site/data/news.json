@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T15:49:39.371Z",
+ "generated_at": "2026-12-07T17:20:51.173Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,123 +9,72 @@
  },
  "search_report": [
   {
-   "source": "youtube: apple store bloomberg weighs",
+   "source": "youtube: Alice Huang",
    "ok": true
   },
   {
-   "source": "tiktok: apple store bloomberg weighs",
+   "source": "tiktok: Alice Huang",
+   "ok": true
+  },
+  {
+   "source": "youtube: doj alice huang cbs",
+   "ok": true
+  },
+  {
+   "source": "tiktok: doj alice huang cbs",
    "ok": true
   }
  ],
  "stories": [
   {
-   "first_seen": "2026-12-06T21:20:14.017Z",
-   "id": "40242846",
+   "first_seen": "2026-12-07T17:20:51.173Z",
+   "id": "40258285",
    "ids": [
-    "40242846",
-    "40242995",
-    "40253676"
+    "40258285",
+    "40245227",
+    "40246068"
    ],
-   "title": "Apple weighs an App Store for AI agents, Bloomberg reports",
-   "url": "https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg",
+   "title": "DOJ is investigating Alice Huang as a possible foreign agent, CBS reports",
+   "url": "https://thenextweb.com/news/alice-huang-doj-foreign-agent-probe-cbs",
    "source_id": "eu-tnw",
-   "published_ts": "2026-12-07 13:36:08",
+   "published_ts": "2026-12-07 16:13:01",
    "story_sources": 3,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "theverge",
-     "title": "Apple could build an App Store for AI agents",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+     "source_id": "x-thedefiant-io",
+     "title": "DOJ Probes Alice Huang Over Foreign Agent Laws: CBS",
+     "url": "https://thedefiant.io/frontier/regulation/doj-probes-alice-huang-over-foreign-agent-laws-cbs"
     },
     {
-     "source_id": "x-dailyai",
-     "title": "Apple weighs an App Store for AI agents to protect its cut",
-     "url": "https://dailyai.com/2026/12/apple-weighs-an-app-store-for-ai-agents-to-protect-its-cut/"
+     "source_id": "hn",
+     "title": "DOJ now investigating Alice Huang for potential foreign agent violations",
+     "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/"
     }
    ],
    "queries": [
-    "apple store bloomberg weighs"
+    "Alice Huang",
+    "doj alice huang cbs"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:n_BbdiqPj6w",
-     "url": "https://www.youtube.com/watch?v=n_BbdiqPj6w",
-     "title": "Apple's $40B Trap: Why iOS Needs an App Store for AI Agents",
-     "channel": "Twig AI",
-     "views": 45,
-     "age_hours": 7,
+     "id": "youtube:684xzAI7wOE",
+     "url": "https://www.youtube.com/watch?v=684xzAI7wOE",
+     "title": "FBI Investigating Alice Huang, CBS Reports — What It Means for Nvidia",
+     "channel": "Patient Hunter",
+     "views": 200,
+     "age_hours": 5,
      "relevance": 0.63,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JIFv5ZWuDic",
-     "url": "https://www.youtube.com/watch?v=JIFv5ZWuDic",
-     "title": "Bloomberg: Apple eyes App Store for AI agents #Shorts",
-     "channel": "CANAL MUTUO",
-     "views": 33,
-     "age_hours": 20,
-     "relevance": 0.75,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:yP4gY0D5GjY",
-     "url": "https://www.youtube.com/watch?v=yP4gY0D5GjY",
-     "title": "Apple's AI Agent App Store? | AI in Plain Words",
-     "channel": "AI Explained Simply",
-     "views": 5,
-     "age_hours": 5,
-     "relevance": 0.57,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bYNw8mX_Gkw",
-     "url": "https://www.youtube.com/watch?v=bYNw8mX_Gkw",
-     "title": "Apple May Build an App Store for AI Agents 🍎🤖",
-     "channel": "Neural Daily",
-     "views": 5,
-     "age_hours": 5,
-     "relevance": 0.71,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:uD9i1Gxb5SM",
-     "url": "https://www.youtube.com/watch?v=uD9i1Gxb5SM",
-     "title": "Apple Is Reportedly Weighing an App Store for AI Agents. Why?",
-     "channel": "TechDelta",
-     "views": 2,
-     "age_hours": 8,
-     "relevance": 0.71,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2mzdr7R3Olg",
-     "url": "https://www.youtube.com/watch?v=2mzdr7R3Olg",
-     "title": "Bloomberg: Apple weighs an App Store for AI agents #Shorts",
-     "channel": "Mutuo Channel",
-     "views": 3,
-     "age_hours": 7,
-     "relevance": 0.88,
-     "velocity": 0
+     "velocity": 40
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-07T15:49:43.989Z"
+   "searched_at": "2026-12-07T17:20:58.910Z"
   },
   {
    "first_seen": "2026-12-05T19:49:39.734Z",
@@ -233,67 +182,6 @@
    "searched_at": "2026-12-06T17:20:15.267Z"
   },
   {
-   "first_seen": "2026-12-07T02:38:14.938Z",
-   "id": "40245753",
-   "ids": [
-    "40245753",
-    "40243664",
-    "40243807",
-    "40242593",
-    "40249454"
-   ],
-   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
-   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source_id": "crypto-cointelegraph",
-   "published_ts": "2026-12-07 00:57:00",
-   "story_sources": 4,
-   "score_norm": 95,
-   "related_news": [
-    {
-     "source_id": "crypto-theblock",
-     "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
-     "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
-    },
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "NSA Mulls Curbs on AI Cryptography Research",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
-    },
-    {
-     "source_id": "hn",
-     "title": "NSA weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
-    }
-   ],
-   "queries": [
-    "nsa ai-powered reuters mulls"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:M0zAN8RGUO4",
-     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
-     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
-     "channel": "RB Tech Brief",
-     "views": 8,
-     "age_hours": 12,
-     "relevance": 0.57,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-07T14:49:25.025Z"
-  },
-  {
    "first_seen": "2026-12-05T00:28:25.477Z",
    "id": "40216572",
    "ids": [
@@ -396,6 +284,176 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T06:41:14.961Z"
+  },
+  {
+   "first_seen": "2026-12-06T21:20:14.017Z",
+   "id": "40242846",
+   "ids": [
+    "40242846",
+    "40242995",
+    "40253676"
+   ],
+   "title": "Apple weighs an App Store for AI agents, Bloomberg reports",
+   "url": "https://thenextweb.com/news/apple-app-store-ai-agents-bloomberg",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-07 13:36:08",
+   "story_sources": 3,
+   "score_norm": 92,
+   "related_news": [
+    {
+     "source_id": "theverge",
+     "title": "Apple could build an App Store for AI agents",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+     "source_id": "x-dailyai",
+     "title": "Apple weighs an App Store for AI agents to protect its cut",
+     "url": "https://dailyai.com/2026/12/apple-weighs-an-app-store-for-ai-agents-to-protect-its-cut/"
+    }
+   ],
+   "queries": [
+    "apple store bloomberg weighs"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:n_BbdiqPj6w",
+     "url": "https://www.youtube.com/watch?v=n_BbdiqPj6w",
+     "title": "Apple's $40B Trap: Why iOS Needs an App Store for AI Agents",
+     "channel": "Twig AI",
+     "views": 45,
+     "age_hours": 7,
+     "relevance": 0.63,
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JIFv5ZWuDic",
+     "url": "https://www.youtube.com/watch?v=JIFv5ZWuDic",
+     "title": "Bloomberg: Apple eyes App Store for AI agents #Shorts",
+     "channel": "CANAL MUTUO",
+     "views": 33,
+     "age_hours": 20,
+     "relevance": 0.75,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yP4gY0D5GjY",
+     "url": "https://www.youtube.com/watch?v=yP4gY0D5GjY",
+     "title": "Apple's AI Agent App Store? | AI in Plain Words",
+     "channel": "AI Explained Simply",
+     "views": 5,
+     "age_hours": 5,
+     "relevance": 0.57,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bYNw8mX_Gkw",
+     "url": "https://www.youtube.com/watch?v=bYNw8mX_Gkw",
+     "title": "Apple May Build an App Store for AI Agents 🍎🤖",
+     "channel": "Neural Daily",
+     "views": 5,
+     "age_hours": 5,
+     "relevance": 0.71,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:uD9i1Gxb5SM",
+     "url": "https://www.youtube.com/watch?v=uD9i1Gxb5SM",
+     "title": "Apple Is Reportedly Weighing an App Store for AI Agents. Why?",
+     "channel": "TechDelta",
+     "views": 2,
+     "age_hours": 8,
+     "relevance": 0.71,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2mzdr7R3Olg",
+     "url": "https://www.youtube.com/watch?v=2mzdr7R3Olg",
+     "title": "Bloomberg: Apple weighs an App Store for AI agents #Shorts",
+     "channel": "Mutuo Channel",
+     "views": 3,
+     "age_hours": 7,
+     "relevance": 0.88,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T15:49:43.989Z"
+  },
+  {
+   "first_seen": "2026-12-07T02:38:14.938Z",
+   "id": "40245753",
+   "ids": [
+    "40245753",
+    "40243664",
+    "40243807",
+    "40242593",
+    "40249454"
+   ],
+   "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+   "url": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-07 00:57:00",
+   "story_sources": 4,
+   "score_norm": 89,
+   "related_news": [
+    {
+     "source_id": "crypto-theblock",
+     "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+     "url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823"
+    },
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "NSA Mulls Curbs on AI Cryptography Research",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-backed-cryptography-work-reuters-says"
+    },
+    {
+     "source_id": "hn",
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/"
+    }
+   ],
+   "queries": [
+    "nsa ai-powered reuters mulls"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:M0zAN8RGUO4",
+     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
+     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
+     "channel": "RB Tech Brief",
+     "views": 8,
+     "age_hours": 12,
+     "relevance": 0.57,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T14:49:25.025Z"
   },
   {
    "first_seen": "2026-12-05T07:11:17.586Z",
@@ -564,140 +622,6 @@
    "searched_at": "2026-12-05T13:20:37.268Z"
   },
   {
-   "first_seen": "2026-12-07T12:49:52.289Z",
-   "id": "40252709",
-   "ids": [
-    "40252709",
-    "40247253"
-   ],
-   "title": "Anthropic’s Dario Amodei backs a global AI pause, but only if China joins",
-   "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-07 12:39:59",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
-     "url": "https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins"
-    }
-   ],
-   "queries": [
-    "Anthropic’s Dario Amodei",
-    "anthropic dario amodei china"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:1BF0TOqHgU4",
-     "url": "https://www.youtube.com/shorts/1BF0TOqHgU4",
-     "title": "Stop Selling AI Chips to China? Dario Amodei at Davos",
-     "channel": "",
-     "views": 430,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Zq9tRW7-DIM",
-     "url": "https://www.youtube.com/shorts/Zq9tRW7-DIM",
-     "title": "Anthropic's CEO Would Back an AI Pause, Only With China #shorts",
-     "channel": "",
-     "views": 152,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LjP07YP-6LI",
-     "url": "https://www.youtube.com/shorts/LjP07YP-6LI",
-     "title": "Anthropic CEO Dario Amodei Backs Global AI Pause if China Joins",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.91,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:p1SkrNtmWFs",
-     "url": "https://www.youtube.com/shorts/p1SkrNtmWFs",
-     "title": "Anthropic Just Hit PAUSE on Its Next AI",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZlGCLVLLU1U",
-     "url": "https://www.youtube.com/shorts/ZlGCLVLLU1U",
-     "title": "Dario Amodei backs a global AI pause, but not going alone",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-VZKk6Bmjwg",
-     "url": "https://www.youtube.com/shorts/-VZKk6Bmjwg",
-     "title": "Anthropic CEO: No AI Pause Without China",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-07T12:49:59.995Z"
-  },
-  {
-   "first_seen": "2026-12-07T11:36:15.512Z",
-   "id": "40249860",
-   "ids": [
-    "40249860",
-    "40251425"
-   ],
-   "title": "Lenskart invests in AI customer engagement startup Comify",
-   "url": "https://www.techinasia.com/news/lenskart-invests-in-ai-customer-engagement-startup-comify",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-07 09:24:16",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
-     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
-    }
-   ],
-   "queries": [
-    "lenskart comify invests ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-07T11:36:19.521Z"
-  },
-  {
    "first_seen": "2026-12-05T19:49:39.734Z",
    "id": "40228371",
    "ids": [
@@ -802,73 +726,86 @@
    "searched_at": "2026-12-06T14:35:33.968Z"
   },
   {
-   "first_seen": "2026-12-07T12:40:17.690Z",
-   "id": "40252360",
+   "first_seen": "2026-12-07T12:49:52.289Z",
+   "id": "40252709",
    "ids": [
-    "40252360",
-    "40245070"
+    "40252709",
+    "40247253"
    ],
-   "title": "Vibe-coding startup Anything shuts down its AI app builder",
-   "url": "https://dailyai.com/2026/12/vibe-coding-startup-anything-shuts-down-its-ai-app-builder/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-07 09:02:07",
+   "title": "Anthropic’s Dario Amodei backs a global AI pause, but only if China joins",
+   "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-07 12:39:59",
    "story_sources": 2,
-   "score_norm": 66,
+   "score_norm": 67,
    "related_news": [
     {
-     "source_id": "x-techcrunch",
-     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+     "source_id": "x-thedefiant-io",
+     "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
+     "url": "https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins"
     }
    ],
    "queries": [
-    "vibe-coding anything startup shuts"
+    "Anthropic’s Dario Amodei",
+    "anthropic dario amodei china"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:cNRSNvz5A_A",
-     "url": "https://www.youtube.com/shorts/cNRSNvz5A_A",
-     "title": "The $100M Vibe-Coding Startup Is Shutting Down Its App Builder",
+     "id": "youtube:1BF0TOqHgU4",
+     "url": "https://www.youtube.com/shorts/1BF0TOqHgU4",
+     "title": "Stop Selling AI Chips to China? Dario Amodei at Davos",
      "channel": "",
-     "views": 70,
+     "views": 430,
      "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:g-cf6ergpRU",
-     "url": "https://www.youtube.com/watch?v=g-cf6ergpRU",
-     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-     "channel": "Everything For AI",
-     "views": 1,
-     "age_hours": 0.6666666666666666,
-     "relevance": 1,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:f6Q38Yt3xoc",
-     "url": "https://www.youtube.com/shorts/f6Q38Yt3xoc",
-     "title": "Vibe-Coding Startup Anything Shuts Down Its AI App Builder!",
-     "channel": "",
-     "views": 32,
-     "age_hours": null,
-     "relevance": 1,
+     "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:nG---2AnZF4",
-     "url": "https://www.youtube.com/shorts/nG---2AnZF4",
-     "title": "Vibe-coding startup Anything s #Shorts #AI #Vibecoding",
+     "id": "youtube:Zq9tRW7-DIM",
+     "url": "https://www.youtube.com/shorts/Zq9tRW7-DIM",
+     "title": "Anthropic's CEO Would Back an AI Pause, Only With China #shorts",
      "channel": "",
-     "views": 26,
+     "views": 152,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LjP07YP-6LI",
+     "url": "https://www.youtube.com/shorts/LjP07YP-6LI",
+     "title": "Anthropic CEO Dario Amodei Backs Global AI Pause if China Joins",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.91,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p1SkrNtmWFs",
+     "url": "https://www.youtube.com/shorts/p1SkrNtmWFs",
+     "title": "Anthropic Just Hit PAUSE on Its Next AI",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZlGCLVLLU1U",
+     "url": "https://www.youtube.com/shorts/ZlGCLVLLU1U",
+     "title": "Dario Amodei backs a global AI pause, but not going alone",
+     "channel": "",
+     "views": 4,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -876,25 +813,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:Rh4DJ1dvweg",
-     "url": "https://www.youtube.com/shorts/Rh4DJ1dvweg",
-     "title": "Vibe-Coding Startup Worth $100M Just Shut Down Its App Builder",
+     "id": "youtube:-VZKk6Bmjwg",
+     "url": "https://www.youtube.com/shorts/-VZKk6Bmjwg",
+     "title": "Anthropic CEO: No AI Pause Without China",
      "channel": "",
-     "views": 5,
+     "views": 1,
      "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:X8hZ9uEOics",
-     "url": "https://www.youtube.com/watch?v=X8hZ9uEOics",
-     "title": "Vibe-coding startup Anything shuts down its AI app & Today's Tech Highlights",
-     "channel": "SparkMind Explains",
-     "views": 0,
-     "age_hours": 0.16666666666666666,
-     "relevance": 0.88,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -902,7 +827,37 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-07T12:40:21.854Z"
+   "searched_at": "2026-12-07T12:49:59.995Z"
+  },
+  {
+   "first_seen": "2026-12-07T11:36:15.512Z",
+   "id": "40249860",
+   "ids": [
+    "40249860",
+    "40251425"
+   ],
+   "title": "Lenskart invests in AI customer engagement startup Comify",
+   "url": "https://www.techinasia.com/news/lenskart-invests-in-ai-customer-engagement-startup-comify",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-07 09:24:16",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
+    }
+   ],
+   "queries": [
+    "lenskart comify invests ai"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T11:36:19.521Z"
   },
   {
    "first_seen": "2026-12-05T10:35:43.401Z",
@@ -1090,6 +1045,109 @@
    "searched_at": "2026-12-06T11:35:38.446Z"
   },
   {
+   "first_seen": "2026-12-07T12:40:17.690Z",
+   "id": "40252360",
+   "ids": [
+    "40252360",
+    "40245070"
+   ],
+   "title": "Vibe-coding startup Anything shuts down its AI app builder",
+   "url": "https://dailyai.com/2026/12/vibe-coding-startup-anything-shuts-down-its-ai-app-builder/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-07 09:02:07",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "x-techcrunch",
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+   ],
+   "queries": [
+    "vibe-coding anything startup shuts"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cNRSNvz5A_A",
+     "url": "https://www.youtube.com/shorts/cNRSNvz5A_A",
+     "title": "The $100M Vibe-Coding Startup Is Shutting Down Its App Builder",
+     "channel": "",
+     "views": 70,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:g-cf6ergpRU",
+     "url": "https://www.youtube.com/watch?v=g-cf6ergpRU",
+     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+     "channel": "Everything For AI",
+     "views": 1,
+     "age_hours": 0.6666666666666666,
+     "relevance": 1,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:f6Q38Yt3xoc",
+     "url": "https://www.youtube.com/shorts/f6Q38Yt3xoc",
+     "title": "Vibe-Coding Startup Anything Shuts Down Its AI App Builder!",
+     "channel": "",
+     "views": 32,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nG---2AnZF4",
+     "url": "https://www.youtube.com/shorts/nG---2AnZF4",
+     "title": "Vibe-coding startup Anything s #Shorts #AI #Vibecoding",
+     "channel": "",
+     "views": 26,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Rh4DJ1dvweg",
+     "url": "https://www.youtube.com/shorts/Rh4DJ1dvweg",
+     "title": "Vibe-Coding Startup Worth $100M Just Shut Down Its App Builder",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:X8hZ9uEOics",
+     "url": "https://www.youtube.com/watch?v=X8hZ9uEOics",
+     "title": "Vibe-coding startup Anything shuts down its AI app & Today's Tech Highlights",
+     "channel": "SparkMind Explains",
+     "views": 0,
+     "age_hours": 0.16666666666666666,
+     "relevance": 0.88,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T12:40:21.854Z"
+  },
+  {
    "first_seen": "2026-12-06T08:49:13.228Z",
    "id": "40235428",
    "ids": [
@@ -1133,50 +1191,6 @@
    "searched_at": "2026-12-06T08:49:20.774Z"
   },
   {
-   "first_seen": "2026-12-07T14:12:13.947Z",
-   "id": "40248787",
-   "ids": [
-    "40248787",
-    "40253666"
-   ],
-   "title": "HCLTech Plans $500 Mn Fund For AI, Deeptech Startups: Report",
-   "url": "https://inc42.com/buzz/hcltech-plans-500-mn-fund-for-ai-deeptech-startups-report/",
-   "source_id": "in-inc42",
-   "published_ts": "2026-12-07 06:17:17",
-   "story_sources": 2,
-   "score_norm": 57,
-   "related_news": [
-    {
-     "source_id": "in-techgenyz",
-     "title": "HCLTech Reportedly Plans $500 Million AI Fund for Deeptech Startups in India",
-     "url": "https://techgenyz.com/business/hcltech-500m-ai-deeptech-startup-fund/"
-    }
-   ],
-   "queries": [
-    "HCLTech Plans 500 Mn Fund For",
-    "hcltech plans 500 mn"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:-f3EawBo1pA",
-     "url": "https://www.youtube.com/watch?v=-f3EawBo1pA",
-     "title": "HCLTech $500 Million AI Fund? #Shorts",
-     "channel": "DevTech Services",
-     "views": 24,
-     "age_hours": 2,
-     "relevance": 0.67,
-     "velocity": 12
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-07T14:12:21.209Z"
-  },
-  {
    "first_seen": "2026-12-05T21:09:19.782Z",
    "id": "40229230",
    "ids": [
@@ -1218,6 +1232,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T09:21:54.901Z"
+  },
+  {
+   "first_seen": "2026-12-07T14:12:13.947Z",
+   "id": "40248787",
+   "ids": [
+    "40248787",
+    "40253666"
+   ],
+   "title": "HCLTech Plans $500 Mn Fund For AI, Deeptech Startups: Report",
+   "url": "https://inc42.com/buzz/hcltech-plans-500-mn-fund-for-ai-deeptech-startups-report/",
+   "source_id": "in-inc42",
+   "published_ts": "2026-12-07 06:17:17",
+   "story_sources": 2,
+   "score_norm": 53,
+   "related_news": [
+    {
+     "source_id": "in-techgenyz",
+     "title": "HCLTech Reportedly Plans $500 Million AI Fund for Deeptech Startups in India",
+     "url": "https://techgenyz.com/business/hcltech-500m-ai-deeptech-startup-fund/"
+    }
+   ],
+   "queries": [
+    "HCLTech Plans 500 Mn Fund For",
+    "hcltech plans 500 mn"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-f3EawBo1pA",
+     "url": "https://www.youtube.com/watch?v=-f3EawBo1pA",
+     "title": "HCLTech $500 Million AI Fund? #Shorts",
+     "channel": "DevTech Services",
+     "views": 24,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 12
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T14:12:21.209Z"
   },
   {
    "first_seen": "2026-12-06T01:12:56.368Z",
