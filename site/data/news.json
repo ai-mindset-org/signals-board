@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:11:32.641Z",
+ "generated_at": "2026-12-07T11:36:15.512Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: lenskart comify invests ai",
+   "ok": true
+  },
+  {
+   "source": "tiktok: lenskart comify invests ai",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-07T02:38:14.938Z",
@@ -321,7 +330,7 @@
    "source_id": "simonw",
    "published_ts": "2026-12-07 05:33:18",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "hn",
@@ -444,6 +453,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-05T13:20:37.268Z"
+  },
+  {
+   "first_seen": "2026-12-07T11:36:15.512Z",
+   "id": "40249860",
+   "ids": [
+    "40249860",
+    "40251425"
+   ],
+   "title": "Lenskart invests in AI customer engagement startup Comify",
+   "url": "https://www.techinasia.com/news/lenskart-invests-in-ai-customer-engagement-startup-comify",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-07 09:24:16",
+   "story_sources": 2,
+   "score_norm": 77,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
+     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
+    }
+   ],
+   "queries": [
+    "lenskart comify invests ai"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-07T11:36:19.521Z"
   },
   {
    "first_seen": "2026-12-06T21:20:14.017Z",
