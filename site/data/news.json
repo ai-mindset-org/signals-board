@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:20:12.940Z",
+ "generated_at": "2026-12-07T23:36:09.867Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: import 484 semi-autonomous google",
+   "source": "youtube: Alice Huang",
    "ok": true
   },
   {
-   "source": "tiktok: import 484 semi-autonomous google",
+   "source": "tiktok: Alice Huang",
+   "ok": true
+  },
+  {
+   "source": "youtube: doj alice huang cbs",
+   "ok": true
+  },
+  {
+   "source": "tiktok: doj alice huang cbs",
    "ok": true
   }
  ],
@@ -234,110 +242,6 @@
    "searched_at": "2026-12-06T17:20:15.267Z"
   },
   {
-   "first_seen": "2026-12-05T00:28:25.477Z",
-   "id": "40216572",
-   "ids": [
-    "40216572",
-    "40205719"
-   ],
-   "title": "Alibaba Releases Its First Open-Weight Qwen4 Model",
-   "url": "https://thedefiant.io/frontier/ai/alibaba-releases-its-first-open-weight-qwen4-model",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-04 23:28:54",
-   "story_sources": 2,
-   "score_norm": 94,
-   "related_news": [
-    {
-     "source_id": "in-marktechpost",
-     "title": "Alibaba Releases Qwen4-35B-A3B: Open-Weight MoE Model With 1M Context",
-     "url": "https://www.marktechpost.com/2026/12/04/alibaba-qwen4-35b-a3b-open-weight-moe-1m-context/"
-    }
-   ],
-   "queries": [
-    "Alibaba Releases Its First Open-Weight Qwen4",
-    "alibaba releases first open-weight"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:89cKduAEt6E",
-     "url": "https://www.youtube.com/shorts/89cKduAEt6E",
-     "title": "Amazon's First Open-Weight Model - Ergo, 1.1 Trillion Parameters",
-     "channel": "",
-     "views": 129,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hjC_XiN98Dk",
-     "url": "https://www.youtube.com/shorts/hjC_XiN98Dk",
-     "title": "Alibaba releases Qwen4-35B-A3B open-weight multimodal model",
-     "channel": "",
-     "views": 83,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XjXRYGa55Lg",
-     "url": "https://www.youtube.com/shorts/XjXRYGa55Lg",
-     "title": "Alibaba Releases Qwen4-35B-A3B, an Open 35B Model With 3B Active #Shorts",
-     "channel": "",
-     "views": 52,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hhWINmFWrjY",
-     "url": "https://www.youtube.com/shorts/hhWINmFWrjY",
-     "title": "Qwen4 Just Dropped — Alibaba's New AI Model Is 100% FREE (Even for Business)",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yZz32dkrlkI",
-     "url": "https://www.youtube.com/shorts/yZz32dkrlkI",
-     "title": "Alibaba releases open Qwen4-35B model, about 6x cheaper",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nAWVYlIIq6k",
-     "url": "https://www.youtube.com/shorts/nAWVYlIIq6k",
-     "title": "Alibaba Releases Open Qwen 4 AI Model You Can Run Locally",
-     "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-05T06:41:14.961Z"
-  },
-  {
    "first_seen": "2026-12-05T07:11:17.586Z",
    "id": "40220448",
    "ids": [
@@ -401,21 +305,57 @@
     {
      "platform": "youtube",
      "kind": "видео",
+     "id": "youtube:Pd5iq9NXqDQ",
+     "url": "https://www.youtube.com/watch?v=Pd5iq9NXqDQ",
+     "title": "DOJ investigating Alice Huang for potential foreign agent violations, sources say",
+     "channel": "CBS News",
+     "views": 5461,
+     "age_hours": 3,
+     "relevance": 0.67,
+     "velocity": 1820
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:INh4EnA59yA",
+     "url": "https://www.youtube.com/watch?v=INh4EnA59yA",
+     "title": "DOJ Investigating Alice Huang for Potential Crimes",
+     "channel": "Bloomberg News",
+     "views": 823,
+     "age_hours": 1,
+     "relevance": 0.67,
+     "velocity": 823
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
      "id": "youtube:684xzAI7wOE",
      "url": "https://www.youtube.com/watch?v=684xzAI7wOE",
      "title": "FBI Investigating Alice Huang, CBS Reports — What It Means for Nvidia",
      "channel": "Patient Hunter",
-     "views": 200,
-     "age_hours": 5,
+     "views": 256,
+     "age_hours": 12,
      "relevance": 0.63,
-     "velocity": 40
+     "velocity": 21
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sKqTcfcUvsA",
+     "url": "https://www.youtube.com/watch?v=sKqTcfcUvsA",
+     "title": "Alice Huang: DOJ Probes Her as a Possible Foreign Agent | Ultra GamerZ",
+     "channel": "Ultra GamerZ",
+     "views": 12,
+     "age_hours": 5,
+     "relevance": 0.67,
+     "velocity": 2
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-07T17:20:58.910Z"
+   "searched_at": "2026-12-07T23:36:17.632Z"
   },
   {
    "first_seen": "2026-12-07T10:11:57.586Z",
