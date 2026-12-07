@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T12:40:17.690Z",
+ "generated_at": "2026-12-07T12:49:52.289Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: vibe-coding anything startup shuts",
+   "source": "youtube: Anthropic’s Dario Amodei",
    "ok": true
   },
   {
-   "source": "tiktok: vibe-coding anything startup shuts",
+   "source": "tiktok: Anthropic’s Dario Amodei",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic dario amodei china",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic dario amodei china",
    "ok": true
   }
  ],
@@ -387,6 +395,110 @@
    "searched_at": "2026-12-07T10:12:05.004Z"
   },
   {
+   "first_seen": "2026-12-07T12:49:52.289Z",
+   "id": "40252709",
+   "ids": [
+    "40252709",
+    "40247253"
+   ],
+   "title": "Anthropic’s Dario Amodei backs a global AI pause, but only if China joins",
+   "url": "https://thenextweb.com/news/amodei-global-ai-pause-only-if-china-joins",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-07 12:39:59",
+   "story_sources": 2,
+   "score_norm": 80,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Amodei Would Back a Verifiable Global AI Pause if China Joins",
+     "url": "https://thedefiant.io/frontier/ai/amodei-would-back-a-verifiable-global-ai-pause-if-china-joins"
+    }
+   ],
+   "queries": [
+    "Anthropic’s Dario Amodei",
+    "anthropic dario amodei china"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1BF0TOqHgU4",
+     "url": "https://www.youtube.com/shorts/1BF0TOqHgU4",
+     "title": "Stop Selling AI Chips to China? Dario Amodei at Davos",
+     "channel": "",
+     "views": 430,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Zq9tRW7-DIM",
+     "url": "https://www.youtube.com/shorts/Zq9tRW7-DIM",
+     "title": "Anthropic's CEO Would Back an AI Pause, Only With China #shorts",
+     "channel": "",
+     "views": 152,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LjP07YP-6LI",
+     "url": "https://www.youtube.com/shorts/LjP07YP-6LI",
+     "title": "Anthropic CEO Dario Amodei Backs Global AI Pause if China Joins",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.91,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p1SkrNtmWFs",
+     "url": "https://www.youtube.com/shorts/p1SkrNtmWFs",
+     "title": "Anthropic Just Hit PAUSE on Its Next AI",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZlGCLVLLU1U",
+     "url": "https://www.youtube.com/shorts/ZlGCLVLLU1U",
+     "title": "Dario Amodei backs a global AI pause, but not going alone",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-VZKk6Bmjwg",
+     "url": "https://www.youtube.com/shorts/-VZKk6Bmjwg",
+     "title": "Anthropic CEO: No AI Pause Without China",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-07T12:49:59.995Z"
+  },
+  {
    "first_seen": "2026-12-04T18:39:11.203Z",
    "id": "40211611",
    "ids": [
@@ -466,7 +578,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-07 09:24:16",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 76,
    "related_news": [
     {
      "source_id": "in-inc42",
