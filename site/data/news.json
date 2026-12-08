@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:09:09.052Z",
+ "generated_at": "2026-12-08T20:49:21.225Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,120 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic claude bans use",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude bans use",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-08T20:49:21.225Z",
+   "id": "40283108",
+   "ids": [
+    "40283108",
+    "40284052"
+   ],
+   "title": "Anthropic bans use of Claude to develop new ways to break cryptography",
+   "url": "https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592",
+   "source_id": "crypto-theblock",
+   "published_ts": "2026-12-08 19:14:01",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic bans Claude from developing new ways to break encryption",
+     "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+    }
+   ],
+   "queries": [
+    "anthropic claude bans use"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HkLhQsAjgFI",
+     "url": "https://www.youtube.com/shorts/HkLhQsAjgFI",
+     "title": "Anthropic Just Banned Claude From Cracking Cryptography",
+     "channel": "",
+     "views": 74,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:k84YJhn5ZaY",
+     "url": "https://www.youtube.com/shorts/k84YJhn5ZaY",
+     "title": "Anthropic bans Claude from hunting encryption flaws",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NdON0n14RZc",
+     "url": "https://www.youtube.com/shorts/NdON0n14RZc",
+     "title": "Anthropic bans Claude AI from cracking cryptography",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p9dmsvu2MwA",
+     "url": "https://www.youtube.com/shorts/p9dmsvu2MwA",
+     "title": "Anthropic Bans Claude From Breaking Encryption",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:X3lrSKi87s8",
+     "url": "https://www.youtube.com/shorts/X3lrSKi87s8",
+     "title": "Anthropic bans Claude from developing better ways to break encryption",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YKP1DC5dC5Q",
+     "url": "https://www.youtube.com/shorts/YKP1DC5dC5Q",
+     "title": "Anthropic Bans Claude From Breaking Cryptography #Shorts",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T20:49:25.440Z"
+  },
   {
    "first_seen": "2026-12-08T11:36:17.980Z",
    "id": "40273080",
@@ -26,7 +138,7 @@
    "source_id": "eu-techmonitor",
    "published_ts": "2026-12-08 10:54:43",
    "story_sources": 4,
-   "score_norm": 100,
+   "score_norm": 99,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -415,7 +527,7 @@
    "source_id": "eu-sifted",
    "published_ts": "2026-12-08 15:36:40",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 72,
    "related_news": [
     {
      "source_id": "eu-tech-eu",
@@ -551,7 +663,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-08 08:51:44",
    "story_sources": 2,
-   "score_norm": 66,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "hn",
