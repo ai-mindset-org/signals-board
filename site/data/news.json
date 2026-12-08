@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T10:49:15.144Z",
+ "generated_at": "2026-12-08T11:20:58.209Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: california lawmaker wants ban",
+   "source": "youtube: Unit Over Grok Copyright Claims",
    "ok": true
   },
   {
-   "source": "tiktok: california lawmaker wants ban",
+   "source": "tiktok: Unit Over Grok Copyright Claims",
+   "ok": true
+  },
+  {
+   "source": "youtube: york times sues spacex",
+   "ok": true
+  },
+  {
+   "source": "tiktok: york times sues spacex",
    "ok": true
   }
  ],
@@ -225,6 +233,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T17:20:15.267Z"
+  },
+  {
+   "first_seen": "2026-12-08T11:20:58.209Z",
+   "id": "40271204",
+   "ids": [
+    "40271204",
+    "40272879"
+   ],
+   "title": "New York Times Sues SpaceX’s AI Unit Over Grok Copyright Claims",
+   "url": "https://thedefiant.io/frontier/ai/new-york-times-sues-spacex-s-ai-unit-over-grok-copyright-claims",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-08 08:51:44",
+   "story_sources": 2,
+   "score_norm": 95,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement",
+     "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+    }
+   ],
+   "queries": [
+    "Unit Over Grok Copyright Claims",
+    "york times sues spacex"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WRwCjk4k_6c",
+     "url": "https://www.youtube.com/watch?v=WRwCjk4k_6c",
+     "title": "The New York Times sues Elon Musk's AI",
+     "channel": "Marco Camisani Calzolari - MCC",
+     "views": 650,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 325
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:dJOTrireJ-o",
+     "url": "https://www.youtube.com/watch?v=dJOTrireJ-o",
+     "title": "The New York Times sues Elon Musk's AI",
+     "channel": "Marco Camisani Calzolari - MCC",
+     "views": 357,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 179
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rAT29FOkRqc",
+     "url": "https://www.youtube.com/shorts/rAT29FOkRqc",
+     "title": "New York Times Seeks Billions in Copyright Fight Against SpaceX AI",
+     "channel": "",
+     "views": 220,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9rhrWLQkquM",
+     "url": "https://www.youtube.com/shorts/9rhrWLQkquM",
+     "title": "Grok: New York Times Sues SpaceXAI, Wants Models Destroyed",
+     "channel": "",
+     "views": 41,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3hUtv-QatYw",
+     "url": "https://www.youtube.com/watch?v=3hUtv-QatYw",
+     "title": "The New York Times sues SpaceX's AI unit for training Grok with its articles #Shorts",
+     "channel": "CANAL MUTUO",
+     "views": 1,
+     "age_hours": 0.21666666666666667,
+     "relevance": 0.78,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MrlFwE4nqBI",
+     "url": "https://www.youtube.com/watch?v=MrlFwE4nqBI",
+     "title": "New York Times sues Musk's Grok: Why?",
+     "channel": "The Only Tech Show",
+     "views": 2,
+     "age_hours": 4,
+     "relevance": 0.8,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T11:21:05.732Z"
   },
   {
    "first_seen": "2026-12-08T04:13:08.623Z",
@@ -607,110 +719,6 @@
    "searched_at": "2026-12-06T14:35:33.968Z"
   },
   {
-   "first_seen": "2026-12-08T07:49:38.177Z",
-   "id": "40269863",
-   "ids": [
-    "40269863",
-    "40257643"
-   ],
-   "title": "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s",
-   "url": "https://pandaily.com/alibaba-launches-happywan-ai-video-model",
-   "source_id": "cn-pandaily",
-   "published_ts": "2026-12-08 02:49:16",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Alibaba Launches HappyWan With 45-Second AI Video",
-     "url": "https://thedefiant.io/frontier/ai/alibaba-launches-happywan-with-45-second-ai-video"
-    }
-   ],
-   "queries": [
-    "Alibaba Formally Launches HappyWan",
-    "alibaba formally launches happywan"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3-BRxhlP6ik",
-     "url": "https://www.youtube.com/shorts/3-BRxhlP6ik",
-     "title": "Alibaba’s HappyWan makes AI videos up to 45 seconds + 4 more AI updates",
-     "channel": "",
-     "views": 36,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:AbOLORUN0xA",
-     "url": "https://www.youtube.com/shorts/AbOLORUN0xA",
-     "title": "Alibaba's HappyWan: 45-second AI video clips",
-     "channel": "",
-     "views": 30,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rPF7rfARyKE",
-     "url": "https://www.youtube.com/shorts/rPF7rfARyKE",
-     "title": "Alibaba's HappyWan Generates 45-Second AI Video From 70 Inputs",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XYyPsJLHmgg",
-     "url": "https://www.youtube.com/shorts/XYyPsJLHmgg",
-     "title": "BREAKING: Alibaba HappyWan Shoots 45-Second AI Videos in ONE Pass (70 Refs · $2.25–$9) #Shorts",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KMqsmAPx-XI",
-     "url": "https://www.youtube.com/shorts/KMqsmAPx-XI",
-     "title": "Alibaba's HappyWan: 45-Second AI Video With Sound #Shorts",
-     "channel": "",
-     "views": 9,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XrOwY-T9ftM",
-     "url": "https://www.youtube.com/shorts/XrOwY-T9ftM",
-     "title": "Alibaba's HappyWan makes 45-second AI videos #Shorts #AI",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T07:49:45.799Z"
-  },
-  {
    "first_seen": "2026-12-05T10:35:43.401Z",
    "id": "40222343",
    "ids": [
@@ -814,6 +822,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T05:11:20.714Z"
+  },
+  {
+   "first_seen": "2026-12-08T07:49:38.177Z",
+   "id": "40269863",
+   "ids": [
+    "40269863",
+    "40257643"
+   ],
+   "title": "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s",
+   "url": "https://pandaily.com/alibaba-launches-happywan-ai-video-model",
+   "source_id": "cn-pandaily",
+   "published_ts": "2026-12-08 02:49:16",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Alibaba Launches HappyWan With 45-Second AI Video",
+     "url": "https://thedefiant.io/frontier/ai/alibaba-launches-happywan-with-45-second-ai-video"
+    }
+   ],
+   "queries": [
+    "Alibaba Formally Launches HappyWan",
+    "alibaba formally launches happywan"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3-BRxhlP6ik",
+     "url": "https://www.youtube.com/shorts/3-BRxhlP6ik",
+     "title": "Alibaba’s HappyWan makes AI videos up to 45 seconds + 4 more AI updates",
+     "channel": "",
+     "views": 36,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AbOLORUN0xA",
+     "url": "https://www.youtube.com/shorts/AbOLORUN0xA",
+     "title": "Alibaba's HappyWan: 45-second AI video clips",
+     "channel": "",
+     "views": 30,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rPF7rfARyKE",
+     "url": "https://www.youtube.com/shorts/rPF7rfARyKE",
+     "title": "Alibaba's HappyWan Generates 45-Second AI Video From 70 Inputs",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XYyPsJLHmgg",
+     "url": "https://www.youtube.com/shorts/XYyPsJLHmgg",
+     "title": "BREAKING: Alibaba HappyWan Shoots 45-Second AI Videos in ONE Pass (70 Refs · $2.25–$9) #Shorts",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KMqsmAPx-XI",
+     "url": "https://www.youtube.com/shorts/KMqsmAPx-XI",
+     "title": "Alibaba's HappyWan: 45-Second AI Video With Sound #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XrOwY-T9ftM",
+     "url": "https://www.youtube.com/shorts/XrOwY-T9ftM",
+     "title": "Alibaba's HappyWan makes 45-second AI videos #Shorts #AI",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T07:49:45.799Z"
   },
   {
    "first_seen": "2026-12-07T17:20:51.173Z",
