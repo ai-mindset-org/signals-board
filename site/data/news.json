@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:37:27.451Z",
+ "generated_at": "2026-12-08T03:13:18.007Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: US NSA",
+   "ok": true
+  },
+  {
+   "source": "tiktok: US NSA",
+   "ok": true
+  },
+  {
+   "source": "youtube: us nsa ai-powered weighing",
+   "ok": true
+  },
+  {
+   "source": "tiktok: us nsa ai-powered weighing",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-07T19:10:09.890Z",
@@ -335,7 +352,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-07 21:01:48",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 76,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1170,7 +1187,7 @@
    "source_id": "in-express-tech",
    "published_ts": "2026-12-07 12:36:38",
    "story_sources": 3,
-   "score_norm": 60,
+   "score_norm": 61,
    "related_news": [
     {
      "source_id": "in-thehindu-tech",
@@ -1184,27 +1201,64 @@
     }
    ],
    "queries": [
-    "nsa ai-powered reuters mulls"
+    "US NSA",
+    "us nsa ai-powered weighing"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:M0zAN8RGUO4",
-     "url": "https://www.youtube.com/watch?v=M0zAN8RGUO4",
-     "title": "The NSA is considering broad restrictions on AI-powered cryptography work",
-     "channel": "RB Tech Brief",
-     "views": 20,
-     "age_hours": 18,
+     "id": "youtube:blOIAhL9LI8",
+     "url": "https://www.youtube.com/watch?v=blOIAhL9LI8",
+     "title": "US NSA weighing restrictions on AI-powered cryptography work",
+     "channel": "Reuters",
+     "views": 2975,
+     "age_hours": 15,
+     "relevance": 1,
+     "velocity": 198
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:j7CnbCqyCHs",
+     "url": "https://www.youtube.com/watch?v=j7CnbCqyCHs",
+     "title": "Post-Quantum Cryptography: Why the NSA Says Act Now",
+     "channel": "TWiT Tech Podcast Network",
+     "views": 2956,
+     "age_hours": 48,
+     "relevance": 0.5,
+     "velocity": 62
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yUxF7LLT0PI",
+     "url": "https://www.youtube.com/watch?v=yUxF7LLT0PI",
+     "title": "NSA weighing restrictions on AI-powered cryptography work",
+     "channel": "Detroit News",
+     "views": 19,
+     "age_hours": 11,
+     "relevance": 1,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:m7AqZ2nnUKM",
+     "url": "https://www.youtube.com/watch?v=m7AqZ2nnUKM",
+     "title": "Reuters: NSA Weighing Limits on AI Cryptography Work #Shorts",
+     "channel": "The AI Den",
+     "views": 1,
+     "age_hours": 13,
      "relevance": 0.57,
-     "velocity": 1
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-07T21:10:03.856Z"
+   "searched_at": "2026-12-08T03:13:25.595Z"
   },
   {
    "first_seen": "2026-12-06T08:49:13.228Z",
