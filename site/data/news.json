@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T18:14:22.780Z",
+ "generated_at": "2026-12-08T18:27:47.949Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -18,15 +18,21 @@
     "40275042",
     "40267747",
     "40260405",
-    "40258995"
+    "40258995",
+    "40267991"
    ],
    "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
    "url": "https://www.techmonitor.ai/news/nvidia-microsoft-openai-and-notion-form-ai-agent-data-sharing-group",
    "source_id": "eu-techmonitor",
    "published_ts": "2026-12-08 10:54:43",
-   "story_sources": 4,
+   "story_sources": 5,
    "score_norm": 100,
    "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "Nvidia, OpenAI, Microsoft form group to connect AI agents",
+     "url": "https://www.techinasia.com/news/nvidia-openai-microsoft-form-group-connect-ai-agents"
+    },
     {
      "source_id": "siliconangle-ai",
      "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
@@ -300,140 +306,6 @@
    "searched_at": "2026-12-07T10:12:05.004Z"
   },
   {
-   "first_seen": "2026-12-08T17:36:20.183Z",
-   "id": "40280380",
-   "ids": [
-    "40280380",
-    "40274247"
-   ],
-   "title": "AI safety startup White Circle raises $60m at $500m valuation",
-   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
-   "source_id": "eu-sifted",
-   "published_ts": "2026-12-08 15:36:40",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "eu-tech-eu",
-     "title": "White Circle raises $60M at a $500M valuation to build a control layer for AI",
-     "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
-    }
-   ],
-   "queries": [
-    "White Circle",
-    "white circle 60m 500m"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-08T17:36:28.147Z"
-  },
-  {
-   "first_seen": "2026-12-08T04:13:08.623Z",
-   "id": "40264599",
-   "ids": [
-    "40264599",
-    "40267996"
-   ],
-   "title": "Instinct and DoorDash team up for agent-led deliveries",
-   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-07 23:21:34",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "DoorDash, Instinct team up to enable AI-led ordering",
-     "url": "https://www.techinasia.com/news/doordash-instinct-team-enable-ailed-ordering"
-    }
-   ],
-   "queries": [
-    "instinct doordash team up"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZZBcIpHAdak",
-     "url": "https://www.youtube.com/shorts/ZZBcIpHAdak",
-     "title": "DoorDash Teams Up With AI Agents For Automated Deliveries",
-     "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hqaXR4lDFg8",
-     "url": "https://www.youtube.com/shorts/hqaXR4lDFg8",
-     "title": "DoorDash Teams Up With AI Agent Instinct For Automated Deliveries",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qrLANCAMJKE",
-     "url": "https://www.youtube.com/shorts/qrLANCAMJKE",
-     "title": "DoorDash & Instinct Launch Agent-Led Deliveries 🤖",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kVRh5NRPTNI",
-     "url": "https://www.youtube.com/shorts/kVRh5NRPTNI",
-     "title": "DoorDash Partners With Instinct to Automate Deliveries With AI Agents #Shorts",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vibYrYb1A1E",
-     "url": "https://www.youtube.com/shorts/vibYrYb1A1E",
-     "title": "DoorDash Teams Up With AI Startup Instinct — Game Changer or Noise? #Shorts",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:_cBlxtBJxlo",
-     "url": "https://www.youtube.com/watch?v=_cBlxtBJxlo",
-     "title": "Emergent Launches AI Agents to | Instinct and DoorDash team up for | Inco AI wants to speed up AI |",
-     "channel": "SanMitra Tech Solutions",
-     "views": 0,
-     "age_hours": 0.4166666666666667,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T16:25:49.783Z"
-  },
-  {
    "first_seen": "2026-12-06T21:20:14.017Z",
    "id": "40242846",
    "ids": [
@@ -643,110 +515,6 @@
    "searched_at": "2026-12-06T14:35:33.968Z"
   },
   {
-   "first_seen": "2026-12-08T11:20:58.209Z",
-   "id": "40271204",
-   "ids": [
-    "40271204",
-    "40272879"
-   ],
-   "title": "New York Times Sues SpaceX’s AI Unit Over Grok Copyright Claims",
-   "url": "https://thedefiant.io/frontier/ai/new-york-times-sues-spacex-s-ai-unit-over-grok-copyright-claims",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-08 08:51:44",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement",
-     "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
-    }
-   ],
-   "queries": [
-    "Unit Over Grok Copyright Claims",
-    "york times sues spacex"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:WRwCjk4k_6c",
-     "url": "https://www.youtube.com/watch?v=WRwCjk4k_6c",
-     "title": "The New York Times sues Elon Musk's AI",
-     "channel": "Marco Camisani Calzolari - MCC",
-     "views": 1833,
-     "age_hours": 8,
-     "relevance": 0.67,
-     "velocity": 229
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5azw53-SN74",
-     "url": "https://www.youtube.com/watch?v=5azw53-SN74",
-     "title": "The NYT sues SpaceX #nytimes #spacex #grok",
-     "channel": "Jona Hildreth ",
-     "views": 554,
-     "age_hours": 3,
-     "relevance": 0.6,
-     "velocity": 185
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:dJOTrireJ-o",
-     "url": "https://www.youtube.com/watch?v=dJOTrireJ-o",
-     "title": "The New York Times sues Elon Musk's AI",
-     "channel": "Marco Camisani Calzolari - MCC",
-     "views": 1028,
-     "age_hours": 8,
-     "relevance": 0.67,
-     "velocity": 129
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:sTauW5WGOqs",
-     "url": "https://www.youtube.com/watch?v=sTauW5WGOqs",
-     "title": "New York Times sues Musk's SpaceX over Grok",
-     "channel": "AI News 24",
-     "views": 93,
-     "age_hours": 5,
-     "relevance": 0.83,
-     "velocity": 19
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ndkiAeZ4FjQ",
-     "url": "https://www.youtube.com/watch?v=ndkiAeZ4FjQ",
-     "title": "The New York Times just sued Musk's AI company over Grok #Shorts",
-     "channel": "AI On Record | Daily AI News",
-     "views": 55,
-     "age_hours": 7,
-     "relevance": 0.5,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:fxCasdvStwU",
-     "url": "https://www.youtube.com/watch?v=fxCasdvStwU",
-     "title": "New York Times Sues Elon Musk AI Company for Billions Over Grok! 🚨⚖️",
-     "channel": "Mr.RatanBajaj",
-     "views": 12,
-     "age_hours": 3,
-     "relevance": 0.56,
-     "velocity": 4
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T17:36:35.178Z"
-  },
-  {
    "first_seen": "2026-12-08T04:13:08.623Z",
    "id": "40260149",
    "ids": [
@@ -853,6 +621,140 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T16:25:53.256Z"
+  },
+  {
+   "first_seen": "2026-12-08T17:36:20.183Z",
+   "id": "40280380",
+   "ids": [
+    "40280380",
+    "40274247"
+   ],
+   "title": "AI safety startup White Circle raises $60m at $500m valuation",
+   "url": "https://sifted.eu/articles/ai-safety-startup-white-circle-raises-60m-at-500m-valuation/",
+   "source_id": "eu-sifted",
+   "published_ts": "2026-12-08 15:36:40",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "eu-tech-eu",
+     "title": "White Circle raises $60M at a $500M valuation to build a control layer for AI",
+     "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai/"
+    }
+   ],
+   "queries": [
+    "White Circle",
+    "white circle 60m 500m"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-08T17:36:28.147Z"
+  },
+  {
+   "first_seen": "2026-12-08T04:13:08.623Z",
+   "id": "40264599",
+   "ids": [
+    "40264599",
+    "40267996"
+   ],
+   "title": "Instinct and DoorDash team up for agent-led deliveries",
+   "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-07 23:21:34",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "DoorDash, Instinct team up to enable AI-led ordering",
+     "url": "https://www.techinasia.com/news/doordash-instinct-team-enable-ailed-ordering"
+    }
+   ],
+   "queries": [
+    "instinct doordash team up"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZZBcIpHAdak",
+     "url": "https://www.youtube.com/shorts/ZZBcIpHAdak",
+     "title": "DoorDash Teams Up With AI Agents For Automated Deliveries",
+     "channel": "",
+     "views": 13,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hqaXR4lDFg8",
+     "url": "https://www.youtube.com/shorts/hqaXR4lDFg8",
+     "title": "DoorDash Teams Up With AI Agent Instinct For Automated Deliveries",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qrLANCAMJKE",
+     "url": "https://www.youtube.com/shorts/qrLANCAMJKE",
+     "title": "DoorDash & Instinct Launch Agent-Led Deliveries 🤖",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kVRh5NRPTNI",
+     "url": "https://www.youtube.com/shorts/kVRh5NRPTNI",
+     "title": "DoorDash Partners With Instinct to Automate Deliveries With AI Agents #Shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vibYrYb1A1E",
+     "url": "https://www.youtube.com/shorts/vibYrYb1A1E",
+     "title": "DoorDash Teams Up With AI Startup Instinct — Game Changer or Noise? #Shorts",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:_cBlxtBJxlo",
+     "url": "https://www.youtube.com/watch?v=_cBlxtBJxlo",
+     "title": "Emergent Launches AI Agents to | Instinct and DoorDash team up for | Inco AI wants to speed up AI |",
+     "channel": "SanMitra Tech Solutions",
+     "views": 0,
+     "age_hours": 0.4166666666666667,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T16:25:49.783Z"
   },
   {
    "first_seen": "2026-12-07T17:20:51.173Z",
@@ -1395,6 +1297,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T06:43:35.717Z"
+  },
+  {
+   "first_seen": "2026-12-08T11:20:58.209Z",
+   "id": "40271204",
+   "ids": [
+    "40271204",
+    "40272879"
+   ],
+   "title": "New York Times Sues SpaceX’s AI Unit Over Grok Copyright Claims",
+   "url": "https://thedefiant.io/frontier/ai/new-york-times-sues-spacex-s-ai-unit-over-grok-copyright-claims",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-08 08:51:44",
+   "story_sources": 2,
+   "score_norm": 56,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "The New York Times Sues SpaceX's A.I. Unit for Copyright Infringement",
+     "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html"
+    }
+   ],
+   "queries": [
+    "Unit Over Grok Copyright Claims",
+    "york times sues spacex"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WRwCjk4k_6c",
+     "url": "https://www.youtube.com/watch?v=WRwCjk4k_6c",
+     "title": "The New York Times sues Elon Musk's AI",
+     "channel": "Marco Camisani Calzolari - MCC",
+     "views": 1833,
+     "age_hours": 8,
+     "relevance": 0.67,
+     "velocity": 229
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5azw53-SN74",
+     "url": "https://www.youtube.com/watch?v=5azw53-SN74",
+     "title": "The NYT sues SpaceX #nytimes #spacex #grok",
+     "channel": "Jona Hildreth ",
+     "views": 554,
+     "age_hours": 3,
+     "relevance": 0.6,
+     "velocity": 185
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:dJOTrireJ-o",
+     "url": "https://www.youtube.com/watch?v=dJOTrireJ-o",
+     "title": "The New York Times sues Elon Musk's AI",
+     "channel": "Marco Camisani Calzolari - MCC",
+     "views": 1028,
+     "age_hours": 8,
+     "relevance": 0.67,
+     "velocity": 129
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sTauW5WGOqs",
+     "url": "https://www.youtube.com/watch?v=sTauW5WGOqs",
+     "title": "New York Times sues Musk's SpaceX over Grok",
+     "channel": "AI News 24",
+     "views": 93,
+     "age_hours": 5,
+     "relevance": 0.83,
+     "velocity": 19
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ndkiAeZ4FjQ",
+     "url": "https://www.youtube.com/watch?v=ndkiAeZ4FjQ",
+     "title": "The New York Times just sued Musk's AI company over Grok #Shorts",
+     "channel": "AI On Record | Daily AI News",
+     "views": 55,
+     "age_hours": 7,
+     "relevance": 0.5,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:fxCasdvStwU",
+     "url": "https://www.youtube.com/watch?v=fxCasdvStwU",
+     "title": "New York Times Sues Elon Musk AI Company for Billions Over Grok! 🚨⚖️",
+     "channel": "Mr.RatanBajaj",
+     "views": 12,
+     "age_hours": 3,
+     "relevance": 0.56,
+     "velocity": 4
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T17:36:35.178Z"
   },
   {
    "first_seen": "2026-12-07T18:38:59.762Z",
