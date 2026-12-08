@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:49:39.389Z",
+ "generated_at": "2026-12-08T14:11:53.801Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,147 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Alibaba Formally Launches HappyWan",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Alibaba Formally Launches HappyWan",
+   "ok": true
+  },
+  {
+   "source": "youtube: alibaba formally launches happywan",
+   "ok": true
+  },
+  {
+   "source": "tiktok: alibaba formally launches happywan",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-08T11:36:17.980Z",
+   "id": "40273080",
+   "ids": [
+    "40273080",
+    "40269068",
+    "40275042",
+    "40267747",
+    "40260405",
+    "40258995"
+   ],
+   "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
+   "url": "https://www.techmonitor.ai/news/nvidia-microsoft-openai-and-notion-form-ai-agent-data-sharing-group",
+   "source_id": "eu-techmonitor",
+   "published_ts": "2026-12-08 10:54:43",
+   "story_sources": 5,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "siliconangle-ai",
+     "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+     "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
+    },
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Nvidia, OpenAI and Microsoft Form AI Agent Standards Group",
+     "url": "https://thedefiant.io/frontier/ai/nvidia-openai-and-microsoft-form-ai-agent-standards-group"
+    },
+    {
+     "source_id": "eu-tnw",
+     "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+     "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability",
+     "url": "https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability"
+    }
+   ],
+   "queries": [
+    "nvidia openai microsoft want"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9ZBoS09DD7s",
+     "url": "https://www.youtube.com/watch?v=9ZBoS09DD7s",
+     "title": "NVIDIA Is Priced for an AI Disaster",
+     "channel": "Hedge Fund Explained",
+     "views": 74510,
+     "age_hours": 48,
+     "relevance": 0.5,
+     "velocity": 1552
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YIQ7mvXRwFk",
+     "url": "https://www.youtube.com/shorts/YIQ7mvXRwFk",
+     "title": "Nvidia, OpenAI & Microsoft Just Teamed Up to Fix AI's Biggest Flaw 🚀#aiagents #nvidia #openai",
+     "channel": "",
+     "views": 274,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Jn9oNn5skto",
+     "url": "https://www.youtube.com/shorts/Jn9oNn5skto",
+     "title": "Why Nvidia, OpenAI and Microsoft want A.I. agents to share",
+     "channel": "",
+     "views": 112,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:aGLmJIK8ASs",
+     "url": "https://www.youtube.com/shorts/aGLmJIK8ASs",
+     "title": "Nvidia, Microsoft & OpenAI want your AI agents to share context 🤝 #shorts",
+     "channel": "",
+     "views": 35,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KUzFxev2_xQ",
+     "url": "https://www.youtube.com/shorts/KUzFxev2_xQ",
+     "title": "Nvidia, OpenAI & Microsoft Just Teamed Up on AI Agents #Shorts",
+     "channel": "",
+     "views": 31,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KbiYKfIQFsQ",
+     "url": "https://www.youtube.com/shorts/KbiYKfIQFsQ",
+     "title": "Nvidia, OpenAI, and Microsoft Form AI Agent Interoperability Alliance",
+     "channel": "",
+     "views": 26,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-08T11:36:22.216Z"
+  },
   {
    "first_seen": "2026-12-05T19:49:39.734Z",
    "id": "40228414",
@@ -181,109 +320,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-07T10:12:05.004Z"
-  },
-  {
-   "first_seen": "2026-12-08T11:36:17.980Z",
-   "id": "40273080",
-   "ids": [
-    "40273080",
-    "40269068"
-   ],
-   "title": "Nvidia, OpenAI and Microsoft want your AI context to be portable",
-   "url": "https://dailyai.com/2026/12/nvidia-openai-and-microsoft-want-your-ai-context-to-be-portable/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-08 06:01:51",
-   "story_sources": 2,
-   "score_norm": 76,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability",
-     "url": "https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability"
-    }
-   ],
-   "queries": [
-    "nvidia openai microsoft want"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9ZBoS09DD7s",
-     "url": "https://www.youtube.com/watch?v=9ZBoS09DD7s",
-     "title": "NVIDIA Is Priced for an AI Disaster",
-     "channel": "Hedge Fund Explained",
-     "views": 74510,
-     "age_hours": 48,
-     "relevance": 0.5,
-     "velocity": 1552
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YIQ7mvXRwFk",
-     "url": "https://www.youtube.com/shorts/YIQ7mvXRwFk",
-     "title": "Nvidia, OpenAI & Microsoft Just Teamed Up to Fix AI's Biggest Flaw 🚀#aiagents #nvidia #openai",
-     "channel": "",
-     "views": 274,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Jn9oNn5skto",
-     "url": "https://www.youtube.com/shorts/Jn9oNn5skto",
-     "title": "Why Nvidia, OpenAI and Microsoft want A.I. agents to share",
-     "channel": "",
-     "views": 112,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:aGLmJIK8ASs",
-     "url": "https://www.youtube.com/shorts/aGLmJIK8ASs",
-     "title": "Nvidia, Microsoft & OpenAI want your AI agents to share context 🤝 #shorts",
-     "channel": "",
-     "views": 35,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KUzFxev2_xQ",
-     "url": "https://www.youtube.com/shorts/KUzFxev2_xQ",
-     "title": "Nvidia, OpenAI & Microsoft Just Teamed Up on AI Agents #Shorts",
-     "channel": "",
-     "views": 31,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KbiYKfIQFsQ",
-     "url": "https://www.youtube.com/shorts/KbiYKfIQFsQ",
-     "title": "Nvidia, OpenAI, and Microsoft Form AI Agent Interoperability Alliance",
-     "channel": "",
-     "views": 26,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-08T11:36:22.216Z"
   },
   {
    "first_seen": "2026-12-06T21:20:14.017Z",
@@ -1379,7 +1415,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-08 08:51:44",
    "story_sources": 2,
-   "score_norm": 55,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "hn",
@@ -2179,25 +2215,25 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:3-BRxhlP6ik",
-     "url": "https://www.youtube.com/shorts/3-BRxhlP6ik",
-     "title": "Alibaba’s HappyWan makes AI videos up to 45 seconds + 4 more AI updates",
+     "id": "youtube:LL3iiED0zXE",
+     "url": "https://www.youtube.com/shorts/LL3iiED0zXE",
+     "title": "Alibaba HappyWan: How It Actually Works",
      "channel": "",
-     "views": 36,
+     "views": 184,
      "age_hours": null,
-     "relevance": 0.56,
+     "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:AbOLORUN0xA",
-     "url": "https://www.youtube.com/shorts/AbOLORUN0xA",
-     "title": "Alibaba's HappyWan: 45-second AI video clips",
+     "id": "youtube:3-BRxhlP6ik",
+     "url": "https://www.youtube.com/shorts/3-BRxhlP6ik",
+     "title": "Alibaba’s HappyWan makes AI videos up to 45 seconds + 4 more AI updates",
      "channel": "",
-     "views": 30,
+     "views": 67,
      "age_hours": null,
-     "relevance": 0.67,
+     "relevance": 0.56,
      "velocity": null
     },
     {
@@ -2207,9 +2243,21 @@
      "url": "https://www.youtube.com/shorts/rPF7rfARyKE",
      "title": "Alibaba's HappyWan Generates 45-Second AI Video From 70 Inputs",
      "channel": "",
-     "views": 21,
+     "views": 62,
      "age_hours": null,
      "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Y5xea1SsQcs",
+     "url": "https://www.youtube.com/shorts/Y5xea1SsQcs",
+     "title": "ALIBABA LAUNCHES HAPPYWAN AI! 🚀 45-SECOND VIDEOS IN ONE GENERATION! #shots #breakingnews #viral",
+     "channel": "",
+     "views": 43,
+     "age_hours": null,
+     "relevance": 0.6,
      "velocity": null
     },
     {
@@ -2219,7 +2267,7 @@
      "url": "https://www.youtube.com/shorts/XYyPsJLHmgg",
      "title": "BREAKING: Alibaba HappyWan Shoots 45-Second AI Videos in ONE Pass (70 Refs · $2.25–$9) #Shorts",
      "channel": "",
-     "views": 20,
+     "views": 38,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -2227,25 +2275,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:KMqsmAPx-XI",
-     "url": "https://www.youtube.com/shorts/KMqsmAPx-XI",
-     "title": "Alibaba's HappyWan: 45-Second AI Video With Sound #Shorts",
+     "id": "youtube:AbOLORUN0xA",
+     "url": "https://www.youtube.com/shorts/AbOLORUN0xA",
+     "title": "Alibaba's HappyWan: 45-second AI video clips",
      "channel": "",
-     "views": 9,
+     "views": 37,
      "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XrOwY-T9ftM",
-     "url": "https://www.youtube.com/shorts/XrOwY-T9ftM",
-     "title": "Alibaba's HappyWan makes 45-second AI videos #Shorts #AI",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -2253,7 +2289,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-08T07:49:45.799Z"
+   "searched_at": "2026-12-08T14:12:01.425Z"
   },
   {
    "first_seen": "2026-12-07T23:20:12.940Z",
