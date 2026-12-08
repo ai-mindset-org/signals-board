@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T11:36:17.980Z",
+ "generated_at": "2026-12-08T12:16:23.650Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: nvidia openai microsoft want",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nvidia openai microsoft want",
-   "ok": true
-  },
-  {
-   "source": "youtube: import 484 semi-autonomous google",
-   "ok": true
-  },
-  {
-   "source": "tiktok: import 484 semi-autonomous google",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-08T04:13:08.623Z",
@@ -350,7 +333,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-07 18:26:12",
    "story_sources": 2,
-   "score_norm": 87,
+   "score_norm": 88,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -1031,6 +1014,113 @@
    "searched_at": "2026-12-08T07:49:45.799Z"
   },
   {
+   "first_seen": "2026-12-07T19:10:09.890Z",
+   "id": "40260405",
+   "ids": [
+    "40260405",
+    "40258995",
+    "40258688",
+    "40267747",
+    "40269187",
+    "40273707"
+   ],
+   "title": "Nvidia, OpenAI and Microsoft Form AI Agent Standards Group",
+   "url": "https://thedefiant.io/frontier/ai/nvidia-openai-and-microsoft-form-ai-agent-standards-group",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-07 18:47:56",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
+     "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+    }
+   ],
+   "queries": [
+    "nvidia openai microsoft form"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Jn9oNn5skto",
+     "url": "https://www.youtube.com/shorts/Jn9oNn5skto",
+     "title": "Why Nvidia, OpenAI and Microsoft want A.I. agents to share",
+     "channel": "",
+     "views": 109,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nslg2XXk4hE",
+     "url": "https://www.youtube.com/shorts/nslg2XXk4hE",
+     "title": "Nvidia, Microsoft and OpenAI Team Up on AI Agents #shorts #nvidia #notion #microsoft #openai",
+     "channel": "",
+     "views": 37,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:VPyhn4xBT7Y",
+     "url": "https://www.youtube.com/watch?v=VPyhn4xBT7Y",
+     "title": "AI Agents Get a Common Language: OpenAI, Microsoft, Nvidia Sign On",
+     "channel": "Quantum AI",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.56,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1ktCyyfdSMU",
+     "url": "https://www.youtube.com/shorts/1ktCyyfdSMU",
+     "title": "OpenAI, Microsoft, NVIDIA & Notion Want AI Agents to Work Together!",
+     "channel": "",
+     "views": 33,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9S0FRw7_WkY",
+     "url": "https://www.youtube.com/shorts/9S0FRw7_WkY",
+     "title": "Nvidia, Microsoft and OpenAI are teaming up to connect AI agents | AI Tech Radio News",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8cdqYN4DWzA",
+     "url": "https://www.youtube.com/shorts/8cdqYN4DWzA",
+     "title": "Nvidia, OpenAI, Microsoft Form Agent Pact — AI News, 8 Dec 2026 | With-Gs-Artificial Intelligence",
+     "channel": "",
+     "views": 16,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T07:24:25.863Z"
+  },
+  {
    "first_seen": "2026-12-07T17:20:51.173Z",
    "id": "40258285",
    "ids": [
@@ -1142,102 +1232,39 @@
    "searched_at": "2026-12-08T11:36:25.528Z"
   },
   {
-   "first_seen": "2026-12-07T19:10:09.890Z",
-   "id": "40260405",
+   "first_seen": "2026-12-07T22:36:15.255Z",
+   "id": "40263875",
    "ids": [
-    "40260405",
-    "40258995",
-    "40258688",
-    "40267747",
-    "40269187"
+    "40263875",
+    "40254652"
    ],
-   "title": "Nvidia, OpenAI and Microsoft Form AI Agent Standards Group",
-   "url": "https://thedefiant.io/frontier/ai/nvidia-openai-and-microsoft-form-ai-agent-standards-group",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-07 18:47:56",
+   "title": "California lawmaker wants to ban AI from writing the state’s laws",
+   "url": "https://dailyai.com/2026/12/california-lawmaker-wants-to-ban-ai-from-writing-the-states-laws/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-07 20:01:53",
    "story_sources": 2,
    "score_norm": 62,
    "related_news": [
     {
-     "source_id": "eu-tnw",
-     "title": "Nvidia, OpenAI and Microsoft form an AI agent data group, Bloomberg reports",
-     "url": "https://thenextweb.com/news/ai-agent-data-consortium-nvidia-openai-microsoft-notion-bloomberg"
+     "source_id": "hn",
+     "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
     }
    ],
    "queries": [
-    "nvidia openai microsoft form"
+    "california lawmaker wants ban"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Jn9oNn5skto",
-     "url": "https://www.youtube.com/shorts/Jn9oNn5skto",
-     "title": "Why Nvidia, OpenAI and Microsoft want A.I. agents to share",
-     "channel": "",
-     "views": 109,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nslg2XXk4hE",
-     "url": "https://www.youtube.com/shorts/nslg2XXk4hE",
-     "title": "Nvidia, Microsoft and OpenAI Team Up on AI Agents #shorts #nvidia #notion #microsoft #openai",
-     "channel": "",
-     "views": 37,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:VPyhn4xBT7Y",
-     "url": "https://www.youtube.com/watch?v=VPyhn4xBT7Y",
-     "title": "AI Agents Get a Common Language: OpenAI, Microsoft, Nvidia Sign On",
-     "channel": "Quantum AI",
-     "views": 1,
-     "age_hours": 1,
-     "relevance": 0.56,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:1ktCyyfdSMU",
-     "url": "https://www.youtube.com/shorts/1ktCyyfdSMU",
-     "title": "OpenAI, Microsoft, NVIDIA & Notion Want AI Agents to Work Together!",
-     "channel": "",
-     "views": 33,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:9S0FRw7_WkY",
-     "url": "https://www.youtube.com/shorts/9S0FRw7_WkY",
-     "title": "Nvidia, Microsoft and OpenAI are teaming up to connect AI agents | AI Tech Radio News",
-     "channel": "",
-     "views": 22,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8cdqYN4DWzA",
-     "url": "https://www.youtube.com/shorts/8cdqYN4DWzA",
-     "title": "Nvidia, OpenAI, Microsoft Form Agent Pact — AI News, 8 Dec 2026 | With-Gs-Artificial Intelligence",
-     "channel": "",
-     "views": 16,
-     "age_hours": null,
-     "relevance": 0.56,
+     "id": "youtube:nvsYPCCReBU",
+     "url": "https://www.youtube.com/watch?v=nvsYPCCReBU",
+     "title": "California Wants To Ban AI From Writing State Laws #Shorts",
+     "channel": "Not a News Broadcast",
+     "views": 0,
+     "age_hours": 15,
+     "relevance": 0.88,
      "velocity": null
     }
    ],
@@ -1245,7 +1272,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-08T07:24:25.863Z"
+   "searched_at": "2026-12-08T10:49:19.449Z"
   },
   {
    "first_seen": "2026-12-07T12:49:52.289Z",
@@ -1431,49 +1458,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-06T11:35:38.446Z"
-  },
-  {
-   "first_seen": "2026-12-07T22:36:15.255Z",
-   "id": "40263875",
-   "ids": [
-    "40263875",
-    "40254652"
-   ],
-   "title": "California lawmaker wants to ban AI from writing the state’s laws",
-   "url": "https://dailyai.com/2026/12/california-lawmaker-wants-to-ban-ai-from-writing-the-states-laws/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-07 20:01:53",
-   "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "A California lawmaker wants to stop AI from being used to write the state's laws",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban"
-    }
-   ],
-   "queries": [
-    "california lawmaker wants ban"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nvsYPCCReBU",
-     "url": "https://www.youtube.com/watch?v=nvsYPCCReBU",
-     "title": "California Wants To Ban AI From Writing State Laws #Shorts",
-     "channel": "Not a News Broadcast",
-     "views": 0,
-     "age_hours": 15,
-     "relevance": 0.88,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T10:49:19.449Z"
   },
   {
    "first_seen": "2026-12-06T08:49:13.228Z",
