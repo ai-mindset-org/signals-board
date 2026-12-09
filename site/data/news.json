@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:09:55.709Z",
+ "generated_at": "2026-12-09T19:37:37.169Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,23 +9,130 @@
  },
  "search_report": [
   {
-   "source": "youtube: Google Launches Nano Banana 3",
+   "source": "youtube: The CIA",
    "ok": true
   },
   {
-   "source": "tiktok: Google Launches Nano Banana 3",
+   "source": "tiktok: The CIA",
    "ok": true
   },
   {
-   "source": "youtube: google launches nano banana",
+   "source": "youtube: cia us reportedly sharing",
    "ok": true
   },
   {
-   "source": "tiktok: google launches nano banana",
+   "source": "tiktok: cia us reportedly sharing",
+   "ok": true
+  },
+  {
+   "source": "youtube: festplatten zukunft ki materialsuche",
+   "ok": true
+  },
+  {
+   "source": "tiktok: festplatten zukunft ki materialsuche",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-09T19:37:37.169Z",
+   "id": "40304005",
+   "ids": [
+    "40304005",
+    "40287518"
+   ],
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-09 19:14:55",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/"
+    }
+   ],
+   "queries": [
+    "The CIA",
+    "cia us reportedly sharing"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WszqHmq_MNM",
+     "url": "https://www.youtube.com/watch?v=WszqHmq_MNM",
+     "title": "China slams CIA over AI intelligence",
+     "channel": "Global South World",
+     "views": 100,
+     "age_hours": 4,
+     "relevance": 0.6,
+     "velocity": 25
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7X-4NygEYCk",
+     "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
+     "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
+     "channel": "US PULSE DAILY",
+     "views": 82,
+     "age_hours": 11,
+     "relevance": 0.63,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:F_ZXO8nlDrw",
+     "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
+     "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
+     "channel": "HeroshyAIScout",
+     "views": 4,
+     "age_hours": 14,
+     "relevance": 0.64,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T19:37:44.873Z"
+  },
+  {
+   "first_seen": "2026-12-09T09:40:43.760Z",
+   "id": "40293591",
+   "ids": [
+    "40293591",
+    "40274230"
+   ],
+   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
+   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-09 09:06:58",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
+    }
+   ],
+   "queries": [
+    "Goodwater Capital",
+    "slice 100 goodwater capital"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-09T09:40:51.082Z"
+  },
   {
    "first_seen": "2026-12-09T16:43:08.985Z",
    "id": "40300423",
@@ -38,7 +145,7 @@
    "source_id": "siliconangle-ai",
    "published_ts": "2026-12-09 16:00:55",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 88,
    "related_news": [
     {
      "source_id": "hn",
@@ -81,262 +188,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T16:43:16.280Z"
-  },
-  {
-   "first_seen": "2026-12-09T09:40:43.760Z",
-   "id": "40293591",
-   "ids": [
-    "40293591",
-    "40274230"
-   ],
-   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
-   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-09 09:06:58",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
-     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
-    }
-   ],
-   "queries": [
-    "Goodwater Capital",
-    "slice 100 goodwater capital"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-09T09:40:51.082Z"
-  },
-  {
-   "first_seen": "2026-12-09T12:19:41.949Z",
-   "id": "40296009",
-   "ids": [
-    "40296009",
-    "40287424"
-   ],
-   "title": "CIA is sharing secret intelligence with US AI firms, Post reports",
-   "url": "https://dailyai.com/2026/12/cia-is-sharing-secret-intelligence-with-us-ai-firms-post-reports/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-09 12:02:06",
-   "story_sources": 2,
-   "score_norm": 96,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
-     "url": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports"
-    }
-   ],
-   "queries": [
-    "cia us post sharing"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7X-4NygEYCk",
-     "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
-     "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
-     "channel": "US PULSE DAILY",
-     "views": 82,
-     "age_hours": 10,
-     "relevance": 0.5,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nxG6EmxdtcE",
-     "url": "https://www.youtube.com/watch?v=nxG6EmxdtcE",
-     "title": "China expresses 'serious concern' at report CIA sharing AI intel with US firms | AFP",
-     "channel": "AFP News Agency",
-     "views": 47,
-     "age_hours": 6,
-     "relevance": 0.56,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Hx0AoglkPs",
-     "url": "https://www.youtube.com/watch?v=2Hx0AoglkPs",
-     "title": "The CIA is now sharing top-secret intelligence with America's biggest AI companies.",
-     "channel": "Aveline 🌸 | AI & Automation",
-     "views": 4,
-     "age_hours": 10,
-     "relevance": 0.5,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:F_ZXO8nlDrw",
-     "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
-     "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
-     "channel": "HeroshyAIScout",
-     "views": 4,
-     "age_hours": 13,
-     "relevance": 0.78,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:EDGO26NwIgA",
-     "url": "https://www.youtube.com/watch?v=EDGO26NwIgA",
-     "title": "Washington Post: CIA shares secret China intelligence with top US AI companies #Shorts",
-     "channel": "Mutuo Channel",
-     "views": 1,
-     "age_hours": 10,
-     "relevance": 0.67,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-09T18:29:15.959Z"
-  },
-  {
-   "first_seen": "2026-12-09T19:09:55.709Z",
-   "id": "40303106",
-   "ids": [
-    "40303106",
-    "40283423"
-   ],
-   "title": "Google Launches Nano Banana 3 in Gemini With Precise Image Editing",
-   "url": "https://techgenyz.com/artificial-intelligence/google-nano-banana-3/",
-   "source_id": "in-techgenyz",
-   "published_ts": "2026-12-09 16:38:15",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "crypto-decrypt",
-     "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
-     "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
-    }
-   ],
-   "queries": [
-    "Google Launches Nano Banana 3",
-    "google launches nano banana"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Yi4oCQBBYg4",
-     "url": "https://www.youtube.com/watch?v=Yi4oCQBBYg4",
-     "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-     "channel": "Google Gemini",
-     "views": 120647,
-     "age_hours": 24,
-     "relevance": 0.57,
-     "velocity": 5027
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:-_OXn6a67BA",
-     "url": "https://www.youtube.com/watch?v=-_OXn6a67BA",
-     "title": "Google launches its BEST image AI: Nano Banana 3",
-     "channel": "Migue Baena IA",
-     "views": 6865,
-     "age_hours": 5,
-     "relevance": 0.71,
-     "velocity": 1373
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ecJv2T2_YUw",
-     "url": "https://www.youtube.com/watch?v=ecJv2T2_YUw",
-     "title": "Nano Banana 3 Is Useful",
-     "channel": "Don Allen III",
-     "views": 3125,
-     "age_hours": 18,
-     "relevance": 0.67,
-     "velocity": 174
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mP1_XkFcYtU",
-     "url": "https://www.youtube.com/shorts/mP1_XkFcYtU",
-     "title": "Google Released Nano Banana 3 | Full Tutorial",
-     "channel": "",
-     "views": 2400,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:olVulc3QAtI",
-     "url": "https://www.youtube.com/shorts/olVulc3QAtI",
-     "title": "Google released Nano Banana 3 and fixed the most annoying image problem",
-     "channel": "",
-     "views": 789,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ad8n-mXxKUE",
-     "url": "https://www.youtube.com/shorts/ad8n-mXxKUE",
-     "title": "Google Nano Banana 3: Edit Any Part of an Image (Free)",
-     "channel": "",
-     "views": 565,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-09T19:10:03.805Z"
-  },
-  {
-   "first_seen": "2026-12-09T13:28:56.164Z",
-   "id": "40296907",
-   "ids": [
-    "40296907",
-    "40295022"
-   ],
-   "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
-   "url": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "source_id": "eu-heise",
-   "published_ts": "2026-12-09 12:03:00",
-   "story_sources": 2,
-   "score_norm": 86,
-   "related_news": [
-    {
-     "source_id": "eu-t3n",
-     "title": "Festplatten der Zukunft: Wie KI die Materialsuche für neue Speicherschichten beschleunigt",
-     "url": "https://t3n.de/news/festplatten-der-zukunft-wie-ki-die-materialsuche-fuer-neue-speicherschichten-beschleunigt-1777665/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-    }
-   ],
-   "queries": [
-    "festplatten zukunft ki materialsuche"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-09T13:29:00.147Z"
   },
   {
    "first_seen": "2026-12-09T09:15:46.862Z",
@@ -440,6 +291,97 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-09T15:27:45.934Z"
+  },
+  {
+   "first_seen": "2026-12-09T12:19:41.949Z",
+   "id": "40296009",
+   "ids": [
+    "40296009",
+    "40287424"
+   ],
+   "title": "CIA is sharing secret intelligence with US AI firms, Post reports",
+   "url": "https://dailyai.com/2026/12/cia-is-sharing-secret-intelligence-with-us-ai-firms-post-reports/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-09 12:02:06",
+   "story_sources": 2,
+   "score_norm": 84,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
+     "url": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports"
+    }
+   ],
+   "queries": [
+    "cia us post sharing"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7X-4NygEYCk",
+     "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
+     "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
+     "channel": "US PULSE DAILY",
+     "views": 82,
+     "age_hours": 10,
+     "relevance": 0.5,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nxG6EmxdtcE",
+     "url": "https://www.youtube.com/watch?v=nxG6EmxdtcE",
+     "title": "China expresses 'serious concern' at report CIA sharing AI intel with US firms | AFP",
+     "channel": "AFP News Agency",
+     "views": 47,
+     "age_hours": 6,
+     "relevance": 0.56,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Hx0AoglkPs",
+     "url": "https://www.youtube.com/watch?v=2Hx0AoglkPs",
+     "title": "The CIA is now sharing top-secret intelligence with America's biggest AI companies.",
+     "channel": "Aveline 🌸 | AI & Automation",
+     "views": 4,
+     "age_hours": 10,
+     "relevance": 0.5,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:F_ZXO8nlDrw",
+     "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
+     "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
+     "channel": "HeroshyAIScout",
+     "views": 4,
+     "age_hours": 13,
+     "relevance": 0.78,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EDGO26NwIgA",
+     "url": "https://www.youtube.com/watch?v=EDGO26NwIgA",
+     "title": "Washington Post: CIA shares secret China intelligence with top US AI companies #Shorts",
+     "channel": "Mutuo Channel",
+     "views": 1,
+     "age_hours": 10,
+     "relevance": 0.67,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T18:29:15.959Z"
   },
   {
    "first_seen": "2026-12-08T21:36:01.013Z",
@@ -613,108 +555,138 @@
    "searched_at": "2026-12-07T10:12:05.004Z"
   },
   {
-   "first_seen": "2026-12-08T20:49:21.225Z",
-   "id": "40283108",
+   "first_seen": "2026-12-09T19:09:55.709Z",
+   "id": "40303106",
    "ids": [
-    "40283108",
-    "40284052",
-    "40293489"
+    "40303106",
+    "40283423"
    ],
-   "title": "Anthropic bans using Claude to find new ways to break encryption",
-   "url": "https://dailyai.com/2026/12/anthropic-bans-using-claude-to-find-new-ways-to-break-encryption/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-09 07:01:29",
+   "title": "Google Launches Nano Banana 3 in Gemini With Precise Image Editing",
+   "url": "https://techgenyz.com/artificial-intelligence/google-nano-banana-3/",
+   "source_id": "in-techgenyz",
+   "published_ts": "2026-12-09 16:38:15",
    "story_sources": 2,
    "score_norm": 79,
    "related_news": [
     {
-     "source_id": "eu-tnw",
-     "title": "Anthropic bans Claude from developing new ways to break encryption",
-     "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+     "source_id": "crypto-decrypt",
+     "title": "Google Launches Nano Banana 3, Taking on OpenAI and Photoshop With More Precise Image Editing",
+     "url": "https://decrypt.co/384843/google-launches-nano-banana-3-openai-photoshop"
     }
    ],
    "queries": [
-    "anthropic claude bans using"
+    "Google Launches Nano Banana 3",
+    "google launches nano banana"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:2Bj-aUydIO4",
-     "url": "https://www.youtube.com/watch?v=2Bj-aUydIO4",
-     "title": "Anthropic bars Claude use for new methods to break encryption • FRANCE 24 English",
-     "channel": "FRANCE 24 English",
-     "views": 455,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 455
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:daETxcgaqtw",
-     "url": "https://www.youtube.com/watch?v=daETxcgaqtw",
-     "title": "Anthropic Bans Claude From Cracking Encryption After Joint Disclosure With OpenAI | N18G",
-     "channel": "CNBC-TV18",
-     "views": 534,
-     "age_hours": 5,
-     "relevance": 0.5,
-     "velocity": 107
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:87AuZ8dISWU",
-     "url": "https://www.youtube.com/shorts/87AuZ8dISWU",
-     "title": "Anthropic bans Claude from developing new ways to break encryption",
-     "channel": "",
-     "views": 51,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:k84YJhn5ZaY",
-     "url": "https://www.youtube.com/shorts/k84YJhn5ZaY",
-     "title": "Anthropic bans Claude from hunting encryption flaws",
-     "channel": "",
-     "views": 38,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LgLtc9zMxKs",
-     "url": "https://www.youtube.com/watch?v=LgLtc9zMxKs",
-     "title": "Anthropic Bans Claude From Cracking Encryption | Prompt Daily Ep. 058",
-     "channel": "Prompt Daily",
-     "views": 1,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ORbpInRRWb0",
-     "url": "https://www.youtube.com/shorts/ORbpInRRWb0",
-     "title": "Anthropic Bans Claude Encryption Research After Federal Warning",
-     "channel": "",
-     "views": 16,
-     "age_hours": null,
+     "id": "youtube:Yi4oCQBBYg4",
+     "url": "https://www.youtube.com/watch?v=Yi4oCQBBYg4",
+     "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+     "channel": "Google Gemini",
+     "views": 120647,
+     "age_hours": 24,
      "relevance": 0.57,
+     "velocity": 5027
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-_OXn6a67BA",
+     "url": "https://www.youtube.com/watch?v=-_OXn6a67BA",
+     "title": "Google launches its BEST image AI: Nano Banana 3",
+     "channel": "Migue Baena IA",
+     "views": 6865,
+     "age_hours": 5,
+     "relevance": 0.71,
+     "velocity": 1373
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ecJv2T2_YUw",
+     "url": "https://www.youtube.com/watch?v=ecJv2T2_YUw",
+     "title": "Nano Banana 3 Is Useful",
+     "channel": "Don Allen III",
+     "views": 3125,
+     "age_hours": 18,
+     "relevance": 0.67,
+     "velocity": 174
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mP1_XkFcYtU",
+     "url": "https://www.youtube.com/shorts/mP1_XkFcYtU",
+     "title": "Google Released Nano Banana 3 | Full Tutorial",
+     "channel": "",
+     "views": 2400,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:olVulc3QAtI",
+     "url": "https://www.youtube.com/shorts/olVulc3QAtI",
+     "title": "Google released Nano Banana 3 and fixed the most annoying image problem",
+     "channel": "",
+     "views": 789,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ad8n-mXxKUE",
+     "url": "https://www.youtube.com/shorts/ad8n-mXxKUE",
+     "title": "Google Nano Banana 3: Edit Any Part of an Image (Free)",
+     "channel": "",
+     "views": 565,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-09T15:13:36.736Z"
+   "searched_at": "2026-12-09T19:10:03.805Z"
+  },
+  {
+   "first_seen": "2026-12-09T13:28:56.164Z",
+   "id": "40296907",
+   "ids": [
+    "40296907",
+    "40295022"
+   ],
+   "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
+   "url": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "source_id": "eu-heise",
+   "published_ts": "2026-12-09 12:03:00",
+   "story_sources": 2,
+   "score_norm": 76,
+   "related_news": [
+    {
+     "source_id": "eu-t3n",
+     "title": "Festplatten der Zukunft: Wie KI die Materialsuche für neue Speicherschichten beschleunigt",
+     "url": "https://t3n.de/news/festplatten-der-zukunft-wie-ki-die-materialsuche-fuer-neue-speicherschichten-beschleunigt-1777665/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    }
+   ],
+   "queries": [
+    "festplatten zukunft ki materialsuche"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-09T19:37:48.273Z"
   },
   {
    "first_seen": "2026-12-06T21:20:14.017Z",
@@ -820,6 +792,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T10:23:08.924Z"
+  },
+  {
+   "first_seen": "2026-12-08T20:49:21.225Z",
+   "id": "40283108",
+   "ids": [
+    "40283108",
+    "40284052",
+    "40293489"
+   ],
+   "title": "Anthropic bans using Claude to find new ways to break encryption",
+   "url": "https://dailyai.com/2026/12/anthropic-bans-using-claude-to-find-new-ways-to-break-encryption/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-09 07:01:29",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic bans Claude from developing new ways to break encryption",
+     "url": "https://thenextweb.com/news/anthropic-bans-claude-breaking-cryptography-usage-policy"
+    }
+   ],
+   "queries": [
+    "anthropic claude bans using"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Bj-aUydIO4",
+     "url": "https://www.youtube.com/watch?v=2Bj-aUydIO4",
+     "title": "Anthropic bars Claude use for new methods to break encryption • FRANCE 24 English",
+     "channel": "FRANCE 24 English",
+     "views": 455,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 455
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:daETxcgaqtw",
+     "url": "https://www.youtube.com/watch?v=daETxcgaqtw",
+     "title": "Anthropic Bans Claude From Cracking Encryption After Joint Disclosure With OpenAI | N18G",
+     "channel": "CNBC-TV18",
+     "views": 534,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 107
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:87AuZ8dISWU",
+     "url": "https://www.youtube.com/shorts/87AuZ8dISWU",
+     "title": "Anthropic bans Claude from developing new ways to break encryption",
+     "channel": "",
+     "views": 51,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:k84YJhn5ZaY",
+     "url": "https://www.youtube.com/shorts/k84YJhn5ZaY",
+     "title": "Anthropic bans Claude from hunting encryption flaws",
+     "channel": "",
+     "views": 38,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LgLtc9zMxKs",
+     "url": "https://www.youtube.com/watch?v=LgLtc9zMxKs",
+     "title": "Anthropic Bans Claude From Cracking Encryption | Prompt Daily Ep. 058",
+     "channel": "Prompt Daily",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ORbpInRRWb0",
+     "url": "https://www.youtube.com/shorts/ORbpInRRWb0",
+     "title": "Anthropic Bans Claude Encryption Research After Federal Warning",
+     "channel": "",
+     "views": 16,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T15:13:36.736Z"
   },
   {
    "first_seen": "2026-12-08T11:36:17.980Z",
