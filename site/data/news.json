@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T05:51:28.097Z",
+ "generated_at": "2026-12-09T07:14:43.584Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: White Circle",
+   "source": "youtube: anthropic claude prohibits use",
    "ok": true
   },
   {
-   "source": "tiktok: White Circle",
-   "ok": true
-  },
-  {
-   "source": "youtube: white circle 60m ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: white circle 60m ai",
+   "source": "tiktok: anthropic claude prohibits use",
    "ok": true
   }
  ],
@@ -235,6 +227,109 @@
    "searched_at": "2026-12-06T17:20:15.267Z"
   },
   {
+   "first_seen": "2026-12-09T07:14:43.584Z",
+   "id": "40291808",
+   "ids": [
+    "40291808",
+    "40290452"
+   ],
+   "title": "Anthropic prohibits use of Claude to break encryption",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-prohibits-use-of-claude-to-break-encryption/article71794060.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-09 04:12:10",
+   "story_sources": 2,
+   "score_norm": 85,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Anthropic bars Claude use for new methods to break encryption",
+     "url": "https://www.thehindubusinessline.com/info-tech/anthropic-bars-claude-use-for-new-methods-to-break-encryption/article71794158.ece"
+    }
+   ],
+   "queries": [
+    "anthropic claude prohibits use"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hM6p36PDS4U",
+     "url": "https://www.youtube.com/shorts/hM6p36PDS4U",
+     "title": "Anthropic Just Banned Claude From Breaking Encryption (Here’s Why) #anthropic #claude #cybersecurity",
+     "channel": "",
+     "views": 93,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:87AuZ8dISWU",
+     "url": "https://www.youtube.com/shorts/87AuZ8dISWU",
+     "title": "Anthropic bans Claude from developing new ways to break encryption",
+     "channel": "",
+     "views": 36,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:k84YJhn5ZaY",
+     "url": "https://www.youtube.com/shorts/k84YJhn5ZaY",
+     "title": "Anthropic bans Claude from hunting encryption flaws",
+     "channel": "",
+     "views": 31,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ntgy0TRGONM",
+     "url": "https://www.youtube.com/shorts/ntgy0TRGONM",
+     "title": "Claude Now Refuses to Help Break Encryption: Anthropic's New Usage Policy Explained",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XefyJFiJLGY",
+     "url": "https://www.youtube.com/shorts/XefyJFiJLGY",
+     "title": "Anthropic Just Banned Claude From Cracking Encryption — Who’s Next? 🔐",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p9dmsvu2MwA",
+     "url": "https://www.youtube.com/shorts/p9dmsvu2MwA",
+     "title": "Anthropic Bans Claude From Breaking Encryption",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T07:14:47.896Z"
+  },
+  {
    "first_seen": "2026-12-09T02:15:14.365Z",
    "id": "40288520",
    "ids": [
@@ -246,7 +341,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-09 00:49:01",
    "story_sources": 2,
-   "score_norm": 86,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "hn",
@@ -626,7 +721,7 @@
    "source_id": "engadget",
    "published_ts": "2026-12-08 22:55:09",
    "story_sources": 2,
-   "score_norm": 69,
+   "score_norm": 68,
    "related_news": [
     {
      "source_id": "hn",
