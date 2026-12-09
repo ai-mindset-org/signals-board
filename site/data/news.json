@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T18:14:55.841Z",
+ "generated_at": "2026-12-09T18:29:11.819Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: cia us post sharing",
+   "ok": true
+  },
+  {
+   "source": "tiktok: cia us post sharing",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-09T16:43:08.985Z",
@@ -127,22 +136,10 @@
      "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
      "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
      "channel": "US PULSE DAILY",
-     "views": 48,
-     "age_hours": 4,
+     "views": 82,
+     "age_hours": 10,
      "relevance": 0.5,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Hx0AoglkPs",
-     "url": "https://www.youtube.com/watch?v=2Hx0AoglkPs",
-     "title": "The CIA is now sharing top-secret intelligence with America's biggest AI companies.",
-     "channel": "Aveline 🌸 | AI & Automation",
-     "views": 3,
-     "age_hours": 4,
-     "relevance": 0.5,
-     "velocity": 1
+     "velocity": 8
     },
     {
      "platform": "youtube",
@@ -151,10 +148,22 @@
      "url": "https://www.youtube.com/watch?v=nxG6EmxdtcE",
      "title": "China expresses 'serious concern' at report CIA sharing AI intel with US firms | AFP",
      "channel": "AFP News Agency",
-     "views": 0,
-     "age_hours": 0.5333333333333333,
+     "views": 47,
+     "age_hours": 6,
      "relevance": 0.56,
-     "velocity": null
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Hx0AoglkPs",
+     "url": "https://www.youtube.com/watch?v=2Hx0AoglkPs",
+     "title": "The CIA is now sharing top-secret intelligence with America's biggest AI companies.",
+     "channel": "Aveline 🌸 | AI & Automation",
+     "views": 4,
+     "age_hours": 10,
+     "relevance": 0.5,
+     "velocity": 0
     },
     {
      "platform": "youtube",
@@ -163,8 +172,8 @@
      "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
      "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
      "channel": "HeroshyAIScout",
-     "views": 1,
-     "age_hours": 7,
+     "views": 4,
+     "age_hours": 13,
      "relevance": 0.78,
      "velocity": 0
     },
@@ -176,7 +185,7 @@
      "title": "Washington Post: CIA shares secret China intelligence with top US AI companies #Shorts",
      "channel": "Mutuo Channel",
      "views": 1,
-     "age_hours": 4,
+     "age_hours": 10,
      "relevance": 0.67,
      "velocity": 0
     }
@@ -185,7 +194,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-09T12:19:46.491Z"
+   "searched_at": "2026-12-09T18:29:15.959Z"
   },
   {
    "first_seen": "2026-12-09T13:28:56.164Z",
@@ -199,7 +208,7 @@
    "source_id": "eu-heise",
    "published_ts": "2026-12-09 12:03:00",
    "story_sources": 2,
-   "score_norm": 85,
+   "score_norm": 86,
    "related_news": [
     {
      "source_id": "eu-t3n",
@@ -504,7 +513,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-09 07:01:29",
    "story_sources": 2,
-   "score_norm": 78,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "eu-tnw",
