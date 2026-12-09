@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T07:50:31.970Z",
+ "generated_at": "2026-12-09T08:18:22.442Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Nano Banana 3",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Nano Banana 3",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini nano banana",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini nano banana",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-08T21:36:01.013Z",
@@ -218,6 +235,110 @@
    "searched_at": "2026-12-06T17:20:15.267Z"
   },
   {
+   "first_seen": "2026-12-09T02:15:14.365Z",
+   "id": "40288520",
+   "ids": [
+    "40288520",
+    "40280303"
+   ],
+   "title": "Google rolls out Gemini AI image tools with Nano Banana 3",
+   "url": "https://www.techinasia.com/news/google-rolls-gemini-ai-image-tools-nano-banana-3",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-09 00:49:01",
+   "story_sources": 2,
+   "score_norm": 85,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nano Banana 3 brings new image tools to Gemini",
+     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    }
+   ],
+   "queries": [
+    "Nano Banana 3",
+    "google gemini nano banana"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Yi4oCQBBYg4",
+     "url": "https://www.youtube.com/watch?v=Yi4oCQBBYg4",
+     "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+     "channel": "Google Gemini",
+     "views": 65266,
+     "age_hours": 14,
+     "relevance": 0.57,
+     "velocity": 4662
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:hi6jsqg5TtI",
+     "url": "https://www.youtube.com/watch?v=hi6jsqg5TtI",
+     "title": "Google Gemini's Nano Banana 3 imports VIDEO 😱 All about the New Free AI",
+     "channel": "Manual de Inteligência Artificial",
+     "views": 16199,
+     "age_hours": 14,
+     "relevance": 0.56,
+     "velocity": 1157
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:R8wQNWGAOM0",
+     "url": "https://www.youtube.com/shorts/R8wQNWGAOM0",
+     "title": "Nano Banana 3.0",
+     "channel": "",
+     "views": 34000,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:P9YaRyvQHt0",
+     "url": "https://www.youtube.com/shorts/P9YaRyvQHt0",
+     "title": "Nano Banana 3 is a Huge Upgrade",
+     "channel": "",
+     "views": 23000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WtfRXBappTY",
+     "url": "https://www.youtube.com/watch?v=WtfRXBappTY",
+     "title": "Gemini Nano Banana 3",
+     "channel": "ComfyUI",
+     "views": 2471,
+     "age_hours": 11,
+     "relevance": 1,
+     "velocity": 225
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:toENnCm-HkU",
+     "url": "https://www.youtube.com/watch?v=toENnCm-HkU",
+     "title": "I Tested Nano Banana 3… Google Is Getting Scary!",
+     "channel": "KoO Ai",
+     "views": 546,
+     "age_hours": 6,
+     "relevance": 0.5,
+     "velocity": 91
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-09T08:18:30.448Z"
+  },
+  {
    "first_seen": "2026-12-09T07:14:43.584Z",
    "id": "40291808",
    "ids": [
@@ -229,7 +350,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-09 04:12:10",
    "story_sources": 2,
-   "score_norm": 85,
+   "score_norm": 84,
    "related_news": [
     {
      "source_id": "in-businessline",
@@ -319,110 +440,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T07:14:47.896Z"
-  },
-  {
-   "first_seen": "2026-12-09T02:15:14.365Z",
-   "id": "40288520",
-   "ids": [
-    "40288520",
-    "40280303"
-   ],
-   "title": "Google rolls out Gemini AI image tools with Nano Banana 3",
-   "url": "https://www.techinasia.com/news/google-rolls-gemini-ai-image-tools-nano-banana-3",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-09 00:49:01",
-   "story_sources": 2,
-   "score_norm": 85,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nano Banana 3 brings new image tools to Gemini",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-    }
-   ],
-   "queries": [
-    "Nano Banana 3",
-    "google gemini nano banana"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Yi4oCQBBYg4",
-     "url": "https://www.youtube.com/watch?v=Yi4oCQBBYg4",
-     "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-     "channel": "Google Gemini",
-     "views": 45336,
-     "age_hours": 8,
-     "relevance": 0.57,
-     "velocity": 5667
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ash4fgzWrQw",
-     "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
-     "title": "Nano Banana 3: First Look at What’s New",
-     "channel": "Runway",
-     "views": 28715,
-     "age_hours": 8,
-     "relevance": 0.5,
-     "velocity": 3589
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:hi6jsqg5TtI",
-     "url": "https://www.youtube.com/watch?v=hi6jsqg5TtI",
-     "title": "Google Gemini's Nano Banana 3 imports VIDEO 😱 All about the New Free AI",
-     "channel": "Manual de Inteligência Artificial",
-     "views": 13251,
-     "age_hours": 8,
-     "relevance": 0.56,
-     "velocity": 1656
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:P8LZhFWtxlw",
-     "url": "https://www.youtube.com/watch?v=P8LZhFWtxlw",
-     "title": "Nano Banana 3 has arrived in Google Pics. 🍌✨",
-     "channel": "Google Workspace",
-     "views": 3846,
-     "age_hours": 7,
-     "relevance": 0.6,
-     "velocity": 549
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:R8wQNWGAOM0",
-     "url": "https://www.youtube.com/shorts/R8wQNWGAOM0",
-     "title": "Nano Banana 3.0",
-     "channel": "",
-     "views": 17000,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:P9YaRyvQHt0",
-     "url": "https://www.youtube.com/shorts/P9YaRyvQHt0",
-     "title": "Nano Banana 3 is a Huge Upgrade",
-     "channel": "",
-     "views": 12000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-09T02:15:22.537Z"
   },
   {
    "first_seen": "2026-12-07T10:11:57.586Z",
