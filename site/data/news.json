@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T23:49:48.389Z",
+ "generated_at": "2026-12-09T01:49:47.759Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,48 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: nvidia microsoft openai notion",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nvidia microsoft openai notion",
-   "ok": true
-  },
-  {
-   "source": "youtube: White Circle",
-   "ok": true
-  },
-  {
-   "source": "tiktok: White Circle",
-   "ok": true
-  },
-  {
-   "source": "youtube: white circle 60m ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: white circle 60m ai",
-   "ok": true
-  },
-  {
-   "source": "youtube: Unit Over Grok Copyright Claims",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Unit Over Grok Copyright Claims",
-   "ok": true
-  },
-  {
-   "source": "youtube: york times sues spacex",
-   "ok": true
-  },
-  {
-   "source": "tiktok: york times sues spacex",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-08T21:36:01.013Z",
@@ -259,124 +218,6 @@
    "searched_at": "2026-12-06T17:20:15.267Z"
   },
   {
-   "first_seen": "2026-12-08T11:36:17.980Z",
-   "id": "40273080",
-   "ids": [
-    "40273080",
-    "40269068",
-    "40275042",
-    "40267747",
-    "40260405",
-    "40258995",
-    "40267991"
-   ],
-   "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
-   "url": "https://www.techmonitor.ai/news/nvidia-microsoft-openai-and-notion-form-ai-agent-data-sharing-group",
-   "source_id": "eu-techmonitor",
-   "published_ts": "2026-12-08 10:54:43",
-   "story_sources": 4,
-   "score_norm": 82,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Nvidia, OpenAI, Microsoft form group to connect AI agents",
-     "url": "https://www.techinasia.com/news/nvidia-openai-microsoft-form-group-connect-ai-agents"
-    },
-    {
-     "source_id": "siliconangle-ai",
-     "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
-     "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability",
-     "url": "https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability"
-    }
-   ],
-   "queries": [
-    "nvidia microsoft openai notion"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:N8VHvoo3V1c",
-     "url": "https://www.youtube.com/shorts/N8VHvoo3V1c",
-     "title": "Nvidia, Microsoft, OpenAI and Notion Team Up on AI Agents",
-     "channel": "",
-     "views": 274,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:0eyf4Qt9F_o",
-     "url": "https://www.youtube.com/shorts/0eyf4Qt9F_o",
-     "title": "What the new OpenAI, Microsoft, NVIDIA and Notion letter lets you take between AI tools, and what",
-     "channel": "",
-     "views": 179,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:scGn99QCkS8",
-     "url": "https://www.youtube.com/shorts/scGn99QCkS8",
-     "title": "OpenAI, Nvidia, Microsoft & Notion Back Interoperable Context Standards for AI Agents",
-     "channel": "",
-     "views": 165,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:1ktCyyfdSMU",
-     "url": "https://www.youtube.com/shorts/1ktCyyfdSMU",
-     "title": "OpenAI, Microsoft, NVIDIA & Notion Want AI Agents to Work Together!",
-     "channel": "",
-     "views": 69,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lThP--HTFLg",
-     "url": "https://www.youtube.com/shorts/lThP--HTFLg",
-     "title": "OpenAI, Microsoft, Nvidia & Notion just made a promise about your AI agents | AI avatar",
-     "channel": "",
-     "views": 41,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7Bg3v3skjgU",
-     "url": "https://www.youtube.com/watch?v=7Bg3v3skjgU",
-     "title": "AI Agents Just Teamed Up: OpenAI, Nvidia, Microsoft & Notion's Standards Pact",
-     "channel": "CREWLY",
-     "views": 5,
-     "age_hours": 8,
-     "relevance": 0.56,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T23:49:52.825Z"
-  },
-  {
    "first_seen": "2026-12-07T10:11:57.586Z",
    "id": "40250146",
    "ids": [
@@ -548,109 +389,6 @@
    "searched_at": "2026-12-08T20:49:25.440Z"
   },
   {
-   "first_seen": "2026-12-08T23:20:29.092Z",
-   "id": "40286311",
-   "ids": [
-    "40286311",
-    "40284393"
-   ],
-   "title": "Anthropic bans using Claude to break widely used cryptography",
-   "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-08 22:55:09",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic bans cryptography research using Claude",
-     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538"
-    }
-   ],
-   "queries": [
-    "anthropic claude bans using"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HkLhQsAjgFI",
-     "url": "https://www.youtube.com/shorts/HkLhQsAjgFI",
-     "title": "Anthropic Just Banned Claude From Cracking Cryptography",
-     "channel": "",
-     "views": 130,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NdON0n14RZc",
-     "url": "https://www.youtube.com/shorts/NdON0n14RZc",
-     "title": "Anthropic bans Claude AI from cracking cryptography",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:k84YJhn5ZaY",
-     "url": "https://www.youtube.com/shorts/k84YJhn5ZaY",
-     "title": "Anthropic bans Claude from hunting encryption flaws",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OAB6yDMnIIo",
-     "url": "https://www.youtube.com/shorts/OAB6yDMnIIo",
-     "title": "Anthropic Bans Claude From Developing New Ways to Break Encryption",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:X3lrSKi87s8",
-     "url": "https://www.youtube.com/shorts/X3lrSKi87s8",
-     "title": "Anthropic bans Claude from developing better ways to break encryption",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:p9dmsvu2MwA",
-     "url": "https://www.youtube.com/shorts/p9dmsvu2MwA",
-     "title": "Anthropic Bans Claude From Breaking Encryption",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T23:20:33.291Z"
-  },
-  {
    "first_seen": "2026-12-06T21:20:14.017Z",
    "id": "40242846",
    "ids": [
@@ -756,6 +494,109 @@
    "searched_at": "2026-12-08T10:23:08.924Z"
   },
   {
+   "first_seen": "2026-12-08T23:20:29.092Z",
+   "id": "40286311",
+   "ids": [
+    "40286311",
+    "40284393"
+   ],
+   "title": "Anthropic bans using Claude to break widely used cryptography",
+   "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
+   "source_id": "engadget",
+   "published_ts": "2026-12-08 22:55:09",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic bans cryptography research using Claude",
+     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538"
+    }
+   ],
+   "queries": [
+    "anthropic claude bans using"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HkLhQsAjgFI",
+     "url": "https://www.youtube.com/shorts/HkLhQsAjgFI",
+     "title": "Anthropic Just Banned Claude From Cracking Cryptography",
+     "channel": "",
+     "views": 130,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NdON0n14RZc",
+     "url": "https://www.youtube.com/shorts/NdON0n14RZc",
+     "title": "Anthropic bans Claude AI from cracking cryptography",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:k84YJhn5ZaY",
+     "url": "https://www.youtube.com/shorts/k84YJhn5ZaY",
+     "title": "Anthropic bans Claude from hunting encryption flaws",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OAB6yDMnIIo",
+     "url": "https://www.youtube.com/shorts/OAB6yDMnIIo",
+     "title": "Anthropic Bans Claude From Developing New Ways to Break Encryption",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:X3lrSKi87s8",
+     "url": "https://www.youtube.com/shorts/X3lrSKi87s8",
+     "title": "Anthropic bans Claude from developing better ways to break encryption",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p9dmsvu2MwA",
+     "url": "https://www.youtube.com/shorts/p9dmsvu2MwA",
+     "title": "Anthropic Bans Claude From Breaking Encryption",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T23:20:33.291Z"
+  },
+  {
    "first_seen": "2026-12-08T17:36:20.183Z",
    "id": "40280380",
    "ids": [
@@ -768,7 +609,7 @@
    "source_id": "siliconangle-ai",
    "published_ts": "2026-12-08 21:11:47",
    "story_sources": 2,
-   "score_norm": 70,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "eu-sifted",
@@ -811,6 +652,119 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T23:50:00.002Z"
+  },
+  {
+   "first_seen": "2026-12-08T11:36:17.980Z",
+   "id": "40273080",
+   "ids": [
+    "40273080",
+    "40269068",
+    "40275042",
+    "40267747",
+    "40260405",
+    "40258995",
+    "40267991"
+   ],
+   "title": "Nvidia, Microsoft, OpenAI and Notion form AI agent data-sharing group",
+   "url": "https://www.techmonitor.ai/news/nvidia-microsoft-openai-and-notion-form-ai-agent-data-sharing-group",
+   "source_id": "eu-techmonitor",
+   "published_ts": "2026-12-08 10:54:43",
+   "story_sources": 3,
+   "score_norm": 68,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "Nvidia, OpenAI, Microsoft form group to connect AI agents",
+     "url": "https://www.techinasia.com/news/nvidia-openai-microsoft-form-group-connect-ai-agents"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI, Microsoft, Notion, and Nvidia Form AI Context Interoperability",
+     "url": "https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability"
+    }
+   ],
+   "queries": [
+    "nvidia microsoft openai notion"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:N8VHvoo3V1c",
+     "url": "https://www.youtube.com/shorts/N8VHvoo3V1c",
+     "title": "Nvidia, Microsoft, OpenAI and Notion Team Up on AI Agents",
+     "channel": "",
+     "views": 274,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0eyf4Qt9F_o",
+     "url": "https://www.youtube.com/shorts/0eyf4Qt9F_o",
+     "title": "What the new OpenAI, Microsoft, NVIDIA and Notion letter lets you take between AI tools, and what",
+     "channel": "",
+     "views": 179,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:scGn99QCkS8",
+     "url": "https://www.youtube.com/shorts/scGn99QCkS8",
+     "title": "OpenAI, Nvidia, Microsoft & Notion Back Interoperable Context Standards for AI Agents",
+     "channel": "",
+     "views": 165,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1ktCyyfdSMU",
+     "url": "https://www.youtube.com/shorts/1ktCyyfdSMU",
+     "title": "OpenAI, Microsoft, NVIDIA & Notion Want AI Agents to Work Together!",
+     "channel": "",
+     "views": 69,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lThP--HTFLg",
+     "url": "https://www.youtube.com/shorts/lThP--HTFLg",
+     "title": "OpenAI, Microsoft, Nvidia & Notion just made a promise about your AI agents | AI avatar",
+     "channel": "",
+     "views": 41,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7Bg3v3skjgU",
+     "url": "https://www.youtube.com/watch?v=7Bg3v3skjgU",
+     "title": "AI Agents Just Teamed Up: OpenAI, Nvidia, Microsoft & Notion's Standards Pact",
+     "channel": "CREWLY",
+     "views": 5,
+     "age_hours": 8,
+     "relevance": 0.56,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-08T23:49:52.825Z"
   },
   {
    "first_seen": "2026-12-08T04:13:08.623Z",
