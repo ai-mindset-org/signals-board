@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T23:11:58.412Z",
+ "generated_at": "2026-12-09T23:50:21.223Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,117 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: How Mazda",
+   "ok": true
+  },
+  {
+   "source": "tiktok: How Mazda",
+   "ok": true
+  },
+  {
+   "source": "youtube: mazda openai astra rethinking",
+   "ok": true
+  },
+  {
+   "source": "tiktok: mazda openai astra rethinking",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-09T23:50:21.223Z",
+   "id": "40308355",
+   "ids": [
+    "40308355",
+    "40302350"
+   ],
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-09 16:00:00",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Mazda and OpenAI are rethinking automotive design with Astra",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    }
+   ],
+   "queries": [
+    "How Mazda",
+    "mazda openai astra rethinking"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2sRFY_IdiA8",
+     "url": "https://www.youtube.com/watch?v=2sRFY_IdiA8",
+     "title": "OpenAI and Mazda: Astra AI Agents Redesign a Crash Can and Cut Simulated Car Drag",
+     "channel": "AI Research Roundup",
+     "views": 4,
+     "age_hours": 7,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vNjBSJZi_sE",
+     "url": "https://www.youtube.com/shorts/vNjBSJZi_sE",
+     "title": "AI in car design: Mazda tests OpenAI Astra",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xtVH48uWlfk",
+     "url": "https://www.youtube.com/shorts/xtVH48uWlfk",
+     "title": "OpenAI's Astra is redesigning Mazda car parts #Shorts",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Ph0xu5eBueA",
+     "url": "https://www.youtube.com/shorts/Ph0xu5eBueA",
+     "title": "OpenAI's Astra Redesigns Mazda Crash Cans and Body Panels",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LYMI39uNwNc",
+     "url": "https://www.youtube.com/shorts/LYMI39uNwNc",
+     "title": "OpenAI Astra Mazda: How 16 Agents Cut Drag by 9.3%",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T23:50:28.882Z"
+  },
   {
    "first_seen": "2026-12-09T09:40:43.760Z",
    "id": "40293591",
@@ -142,74 +251,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-09T15:27:45.934Z"
-  },
-  {
-   "first_seen": "2026-12-09T19:37:37.169Z",
-   "id": "40304005",
-   "ids": [
-    "40304005",
-    "40287518"
-   ],
-   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
-   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
-   "source_id": "eu-the-decoder",
-   "published_ts": "2026-12-09 19:14:55",
-   "story_sources": 2,
-   "score_norm": 84,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
-     "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/"
-    }
-   ],
-   "queries": [
-    "The CIA",
-    "cia us reportedly sharing"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:WszqHmq_MNM",
-     "url": "https://www.youtube.com/watch?v=WszqHmq_MNM",
-     "title": "China slams CIA over AI intelligence",
-     "channel": "Global South World",
-     "views": 100,
-     "age_hours": 4,
-     "relevance": 0.6,
-     "velocity": 25
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7X-4NygEYCk",
-     "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
-     "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
-     "channel": "US PULSE DAILY",
-     "views": 82,
-     "age_hours": 11,
-     "relevance": 0.63,
-     "velocity": 7
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:F_ZXO8nlDrw",
-     "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
-     "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
-     "channel": "HeroshyAIScout",
-     "views": 4,
-     "age_hours": 14,
-     "relevance": 0.64,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-09T19:37:44.873Z"
   },
   {
    "first_seen": "2026-12-08T21:36:01.013Z",
@@ -485,165 +526,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-09T19:10:03.805Z"
-  },
-  {
-   "first_seen": "2026-12-09T16:43:08.985Z",
-   "id": "40300423",
-   "ids": [
-    "40300423",
-    "40299326"
-   ],
-   "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
-   "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
-   "source_id": "siliconangle-ai",
-   "published_ts": "2026-12-09 16:00:55",
-   "story_sources": 2,
-   "score_norm": 75,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Agentphone Raises $4.5M to Give AI Agents Their Own Phone Numbers",
-     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
-    }
-   ],
-   "queries": [
-    "Startup AgentPhone",
-    "startup agentphone 4.5m raises"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zBZ0H8v_BAY",
-     "url": "https://www.youtube.com/shorts/zBZ0H8v_BAY",
-     "title": "Your AI Assistant Just Got a Phone Number! 🤖📞 | AgentPhone Raises $4.5M #Shorts",
-     "channel": "",
-     "views": 170,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8d0FDeLEwx8",
-     "url": "https://www.youtube.com/shorts/8d0FDeLEwx8",
-     "title": "AI Agents Get Real Phone Numbers – $4.5M Boost Saves Founders",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:fvIzyWt4Jn0",
-     "url": "https://www.youtube.com/shorts/fvIzyWt4Jn0",
-     "title": "AgentPhone Raises $4.5M: AI Agents Now Get Their Own Phone Numbers",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.9,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-09T22:50:30.745Z"
-  },
-  {
-   "first_seen": "2026-12-09T12:19:41.949Z",
-   "id": "40296009",
-   "ids": [
-    "40296009",
-    "40287424"
-   ],
-   "title": "CIA is sharing secret intelligence with US AI firms, Post reports",
-   "url": "https://dailyai.com/2026/12/cia-is-sharing-secret-intelligence-with-us-ai-firms-post-reports/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-09 12:02:06",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
-     "url": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports"
-    }
-   ],
-   "queries": [
-    "cia us post sharing"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7X-4NygEYCk",
-     "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
-     "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
-     "channel": "US PULSE DAILY",
-     "views": 82,
-     "age_hours": 10,
-     "relevance": 0.5,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nxG6EmxdtcE",
-     "url": "https://www.youtube.com/watch?v=nxG6EmxdtcE",
-     "title": "China expresses 'serious concern' at report CIA sharing AI intel with US firms | AFP",
-     "channel": "AFP News Agency",
-     "views": 47,
-     "age_hours": 6,
-     "relevance": 0.56,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Hx0AoglkPs",
-     "url": "https://www.youtube.com/watch?v=2Hx0AoglkPs",
-     "title": "The CIA is now sharing top-secret intelligence with America's biggest AI companies.",
-     "channel": "Aveline 🌸 | AI & Automation",
-     "views": 4,
-     "age_hours": 10,
-     "relevance": 0.5,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:F_ZXO8nlDrw",
-     "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
-     "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
-     "channel": "HeroshyAIScout",
-     "views": 4,
-     "age_hours": 13,
-     "relevance": 0.78,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:EDGO26NwIgA",
-     "url": "https://www.youtube.com/watch?v=EDGO26NwIgA",
-     "title": "Washington Post: CIA shares secret China intelligence with top US AI companies #Shorts",
-     "channel": "Mutuo Channel",
-     "views": 1,
-     "age_hours": 10,
-     "relevance": 0.67,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-09T18:29:15.959Z"
   },
   {
    "first_seen": "2026-12-06T21:20:14.017Z",
@@ -1072,141 +954,6 @@
    "searched_at": "2026-12-09T14:29:19.162Z"
   },
   {
-   "first_seen": "2026-12-09T13:28:56.164Z",
-   "id": "40296907",
-   "ids": [
-    "40296907",
-    "40295022"
-   ],
-   "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
-   "url": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "source_id": "eu-heise",
-   "published_ts": "2026-12-09 12:03:00",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "eu-t3n",
-     "title": "Festplatten der Zukunft: Wie KI die Materialsuche für neue Speicherschichten beschleunigt",
-     "url": "https://t3n.de/news/festplatten-der-zukunft-wie-ki-die-materialsuche-fuer-neue-speicherschichten-beschleunigt-1777665/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-    }
-   ],
-   "queries": [
-    "festplatten zukunft ki materialsuche"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-09T19:37:48.273Z"
-  },
-  {
-   "first_seen": "2026-12-09T07:14:43.584Z",
-   "id": "40291808",
-   "ids": [
-    "40291808",
-    "40290452",
-    "40306840",
-    "40286311"
-   ],
-   "title": "Anthropic bans use of Claude to break cryptography",
-   "url": "https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography",
-   "source_id": "eu-computerweekly",
-   "published_ts": "2026-12-09 15:40:00",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "Anthropic prohibits use of Claude to break encryption",
-     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-prohibits-use-of-claude-to-break-encryption/article71794060.ece"
-    }
-   ],
-   "queries": [
-    "anthropic claude bans use"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Bj-aUydIO4",
-     "url": "https://www.youtube.com/watch?v=2Bj-aUydIO4",
-     "title": "Anthropic bars Claude use for new methods to break encryption • FRANCE 24 English",
-     "channel": "FRANCE 24 English",
-     "views": 3853,
-     "age_hours": 8,
-     "relevance": 0.67,
-     "velocity": 482
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LxKLsyQujC8",
-     "url": "https://www.youtube.com/shorts/LxKLsyQujC8",
-     "title": "Anthropic bans using Claude to find new ways to break cryptography",
-     "channel": "",
-     "views": 973,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:akVyjeKJsxA",
-     "url": "https://www.youtube.com/shorts/akVyjeKJsxA",
-     "title": "Anthropic bans using Claude to research breaking encryption",
-     "channel": "",
-     "views": 55,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:87AuZ8dISWU",
-     "url": "https://www.youtube.com/shorts/87AuZ8dISWU",
-     "title": "Anthropic bans Claude from developing new ways to break encryption",
-     "channel": "",
-     "views": 53,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:B96qbJoBSHw",
-     "url": "https://www.youtube.com/shorts/B96qbJoBSHw",
-     "title": "Anthropic Bans Claude from Breaking Widely Used Cryptography",
-     "channel": "",
-     "views": 46,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hAj-s6F49Hk",
-     "url": "https://www.youtube.com/shorts/hAj-s6F49Hk",
-     "title": "Anthropic bans codebreaking with Claude",
-     "channel": "",
-     "views": 31,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-09T22:12:10.679Z"
-  },
-  {
    "first_seen": "2026-12-08T04:13:08.623Z",
    "id": "40260149",
    "ids": [
@@ -1604,6 +1351,74 @@
    "searched_at": "2026-12-08T07:24:32.786Z"
   },
   {
+   "first_seen": "2026-12-09T19:37:37.169Z",
+   "id": "40304005",
+   "ids": [
+    "40304005",
+    "40287518"
+   ],
+   "title": "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+   "url": "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-09 19:14:55",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "CIA is sharing secret economic intelligence with top AI companies officials say",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/"
+    }
+   ],
+   "queries": [
+    "The CIA",
+    "cia us reportedly sharing"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WszqHmq_MNM",
+     "url": "https://www.youtube.com/watch?v=WszqHmq_MNM",
+     "title": "China slams CIA over AI intelligence",
+     "channel": "Global South World",
+     "views": 100,
+     "age_hours": 4,
+     "relevance": 0.6,
+     "velocity": 25
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7X-4NygEYCk",
+     "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
+     "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
+     "channel": "US PULSE DAILY",
+     "views": 82,
+     "age_hours": 11,
+     "relevance": 0.63,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:F_ZXO8nlDrw",
+     "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
+     "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
+     "channel": "HeroshyAIScout",
+     "views": 4,
+     "age_hours": 14,
+     "relevance": 0.64,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T19:37:44.873Z"
+  },
+  {
    "first_seen": "2026-12-07T18:14:01.183Z",
    "id": "40256564",
    "ids": [
@@ -1915,6 +1730,165 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T06:43:35.717Z"
+  },
+  {
+   "first_seen": "2026-12-09T16:43:08.985Z",
+   "id": "40300423",
+   "ids": [
+    "40300423",
+    "40299326"
+   ],
+   "title": "Startup AgentPhone raises $4.5M to fix up AI agents with their own phone numbers",
+   "url": "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers/",
+   "source_id": "siliconangle-ai",
+   "published_ts": "2026-12-09 16:00:55",
+   "story_sources": 2,
+   "score_norm": 55,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Agentphone Raises $4.5M to Give AI Agents Their Own Phone Numbers",
+     "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/"
+    }
+   ],
+   "queries": [
+    "Startup AgentPhone",
+    "startup agentphone 4.5m raises"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zBZ0H8v_BAY",
+     "url": "https://www.youtube.com/shorts/zBZ0H8v_BAY",
+     "title": "Your AI Assistant Just Got a Phone Number! 🤖📞 | AgentPhone Raises $4.5M #Shorts",
+     "channel": "",
+     "views": 170,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8d0FDeLEwx8",
+     "url": "https://www.youtube.com/shorts/8d0FDeLEwx8",
+     "title": "AI Agents Get Real Phone Numbers – $4.5M Boost Saves Founders",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fvIzyWt4Jn0",
+     "url": "https://www.youtube.com/shorts/fvIzyWt4Jn0",
+     "title": "AgentPhone Raises $4.5M: AI Agents Now Get Their Own Phone Numbers",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.9,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T22:50:30.745Z"
+  },
+  {
+   "first_seen": "2026-12-09T12:19:41.949Z",
+   "id": "40296009",
+   "ids": [
+    "40296009",
+    "40287424"
+   ],
+   "title": "CIA is sharing secret intelligence with US AI firms, Post reports",
+   "url": "https://dailyai.com/2026/12/cia-is-sharing-secret-intelligence-with-us-ai-firms-post-reports/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-09 12:02:06",
+   "story_sources": 2,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "CIA Shares Top-Secret Intelligence With AI Labs, Post Reports",
+     "url": "https://thedefiant.io/frontier/ai/cia-shares-top-secret-intelligence-with-ai-labs-post-reports"
+    }
+   ],
+   "queries": [
+    "cia us post sharing"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7X-4NygEYCk",
+     "url": "https://www.youtube.com/watch?v=7X-4NygEYCk",
+     "title": "CIA Sharing Top-Secret China Intel With US AI Giants",
+     "channel": "US PULSE DAILY",
+     "views": 82,
+     "age_hours": 10,
+     "relevance": 0.5,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nxG6EmxdtcE",
+     "url": "https://www.youtube.com/watch?v=nxG6EmxdtcE",
+     "title": "China expresses 'serious concern' at report CIA sharing AI intel with US firms | AFP",
+     "channel": "AFP News Agency",
+     "views": 47,
+     "age_hours": 6,
+     "relevance": 0.56,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Hx0AoglkPs",
+     "url": "https://www.youtube.com/watch?v=2Hx0AoglkPs",
+     "title": "The CIA is now sharing top-secret intelligence with America's biggest AI companies.",
+     "channel": "Aveline 🌸 | AI & Automation",
+     "views": 4,
+     "age_hours": 10,
+     "relevance": 0.5,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:F_ZXO8nlDrw",
+     "url": "https://www.youtube.com/watch?v=F_ZXO8nlDrw",
+     "title": "Washington Post Reports CIA Is Sharing Top-Secret China AI Intelligence With US AI Companies #Shorts",
+     "channel": "HeroshyAIScout",
+     "views": 4,
+     "age_hours": 13,
+     "relevance": 0.78,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EDGO26NwIgA",
+     "url": "https://www.youtube.com/watch?v=EDGO26NwIgA",
+     "title": "Washington Post: CIA shares secret China intelligence with top US AI companies #Shorts",
+     "channel": "Mutuo Channel",
+     "views": 1,
+     "age_hours": 10,
+     "relevance": 0.67,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T18:29:15.959Z"
   },
   {
    "first_seen": "2026-12-08T23:20:29.092Z",
@@ -2498,6 +2472,141 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T03:13:25.595Z"
+  },
+  {
+   "first_seen": "2026-12-09T13:28:56.164Z",
+   "id": "40296907",
+   "ids": [
+    "40296907",
+    "40295022"
+   ],
+   "title": "Festplatten der Zukunft: KI beschleunigt Materialsuche für Speicherschichten",
+   "url": "https://www.heise.de/news/Festplatten-der-Zukunft-KI-beschleunigt-Materialsuche-fuer-Speicherschichten-11554735.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "source_id": "eu-heise",
+   "published_ts": "2026-12-09 12:03:00",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "eu-t3n",
+     "title": "Festplatten der Zukunft: Wie KI die Materialsuche für neue Speicherschichten beschleunigt",
+     "url": "https://t3n.de/news/festplatten-der-zukunft-wie-ki-die-materialsuche-fuer-neue-speicherschichten-beschleunigt-1777665/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    }
+   ],
+   "queries": [
+    "festplatten zukunft ki materialsuche"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-09T19:37:48.273Z"
+  },
+  {
+   "first_seen": "2026-12-09T07:14:43.584Z",
+   "id": "40291808",
+   "ids": [
+    "40291808",
+    "40290452",
+    "40306840",
+    "40286311"
+   ],
+   "title": "Anthropic bans use of Claude to break cryptography",
+   "url": "https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography",
+   "source_id": "eu-computerweekly",
+   "published_ts": "2026-12-09 15:40:00",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "Anthropic prohibits use of Claude to break encryption",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-prohibits-use-of-claude-to-break-encryption/article71794060.ece"
+    }
+   ],
+   "queries": [
+    "anthropic claude bans use"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Bj-aUydIO4",
+     "url": "https://www.youtube.com/watch?v=2Bj-aUydIO4",
+     "title": "Anthropic bars Claude use for new methods to break encryption • FRANCE 24 English",
+     "channel": "FRANCE 24 English",
+     "views": 3853,
+     "age_hours": 8,
+     "relevance": 0.67,
+     "velocity": 482
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LxKLsyQujC8",
+     "url": "https://www.youtube.com/shorts/LxKLsyQujC8",
+     "title": "Anthropic bans using Claude to find new ways to break cryptography",
+     "channel": "",
+     "views": 973,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:akVyjeKJsxA",
+     "url": "https://www.youtube.com/shorts/akVyjeKJsxA",
+     "title": "Anthropic bans using Claude to research breaking encryption",
+     "channel": "",
+     "views": 55,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:87AuZ8dISWU",
+     "url": "https://www.youtube.com/shorts/87AuZ8dISWU",
+     "title": "Anthropic bans Claude from developing new ways to break encryption",
+     "channel": "",
+     "views": 53,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:B96qbJoBSHw",
+     "url": "https://www.youtube.com/shorts/B96qbJoBSHw",
+     "title": "Anthropic Bans Claude from Breaking Widely Used Cryptography",
+     "channel": "",
+     "views": 46,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hAj-s6F49Hk",
+     "url": "https://www.youtube.com/shorts/hAj-s6F49Hk",
+     "title": "Anthropic bans codebreaking with Claude",
+     "channel": "",
+     "views": 31,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-09T22:12:10.679Z"
   },
   {
    "first_seen": "2026-12-07T11:36:15.512Z",
