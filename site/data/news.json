@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:15:23.634Z",
+ "generated_at": "2026-12-10T09:40:45.134Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Elon Musks KI-Rechenzentrum",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Elon Musks KI-Rechenzentrum",
+   "ok": true
+  },
+  {
+   "source": "youtube: colossus luftverschmutzung elon musks",
+   "ok": true
+  },
+  {
+   "source": "tiktok: colossus luftverschmutzung elon musks",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-09T23:50:21.223Z",
@@ -143,6 +160,37 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-09T09:40:51.082Z"
+  },
+  {
+   "first_seen": "2026-12-10T09:40:45.134Z",
+   "id": "40315077",
+   "ids": [
+    "40315077",
+    "40296776"
+   ],
+   "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All",
+   "url": "https://www.heise.de/news/Colossus-2-Luftverschmutzung-durch-Elon-Musks-KI-Rechenzentrum-aus-dem-All-11555694.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "source_id": "eu-heise",
+   "published_ts": "2026-12-10 09:19:00",
+   "story_sources": 2,
+   "score_norm": 94,
+   "related_news": [
+    {
+     "source_id": "eu-t3n",
+     "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All sichtbar",
+     "url": "https://t3n.de/news/colossus-2-luftverschmutzung-durch-elon-musks-ki-rechenzentrum-aus-dem-all-sichtbar-1777734/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    }
+   ],
+   "queries": [
+    "Elon Musks KI-Rechenzentrum",
+    "colossus luftverschmutzung elon musks"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-10T09:40:52.875Z"
   },
   {
    "first_seen": "2026-12-09T09:15:46.862Z",
@@ -2474,36 +2522,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T22:12:10.679Z"
-  },
-  {
-   "first_seen": "2026-12-07T11:36:15.512Z",
-   "id": "40249860",
-   "ids": [
-    "40249860",
-    "40251425"
-   ],
-   "title": "Lenskart invests in AI customer engagement startup Comify",
-   "url": "https://www.techinasia.com/news/lenskart-invests-in-ai-customer-engagement-startup-comify",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-07 09:24:16",
-   "story_sources": 2,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "Lenskart Backs AI Customer Engagement Startup Comify",
-     "url": "https://inc42.com/buzz/lenskart-bets-on-ai-customer-engagement-startup-comify/"
-    }
-   ],
-   "queries": [
-    "lenskart comify invests ai"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-08T00:28:47.032Z"
   },
   {
    "first_seen": "2026-12-08T07:49:38.177Z",
