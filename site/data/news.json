@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T19:23:38.207Z",
+ "generated_at": "2026-12-10T19:36:46.754Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,35 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: 17 US",
+   "source": "youtube: 198 introduction cryptography ai",
    "ok": true
   },
   {
-   "source": "tiktok: 17 US",
-   "ok": true
-  },
-  {
-   "source": "youtube: 17 us ai attacks",
-   "ok": true
-  },
-  {
-   "source": "tiktok: 17 us ai attacks",
-   "ok": true
-  },
-  {
-   "source": "youtube: Shanghai IPO",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Shanghai IPO",
-   "ok": true
-  },
-  {
-   "source": "youtube: deepseek 250b shanghai ipo",
-   "ok": true
-  },
-  {
-   "source": "tiktok: deepseek 250b shanghai ipo",
+   "source": "tiktok: 198 introduction cryptography ai",
    "ok": true
   }
  ],
@@ -322,6 +298,97 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-09T15:27:45.934Z"
+  },
+  {
+   "first_seen": "2026-12-10T19:36:46.754Z",
+   "id": "40321095",
+   "ids": [
+    "40321095",
+    "40326055"
+   ],
+   "title": "AI #198: Introduction to Cryptography",
+   "url": "https://thezvi.substack.com/p/ai-198-introduction-to-cryptography",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-10 14:38:07",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "AI #198: Introduction to Cryptography",
+     "url": "https://www.lesswrong.com/posts/5BfTgnT6RFFu6zN2z/ai-198-introduction-to-cryptography"
+    }
+   ],
+   "queries": [
+    "198 introduction cryptography ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mSb4atdfZrI",
+     "url": "https://www.youtube.com/watch?v=mSb4atdfZrI",
+     "title": "AI #198: Introduction to Cryptography",
+     "channel": "AskwhoCasts AI",
+     "views": 15,
+     "age_hours": 4,
+     "relevance": 1,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iREUBs5M7NU",
+     "url": "https://www.youtube.com/shorts/iREUBs5M7NU",
+     "title": "AI Helps Solve a Longstanding Cryptography Problem",
+     "channel": "",
+     "views": 35,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:TGtUJEAU8Jc",
+     "url": "https://www.youtube.com/shorts/TGtUJEAU8Jc",
+     "title": "AI Found Weaknesses in Internet Cryptography — OpenAI and Anthropic",
+     "channel": "",
+     "views": 32,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xBWTpdyNKE0",
+     "url": "https://www.youtube.com/shorts/xBWTpdyNKE0",
+     "title": "The Real AI Crypto Discovery Was 'Comically Absurdly Galactic' #AI #Cryptography",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bE2ia9jAJKM",
+     "url": "https://www.youtube.com/shorts/bE2ia9jAJKM",
+     "title": "What AI broke in cryptography in 2026",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-10T19:36:52.067Z"
   },
   {
    "first_seen": "2026-12-08T21:36:01.013Z",
@@ -756,7 +823,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-10 09:33:34",
    "story_sources": 2,
-   "score_norm": 71,
+   "score_norm": 72,
    "related_news": [
     {
      "source_id": "hn",
