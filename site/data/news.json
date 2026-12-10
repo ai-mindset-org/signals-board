@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T12:20:01.298Z",
+ "generated_at": "2026-12-10T12:45:47.119Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,40 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: How Mazda",
-   "ok": true
-  },
-  {
-   "source": "tiktok: How Mazda",
-   "ok": true
-  },
-  {
-   "source": "youtube: mazda openai astra rethinking",
-   "ok": true
-  },
-  {
-   "source": "tiktok: mazda openai astra rethinking",
-   "ok": true
-  },
-  {
-   "source": "youtube: Nvidia CEO Huang",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Nvidia CEO Huang",
-   "ok": true
-  },
-  {
-   "source": "youtube: americans nvidia ceo huang",
-   "ok": true
-  },
-  {
-   "source": "tiktok: americans nvidia ceo huang",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-09T09:40:43.760Z",
@@ -2343,96 +2310,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-10T01:46:46.045Z"
-  },
-  {
-   "first_seen": "2026-12-07T02:38:14.938Z",
-   "id": "40245753",
-   "ids": [
-    "40245753",
-    "40243664",
-    "40243807",
-    "40242593",
-    "40249454",
-    "40262576",
-    "40254694"
-   ],
-   "title": "US NSA weighing restrictions on AI-powered cryptography work",
-   "url": "https://indianexpress.com/article/technology/tech-news-technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work-10995438/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-07 12:36:38",
-   "story_sources": 3,
-   "score_norm": 49,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "U.S. NSA weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.thehindu.com/sci-tech/technology/us-nsa-weighing-restrictions-on-ai-powered-cryptography-work/article71785659.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "NSA is weighing restrictions on AI-powered cryptography work",
-     "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
-    }
-   ],
-   "queries": [
-    "US NSA",
-    "us nsa ai-powered weighing"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:blOIAhL9LI8",
-     "url": "https://www.youtube.com/watch?v=blOIAhL9LI8",
-     "title": "US NSA weighing restrictions on AI-powered cryptography work",
-     "channel": "Reuters",
-     "views": 2975,
-     "age_hours": 15,
-     "relevance": 1,
-     "velocity": 198
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:j7CnbCqyCHs",
-     "url": "https://www.youtube.com/watch?v=j7CnbCqyCHs",
-     "title": "Post-Quantum Cryptography: Why the NSA Says Act Now",
-     "channel": "TWiT Tech Podcast Network",
-     "views": 2956,
-     "age_hours": 48,
-     "relevance": 0.5,
-     "velocity": 62
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:yUxF7LLT0PI",
-     "url": "https://www.youtube.com/watch?v=yUxF7LLT0PI",
-     "title": "NSA weighing restrictions on AI-powered cryptography work",
-     "channel": "Detroit News",
-     "views": 19,
-     "age_hours": 11,
-     "relevance": 1,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:m7AqZ2nnUKM",
-     "url": "https://www.youtube.com/watch?v=m7AqZ2nnUKM",
-     "title": "Reuters: NSA Weighing Limits on AI Cryptography Work #Shorts",
-     "channel": "The AI Den",
-     "views": 1,
-     "age_hours": 13,
-     "relevance": 0.57,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T03:13:25.595Z"
   },
   {
    "first_seen": "2026-12-09T07:14:43.584Z",
