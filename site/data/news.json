@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T18:52:34.820Z",
+ "generated_at": "2026-12-10T19:23:38.207Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,40 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: 17 US",
+   "ok": true
+  },
+  {
+   "source": "tiktok: 17 US",
+   "ok": true
+  },
+  {
+   "source": "youtube: 17 us ai attacks",
+   "ok": true
+  },
+  {
+   "source": "tiktok: 17 us ai attacks",
+   "ok": true
+  },
+  {
+   "source": "youtube: Shanghai IPO",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Shanghai IPO",
+   "ok": true
+  },
+  {
+   "source": "youtube: deepseek 250b shanghai ipo",
+   "ok": true
+  },
+  {
+   "source": "tiktok: deepseek 250b shanghai ipo",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-09T09:40:43.760Z",
@@ -80,26 +113,14 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:aRBYtc0fO64",
-     "url": "https://www.youtube.com/watch?v=aRBYtc0fO64",
-     "title": "NJ and Pa. among at least 17 states impacted by unemployment systems AI attack: AP",
-     "channel": "6abc Philadelphia",
-     "views": 1191,
-     "age_hours": 8,
-     "relevance": 0.63,
-     "velocity": 149
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ORiu0z1YG2c",
-     "url": "https://www.youtube.com/watch?v=ORiu0z1YG2c",
-     "title": "AI attacks hit at least 17 states’ unemployment systems",
-     "channel": "Nick's Thoughts",
-     "views": 1157,
-     "age_hours": 8,
-     "relevance": 0.88,
-     "velocity": 145
+     "id": "youtube:rgSISvFBV5Q",
+     "url": "https://www.youtube.com/watch?v=rgSISvFBV5Q",
+     "title": "Cyber Command HACKED! AI Attacks Hit Unemployment System In 17 States, Claims from Dead People Spike",
+     "channel": "DAHBOO77",
+     "views": 5386,
+     "age_hours": 2,
+     "relevance": 0.75,
+     "velocity": 2693
     },
     {
      "platform": "youtube",
@@ -108,22 +129,22 @@
      "url": "https://www.youtube.com/watch?v=U8SeujASVMY",
      "title": "AI attacks hit unemployment systems in at least 17 states, including Wisconsin",
      "channel": "FOX6 News Milwaukee",
-     "views": 110,
-     "age_hours": 0.9666666666666667,
+     "views": 4097,
+     "age_hours": 7,
      "relevance": 0.88,
-     "velocity": 110
+     "velocity": 585
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:eJHcqiRVqHM",
-     "url": "https://www.youtube.com/watch?v=eJHcqiRVqHM",
-     "title": "AI attacks hit at least 17 states’ unemployment systems, 7 take portals offline",
-     "channel": "WHAS11",
-     "views": 33,
-     "age_hours": 1,
-     "relevance": 0.88,
-     "velocity": 33
+     "id": "youtube:aRBYtc0fO64",
+     "url": "https://www.youtube.com/watch?v=aRBYtc0fO64",
+     "title": "NJ and Pa. among at least 17 states impacted by unemployment systems AI attack: AP",
+     "channel": "6abc Philadelphia",
+     "views": 6658,
+     "age_hours": 14,
+     "relevance": 0.63,
+     "velocity": 476
     },
     {
      "platform": "youtube",
@@ -132,29 +153,41 @@
      "url": "https://www.youtube.com/watch?v=D0SVTlg1_7w",
      "title": "US Cyberattacks: AI Hackers Hit Unemployment Systems In 17 States, Millions At Risk | WATCH",
      "channel": "MIRROR NOW",
-     "views": 31,
-     "age_hours": 0.26666666666666666,
+     "views": 1352,
+     "age_hours": 6,
      "relevance": 0.88,
-     "velocity": 31
+     "velocity": 225
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:-1_fMLbgKSQ",
-     "url": "https://www.youtube.com/watch?v=-1_fMLbgKSQ",
-     "title": "AI attacks reportedly hit 17 US states' unemployment systems",
-     "channel": "Quantized News: AI News & Explainers",
-     "views": 247,
-     "age_hours": 10,
-     "relevance": 1,
-     "velocity": 25
+     "id": "youtube:rbs9MEmQyW0",
+     "url": "https://www.youtube.com/watch?v=rbs9MEmQyW0",
+     "title": "AI attacks hit at least 17 states' unemployment systems and 7 take portals offline",
+     "channel": "ABC 7 Chicago",
+     "views": 992,
+     "age_hours": 6,
+     "relevance": 0.88,
+     "velocity": 165
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bmEZ8rn7YrA",
+     "url": "https://www.youtube.com/watch?v=bmEZ8rn7YrA",
+     "title": "AI Cyberattacks: 17 States in US Struck | The Palki Sharma Show | IGR",
+     "channel": "India Global Review",
+     "views": 125,
+     "age_hours": 0.36666666666666664,
+     "relevance": 0.5,
+     "velocity": 125
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-10T13:14:33.144Z"
+   "searched_at": "2026-12-10T19:23:46.014Z"
   },
   {
    "first_seen": "2026-12-10T09:40:45.134Z",
@@ -710,6 +743,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-10T12:20:09.328Z"
+  },
+  {
+   "first_seen": "2026-12-10T19:23:38.207Z",
+   "id": "40315196",
+   "ids": [
+    "40315196",
+    "40325829"
+   ],
+   "title": "DeepSeek targets $250b valuation for Shanghai IPO: sources",
+   "url": "https://www.techinasia.com/news/deepseek-targets-250b-valuation-shanghai-ipo-sources",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-10 09:33:34",
+   "story_sources": 2,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+     "url": "https://maccus.fr/en/deepseek-ipo-250-billion/"
+    }
+   ],
+   "queries": [
+    "Shanghai IPO",
+    "deepseek 250b shanghai ipo"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cRoA4SUuLnA",
+     "url": "https://www.youtube.com/shorts/cRoA4SUuLnA",
+     "title": "DeepSeek IPO $250B Valuation? 3x Jump! 🤯 #shorts",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:R3GmSsuaxZ4",
+     "url": "https://www.youtube.com/shorts/R3GmSsuaxZ4",
+     "title": "DeepSeek Plans $250B Shanghai IPO",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:IU9h2TY1i8I",
+     "url": "https://www.youtube.com/shorts/IU9h2TY1i8I",
+     "title": "DeepSeek Targets $250 Billion Valuation in Planned Shanghai IPO, Report Says #Shorts",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rM6BES21t24",
+     "url": "https://www.youtube.com/shorts/rM6BES21t24",
+     "title": "$250B is the IPO valuation DeepSeek is reportedly seeking #Shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:DGY-mDgDV6s",
+     "url": "https://www.youtube.com/shorts/DGY-mDgDV6s",
+     "title": "DeepSeek targets 250 billion dollar Shanghai IPO",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kiz1Ev5dih8",
+     "url": "https://www.youtube.com/shorts/kiz1Ev5dih8",
+     "title": "DeepSeek Reportedly Targets $250B Shanghai IPO for Mid-2027 #Shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-10T19:23:52.954Z"
   },
   {
    "first_seen": "2026-12-10T15:53:11.277Z",
