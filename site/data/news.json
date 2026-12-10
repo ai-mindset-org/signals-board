@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T13:14:24.731Z",
+ "generated_at": "2026-12-10T13:29:29.242Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,39 +7,28 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: 17 US",
-   "ok": true
-  },
-  {
-   "source": "tiktok: 17 US",
-   "ok": true
-  },
-  {
-   "source": "youtube: 17 us ai attacks",
-   "ok": true
-  },
-  {
-   "source": "tiktok: 17 us ai attacks",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-10T13:14:24.731Z",
    "id": "40318120",
    "ids": [
     "40318120",
-    "40309846"
+    "40309846",
+    "40318466"
    ],
    "title": "AI attacks hit unemployment systems in 17 US states",
    "url": "https://dailyai.com/2026/12/ai-attacks-hit-unemployment-systems-in-17-us-states/",
    "source_id": "x-dailyai",
    "published_ts": "2026-12-10 11:03:20",
-   "story_sources": 2,
+   "story_sources": 3,
    "score_norm": 100,
    "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "AI attacks hit 17 US states’ unemployment systems, an official tells AP",
+     "url": "https://thenextweb.com/news/unemployment-systems-ai-attacks-17-states-portals-offline"
+    },
     {
      "source_id": "hn",
      "title": "AI attacks hit at least 17 states' unemployment systems, 7 take portals offline",
@@ -160,110 +149,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-09T09:40:51.082Z"
-  },
-  {
-   "first_seen": "2026-12-09T23:50:21.223Z",
-   "id": "40308355",
-   "ids": [
-    "40308355",
-    "40302350"
-   ],
-   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-09 16:00:00",
-   "story_sources": 2,
-   "score_norm": 99,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Mazda and OpenAI are rethinking automotive design with Astra",
-     "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
-    }
-   ],
-   "queries": [
-    "How Mazda",
-    "mazda openai astra rethinking"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5eTXJUHLcmI",
-     "url": "https://www.youtube.com/shorts/5eTXJUHLcmI",
-     "title": "OpenAI Astra Redesigned a Mazda's Nose and the Car Got Worse",
-     "channel": "",
-     "views": 182,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2sRFY_IdiA8",
-     "url": "https://www.youtube.com/watch?v=2sRFY_IdiA8",
-     "title": "OpenAI and Mazda: Astra AI Agents Redesign a Crash Can and Cut Simulated Car Drag",
-     "channel": "AI Research Roundup",
-     "views": 12,
-     "age_hours": 19,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:xtVH48uWlfk",
-     "url": "https://www.youtube.com/shorts/xtVH48uWlfk",
-     "title": "OpenAI's Astra is redesigning Mazda car parts #Shorts",
-     "channel": "",
-     "views": 34,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vNjBSJZi_sE",
-     "url": "https://www.youtube.com/shorts/vNjBSJZi_sE",
-     "title": "AI in car design: Mazda tests OpenAI Astra",
-     "channel": "",
-     "views": 27,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:899d6q8rz2s",
-     "url": "https://www.youtube.com/shorts/899d6q8rz2s",
-     "title": "OpenAI's Astra fixed a Mazda nose and total drag went up",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:eXIEHKnJMB8",
-     "url": "https://www.youtube.com/shorts/eXIEHKnJMB8",
-     "title": "OpenAI's Astra agents reshaped Mazda car parts in simulation",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-10T12:20:09.328Z"
   },
   {
    "first_seen": "2026-12-10T09:40:45.134Z",
@@ -607,35 +492,108 @@
    "searched_at": "2026-12-09T19:10:03.805Z"
   },
   {
-   "first_seen": "2026-12-10T05:50:45.591Z",
-   "id": "40312593",
+   "first_seen": "2026-12-09T23:50:21.223Z",
+   "id": "40308355",
    "ids": [
-    "40312593",
-    "40298145"
+    "40308355",
+    "40302350"
    ],
-   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, poll finds",
-   "url": "https://www.thehindu.com/sci-tech/technology/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reutersipsos-poll-finds/article71798200.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-10 04:15:08",
+   "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+   "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-09 16:00:00",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-     "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+     "title": "Mazda and OpenAI are rethinking automotive design with Astra",
+     "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
     }
    ],
    "queries": [
-    "Nvidia CEO Huang",
-    "americans nvidia ceo huang"
+    "How Mazda",
+    "mazda openai astra rethinking"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5eTXJUHLcmI",
+     "url": "https://www.youtube.com/shorts/5eTXJUHLcmI",
+     "title": "OpenAI Astra Redesigned a Mazda's Nose and the Car Got Worse",
+     "channel": "",
+     "views": 182,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2sRFY_IdiA8",
+     "url": "https://www.youtube.com/watch?v=2sRFY_IdiA8",
+     "title": "OpenAI and Mazda: Astra AI Agents Redesign a Crash Can and Cut Simulated Car Drag",
+     "channel": "AI Research Roundup",
+     "views": 12,
+     "age_hours": 19,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xtVH48uWlfk",
+     "url": "https://www.youtube.com/shorts/xtVH48uWlfk",
+     "title": "OpenAI's Astra is redesigning Mazda car parts #Shorts",
+     "channel": "",
+     "views": 34,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vNjBSJZi_sE",
+     "url": "https://www.youtube.com/shorts/vNjBSJZi_sE",
+     "title": "AI in car design: Mazda tests OpenAI Astra",
+     "channel": "",
+     "views": 27,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:899d6q8rz2s",
+     "url": "https://www.youtube.com/shorts/899d6q8rz2s",
+     "title": "OpenAI's Astra fixed a Mazda nose and total drag went up",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:eXIEHKnJMB8",
+     "url": "https://www.youtube.com/shorts/eXIEHKnJMB8",
+     "title": "OpenAI's Astra agents reshaped Mazda car parts in simulation",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-10T12:20:16.727Z"
+   "searched_at": "2026-12-10T12:20:09.328Z"
   },
   {
    "first_seen": "2026-12-06T21:20:14.017Z",
@@ -1840,6 +1798,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T06:43:35.717Z"
+  },
+  {
+   "first_seen": "2026-12-10T05:50:45.591Z",
+   "id": "40312593",
+   "ids": [
+    "40312593",
+    "40298145"
+   ],
+   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, poll finds",
+   "url": "https://www.thehindu.com/sci-tech/technology/americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reutersipsos-poll-finds/article71798200.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-10 04:15:08",
+   "story_sources": 2,
+   "score_norm": 55,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+     "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/"
+    }
+   ],
+   "queries": [
+    "Nvidia CEO Huang",
+    "americans nvidia ceo huang"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-10T12:20:16.727Z"
   },
   {
    "first_seen": "2026-12-09T16:43:08.985Z",
