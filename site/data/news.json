@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T16:13:39.019Z",
+ "generated_at": "2026-12-10T17:12:47.810Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,6 +9,37 @@
  },
  "search_report": [],
  "stories": [
+  {
+   "first_seen": "2026-12-09T09:40:43.760Z",
+   "id": "40293591",
+   "ids": [
+    "40293591",
+    "40274230"
+   ],
+   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
+   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-09 09:06:58",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
+    }
+   ],
+   "queries": [
+    "Goodwater Capital",
+    "slice 100 goodwater capital"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-09T09:40:51.082Z"
+  },
   {
    "first_seen": "2026-12-10T13:14:24.731Z",
    "id": "40318120",
@@ -23,7 +54,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-10 11:03:20",
    "story_sources": 3,
-   "score_norm": 100,
+   "score_norm": 95,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -124,37 +155,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-10T13:14:33.144Z"
-  },
-  {
-   "first_seen": "2026-12-09T09:40:43.760Z",
-   "id": "40293591",
-   "ids": [
-    "40293591",
-    "40274230"
-   ],
-   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
-   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-09 09:06:58",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
-     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
-    }
-   ],
-   "queries": [
-    "Goodwater Capital",
-    "slice 100 goodwater capital"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-09T09:40:51.082Z"
   },
   {
    "first_seen": "2026-12-10T09:40:45.134Z",
@@ -602,94 +602,6 @@
    "searched_at": "2026-12-10T12:20:09.328Z"
   },
   {
-   "first_seen": "2026-12-10T15:53:11.277Z",
-   "id": "40321400",
-   "ids": [
-    "40321400",
-    "40317010"
-   ],
-   "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
-   "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-   "source_id": "crypto-cointelegraph",
-   "published_ts": "2026-12-10 10:26:36",
-   "story_sources": 2,
-   "score_norm": 74,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "DeepSeek weighs $250B IPO, filing by February",
-     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
-    }
-   ],
-   "queries": [
-    "250B IPO",
-    "deepseek 250b ipo february"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:-lsAwkvEhHA",
-     "url": "https://www.youtube.com/watch?v=-lsAwkvEhHA",
-     "title": "DeepSeek Eyes $250B IPO — Will Open Models Close?",
-     "channel": "AI logbook",
-     "views": 0,
-     "age_hours": 0.8666666666666667,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-10T15:53:18.891Z"
-  },
-  {
-   "first_seen": "2026-12-10T14:42:02.114Z",
-   "id": "40319998",
-   "ids": [
-    "40319998",
-    "40318932"
-   ],
-   "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
-   "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
-   "source_id": "zdnet-ai",
-   "published_ts": "2026-12-10 11:00:00",
-   "story_sources": 2,
-   "score_norm": 72,
-   "related_news": [
-    {
-     "source_id": "thenewstack",
-     "title": "Proton takes on Claude Code with Lumo Code, a “privacy-first” open-source coding agent",
-     "url": "https://thenewstack.io/proton-lumo-code-privacy/"
-    }
-   ],
-   "queries": [
-    "Lumo Code",
-    "proton lumo code launches"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:X6WbKnl2d5k",
-     "url": "https://www.youtube.com/shorts/X6WbKnl2d5k",
-     "title": "Proton Lumo Code Is a Free AI Coding Agent",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-10T14:42:09.741Z"
-  },
-  {
    "first_seen": "2026-12-06T21:20:14.017Z",
    "id": "40242846",
    "ids": [
@@ -795,6 +707,50 @@
    "searched_at": "2026-12-08T10:23:08.924Z"
   },
   {
+   "first_seen": "2026-12-10T15:53:11.277Z",
+   "id": "40321400",
+   "ids": [
+    "40321400",
+    "40317010"
+   ],
+   "title": "DeepSeek eyes $250B IPO valuation with February filing target: Report",
+   "url": "https://cointelegraph.com/news/deepseek-ipo-250-billion-february-filing?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+   "source_id": "crypto-cointelegraph",
+   "published_ts": "2026-12-10 10:26:36",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "DeepSeek weighs $250B IPO, filing by February",
+     "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/"
+    }
+   ],
+   "queries": [
+    "250B IPO",
+    "deepseek 250b ipo february"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-lsAwkvEhHA",
+     "url": "https://www.youtube.com/watch?v=-lsAwkvEhHA",
+     "title": "DeepSeek Eyes $250B IPO — Will Open Models Close?",
+     "channel": "AI logbook",
+     "views": 0,
+     "age_hours": 0.8666666666666667,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-10T15:53:18.891Z"
+  },
+  {
    "first_seen": "2026-12-08T20:49:21.225Z",
    "id": "40283108",
    "ids": [
@@ -897,6 +853,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T15:13:36.736Z"
+  },
+  {
+   "first_seen": "2026-12-10T14:42:02.114Z",
+   "id": "40319998",
+   "ids": [
+    "40319998",
+    "40318932"
+   ],
+   "title": "Proton launches Lumo Code, an open-source coding agent – but can you trust it?",
+   "url": "https://www.zdnet.com/innovation/proton-launches-lumo-code-open-source-coding-agent/",
+   "source_id": "zdnet-ai",
+   "published_ts": "2026-12-10 11:00:00",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "Proton takes on Claude Code with Lumo Code, a “privacy-first” open-source coding agent",
+     "url": "https://thenewstack.io/proton-lumo-code-privacy/"
+    }
+   ],
+   "queries": [
+    "Lumo Code",
+    "proton lumo code launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:X6WbKnl2d5k",
+     "url": "https://www.youtube.com/shorts/X6WbKnl2d5k",
+     "title": "Proton Lumo Code Is a Free AI Coding Agent",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-10T14:42:09.741Z"
   },
   {
    "first_seen": "2026-12-08T11:36:17.980Z",
@@ -1952,36 +1952,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-08T23:50:07.094Z"
-  },
-  {
-   "first_seen": "2026-12-07T18:38:59.762Z",
-   "id": "40257962",
-   "ids": [
-    "40257962",
-    "40259917"
-   ],
-   "title": "Polish AI startup Viktor raises $100M at $2BN valuation",
-   "url": "https://tech.eu/2026/12/07/polish-ai-startup-viktor-raises-100m-at-2bn-valuation/",
-   "source_id": "eu-tech-eu",
-   "published_ts": "2026-12-07 16:59:47",
-   "story_sources": 2,
-   "score_norm": 54,
-   "related_news": [
-    {
-     "source_id": "eu-sifted",
-     "title": "AI startup Viktor raises $100m Series B at $2bn valuation",
-     "url": "https://sifted.eu/articles/viktor-ai-startup-funding-round/"
-    }
-   ],
-   "queries": [
-    "polish viktor 100m 2bn"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-08T06:53:04.311Z"
   },
   {
    "first_seen": "2026-12-07T19:10:09.890Z",
