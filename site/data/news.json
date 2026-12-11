@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:50:25.195Z",
+ "generated_at": "2026-12-11T17:50:22.107Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: anthropic raises automated ai",
+   "source": "youtube: Claude Duet",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic raises automated ai",
+   "source": "tiktok: Claude Duet",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic claude duet uk",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude duet uk",
    "ok": true
   }
  ],
@@ -1096,7 +1104,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-10 18:49:39",
    "story_sources": 2,
-   "score_norm": 64,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1371,6 +1379,110 @@
    "searched_at": "2026-12-11T16:15:01.725Z"
   },
   {
+   "first_seen": "2026-12-11T11:50:03.440Z",
+   "id": "40340266",
+   "ids": [
+    "40340266",
+    "40324829"
+   ],
+   "title": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
+   "url": "https://dailyai.com/2026/12/anthropic-drops-claude-duet-waitlist-but-not-for-the-uk-or-europe/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-11 08:02:41",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Anthropic Drops the Waitlist for Its Claude Duet App",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-drops-the-waitlist-for-its-claude-duet-app"
+    }
+   ],
+   "queries": [
+    "Claude Duet",
+    "anthropic claude duet uk"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EGV79NQS7O0",
+     "url": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+     "title": "Claude Duet: Work has a new rhythm",
+     "channel": "Claude",
+     "views": 743455,
+     "age_hours": 23,
+     "relevance": 0.5,
+     "velocity": 32324
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:rQktQuQajV0",
+     "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+     "title": "Claude’s New Discovery Is Not What You Think",
+     "channel": "@TwoMinutePapers",
+     "views": 243000,
+     "age_hours": 179.13453583333333,
+     "relevance": 0.5,
+     "velocity": 1357
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Gydc63v6a5I",
+     "url": "https://www.youtube.com/shorts/Gydc63v6a5I",
+     "title": "Claude Duet: Work has a new rhythm",
+     "channel": "",
+     "views": 32000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yYYHLQ63d-g",
+     "url": "https://www.youtube.com/watch?v=yYYHLQ63d-g",
+     "title": "This Is the BEST Feature in Claude Duet",
+     "channel": "Shaz Mathew",
+     "views": 319,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 160
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:v1uDxhR457o",
+     "url": "https://www.youtube.com/shorts/v1uDxhR457o",
+     "title": "Anthropic Just Introduced Claude Duet",
+     "channel": "",
+     "views": 1800,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Sby6fSg7fhA",
+     "url": "https://www.youtube.com/shorts/Sby6fSg7fhA",
+     "title": "Claude Duet Is Here: No More Waitlist",
+     "channel": "",
+     "views": 173,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-11T17:50:29.863Z"
+  },
+  {
    "first_seen": "2026-12-09T19:37:37.169Z",
    "id": "40304005",
    "ids": [
@@ -1437,110 +1549,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T19:37:44.873Z"
-  },
-  {
-   "first_seen": "2026-12-11T11:50:03.440Z",
-   "id": "40340266",
-   "ids": [
-    "40340266",
-    "40324829"
-   ],
-   "title": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
-   "url": "https://dailyai.com/2026/12/anthropic-drops-claude-duet-waitlist-but-not-for-the-uk-or-europe/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-11 08:02:41",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Anthropic Drops the Waitlist for Its Claude Duet App",
-     "url": "https://thedefiant.io/frontier/ai/anthropic-drops-the-waitlist-for-its-claude-duet-app"
-    }
-   ],
-   "queries": [
-    "Claude Duet",
-    "anthropic claude duet uk"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:EGV79NQS7O0",
-     "url": "https://www.youtube.com/watch?v=EGV79NQS7O0",
-     "title": "Claude Duet: Work has a new rhythm",
-     "channel": "Claude",
-     "views": 564087,
-     "age_hours": 17,
-     "relevance": 0.5,
-     "velocity": 33182
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:rQktQuQajV0",
-     "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-     "title": "Claude’s New Discovery Is Not What You Think",
-     "channel": "@TwoMinutePapers",
-     "views": 243000,
-     "age_hours": 173.12935916666666,
-     "relevance": 0.5,
-     "velocity": 1404
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:6P4IJ_HANzw",
-     "url": "https://www.youtube.com/watch?v=6P4IJ_HANzw",
-     "title": "Claude Duet Drops Its Waitlist: How the AI That Comes to You First Compares with Muse and Dots",
-     "channel": "Andy · 被设计的世界",
-     "views": 11778,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 1309
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Gydc63v6a5I",
-     "url": "https://www.youtube.com/shorts/Gydc63v6a5I",
-     "title": "Claude Duet: Work has a new rhythm",
-     "channel": "",
-     "views": 25000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:v1uDxhR457o",
-     "url": "https://www.youtube.com/shorts/v1uDxhR457o",
-     "title": "Anthropic Just Introduced Claude Duet",
-     "channel": "",
-     "views": 1700,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Sby6fSg7fhA",
-     "url": "https://www.youtube.com/shorts/Sby6fSg7fhA",
-     "title": "Claude Duet Is Here: No More Waitlist",
-     "channel": "",
-     "views": 77,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-11T11:50:11.227Z"
   },
   {
    "first_seen": "2026-12-10T05:50:45.591Z",
@@ -2181,6 +2189,110 @@
    "searched_at": "2026-12-10T01:46:46.045Z"
   },
   {
+   "first_seen": "2026-12-11T15:27:35.606Z",
+   "id": "40326451",
+   "ids": [
+    "40326451",
+    "40344433"
+   ],
+   "title": "Nvidia Plans to Keep Ownership of New AI Systems for Regional Clouds Overseas",
+   "url": "https://thedefiant.io/frontier/ai/nvidia-plans-to-keep-ownership-of-new-ai-systems-for-regional-clouds-overseas",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-10 19:40:01",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia says it will keep ownership of AI servers sold to overseas clouds",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
+    }
+   ],
+   "queries": [
+    "Regional Clouds Overseas",
+    "nvidia plans keep ownership"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LawNUOHbEX8",
+     "url": "https://www.youtube.com/shorts/LawNUOHbEX8",
+     "title": "Nvidia Will Keep Owning Its AI Systems",
+     "channel": "",
+     "views": 290,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6Gt4zM_RQx4",
+     "url": "https://www.youtube.com/shorts/6Gt4zM_RQx4",
+     "title": "Nvidia will keep ownership of the AI systems it supplies to regional cloud providers",
+     "channel": "",
+     "views": 32,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:CxRUm2HaqjM",
+     "url": "https://www.youtube.com/shorts/CxRUm2HaqjM",
+     "title": "Nvidia Wants to Keep Ownership of Its Chips",
+     "channel": "",
+     "views": 24,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:82Usbpk0lTs",
+     "url": "https://www.youtube.com/shorts/82Usbpk0lTs",
+     "title": "Nvidia will keep ownership of the AI systems it sells #Shorts",
+     "channel": "",
+     "views": 11,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:E8oABOkGEdo",
+     "url": "https://www.youtube.com/shorts/E8oABOkGEdo",
+     "title": "Nvidia wants to keep ownership of its newest AI servers.",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QHnGbOgL1Ow",
+     "url": "https://www.youtube.com/shorts/QHnGbOgL1Ow",
+     "title": "Nvidia Will Keep Ownership of Its AI Computers #Shorts",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-11T15:27:43.223Z"
+  },
+  {
    "first_seen": "2026-12-09T07:14:43.584Z",
    "id": "40291808",
    "ids": [
@@ -2284,110 +2396,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T22:12:10.679Z"
-  },
-  {
-   "first_seen": "2026-12-11T15:27:35.606Z",
-   "id": "40326451",
-   "ids": [
-    "40326451",
-    "40344433"
-   ],
-   "title": "Nvidia Plans to Keep Ownership of New AI Systems for Regional Clouds Overseas",
-   "url": "https://thedefiant.io/frontier/ai/nvidia-plans-to-keep-ownership-of-new-ai-systems-for-regional-clouds-overseas",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-10 19:40:01",
-   "story_sources": 2,
-   "score_norm": 47,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia says it will keep ownership of AI servers sold to overseas clouds",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership"
-    }
-   ],
-   "queries": [
-    "Regional Clouds Overseas",
-    "nvidia plans keep ownership"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LawNUOHbEX8",
-     "url": "https://www.youtube.com/shorts/LawNUOHbEX8",
-     "title": "Nvidia Will Keep Owning Its AI Systems",
-     "channel": "",
-     "views": 290,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:6Gt4zM_RQx4",
-     "url": "https://www.youtube.com/shorts/6Gt4zM_RQx4",
-     "title": "Nvidia will keep ownership of the AI systems it supplies to regional cloud providers",
-     "channel": "",
-     "views": 32,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:CxRUm2HaqjM",
-     "url": "https://www.youtube.com/shorts/CxRUm2HaqjM",
-     "title": "Nvidia Wants to Keep Ownership of Its Chips",
-     "channel": "",
-     "views": 24,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:82Usbpk0lTs",
-     "url": "https://www.youtube.com/shorts/82Usbpk0lTs",
-     "title": "Nvidia will keep ownership of the AI systems it sells #Shorts",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:E8oABOkGEdo",
-     "url": "https://www.youtube.com/shorts/E8oABOkGEdo",
-     "title": "Nvidia wants to keep ownership of its newest AI servers.",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QHnGbOgL1Ow",
-     "url": "https://www.youtube.com/shorts/QHnGbOgL1Ow",
-     "title": "Nvidia Will Keep Ownership of Its AI Computers #Shorts",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-11T15:27:43.223Z"
   }
  ]
 }
