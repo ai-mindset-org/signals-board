@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:50:30.233Z",
+ "generated_at": "2026-12-11T23:12:59.406Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic raises automated ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic raises automated ai",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -1716,109 +1707,6 @@
    "searched_at": "2026-12-09T18:29:15.959Z"
   },
   {
-   "first_seen": "2026-12-08T23:20:29.092Z",
-   "id": "40286311",
-   "ids": [
-    "40286311",
-    "40284393"
-   ],
-   "title": "Anthropic bans using Claude to break widely used cryptography",
-   "url": "https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-08 22:55:09",
-   "story_sources": 2,
-   "score_norm": 54,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic bans cryptography research using Claude",
-     "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538"
-    }
-   ],
-   "queries": [
-    "anthropic claude bans using"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HkLhQsAjgFI",
-     "url": "https://www.youtube.com/shorts/HkLhQsAjgFI",
-     "title": "Anthropic Just Banned Claude From Cracking Cryptography",
-     "channel": "",
-     "views": 191,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:G-7FEnr5tBQ",
-     "url": "https://www.youtube.com/watch?v=G-7FEnr5tBQ",
-     "title": "Anthropic bans Claude AI models from breaking cryptography",
-     "channel": "Base Case Daily",
-     "views": 36,
-     "age_hours": 15,
-     "relevance": 0.57,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:87AuZ8dISWU",
-     "url": "https://www.youtube.com/shorts/87AuZ8dISWU",
-     "title": "Anthropic bans Claude from developing new ways to break encryption",
-     "channel": "",
-     "views": 51,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:k84YJhn5ZaY",
-     "url": "https://www.youtube.com/shorts/k84YJhn5ZaY",
-     "title": "Anthropic bans Claude from hunting encryption flaws",
-     "channel": "",
-     "views": 32,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:B96qbJoBSHw",
-     "url": "https://www.youtube.com/shorts/B96qbJoBSHw",
-     "title": "Anthropic Bans Claude from Breaking Widely Used Cryptography",
-     "channel": "",
-     "views": 31,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:A6Qwxx9_TAA",
-     "url": "https://www.youtube.com/shorts/A6Qwxx9_TAA",
-     "title": "Anthropic Bans Claude From Breaking Encryption",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-09T11:38:40.488Z"
-  },
-  {
    "first_seen": "2026-12-11T22:25:49.002Z",
    "id": "40350565",
    "ids": [
@@ -1830,7 +1718,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-11 20:45:53",
    "story_sources": 2,
-   "score_norm": 53,
+   "score_norm": 52,
    "related_news": [
     {
      "source_id": "x-feeds-feedburner",
