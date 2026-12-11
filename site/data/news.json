@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T18:50:39.696Z",
+ "generated_at": "2026-12-11T19:23:27.675Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: DeepSeek Weighs 250 Billion IPO Valuation",
+   "source": "youtube: openai china quietly sets",
    "ok": true
   },
   {
-   "source": "tiktok: DeepSeek Weighs 250 Billion IPO Valuation",
-   "ok": true
-  },
-  {
-   "source": "youtube: deepseek weighs 250 billion",
-   "ok": true
-  },
-  {
-   "source": "tiktok: deepseek weighs 250 billion",
+   "source": "tiktok: openai china quietly sets",
    "ok": true
   }
  ],
@@ -53,14 +45,87 @@
     }
    ],
    "queries": [
-    "openai china sets up"
+    "openai china quietly sets"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2bpzfeDEAo4",
+     "url": "https://www.youtube.com/shorts/2bpzfeDEAo4",
+     "title": "OpenAI Sets Up Its First Mainland China Subsidiary",
+     "channel": "",
+     "views": 42,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mbY47gpIPC4",
+     "url": "https://www.youtube.com/shorts/mbY47gpIPC4",
+     "title": "Why Is the CIA Spying on China for OpenAI?",
+     "channel": "",
+     "views": 36,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ftElZ5rEV80",
+     "url": "https://www.youtube.com/shorts/ftElZ5rEV80",
+     "title": "OpenAI Sets Up Its First Mainland China Subsidiary, Focused on Hardware and Supply Chains #Shorts",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:28T2qR0pZ-A",
+     "url": "https://www.youtube.com/shorts/28T2qR0pZ-A",
+     "title": "OpenAI Just Set Up Its First Company in China #Shorts",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zig-SrXWRmM",
+     "url": "https://www.youtube.com/shorts/zig-SrXWRmM",
+     "title": "500,000 yuan: OpenAI's first company in mainland China #Shorts",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0cUndSyeVPM",
+     "url": "https://www.youtube.com/shorts/0cUndSyeVPM",
+     "title": "OpenAI Just Opened Its First Mainland China Subsidiary #Shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-11T13:13:13.739Z"
+   "searched_at": "2026-12-11T19:23:31.693Z"
   },
   {
    "first_seen": "2026-12-09T09:40:43.760Z",
@@ -1812,7 +1877,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-11 03:40:22",
    "story_sources": 2,
-   "score_norm": 52,
+   "score_norm": 53,
    "related_news": [
     {
      "source_id": "in-express-tech",
