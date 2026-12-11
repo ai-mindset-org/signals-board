@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:11:59.001Z",
+ "generated_at": "2026-12-11T21:23:32.456Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,154 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Introducing GPT‑6.3 Astra",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Introducing GPT‑6.3 Astra",
+   "ok": true
+  },
+  {
+   "source": "youtube: introducing gpt 6.3 astra",
+   "ok": true
+  },
+  {
+   "source": "tiktok: introducing gpt 6.3 astra",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-11T21:23:32.456Z",
+   "id": "40350950",
+   "ids": [
+    "40350950",
+    "40348970",
+    "40348882"
+   ],
+   "title": "Introducing GPT‑6.3 Astra",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-11 19:00:00",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "GPT-6.3-Astra",
+     "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
+    },
+    {
+     "source_id": "hn",
+     "title": "GPT-6.3 Astra",
+     "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+    }
+   ],
+   "queries": [
+    "Introducing GPT‑6.3 Astra",
+    "introducing gpt 6.3 astra"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DqJv5m-Tr6s",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+     "title": "Introducing GPT-6.3 Astra",
+     "channel": "OpenAI",
+     "views": 108699,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 54350
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:k55Ol4E_hFY",
+     "url": "https://www.youtube.com/watch?v=k55Ol4E_hFY",
+     "title": "GPT 6.3 Astra Might Be The Greatest AI Model EVER",
+     "channel": "Chase AI",
+     "views": 2187,
+     "age_hours": 1,
+     "relevance": 0.75,
+     "velocity": 2187
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ZSNxJcW0XMo",
+     "url": "https://www.youtube.com/watch?v=ZSNxJcW0XMo",
+     "title": "I Tested OpenAI's Astra 6.3 on 6 Real Projects. Here Is What Changed Since 6.2.",
+     "channel": "Turing Post TV",
+     "views": 685,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 343
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:KGA7B_c_S4s",
+     "url": "https://www.youtube.com/watch?v=KGA7B_c_S4s",
+     "title": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
+     "channel": "@aiexplained-official",
+     "views": 145000,
+     "age_hours": 518.8086591666666,
+     "relevance": 0.5,
+     "velocity": 279
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:FjokarR8DFc",
+     "url": "https://www.youtube.com/shorts/FjokarR8DFc",
+     "title": "ChatGPT 6.3 Astra can make videos with audio now",
+     "channel": "",
+     "views": 192,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-11T21:23:39.996Z"
+  },
+  {
+   "first_seen": "2026-12-09T09:40:43.760Z",
+   "id": "40293591",
+   "ids": [
+    "40293591",
+    "40274230"
+   ],
+   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
+   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-09 09:06:58",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
+    }
+   ],
+   "queries": [
+    "Goodwater Capital",
+    "slice 100 goodwater capital"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-09T09:40:51.082Z"
+  },
   {
    "first_seen": "2026-12-11T19:50:40.945Z",
    "id": "40349704",
@@ -22,7 +168,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-11 19:00:00",
    "story_sources": 3,
-   "score_norm": 100,
+   "score_norm": 98,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -118,37 +264,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-11T19:50:48.666Z"
-  },
-  {
-   "first_seen": "2026-12-09T09:40:43.760Z",
-   "id": "40293591",
-   "ids": [
-    "40293591",
-    "40274230"
-   ],
-   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
-   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-09 09:06:58",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
-     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
-    }
-   ],
-   "queries": [
-    "Goodwater Capital",
-    "slice 100 goodwater capital"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-09T09:40:51.082Z"
   },
   {
    "first_seen": "2026-12-10T09:40:45.134Z",
@@ -1310,7 +1425,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-11 13:03:18",
    "story_sources": 3,
-   "score_norm": 58,
+   "score_norm": 57,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1712,110 +1827,6 @@
    "searched_at": "2026-12-09T11:38:40.488Z"
   },
   {
-   "first_seen": "2026-12-11T18:50:39.696Z",
-   "id": "40348626",
-   "ids": [
-    "40348626",
-    "40348525"
-   ],
-   "title": "DeepSeek Weighs $250 Billion IPO Valuation: Reuters",
-   "url": "https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-11 18:05:57",
-   "story_sources": 2,
-   "score_norm": 52,
-   "related_news": [
-    {
-     "source_id": "cee-ain",
-     "title": "DeepSeek plans IPO with $250 billion valuation: what we know",
-     "url": "https://en.ain.ua/2026/12/11/deepseek-plans-ipo-with-250-billion-valuation-what-we-know/"
-    }
-   ],
-   "queries": [
-    "DeepSeek Weighs 250 Billion IPO Valuation",
-    "deepseek weighs 250 billion"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5dallqsX00I",
-     "url": "https://www.youtube.com/shorts/5dallqsX00I",
-     "title": "DeepSeek Targets a $250 Billion IPO",
-     "channel": "",
-     "views": 167,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ytQtH-ZZWvQ",
-     "url": "https://www.youtube.com/watch?v=ytQtH-ZZWvQ",
-     "title": "DeepSeek Wants a $250 Billion IPO: The Hedge Fund Side Project That Shook Nvidia",
-     "channel": "Inside Story Daily",
-     "views": 28,
-     "age_hours": 11,
-     "relevance": 0.57,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:cBrNttrd79A",
-     "url": "https://www.youtube.com/shorts/cBrNttrd79A",
-     "title": "DeepSeek Wants $250 Billion. Is It Worth It?",
-     "channel": "",
-     "views": 85,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:GYBmmSfSFkk",
-     "url": "https://www.youtube.com/watch?v=GYBmmSfSFkk",
-     "title": "Anthropic Launches Claude Duet and DeepSeek Weighs a $250 Billion IPO | Next in AI",
-     "channel": "Astha La Vista",
-     "views": 12,
-     "age_hours": 5,
-     "relevance": 0.71,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ImXZrwkUotQ",
-     "url": "https://www.youtube.com/shorts/ImXZrwkUotQ",
-     "title": "DeepSeek Wants a $250 Billion IPO",
-     "channel": "",
-     "views": 40,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:w7zjZetPt50",
-     "url": "https://www.youtube.com/shorts/w7zjZetPt50",
-     "title": "DeepSeek Wants to Be Worth $250 BILLION 🤯",
-     "channel": "",
-     "views": 40,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-11T18:50:47.245Z"
-  },
-  {
    "first_seen": "2026-12-11T02:19:49.801Z",
    "id": "40321651",
    "ids": [
@@ -1967,6 +1978,110 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-11T13:13:20.767Z"
+  },
+  {
+   "first_seen": "2026-12-11T18:50:39.696Z",
+   "id": "40348626",
+   "ids": [
+    "40348626",
+    "40348525"
+   ],
+   "title": "DeepSeek Weighs $250 Billion IPO Valuation: Reuters",
+   "url": "https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-11 18:05:57",
+   "story_sources": 2,
+   "score_norm": 51,
+   "related_news": [
+    {
+     "source_id": "cee-ain",
+     "title": "DeepSeek plans IPO with $250 billion valuation: what we know",
+     "url": "https://en.ain.ua/2026/12/11/deepseek-plans-ipo-with-250-billion-valuation-what-we-know/"
+    }
+   ],
+   "queries": [
+    "DeepSeek Weighs 250 Billion IPO Valuation",
+    "deepseek weighs 250 billion"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5dallqsX00I",
+     "url": "https://www.youtube.com/shorts/5dallqsX00I",
+     "title": "DeepSeek Targets a $250 Billion IPO",
+     "channel": "",
+     "views": 167,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ytQtH-ZZWvQ",
+     "url": "https://www.youtube.com/watch?v=ytQtH-ZZWvQ",
+     "title": "DeepSeek Wants a $250 Billion IPO: The Hedge Fund Side Project That Shook Nvidia",
+     "channel": "Inside Story Daily",
+     "views": 28,
+     "age_hours": 11,
+     "relevance": 0.57,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cBrNttrd79A",
+     "url": "https://www.youtube.com/shorts/cBrNttrd79A",
+     "title": "DeepSeek Wants $250 Billion. Is It Worth It?",
+     "channel": "",
+     "views": 85,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GYBmmSfSFkk",
+     "url": "https://www.youtube.com/watch?v=GYBmmSfSFkk",
+     "title": "Anthropic Launches Claude Duet and DeepSeek Weighs a $250 Billion IPO | Next in AI",
+     "channel": "Astha La Vista",
+     "views": 12,
+     "age_hours": 5,
+     "relevance": 0.71,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ImXZrwkUotQ",
+     "url": "https://www.youtube.com/shorts/ImXZrwkUotQ",
+     "title": "DeepSeek Wants a $250 Billion IPO",
+     "channel": "",
+     "views": 40,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:w7zjZetPt50",
+     "url": "https://www.youtube.com/shorts/w7zjZetPt50",
+     "title": "DeepSeek Wants to Be Worth $250 BILLION 🤯",
+     "channel": "",
+     "views": 40,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-11T18:50:47.245Z"
   },
   {
    "first_seen": "2026-12-09T13:28:56.164Z",
@@ -2221,7 +2336,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-11 12:29:30",
    "story_sources": 2,
-   "score_norm": 38,
+   "score_norm": 37,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -2324,7 +2439,7 @@
    "source_id": "sea-yugatech",
    "published_ts": "2026-12-11 15:06:57",
    "story_sources": 2,
-   "score_norm": 35,
+   "score_norm": 34,
    "related_news": [
     {
      "source_id": "cn-technode",
