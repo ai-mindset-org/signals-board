@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:12:49.935Z",
+ "generated_at": "2026-12-11T11:50:03.440Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: obsidian saas urges organisations",
+   "source": "youtube: Claude Duet",
    "ok": true
   },
   {
-   "source": "tiktok: obsidian saas urges organisations",
+   "source": "tiktok: Claude Duet",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic claude duet uk",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude duet uk",
    "ok": true
   }
  ],
@@ -153,6 +161,110 @@
    "searched_at": "2026-12-09T09:40:51.082Z"
   },
   {
+   "first_seen": "2026-12-11T11:50:03.440Z",
+   "id": "40340266",
+   "ids": [
+    "40340266",
+    "40324829"
+   ],
+   "title": "Anthropic drops Claude Duet waitlist, but not for the UK or Europe",
+   "url": "https://dailyai.com/2026/12/anthropic-drops-claude-duet-waitlist-but-not-for-the-uk-or-europe/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-11 08:02:41",
+   "story_sources": 2,
+   "score_norm": 98,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Anthropic Drops the Waitlist for Its Claude Duet App",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-drops-the-waitlist-for-its-claude-duet-app"
+    }
+   ],
+   "queries": [
+    "Claude Duet",
+    "anthropic claude duet uk"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EGV79NQS7O0",
+     "url": "https://www.youtube.com/watch?v=EGV79NQS7O0",
+     "title": "Claude Duet: Work has a new rhythm",
+     "channel": "Claude",
+     "views": 564087,
+     "age_hours": 17,
+     "relevance": 0.5,
+     "velocity": 33182
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:rQktQuQajV0",
+     "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+     "title": "Claude’s New Discovery Is Not What You Think",
+     "channel": "@TwoMinutePapers",
+     "views": 243000,
+     "age_hours": 173.12935916666666,
+     "relevance": 0.5,
+     "velocity": 1404
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:6P4IJ_HANzw",
+     "url": "https://www.youtube.com/watch?v=6P4IJ_HANzw",
+     "title": "Claude Duet Drops Its Waitlist: How the AI That Comes to You First Compares with Muse and Dots",
+     "channel": "Andy · 被设计的世界",
+     "views": 11778,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 1309
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Gydc63v6a5I",
+     "url": "https://www.youtube.com/shorts/Gydc63v6a5I",
+     "title": "Claude Duet: Work has a new rhythm",
+     "channel": "",
+     "views": 25000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:v1uDxhR457o",
+     "url": "https://www.youtube.com/shorts/v1uDxhR457o",
+     "title": "Anthropic Just Introduced Claude Duet",
+     "channel": "",
+     "views": 1700,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Sby6fSg7fhA",
+     "url": "https://www.youtube.com/shorts/Sby6fSg7fhA",
+     "title": "Claude Duet Is Here: No More Waitlist",
+     "channel": "",
+     "views": 77,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-11T11:50:11.227Z"
+  },
+  {
    "first_seen": "2026-12-10T09:40:45.134Z",
    "id": "40315077",
    "ids": [
@@ -195,7 +307,7 @@
    "source_id": "africa-itweb",
    "published_ts": "2026-12-11 09:03:00",
    "story_sources": 2,
-   "score_norm": 89,
+   "score_norm": 88,
    "related_news": [
     {
      "source_id": "za-techcentral",
@@ -670,7 +782,7 @@
    "source_id": "x-hnrss-org",
    "published_ts": "2026-12-11 01:58:35",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 80,
    "related_news": [
     {
      "source_id": "hn",
