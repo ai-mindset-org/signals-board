@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:27:35.606Z",
+ "generated_at": "2026-12-11T15:40:00.915Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Regional Clouds Overseas",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Regional Clouds Overseas",
-   "ok": true
-  },
-  {
-   "source": "youtube: nvidia plans keep ownership",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nvidia plans keep ownership",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-11T13:13:09.593Z",
@@ -1093,6 +1076,110 @@
    "searched_at": "2026-12-09T14:29:19.162Z"
   },
   {
+   "first_seen": "2026-12-11T04:41:04.130Z",
+   "id": "40333995",
+   "ids": [
+    "40333995",
+    "40332909",
+    "40344880"
+   ],
+   "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+   "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-11 12:29:30",
+   "story_sources": 2,
+   "score_norm": 65,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain"
+    }
+   ],
+   "queries": [
+    "anthropic catastrophic risk automated"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iOsmCg9Kc8M",
+     "url": "https://www.youtube.com/watch?v=iOsmCg9Kc8M",
+     "title": "Anthropic Raises AI Risk Level to 'Uncertain'... \"Possibility of Superintelligence by End of 2028...",
+     "channel": "YTN 사이언스 투데이",
+     "views": 212,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 106
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iU7EwY2lSfo",
+     "url": "https://www.youtube.com/shorts/iU7EwY2lSfo",
+     "title": "Catastrophic AI Risk Assessment Raised by Anthropic",
+     "channel": "",
+     "views": 540,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yxAor4_07dg",
+     "url": "https://www.youtube.com/shorts/yxAor4_07dg",
+     "title": "Anthropic raises it's catastrophic AI risk assessment",
+     "channel": "",
+     "views": 324,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ghf7VKkgsz4",
+     "url": "https://www.youtube.com/watch?v=ghf7VKkgsz4",
+     "title": "Anthropic Raises Risk Assessment on Automated AI Research as CEO Slams Tech Leaders | Asia One News",
+     "channel": "Asia One News",
+     "views": 2,
+     "age_hours": 1,
+     "relevance": 0.71,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:s-K07UkgOdI",
+     "url": "https://www.youtube.com/shorts/s-K07UkgOdI",
+     "title": "Anthropic Can No Longer Call Its AI Research Risk Low #shorts",
+     "channel": "",
+     "views": 48,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NUIjomos7zY",
+     "url": "https://www.youtube.com/shorts/NUIjomos7zY",
+     "title": "Anthropic Just Delayed Model 7 Over \"Catastrophic\" Risk",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-11T10:50:14.630Z"
+  },
+  {
    "first_seen": "2026-12-10T19:36:46.754Z",
    "id": "40321095",
    "ids": [
@@ -1917,109 +2004,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-11T13:13:20.767Z"
-  },
-  {
-   "first_seen": "2026-12-11T04:41:04.130Z",
-   "id": "40333995",
-   "ids": [
-    "40333995",
-    "40332909"
-   ],
-   "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/article71802598.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-11 03:40:22",
-   "story_sources": 2,
-   "score_norm": 51,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
-     "url": "https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain"
-    }
-   ],
-   "queries": [
-    "anthropic catastrophic risk automated"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iOsmCg9Kc8M",
-     "url": "https://www.youtube.com/watch?v=iOsmCg9Kc8M",
-     "title": "Anthropic Raises AI Risk Level to 'Uncertain'... \"Possibility of Superintelligence by End of 2028...",
-     "channel": "YTN 사이언스 투데이",
-     "views": 212,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 106
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:iU7EwY2lSfo",
-     "url": "https://www.youtube.com/shorts/iU7EwY2lSfo",
-     "title": "Catastrophic AI Risk Assessment Raised by Anthropic",
-     "channel": "",
-     "views": 540,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yxAor4_07dg",
-     "url": "https://www.youtube.com/shorts/yxAor4_07dg",
-     "title": "Anthropic raises it's catastrophic AI risk assessment",
-     "channel": "",
-     "views": 324,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ghf7VKkgsz4",
-     "url": "https://www.youtube.com/watch?v=ghf7VKkgsz4",
-     "title": "Anthropic Raises Risk Assessment on Automated AI Research as CEO Slams Tech Leaders | Asia One News",
-     "channel": "Asia One News",
-     "views": 2,
-     "age_hours": 1,
-     "relevance": 0.71,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:s-K07UkgOdI",
-     "url": "https://www.youtube.com/shorts/s-K07UkgOdI",
-     "title": "Anthropic Can No Longer Call Its AI Research Risk Low #shorts",
-     "channel": "",
-     "views": 48,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NUIjomos7zY",
-     "url": "https://www.youtube.com/shorts/NUIjomos7zY",
-     "title": "Anthropic Just Delayed Model 7 Over \"Catastrophic\" Risk",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-11T10:50:14.630Z"
   },
   {
    "first_seen": "2026-12-11T02:19:49.801Z",
