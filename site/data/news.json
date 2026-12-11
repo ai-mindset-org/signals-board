@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T21:23:32.456Z",
+ "generated_at": "2026-12-11T22:25:49.002Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: Introducing GPT‑6.3 Astra",
+   "source": "youtube: GPT-6.3 Astra",
    "ok": true
   },
   {
-   "source": "tiktok: Introducing GPT‑6.3 Astra",
+   "source": "tiktok: GPT-6.3 Astra",
    "ok": true
   },
   {
-   "source": "youtube: introducing gpt 6.3 astra",
+   "source": "youtube: openai gpt-6.3 astra launches",
    "ok": true
   },
   {
-   "source": "tiktok: introducing gpt 6.3 astra",
+   "source": "tiktok: openai gpt-6.3 astra launches",
+   "ok": true
+  },
+  {
+   "source": "youtube: Glasses Pro",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Glasses Pro",
+   "ok": true
+  },
+  {
+   "source": "youtube: xiaomi glasses pro 50mp",
+   "ok": true
+  },
+  {
+   "source": "tiktok: xiaomi glasses pro 50mp",
    "ok": true
   }
  ],
@@ -1425,7 +1441,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-11 13:03:18",
    "story_sources": 3,
-   "score_norm": 57,
+   "score_norm": 58,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1825,6 +1841,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T11:38:40.488Z"
+  },
+  {
+   "first_seen": "2026-12-11T22:25:49.002Z",
+   "id": "40350565",
+   "ids": [
+    "40350565",
+    "40351884"
+   ],
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-11 20:45:53",
+   "story_sources": 2,
+   "score_norm": 53,
+   "related_news": [
+    {
+     "source_id": "x-feeds-feedburner",
+     "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    }
+   ],
+   "queries": [
+    "GPT-6.3 Astra",
+    "openai gpt-6.3 astra launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DqJv5m-Tr6s",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+     "title": "Introducing GPT-6.3 Astra",
+     "channel": "OpenAI",
+     "views": 281489,
+     "age_hours": 3,
+     "relevance": 0.67,
+     "velocity": 93830
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tuOx-IglDtE",
+     "url": "https://www.youtube.com/watch?v=tuOx-IglDtE",
+     "title": "GPT-6.3 Astra | First Impressions",
+     "channel": "Arena  ",
+     "views": 38531,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 12844
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:jgPRijtENYI",
+     "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+     "title": "GPT-6.3 Astra at work",
+     "channel": "OpenAI",
+     "views": 138,
+     "age_hours": 0.05,
+     "relevance": 0.67,
+     "velocity": 138
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5AqzDrkdgh0",
+     "url": "https://www.youtube.com/shorts/5AqzDrkdgh0",
+     "title": "GPT-6.3 Astra Is Here!",
+     "channel": "",
+     "views": 3100,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2WRs6QTMTBU",
+     "url": "https://www.youtube.com/watch?v=2WRs6QTMTBU",
+     "title": "What Is In GPT-6.3 Astra?",
+     "channel": "Tech Brew Ride Home Podcast",
+     "views": 16,
+     "age_hours": 1,
+     "relevance": 1,
+     "velocity": 16
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:W43UhKmOTpQ",
+     "url": "https://www.youtube.com/shorts/W43UhKmOTpQ",
+     "title": "OpenAI Launches GPT-6.3 Astra, Its Fastest Frontier Model Yet",
+     "channel": "",
+     "views": 289,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-11T22:25:56.702Z"
   },
   {
    "first_seen": "2026-12-11T02:19:49.801Z",
@@ -2439,7 +2559,7 @@
    "source_id": "sea-yugatech",
    "published_ts": "2026-12-11 15:06:57",
    "story_sources": 2,
-   "score_norm": 34,
+   "score_norm": 35,
    "related_news": [
     {
      "source_id": "cn-technode",
@@ -2454,74 +2574,74 @@
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Ch3JFOuEgF8",
-     "url": "https://www.youtube.com/watch?v=Ch3JFOuEgF8",
-     "title": "The all-new Xiaomi AI Glasses Pro have been launched",
-     "channel": "CN.科技发布会",
-     "views": 3619,
-     "age_hours": 23,
-     "relevance": 0.67,
-     "velocity": 157
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:r_G6csEyJfU",
-     "url": "https://www.youtube.com/watch?v=r_G6csEyJfU",
-     "title": "Xiaomi Ai Glasses Pro Unboxing & Hand's On First Look!",
-     "channel": "Kingmi Mobile",
-     "views": 1766,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 74
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:v5g2GHOYJRg",
-     "url": "https://www.youtube.com/watch?v=v5g2GHOYJRg",
-     "title": "Xiaomi AI Glasses Pro Hands-On Review 🔥 4K Video & AI Eye Tracking!",
-     "channel": "Via Tech",
-     "views": 736,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 31
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zmYQ-eXbyl4",
-     "url": "https://www.youtube.com/watch?v=zmYQ-eXbyl4",
-     "title": "Xiaomi AI Glasses Pro Unboxing and Hands-on Review!",
-     "channel": "Pro Tech City",
-     "views": 357,
-     "age_hours": 24,
-     "relevance": 0.57,
-     "velocity": 15
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Ms0UDyuQwxo",
-     "url": "https://www.youtube.com/watch?v=Ms0UDyuQwxo",
-     "title": "Xiaomi AI Glasses Pro Review – 4K Camera & Insane AI Features!",
-     "channel": "Black MOB 📱",
-     "views": 12,
-     "age_hours": 1,
-     "relevance": 0.56,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
      "kind": "shorts",
      "id": "youtube:o4bZHTCJopk",
      "url": "https://www.youtube.com/shorts/o4bZHTCJopk",
      "title": "Xiaomi AI Glasses Pro Just Launched! 🤯",
      "channel": "",
-     "views": 98,
+     "views": 114,
      "age_hours": null,
      "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Z2jdmq6S61w",
+     "url": "https://www.youtube.com/shorts/Z2jdmq6S61w",
+     "title": "Xiaomi's AI Glasses Pro can take payments with a look",
+     "channel": "",
+     "views": 46,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zogep4ppcdM",
+     "url": "https://www.youtube.com/watch?v=zogep4ppcdM",
+     "title": "How Xiaomi AI Glasses Pro Work: Eye Tracking, No Screen",
+     "channel": "Drawn Out Tech",
+     "views": 13,
+     "age_hours": 9,
+     "relevance": 0.67,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rRV4de9hTfc",
+     "url": "https://www.youtube.com/shorts/rRV4de9hTfc",
+     "title": "How Eye Tracking in Xiaomi’s AI Glasses Pro Actually Works",
+     "channel": "",
+     "views": 25,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:SWz4rcv5xno",
+     "url": "https://www.youtube.com/shorts/SWz4rcv5xno",
+     "title": "Xiaomi AI Glasses Pro: $419, Iris Payments, Eye Tracking #Shorts",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:S7IeOXFVs8o",
+     "url": "https://www.youtube.com/shorts/S7IeOXFVs8o",
+     "title": "Xiaomi AI Glasses Pro: Pay With Your Eyes",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -2529,7 +2649,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-11T16:15:01.725Z"
+   "searched_at": "2026-12-11T22:26:03.833Z"
   }
  ]
 }
