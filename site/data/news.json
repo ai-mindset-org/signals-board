@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:23:27.675Z",
+ "generated_at": "2026-12-11T19:50:40.945Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: openai china quietly sets",
+   "source": "youtube: OpenAI’s GPT-6.3 Astra Adds Audio",
    "ok": true
   },
   {
-   "source": "tiktok: openai china quietly sets",
+   "source": "tiktok: OpenAI’s GPT-6.3 Astra Adds Audio",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai gpt-6.3 astra adds",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai gpt-6.3 astra adds",
    "ok": true
   }
  ],
@@ -159,6 +167,110 @@
    "searched_at": "2026-12-09T09:40:51.082Z"
   },
   {
+   "first_seen": "2026-12-11T19:50:40.945Z",
+   "id": "40349704",
+   "ids": [
+    "40349704",
+    "40349379"
+   ],
+   "title": "OpenAI’s GPT-6.3 Astra Adds Audio and Video Analysis",
+   "url": "https://thedefiant.io/frontier/ai/openai-s-gpt-6-3-astra-adds-audio-and-video-analysis",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-11 19:29:30",
+   "story_sources": 2,
+   "score_norm": 96,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
+     "url": "https://thenewstack.io/openai-gpt-6-3-astra/"
+    }
+   ],
+   "queries": [
+    "OpenAI’s GPT-6.3 Astra Adds Audio",
+    "openai gpt-6.3 astra adds"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YWg2zL-NL9U",
+     "url": "https://www.youtube.com/shorts/YWg2zL-NL9U",
+     "title": "OpenAI GPT-6.3 Astra Launches With Native Video and Audio | Dec 11, 2026",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:04AimocevjI",
+     "url": "https://www.youtube.com/shorts/04AimocevjI",
+     "title": "OpenAI GPT-6.3 Astra Announced with Native Video",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AX2gY5oXGcs",
+     "url": "https://www.youtube.com/shorts/AX2gY5oXGcs",
+     "title": "OpenAI's GPT-6.3 Astra now handles video and audio #shorts",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3GeLMSR2TX4",
+     "url": "https://www.youtube.com/shorts/3GeLMSR2TX4",
+     "title": "OpenAI rolls out GPT-6.3 Astra #Shorts",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cRL7l0ctCCg",
+     "url": "https://www.youtube.com/shorts/cRL7l0ctCCg",
+     "title": "OpenAI says GPT-6.3 Astra made its own launch video from start to finish",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OnURuFibYG4",
+     "url": "https://www.youtube.com/shorts/OnURuFibYG4",
+     "title": "OpenAI says GPT-6.3 Astra natively watches video for 24 hours #Shorts",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-11T19:50:48.666Z"
+  },
+  {
    "first_seen": "2026-12-10T09:40:45.134Z",
    "id": "40315077",
    "ids": [
@@ -201,7 +313,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-11 18:05:57",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 90,
    "related_news": [
     {
      "source_id": "cee-ain",
