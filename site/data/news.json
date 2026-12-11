@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T02:19:49.801Z",
+ "generated_at": "2026-12-11T02:53:58.437Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: gemini chrome can automatically",
-   "ok": true
-  },
-  {
-   "source": "tiktok: gemini chrome can automatically",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic internal ai model",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic internal ai model",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-10T20:12:11.281Z",
@@ -1241,7 +1224,7 @@
    "source_id": "x-cryptoslate",
    "published_ts": "2026-12-10 15:30:43",
    "story_sources": 2,
-   "score_norm": 64,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "hn",
@@ -2213,110 +2196,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T22:12:10.679Z"
-  },
-  {
-   "first_seen": "2026-12-08T07:49:38.177Z",
-   "id": "40269863",
-   "ids": [
-    "40269863",
-    "40257643"
-   ],
-   "title": "Alibaba Formally Launches HappyWan for Up to 45-Second AI Videos From 0.3 Yuan/s",
-   "url": "https://pandaily.com/alibaba-launches-happywan-ai-video-model",
-   "source_id": "cn-pandaily",
-   "published_ts": "2026-12-08 02:49:16",
-   "story_sources": 2,
-   "score_norm": 38,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Alibaba Launches HappyWan With 45-Second AI Video",
-     "url": "https://thedefiant.io/frontier/ai/alibaba-launches-happywan-with-45-second-ai-video"
-    }
-   ],
-   "queries": [
-    "Alibaba Formally Launches HappyWan",
-    "alibaba formally launches happywan"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:LL3iiED0zXE",
-     "url": "https://www.youtube.com/shorts/LL3iiED0zXE",
-     "title": "Alibaba HappyWan: How It Actually Works",
-     "channel": "",
-     "views": 184,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3-BRxhlP6ik",
-     "url": "https://www.youtube.com/shorts/3-BRxhlP6ik",
-     "title": "Alibaba’s HappyWan makes AI videos up to 45 seconds + 4 more AI updates",
-     "channel": "",
-     "views": 67,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rPF7rfARyKE",
-     "url": "https://www.youtube.com/shorts/rPF7rfARyKE",
-     "title": "Alibaba's HappyWan Generates 45-Second AI Video From 70 Inputs",
-     "channel": "",
-     "views": 62,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Y5xea1SsQcs",
-     "url": "https://www.youtube.com/shorts/Y5xea1SsQcs",
-     "title": "ALIBABA LAUNCHES HAPPYWAN AI! 🚀 45-SECOND VIDEOS IN ONE GENERATION! #shots #breakingnews #viral",
-     "channel": "",
-     "views": 43,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XYyPsJLHmgg",
-     "url": "https://www.youtube.com/shorts/XYyPsJLHmgg",
-     "title": "BREAKING: Alibaba HappyWan Shoots 45-Second AI Videos in ONE Pass (70 Refs · $2.25–$9) #Shorts",
-     "channel": "",
-     "views": 38,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:AbOLORUN0xA",
-     "url": "https://www.youtube.com/shorts/AbOLORUN0xA",
-     "title": "Alibaba's HappyWan: 45-second AI video clips",
-     "channel": "",
-     "views": 37,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-08T14:12:01.425Z"
   }
  ]
 }
