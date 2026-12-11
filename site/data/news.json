@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T11:50:03.440Z",
+ "generated_at": "2026-12-11T13:13:09.593Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,23 +9,123 @@
  },
  "search_report": [
   {
-   "source": "youtube: Claude Duet",
+   "source": "youtube: openai china sets up",
    "ok": true
   },
   {
-   "source": "tiktok: Claude Duet",
+   "source": "tiktok: openai china sets up",
    "ok": true
   },
   {
-   "source": "youtube: anthropic claude duet uk",
+   "source": "youtube: Anthropic’s Dario Amodei",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic claude duet uk",
+   "source": "tiktok: Anthropic’s Dario Amodei",
+   "ok": true
+  },
+  {
+   "source": "youtube: time anthropic dario amodei",
+   "ok": true
+  },
+  {
+   "source": "tiktok: time anthropic dario amodei",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-11T13:13:09.593Z",
+   "id": "40341680",
+   "ids": [
+    "40341680",
+    "40338597"
+   ],
+   "title": "OpenAI sets up first mainland China subsidiary for supply chain work",
+   "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-11 12:15:49",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "OpenAI sets up first mainland China subsidiary",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-sets-up-first-mainland-china-subsidiary/article71803484.ece"
+    }
+   ],
+   "queries": [
+    "openai china sets up"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-11T13:13:13.739Z"
+  },
+  {
+   "first_seen": "2026-12-09T09:40:43.760Z",
+   "id": "40293591",
+   "ids": [
+    "40293591",
+    "40274230"
+   ],
+   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
+   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-09 09:06:58",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
+    }
+   ],
+   "queries": [
+    "Goodwater Capital",
+    "slice 100 goodwater capital"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-09T09:40:51.082Z"
+  },
+  {
+   "first_seen": "2026-12-10T09:40:45.134Z",
+   "id": "40315077",
+   "ids": [
+    "40315077",
+    "40296776"
+   ],
+   "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All",
+   "url": "https://www.heise.de/news/Colossus-2-Luftverschmutzung-durch-Elon-Musks-KI-Rechenzentrum-aus-dem-All-11555694.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "source_id": "eu-heise",
+   "published_ts": "2026-12-10 09:19:00",
+   "story_sources": 2,
+   "score_norm": 94,
+   "related_news": [
+    {
+     "source_id": "eu-t3n",
+     "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All sichtbar",
+     "url": "https://t3n.de/news/colossus-2-luftverschmutzung-durch-elon-musks-ki-rechenzentrum-aus-dem-all-sichtbar-1777734/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    }
+   ],
+   "queries": [
+    "Elon Musks KI-Rechenzentrum",
+    "colossus luftverschmutzung elon musks"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-10T09:40:52.875Z"
+  },
   {
    "first_seen": "2026-12-10T20:12:11.281Z",
    "id": "40326360",
@@ -38,7 +138,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-10 18:49:39",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -130,37 +230,6 @@
    "searched_at": "2026-12-11T08:41:20.423Z"
   },
   {
-   "first_seen": "2026-12-09T09:40:43.760Z",
-   "id": "40293591",
-   "ids": [
-    "40293591",
-    "40274230"
-   ],
-   "title": "Slice raises $100 mn from Goodwater Capital, Neo Group to build AI-native bank",
-   "url": "https://www.medianama.com/2026/12/223-slice-goodwater-capital-neo-group-ai-native-bank/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-09 09:06:58",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
-     "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/"
-    }
-   ],
-   "queries": [
-    "Goodwater Capital",
-    "slice 100 goodwater capital"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-09T09:40:51.082Z"
-  },
-  {
    "first_seen": "2026-12-11T11:50:03.440Z",
    "id": "40340266",
    "ids": [
@@ -172,7 +241,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-11 08:02:41",
    "story_sources": 2,
-   "score_norm": 98,
+   "score_norm": 88,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -263,80 +332,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-11T11:50:11.227Z"
-  },
-  {
-   "first_seen": "2026-12-10T09:40:45.134Z",
-   "id": "40315077",
-   "ids": [
-    "40315077",
-    "40296776"
-   ],
-   "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All",
-   "url": "https://www.heise.de/news/Colossus-2-Luftverschmutzung-durch-Elon-Musks-KI-Rechenzentrum-aus-dem-All-11555694.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "source_id": "eu-heise",
-   "published_ts": "2026-12-10 09:19:00",
-   "story_sources": 2,
-   "score_norm": 94,
-   "related_news": [
-    {
-     "source_id": "eu-t3n",
-     "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All sichtbar",
-     "url": "https://t3n.de/news/colossus-2-luftverschmutzung-durch-elon-musks-ki-rechenzentrum-aus-dem-all-sichtbar-1777734/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-    }
-   ],
-   "queries": [
-    "Elon Musks KI-Rechenzentrum",
-    "colossus luftverschmutzung elon musks"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-10T09:40:52.875Z"
-  },
-  {
-   "first_seen": "2026-12-11T11:12:49.935Z",
-   "id": "40339726",
-   "ids": [
-    "40339726",
-    "40320115"
-   ],
-   "title": "Obsidian urges organisations to address SaaS governance gaps before scaling AI",
-   "url": "https://www.itweb.co.za/article/obsidian-urges-organisations-to-address-saas-governance-gaps-before-scaling-ai/xnklOvz1XXwq4Ymz",
-   "source_id": "africa-itweb",
-   "published_ts": "2026-12-11 09:03:00",
-   "story_sources": 2,
-   "score_norm": 88,
-   "related_news": [
-    {
-     "source_id": "za-techcentral",
-     "title": "Address SaaS governance gaps before scaling AI",
-     "url": "https://techcentral.co.za/saas-governance-before-scaling-ai-obsidian/289455/"
-    }
-   ],
-   "queries": [
-    "obsidian saas urges organisations"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:AxQE_ash8b8",
-     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
-     "title": "AI just BROKE SaaS...",
-     "channel": "@WesRoth",
-     "views": 121000,
-     "age_hours": 460.65557222222225,
-     "relevance": 0.67,
-     "velocity": 263
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-11T11:12:54.053Z"
   },
   {
    "first_seen": "2026-12-09T09:15:46.862Z",
@@ -442,231 +437,6 @@
    "searched_at": "2026-12-09T15:27:45.934Z"
   },
   {
-   "first_seen": "2026-12-11T04:41:04.130Z",
-   "id": "40333995",
-   "ids": [
-    "40333995",
-    "40332909"
-   ],
-   "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/article71802598.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-11 03:40:22",
-   "story_sources": 2,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
-     "url": "https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain"
-    }
-   ],
-   "queries": [
-    "anthropic catastrophic risk automated"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iOsmCg9Kc8M",
-     "url": "https://www.youtube.com/watch?v=iOsmCg9Kc8M",
-     "title": "Anthropic Raises AI Risk Level to 'Uncertain'... \"Possibility of Superintelligence by End of 2028...",
-     "channel": "YTN 사이언스 투데이",
-     "views": 212,
-     "age_hours": 2,
-     "relevance": 0.57,
-     "velocity": 106
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:iU7EwY2lSfo",
-     "url": "https://www.youtube.com/shorts/iU7EwY2lSfo",
-     "title": "Catastrophic AI Risk Assessment Raised by Anthropic",
-     "channel": "",
-     "views": 540,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yxAor4_07dg",
-     "url": "https://www.youtube.com/shorts/yxAor4_07dg",
-     "title": "Anthropic raises it's catastrophic AI risk assessment",
-     "channel": "",
-     "views": 324,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ghf7VKkgsz4",
-     "url": "https://www.youtube.com/watch?v=ghf7VKkgsz4",
-     "title": "Anthropic Raises Risk Assessment on Automated AI Research as CEO Slams Tech Leaders | Asia One News",
-     "channel": "Asia One News",
-     "views": 2,
-     "age_hours": 1,
-     "relevance": 0.71,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:s-K07UkgOdI",
-     "url": "https://www.youtube.com/shorts/s-K07UkgOdI",
-     "title": "Anthropic Can No Longer Call Its AI Research Risk Low #shorts",
-     "channel": "",
-     "views": 48,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NUIjomos7zY",
-     "url": "https://www.youtube.com/shorts/NUIjomos7zY",
-     "title": "Anthropic Just Delayed Model 7 Over \"Catastrophic\" Risk",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-11T10:50:14.630Z"
-  },
-  {
-   "first_seen": "2026-12-10T18:15:12.343Z",
-   "id": "40323598",
-   "ids": [
-    "40323598",
-    "40324210",
-    "40325297",
-    "40332816",
-    "40335120"
-   ],
-   "title": "Time names Anthropic’s Dario Amodei its Person of the Year",
-   "url": "https://dailyai.com/2026/12/time-names-anthropics-dario-amodei-its-person-of-the-year/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-10 15:02:58",
-   "story_sources": 3,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
-     "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "Anthropic CEO Dario Amodei Named Time's 'Person of the Year'",
-     "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/"
-    },
-    {
-     "source_id": "hn",
-     "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
-     "url": "https://www.upi.com/Top_News/US/2026/12/10/time-anthropic-ceo-dario-amodei/5941796925171/"
-    },
-    {
-     "source_id": "hn",
-     "title": "Time Magazine Names Anthropic CEO Dario Amodei 'Person of the Year'",
-     "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
-    }
-   ],
-   "queries": [
-    "Anthropic’s Dario Amodei",
-    "time anthropic dario amodei"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SzbiIK3d47k",
-     "url": "https://www.youtube.com/watch?v=SzbiIK3d47k",
-     "title": "Why was Dario Amodei chosen for “Person of the Year?”",
-     "channel": "Dave Jorgenson",
-     "views": 168168,
-     "age_hours": 10,
-     "relevance": 0.8,
-     "velocity": 16817
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:owfR2IAV-dk",
-     "url": "https://www.youtube.com/watch?v=owfR2IAV-dk",
-     "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
-     "channel": "TIME",
-     "views": 213358,
-     "age_hours": 17,
-     "relevance": 0.83,
-     "velocity": 12550
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:DT6oqgUpurI",
-     "url": "https://www.youtube.com/watch?v=DT6oqgUpurI",
-     "title": "Why TIME Named Anthropic CEO Dario Amodei its 2026 Person of the Year",
-     "channel": "MS NOW",
-     "views": 7319,
-     "age_hours": 14,
-     "relevance": 0.86,
-     "velocity": 523
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:jbjZE3PMmCU",
-     "url": "https://www.youtube.com/watch?v=jbjZE3PMmCU",
-     "title": "Time Magazine named Anthropic co-founder Dario Amodei as 2026’s Person of the Year.",
-     "channel": "CrowderBits",
-     "views": 3209,
-     "age_hours": 8,
-     "relevance": 0.86,
-     "velocity": 401
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:wYAl_nae61I",
-     "url": "https://www.youtube.com/watch?v=wYAl_nae61I",
-     "title": "Time Names Anthropic’s Billionaire CEO Dario Amodei Person Of The Year",
-     "channel": "Forbes",
-     "views": 3173,
-     "age_hours": 10,
-     "relevance": 1,
-     "velocity": 317
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:gqv6r1bGXTI",
-     "url": "https://www.youtube.com/watch?v=gqv6r1bGXTI",
-     "title": "Time names Anthropic CEO Dario Amodei its 2026 Person of the Year",
-     "channel": "Global News",
-     "views": 2201,
-     "age_hours": 8,
-     "relevance": 1,
-     "velocity": 275
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-11T06:50:40.322Z"
-  },
-  {
    "first_seen": "2026-12-08T21:36:01.013Z",
    "id": "40281896",
    "ids": [
@@ -768,37 +538,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T16:14:50.429Z"
-  },
-  {
-   "first_seen": "2026-12-11T02:19:49.801Z",
-   "id": "40321651",
-   "ids": [
-    "40321651",
-    "40332156",
-    "40334918"
-   ],
-   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-   "source_id": "x-hnrss-org",
-   "published_ts": "2026-12-11 01:58:35",
-   "story_sources": 2,
-   "score_norm": 80,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-     "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained"
-    }
-   ],
-   "queries": [
-    "claude tried hide thinking"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-11T08:41:23.978Z"
   },
   {
    "first_seen": "2026-12-09T19:09:55.709Z",
@@ -903,6 +642,49 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-09T19:10:03.805Z"
+  },
+  {
+   "first_seen": "2026-12-11T11:12:49.935Z",
+   "id": "40339726",
+   "ids": [
+    "40339726",
+    "40320115"
+   ],
+   "title": "Obsidian urges organisations to address SaaS governance gaps before scaling AI",
+   "url": "https://www.itweb.co.za/article/obsidian-urges-organisations-to-address-saas-governance-gaps-before-scaling-ai/xnklOvz1XXwq4Ymz",
+   "source_id": "africa-itweb",
+   "published_ts": "2026-12-11 09:03:00",
+   "story_sources": 2,
+   "score_norm": 78,
+   "related_news": [
+    {
+     "source_id": "za-techcentral",
+     "title": "Address SaaS governance gaps before scaling AI",
+     "url": "https://techcentral.co.za/saas-governance-before-scaling-ai-obsidian/289455/"
+    }
+   ],
+   "queries": [
+    "obsidian saas urges organisations"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:AxQE_ash8b8",
+     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
+     "title": "AI just BROKE SaaS...",
+     "channel": "@WesRoth",
+     "views": 121000,
+     "age_hours": 460.65557222222225,
+     "relevance": 0.67,
+     "velocity": 263
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-11T11:12:54.053Z"
   },
   {
    "first_seen": "2026-12-09T23:50:21.223Z",
@@ -1118,6 +900,262 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-11T07:30:04.087Z"
+  },
+  {
+   "first_seen": "2026-12-10T18:15:12.343Z",
+   "id": "40323598",
+   "ids": [
+    "40323598",
+    "40324210",
+    "40325297",
+    "40332816",
+    "40335120"
+   ],
+   "title": "Time names Anthropic’s Dario Amodei its Person of the Year",
+   "url": "https://dailyai.com/2026/12/time-names-anthropics-dario-amodei-its-person-of-the-year/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-10 15:02:58",
+   "story_sources": 3,
+   "score_norm": 76,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "Time names Anthropic CEO Dario Amodei as Person of the Year",
+     "url": "https://www.thehindu.com/news/international/time-names-anthropic-ceo-dario-amodei-as-person-of-the-year/article71801291.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "Anthropic CEO Dario Amodei Named Time's 'Person of the Year'",
+     "url": "https://www.reuters.com/business/media-telecom/anthropic-ceo-dario-amodei-named-times-person-year-2026-12-10/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
+     "url": "https://www.upi.com/Top_News/US/2026/12/10/time-anthropic-ceo-dario-amodei/5941796925171/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Time Magazine Names Anthropic CEO Dario Amodei 'Person of the Year'",
+     "url": "https://www.theguardian.com/technology/2026/dec/10/dario-amodei-time-person-of-the-year-anthropic"
+    }
+   ],
+   "queries": [
+    "Anthropic’s Dario Amodei",
+    "time anthropic dario amodei"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:SzbiIK3d47k",
+     "url": "https://www.youtube.com/watch?v=SzbiIK3d47k",
+     "title": "Why was Dario Amodei chosen for “Person of the Year?”",
+     "channel": "Dave Jorgenson",
+     "views": 272681,
+     "age_hours": 16,
+     "relevance": 0.8,
+     "velocity": 17043
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:owfR2IAV-dk",
+     "url": "https://www.youtube.com/watch?v=owfR2IAV-dk",
+     "title": "Dario Amodei Is TIME’s 2026 Person of the Year",
+     "channel": "TIME",
+     "views": 257087,
+     "age_hours": 24,
+     "relevance": 0.83,
+     "velocity": 10712
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DT6oqgUpurI",
+     "url": "https://www.youtube.com/watch?v=DT6oqgUpurI",
+     "title": "Why TIME Named Anthropic CEO Dario Amodei its 2026 Person of the Year",
+     "channel": "MS NOW",
+     "views": 7943,
+     "age_hours": 21,
+     "relevance": 0.86,
+     "velocity": 378
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:jbjZE3PMmCU",
+     "url": "https://www.youtube.com/watch?v=jbjZE3PMmCU",
+     "title": "Time Magazine named Anthropic co-founder Dario Amodei as 2026’s Person of the Year.",
+     "channel": "CrowderBits",
+     "views": 3870,
+     "age_hours": 14,
+     "relevance": 0.86,
+     "velocity": 276
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:wYAl_nae61I",
+     "url": "https://www.youtube.com/watch?v=wYAl_nae61I",
+     "title": "Time Names Anthropic’s Billionaire CEO Dario Amodei Person Of The Year",
+     "channel": "Forbes",
+     "views": 3810,
+     "age_hours": 17,
+     "relevance": 1,
+     "velocity": 224
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:i-ozdjrPeu4",
+     "url": "https://www.youtube.com/watch?v=i-ozdjrPeu4",
+     "title": "Time Names Anthropic’s Billionaire CEO Dario Amodei Person Of The Year",
+     "channel": "Forbes",
+     "views": 2813,
+     "age_hours": 13,
+     "relevance": 1,
+     "velocity": 216
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-11T13:13:20.767Z"
+  },
+  {
+   "first_seen": "2026-12-11T04:41:04.130Z",
+   "id": "40333995",
+   "ids": [
+    "40333995",
+    "40332909"
+   ],
+   "title": "Anthropic says catastrophic risk from automated AI research now 'uncertain'",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-says-catastrophic-risk-from-automated-ai-research-now-uncertain/article71802598.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-11 03:40:22",
+   "story_sources": 2,
+   "score_norm": 74,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Anthropic Says Automated AI Research Risk Is 'Uncertain'",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-says-automated-ai-research-risk-is-uncertain"
+    }
+   ],
+   "queries": [
+    "anthropic catastrophic risk automated"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iOsmCg9Kc8M",
+     "url": "https://www.youtube.com/watch?v=iOsmCg9Kc8M",
+     "title": "Anthropic Raises AI Risk Level to 'Uncertain'... \"Possibility of Superintelligence by End of 2028...",
+     "channel": "YTN 사이언스 투데이",
+     "views": 212,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 106
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iU7EwY2lSfo",
+     "url": "https://www.youtube.com/shorts/iU7EwY2lSfo",
+     "title": "Catastrophic AI Risk Assessment Raised by Anthropic",
+     "channel": "",
+     "views": 540,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yxAor4_07dg",
+     "url": "https://www.youtube.com/shorts/yxAor4_07dg",
+     "title": "Anthropic raises it's catastrophic AI risk assessment",
+     "channel": "",
+     "views": 324,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ghf7VKkgsz4",
+     "url": "https://www.youtube.com/watch?v=ghf7VKkgsz4",
+     "title": "Anthropic Raises Risk Assessment on Automated AI Research as CEO Slams Tech Leaders | Asia One News",
+     "channel": "Asia One News",
+     "views": 2,
+     "age_hours": 1,
+     "relevance": 0.71,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:s-K07UkgOdI",
+     "url": "https://www.youtube.com/shorts/s-K07UkgOdI",
+     "title": "Anthropic Can No Longer Call Its AI Research Risk Low #shorts",
+     "channel": "",
+     "views": 48,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NUIjomos7zY",
+     "url": "https://www.youtube.com/shorts/NUIjomos7zY",
+     "title": "Anthropic Just Delayed Model 7 Over \"Catastrophic\" Risk",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-11T10:50:14.630Z"
+  },
+  {
+   "first_seen": "2026-12-11T02:19:49.801Z",
+   "id": "40321651",
+   "ids": [
+    "40321651",
+    "40332156",
+    "40334918"
+   ],
+   "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+   "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+   "source_id": "x-hnrss-org",
+   "published_ts": "2026-12-11 01:58:35",
+   "story_sources": 2,
+   "score_norm": 72,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+     "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained"
+    }
+   ],
+   "queries": [
+    "claude tried hide thinking"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-11T08:41:23.978Z"
   },
   {
    "first_seen": "2026-12-10T19:23:38.207Z",
