@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:45:09.793Z",
+ "generated_at": "2026-12-11T02:19:49.801Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: 198 introduction cryptography ai",
+   "source": "youtube: gemini chrome can automatically",
    "ok": true
   },
   {
-   "source": "tiktok: 198 introduction cryptography ai",
+   "source": "tiktok: gemini chrome can automatically",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic internal ai model",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic internal ai model",
    "ok": true
   }
  ],
@@ -45,11 +53,23 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:prURe39UhN8",
-     "url": "https://www.youtube.com/shorts/prURe39UhN8",
-     "title": "Gemini in Chrome Can Now Automatically Apply Your Saved Skills",
+     "id": "youtube:sQgIK-N_ECQ",
+     "url": "https://www.youtube.com/shorts/sQgIK-N_ECQ",
+     "title": "Google Chrome Just Got Smarter With Automatic Gemini AI Skills!",
      "channel": "",
-     "views": 8,
+     "views": 121,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:af2Uav_gozI",
+     "url": "https://www.youtube.com/shorts/af2Uav_gozI",
+     "title": "Gemini in Chrome can now automatically apply saved AI skills",
+     "channel": "",
+     "views": 71,
      "age_hours": null,
      "relevance": 1,
      "velocity": null
@@ -57,13 +77,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:sQgIK-N_ECQ",
-     "url": "https://www.youtube.com/shorts/sQgIK-N_ECQ",
-     "title": "Google Chrome Just Got Smarter With Automatic Gemini AI Skills!",
+     "id": "youtube:prURe39UhN8",
+     "url": "https://www.youtube.com/shorts/prURe39UhN8",
+     "title": "Gemini in Chrome Can Now Automatically Apply Your Saved Skills",
      "channel": "",
-     "views": 4,
+     "views": 39,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 1,
      "velocity": null
     },
     {
@@ -73,29 +93,41 @@
      "url": "https://www.youtube.com/shorts/QIf_BX3dZJg",
      "title": "Gemini in Chrome Now Uses Saved Skills Automatically",
      "channel": "",
-     "views": 1,
+     "views": 16,
      "age_hours": null,
      "relevance": 0.83,
      "velocity": null
     },
     {
      "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tPqNJEjcaxQ",
+     "url": "https://www.youtube.com/shorts/tPqNJEjcaxQ",
+     "title": "Chrome's Gemini now auto-applies your saved AI skills Vid#37",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:5eezlrfWM30",
-     "url": "https://www.youtube.com/watch?v=5eezlrfWM30",
-     "title": "Google Chrome now lets you upload, download, & auto run custom AI tasks in Skills for Gemini",
-     "channel": "PiunikaWeb - your daily source of web browser news",
-     "views": 5,
-     "age_hours": 24,
+     "id": "youtube:dfZsyaJ6rwg",
+     "url": "https://www.youtube.com/watch?v=dfZsyaJ6rwg",
+     "title": "Gemini in Chrome Now Acts on Its Own — Build These 5 Skills",
+     "channel": "The AI Tip Jar",
+     "views": 0,
+     "age_hours": 0.08333333333333333,
      "relevance": 0.5,
-     "velocity": 0
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-10T20:12:15.487Z"
+   "searched_at": "2026-12-11T02:19:54.251Z"
   },
   {
    "first_seen": "2026-12-09T09:40:43.760Z",
@@ -1196,6 +1228,49 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-09T14:29:19.162Z"
+  },
+  {
+   "first_seen": "2026-12-11T02:19:49.801Z",
+   "id": "40321651",
+   "ids": [
+    "40321651",
+    "40332156"
+   ],
+   "title": "Anthropic’s internal AI model tried to hide its reasoning from human staff using a made-up language.",
+   "url": "https://cryptoslate.com/anthropics-internal-ai-model-tried-to-hide-its-reasoning-from-human-staff-using-a-made-up-language/",
+   "source_id": "x-cryptoslate",
+   "published_ts": "2026-12-10 15:30:43",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+     "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained"
+    }
+   ],
+   "queries": [
+    "anthropic internal ai model"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cRdNL5Q8VIs",
+     "url": "https://www.youtube.com/shorts/cRdNL5Q8VIs",
+     "title": "Why did an Anthropic AI announce a secret language?",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-11T02:19:57.787Z"
   },
   {
    "first_seen": "2026-12-10T19:36:46.754Z",
