@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-10T06:43:28.334Z",
+ "generated_at": "2026-12-11T06:43:37.736Z",
  "window_days": 7,
  "theme": "обучение AI",
  "digest": [
-  "tiktok:7715278203966835981",
-  "tiktok:7715151612293139743",
   "youtube:u-T9f3k7xoI",
   "youtube:9cAkSBXcPUk",
   "youtube:vWbrjkqwXkQ",
-  "youtube:5ZipC9Qd5Ns"
+  "tiktok:7715621310948199694",
+  "tiktok:7715501649325772063"
  ],
  "formats": {
   "shapes": [
@@ -17,14 +16,14 @@
     "count": 2
    }
   ],
-  "of": 6
+  "of": 5
  },
  "source_report": [
   {
    "source": "tiktok/rileybrown.ai",
    "ok": true,
    "scanned": 13,
-   "fresh": 3
+   "fresh": 1
   },
   {
    "source": "tiktok/nate.b.jones",
@@ -78,7 +77,7 @@
    "source": "youtube/mattvidpro",
    "ok": true,
    "scanned": 30,
-   "fresh": 3
+   "fresh": 2
   },
   {
    "source": "youtube/WesRoth",
@@ -95,6 +94,704 @@
  ],
  "summary": "За 7 дней на YouTube в теме AI лидируют форматы тревожных заголовков и дайджестов новостей: видео про проблемы контроля моделей OpenAI набрало ≈260000 просмотров, обзор новых моделей (GPT-6.1, Sonnet 5.5, Gemini 4) – ≈153000, а тема исчезающего преимущества крупных игроков в AI – ≈146000. Узкая тема про данные и покупку старых писем Google собрала значительно меньше – ≈12000, что заметно ниже остальных в этой подборке.",
  "signals": [
+  {
+   "id": "youtube:u-T9f3k7xoI",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI",
+   "title": "AI JUST broke reality...",
+   "posted_at": "2026-12-09T06:43:24.583Z",
+   "popularity": 460000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-4414826f4290.jpg",
+   "first_seen": "2026-12-09T06:43:17.240Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:9cAkSBXcPUk",
+   "platform": "youtube",
+   "source": "@TwoMinutePapers",
+   "person": "twominutepapers",
+   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+   "posted_at": "2026-12-09T06:42:23.772Z",
+   "popularity": 372000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-1a4e341ef76f.jpg",
+   "first_seen": "2026-12-09T06:43:17.240Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:vWbrjkqwXkQ",
+   "platform": "youtube",
+   "source": "@mreflow",
+   "person": "mreflow",
+   "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
+   "title": "AI News: Did AI Just Break The Entire Internet?",
+   "posted_at": "2026-12-05T06:42:40.618Z",
+   "popularity": 212000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-a2e4f3e6703c.jpg",
+   "first_seen": "2026-12-05T06:33:10.250Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7715621310948199694",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7715621310948199694",
+   "title": "Domain expertise is the X factor AI just doesn't bring. #careeradvice #ai #futureofwork #career #ainews",
+   "posted_at": "2026-12-05T01:11:16.000Z",
+   "popularity": 70100,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 511300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-114c196b47cf.jpg",
+   "first_seen": "2026-12-05T06:33:10.250Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7715501649325772063",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7715501649325772063",
+   "title": "You can build an interactive learning site with AI in minutes. Make a video showing how it works, then use @manychat to send the site to people who comment on Instagram and collect their emails before",
+   "posted_at": "2026-12-04T17:26:55.000Z",
+   "popularity": 448,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 641000
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-ff91885624fa.jpg",
+   "first_seen": "2026-12-05T06:33:10.250Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7717848559776845087",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7717848559776845087",
+   "title": "AI's vertical line is math, because math is verifiable. #ai #aihype #aisafety #ainews #math ",
+   "posted_at": "2026-12-11T01:14:07.000Z",
+   "popularity": 7319,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 511300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-49cc78b680f2.jpg",
+   "first_seen": "2026-12-11T06:43:37.736Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7717476786786880798",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7717476786786880798",
+   "title": "Black October stretched into December, and it's getting very Tom Clancy. #cybersecurity #ai #apple #chase #ainews",
+   "posted_at": "2026-12-10T01:11:27.000Z",
+   "popularity": 43300,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 511300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-678a0cbf99a0.jpg",
+   "first_seen": "2026-12-10T06:43:28.334Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7717108315104365838",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7717108315104365838",
+   "title": "Both have good arguments. What do you favor, ECI or pre-training? Tell me below. #ai #openai #anthropic #aisafety #ainews",
+   "posted_at": "2026-12-09T01:21:36.000Z",
+   "popularity": 15600,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 511300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-935e025ca575.jpg",
+   "first_seen": "2026-12-09T06:43:17.240Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7717016172041866526",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7717016172041866526",
+   "title": "My first book, Don't Panic, is up for pre-order and officially releasing March 16th.  It's about optimism in the age of AI, the thing we are short on right now. It's full of practical tips to thrive w",
+   "posted_at": "2026-12-08T19:24:02.000Z",
+   "popularity": 16800,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 511300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-9e6d4d2ada58.jpg",
+   "first_seen": "2026-12-09T06:43:17.240Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7716731873627573517",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7716731873627573517",
+   "title": "Send this to someone with crypto. #crypto #bitcoin #ethereum #cybersecurity #ai ",
+   "posted_at": "2026-12-08T01:00:49.000Z",
+   "popularity": 15700,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 511300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-be81fd8ac1dc.jpg",
+   "first_seen": "2026-12-08T06:35:46.616Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7716358967080914206",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7716358967080914206",
+   "title": "This is magical thinking and not how corporate change works. #ai #aihype #anthropic #futureofwork #ainews ",
+   "posted_at": "2026-12-07T00:53:44.000Z",
+   "popularity": 22900,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 511300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-caaaaddff028.jpg",
+   "first_seen": "2026-12-07T06:47:24.991Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:P63uTynf5kA",
+   "platform": "youtube",
+   "source": "@deeplearningai",
+   "person": "deeplearningai",
+   "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
+   "title": "Adapting Web Applications for AI Agents",
+   "posted_at": "2026-12-10T06:42:16.381Z",
+   "popularity": 3500,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-c4ab69f76270.jpg",
+   "first_seen": "2026-12-10T06:43:28.334Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:BsfkD3cw1fU",
+   "platform": "youtube",
+   "source": "@TwoMinutePapers",
+   "person": "twominutepapers",
+   "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+   "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+   "posted_at": "2026-12-10T09:42:21.984Z",
+   "popularity": 183000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-c8fa2b907be0.jpg",
+   "first_seen": "2026-12-11T06:43:37.736Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:rQktQuQajV0",
+   "platform": "youtube",
+   "source": "@TwoMinutePapers",
+   "person": "twominutepapers",
+   "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+   "title": "Claude’s New Discovery Is Not What You Think",
+   "posted_at": "2026-12-04T06:42:25.533Z",
+   "popularity": 243000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-ecc24e4fdbbc.jpg",
+   "first_seen": "2026-12-04T06:36:01.593Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:S402tNrNeg4",
+   "platform": "youtube",
+   "source": "@aiexplained-official",
+   "person": "aiexplained-official",
+   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+   "posted_at": "2026-12-08T06:42:32.962Z",
+   "popularity": 129000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-a71a0429811c.jpg",
+   "first_seen": "2026-12-08T06:35:46.616Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:Bf2pAcn394M",
+   "platform": "youtube",
+   "source": "@mreflow",
+   "person": "mreflow",
+   "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
+   "title": "Sneaky AI Breakthroughs Everybody Missed",
+   "posted_at": "2026-12-10T06:42:38.771Z",
+   "popularity": 82000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-b56bef43faa9.jpg",
+   "first_seen": "2026-12-10T06:43:28.334Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:wxKtyHbCT1w",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
+   "title": "Anthropic NUKED their Agent Instructions (You need to too)",
+   "posted_at": "2026-12-10T06:42:46.309Z",
+   "popularity": 177000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-5ca5c10bb853.jpg",
+   "first_seen": "2026-12-10T06:43:28.334Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:FKAAgghZliI",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
+   "title": "So AI just BROKE Video Editing... Let's talk about it.",
+   "posted_at": "2026-12-09T06:42:48.001Z",
+   "popularity": 84000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-86e55a5719ce.jpg",
+   "first_seen": "2026-12-09T06:43:17.240Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:nWHyXioJVzQ",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
+   "title": "AI News: One of the Wildest Weeks of the Year",
+   "posted_at": "2026-12-06T06:42:49.792Z",
+   "popularity": 131000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-4f62d001b5f9.jpg",
+   "first_seen": "2026-12-06T06:33:52.276Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:yetJtXkN96M",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
+   "title": "We Need to Talk About the AI “Emergency”",
+   "posted_at": "2026-12-04T06:42:51.534Z",
+   "popularity": 171000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-6af41b5505d1.jpg",
+   "first_seen": "2026-12-04T06:36:01.593Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:E-4eMhOksto",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=E-4eMhOksto",
+   "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
+   "posted_at": "2026-12-10T15:42:57.226Z",
+   "popularity": 21000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-fc4a54cbc3bf.jpg",
+   "first_seen": "2026-12-11T06:43:37.736Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:CbH_hTv5xfc",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=CbH_hTv5xfc",
+   "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
+   "posted_at": "2026-12-09T06:42:58.957Z",
+   "popularity": 163000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-737dfc166ffa.jpg",
+   "first_seen": "2026-12-09T06:43:17.240Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:lPizO6OsJv0",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=lPizO6OsJv0",
+   "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
+   "posted_at": "2026-12-07T06:43:00.706Z",
+   "popularity": 47000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-e115255dbea9.jpg",
+   "first_seen": "2026-12-07T06:47:24.991Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:D5Ozt3W4CI0",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=D5Ozt3W4CI0",
+   "title": "If You're Scared AI Will End Humanity, Watch This",
+   "posted_at": "2026-12-05T06:43:02.458Z",
+   "popularity": 44000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-024f2028fc11.jpg",
+   "first_seen": "2026-12-05T06:33:10.250Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:5ZipC9Qd5Ns",
+   "platform": "youtube",
+   "source": "@futurepedia_io",
+   "person": "futurepedia_io",
+   "url": "https://www.youtube.com/watch?v=5ZipC9Qd5Ns",
+   "title": "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT",
+   "posted_at": "2026-12-10T06:43:09.724Z",
+   "popularity": 38000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-767a06d44ff7.jpg",
+   "first_seen": "2026-12-10T06:43:28.334Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:B2e6hsOx9Yc",
+   "platform": "youtube",
+   "source": "@mattvidpro",
+   "person": "mattvidpro",
+   "url": "https://www.youtube.com/watch?v=B2e6hsOx9Yc",
+   "title": "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5",
+   "posted_at": "2026-12-08T06:43:15.531Z",
+   "popularity": 18000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-922f54672d0c.jpg",
+   "first_seen": "2026-12-08T06:35:46.616Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:nBPzJZGrrxY",
+   "platform": "youtube",
+   "source": "@mattvidpro",
+   "person": "mattvidpro",
+   "url": "https://www.youtube.com/watch?v=nBPzJZGrrxY",
+   "title": "Open Source Natural Speech Models: Haru VS Sophon",
+   "posted_at": "2026-12-07T06:43:17.230Z",
+   "popularity": 10000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-4d9d2f45c0b1.jpg",
+   "first_seen": "2026-12-07T06:47:24.991Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:JPbv050mJhQ",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=JPbv050mJhQ",
+   "title": "Manus AI built a FULL game and trailer...",
+   "posted_at": "2026-12-06T06:43:26.634Z",
+   "popularity": 40000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-0ab43c00d55e.jpg",
+   "first_seen": "2026-12-06T06:33:52.276Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:uM1_BbokF6Y",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=uM1_BbokF6Y",
+   "title": "OpenAI's denies P=BQP  claims",
+   "posted_at": "2026-12-06T06:43:28.531Z",
+   "popularity": 82000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-d01cd899a5c6.jpg",
+   "first_seen": "2026-12-06T06:33:52.276Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:ZVJw5jqi8pQ",
+   "platform": "youtube",
+   "source": "@AllAboutAI",
+   "person": "allaboutai",
+   "url": "https://www.youtube.com/watch?v=ZVJw5jqi8pQ",
+   "title": "Leopold Aschenbrenner’s CRAZY 2027 AI Predictions Tested",
+   "posted_at": "2026-12-04T06:43:34.390Z",
+   "popularity": 4500,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-933198b0a6ee.jpg",
+   "first_seen": "2026-12-04T06:36:01.593Z",
+   "picked": false
+  },
   {
    "id": "tiktok:7715278203966835981",
    "platform": "tiktok",
@@ -144,122 +841,6 @@
    "picked": true
   },
   {
-   "id": "youtube:u-T9f3k7xoI",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=u-T9f3k7xoI",
-   "title": "AI JUST broke reality...",
-   "posted_at": "2026-12-09T06:43:13.981Z",
-   "popularity": 379000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-4414826f4290.jpg",
-   "first_seen": "2026-12-09T06:43:17.240Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:9cAkSBXcPUk",
-   "platform": "youtube",
-   "source": "@TwoMinutePapers",
-   "person": "twominutepapers",
-   "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
-   "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
-   "posted_at": "2026-12-09T06:42:09.660Z",
-   "popularity": 344000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-1a4e341ef76f.jpg",
-   "first_seen": "2026-12-09T06:43:17.240Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:vWbrjkqwXkQ",
-   "platform": "youtube",
-   "source": "@mreflow",
-   "person": "mreflow",
-   "url": "https://www.youtube.com/watch?v=vWbrjkqwXkQ",
-   "title": "AI News: Did AI Just Break The Entire Internet?",
-   "posted_at": "2026-12-05T06:42:26.131Z",
-   "popularity": 209000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-a2e4f3e6703c.jpg",
-   "first_seen": "2026-12-05T06:33:10.250Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:5ZipC9Qd5Ns",
-   "platform": "youtube",
-   "source": "@futurepedia_io",
-   "person": "futurepedia_io",
-   "url": "https://www.youtube.com/watch?v=5ZipC9Qd5Ns",
-   "title": "AI Motion Graphics Showdown: Claude vs Gemini vs ChatGPT",
-   "posted_at": "2026-12-09T15:42:58.912Z",
-   "popularity": 26000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-767a06d44ff7.jpg",
-   "first_seen": "2026-12-10T06:43:28.334Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7715501649325772063",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7715501649325772063",
-   "title": "You can build an interactive learning site with AI in minutes. Make a video showing how it works, then use @manychat to send the site to people who comment on Instagram and collect their emails before",
-   "posted_at": "2026-12-04T17:26:55.000Z",
-   "popularity": 386,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 640800
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-ff91885624fa.jpg",
-   "first_seen": "2026-12-05T06:33:10.250Z",
-   "picked": false
-  },
-  {
    "id": "tiktok:7715156487273745695",
    "platform": "tiktok",
    "source": "@rileybrown.ai",
@@ -284,495 +865,6 @@
    "picked": true
   },
   {
-   "id": "tiktok:7717476786786880798",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7717476786786880798",
-   "title": "Black October stretched into December, and it's getting very Tom Clancy. #cybersecurity #ai #apple #chase #ainews",
-   "posted_at": "2026-12-10T01:11:27.000Z",
-   "popularity": 20400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 511100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-678a0cbf99a0.jpg",
-   "first_seen": "2026-12-10T06:43:28.334Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7717108315104365838",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7717108315104365838",
-   "title": "Both have good arguments. What do you favor, ECI or pre-training? Tell me below. #ai #openai #anthropic #aisafety #ainews",
-   "posted_at": "2026-12-09T01:21:36.000Z",
-   "popularity": 13800,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 511100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-935e025ca575.jpg",
-   "first_seen": "2026-12-09T06:43:17.240Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7717016172041866526",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7717016172041866526",
-   "title": "My first book, Don't Panic, is up for pre-order and officially releasing March 16th.  It's about optimism in the age of AI, the thing we are short on right now. It's full of practical tips to thrive w",
-   "posted_at": "2026-12-08T19:24:02.000Z",
-   "popularity": 15400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 511100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-9e6d4d2ada58.jpg",
-   "first_seen": "2026-12-09T06:43:17.240Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7716731873627573517",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7716731873627573517",
-   "title": "Send this to someone with crypto. #crypto #bitcoin #ethereum #cybersecurity #ai ",
-   "posted_at": "2026-12-08T01:00:49.000Z",
-   "popularity": 15100,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 511100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-be81fd8ac1dc.jpg",
-   "first_seen": "2026-12-08T06:35:46.616Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7716358967080914206",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7716358967080914206",
-   "title": "This is magical thinking and not how corporate change works. #ai #aihype #anthropic #futureofwork #ainews ",
-   "posted_at": "2026-12-07T00:53:44.000Z",
-   "popularity": 22500,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 511100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-caaaaddff028.jpg",
-   "first_seen": "2026-12-07T06:47:24.991Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7715621310948199694",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7715621310948199694",
-   "title": "Domain expertise is the X factor AI just doesn't bring. #careeradvice #ai #futureofwork #career #ainews",
-   "posted_at": "2026-12-05T01:11:16.000Z",
-   "popularity": 69400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 511100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-114c196b47cf.jpg",
-   "first_seen": "2026-12-05T06:33:10.250Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:P63uTynf5kA",
-   "platform": "youtube",
-   "source": "@deeplearningai",
-   "person": "deeplearningai",
-   "url": "https://www.youtube.com/watch?v=P63uTynf5kA",
-   "title": "Adapting Web Applications for AI Agents",
-   "posted_at": "2026-12-09T10:42:04.038Z",
-   "popularity": 2700,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-c4ab69f76270.jpg",
-   "first_seen": "2026-12-10T06:43:28.334Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:rQktQuQajV0",
-   "platform": "youtube",
-   "source": "@TwoMinutePapers",
-   "person": "twominutepapers",
-   "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-   "title": "Claude’s New Discovery Is Not What You Think",
-   "posted_at": "2026-12-04T06:42:11.411Z",
-   "popularity": 242000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-ecc24e4fdbbc.jpg",
-   "first_seen": "2026-12-04T06:36:01.593Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:qDpU-JsDfz4",
-   "platform": "youtube",
-   "source": "@TwoMinutePapers",
-   "person": "twominutepapers",
-   "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
-   "title": "DeepMind Just Showed Us What AI Was Made For",
-   "posted_at": "2026-12-03T06:42:13.197Z",
-   "popularity": 198000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-6af5c9d934b7.jpg",
-   "first_seen": "2026-12-03T06:48:38.714Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:S402tNrNeg4",
-   "platform": "youtube",
-   "source": "@aiexplained-official",
-   "person": "aiexplained-official",
-   "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
-   "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-   "posted_at": "2026-12-08T06:42:18.832Z",
-   "popularity": 123000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-a71a0429811c.jpg",
-   "first_seen": "2026-12-08T06:35:46.616Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:Bf2pAcn394M",
-   "platform": "youtube",
-   "source": "@mreflow",
-   "person": "mreflow",
-   "url": "https://www.youtube.com/watch?v=Bf2pAcn394M",
-   "title": "Sneaky AI Breakthroughs Everybody Missed",
-   "posted_at": "2026-12-09T15:42:24.356Z",
-   "popularity": 56000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-b56bef43faa9.jpg",
-   "first_seen": "2026-12-10T06:43:28.334Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:wxKtyHbCT1w",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=wxKtyHbCT1w",
-   "title": "Why Claude's Creators Deleted their Agent Instructions",
-   "posted_at": "2026-12-10T04:42:31.766Z",
-   "popularity": 12000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-5ca5c10bb853.jpg",
-   "first_seen": "2026-12-10T06:43:28.334Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:FKAAgghZliI",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=FKAAgghZliI",
-   "title": "So AI just BROKE Video Editing... Let's talk about it.",
-   "posted_at": "2026-12-09T06:42:33.522Z",
-   "popularity": 77000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-86e55a5719ce.jpg",
-   "first_seen": "2026-12-09T06:43:17.240Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:nWHyXioJVzQ",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=nWHyXioJVzQ",
-   "title": "AI News: One of the Wildest Weeks of the Year",
-   "posted_at": "2026-12-06T06:42:35.343Z",
-   "popularity": 129000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-4f62d001b5f9.jpg",
-   "first_seen": "2026-12-06T06:33:52.276Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:yetJtXkN96M",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=yetJtXkN96M",
-   "title": "We Need to Talk About the AI “Emergency”",
-   "posted_at": "2026-12-04T06:42:37.084Z",
-   "popularity": 171000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-6af41b5505d1.jpg",
-   "first_seen": "2026-12-04T06:36:01.593Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:CbH_hTv5xfc",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=CbH_hTv5xfc",
-   "title": "7 AI Predictions For 2027 (And Why You Can Stop Chasing Every Release)",
-   "posted_at": "2026-12-09T06:42:46.167Z",
-   "popularity": 133000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-737dfc166ffa.jpg",
-   "first_seen": "2026-12-09T06:43:17.240Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:lPizO6OsJv0",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=lPizO6OsJv0",
-   "title": "Leopold Aschenbrenner's 2027 Predictions Miss How Companies Actually Change.",
-   "posted_at": "2026-12-07T06:42:47.966Z",
-   "popularity": 45000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e115255dbea9.jpg",
-   "first_seen": "2026-12-07T06:47:24.991Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:D5Ozt3W4CI0",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=D5Ozt3W4CI0",
-   "title": "If You're Scared AI Will End Humanity, Watch This",
-   "posted_at": "2026-12-05T06:42:49.922Z",
-   "popularity": 43000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-024f2028fc11.jpg",
-   "first_seen": "2026-12-05T06:33:10.250Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:hPLF5QdEwc4",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=hPLF5QdEwc4",
-   "title": "The App Era Is Ending. Even Salesforce Says You Might Never Need To Log In Again.",
-   "posted_at": "2026-12-03T06:42:51.670Z",
-   "popularity": 23000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-971d17baece4.jpg",
-   "first_seen": "2026-12-03T06:48:38.714Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:B2e6hsOx9Yc",
-   "platform": "youtube",
-   "source": "@mattvidpro",
-   "person": "mattvidpro",
-   "url": "https://www.youtube.com/watch?v=B2e6hsOx9Yc",
-   "title": "Alibaba Drops HappyWan, New AI Video Model  vs Seedance 2.5",
-   "posted_at": "2026-12-08T06:43:04.745Z",
-   "popularity": 17000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-922f54672d0c.jpg",
-   "first_seen": "2026-12-08T06:35:46.616Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:nBPzJZGrrxY",
-   "platform": "youtube",
-   "source": "@mattvidpro",
-   "person": "mattvidpro",
-   "url": "https://www.youtube.com/watch?v=nBPzJZGrrxY",
-   "title": "Open Source Natural Speech Models: Haru VS Sophon",
-   "posted_at": "2026-12-07T06:43:06.499Z",
-   "popularity": 10000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-4d9d2f45c0b1.jpg",
-   "first_seen": "2026-12-07T06:47:24.991Z",
-   "picked": true
-  },
-  {
    "id": "youtube:IMpOxKCx0zo",
    "platform": "youtube",
    "source": "@mattvidpro",
@@ -794,75 +886,6 @@
    "media": "data/media/youtube-d14c20ad665e.jpg",
    "first_seen": "2026-12-03T06:48:38.714Z",
    "picked": true
-  },
-  {
-   "id": "youtube:JPbv050mJhQ",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=JPbv050mJhQ",
-   "title": "Manus AI built a FULL game and trailer...",
-   "posted_at": "2026-12-06T06:43:15.768Z",
-   "popularity": 38000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-0ab43c00d55e.jpg",
-   "first_seen": "2026-12-06T06:33:52.276Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:uM1_BbokF6Y",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=uM1_BbokF6Y",
-   "title": "OpenAI's denies P=BQP  claims",
-   "posted_at": "2026-12-06T06:43:17.494Z",
-   "popularity": 81000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-d01cd899a5c6.jpg",
-   "first_seen": "2026-12-06T06:33:52.276Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:ZVJw5jqi8pQ",
-   "platform": "youtube",
-   "source": "@AllAboutAI",
-   "person": "allaboutai",
-   "url": "https://www.youtube.com/watch?v=ZVJw5jqi8pQ",
-   "title": "Leopold Aschenbrenner’s CRAZY 2027 AI Predictions Tested",
-   "posted_at": "2026-12-04T06:43:23.280Z",
-   "popularity": 4500,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-933198b0a6ee.jpg",
-   "first_seen": "2026-12-04T06:36:01.593Z",
-   "picked": false
   },
   {
    "id": "tiktok:7714961493451607310",
