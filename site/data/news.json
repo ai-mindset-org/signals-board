@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:27:05.137Z",
+ "generated_at": "2026-12-12T16:37:59.951Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: openai 42 misses product",
+   "source": "youtube: GPT-6.3 Astra",
    "ok": true
   },
   {
-   "source": "tiktok: openai 42 misses product",
+   "source": "tiktok: GPT-6.3 Astra",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai gpt-6.3 astra launches",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai gpt-6.3 astra launches",
    "ok": true
   }
  ],
@@ -1490,22 +1498,22 @@
      "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
      "title": "Introducing GPT-6.3 Astra",
      "channel": "OpenAI",
-     "views": 832295,
-     "age_hours": 15,
+     "views": 954378,
+     "age_hours": 21,
      "relevance": 0.67,
-     "velocity": 55486
+     "velocity": 45447
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:TcFllBLc8F0",
-     "url": "https://www.youtube.com/watch?v=TcFllBLc8F0",
-     "title": "GPT-6.3 Astra Is Ridiculous...",
-     "channel": "Matthew Berman",
-     "views": 145564,
-     "age_hours": 13,
-     "relevance": 0.67,
-     "velocity": 11197
+     "id": "youtube:i-dwTuumiPA",
+     "url": "https://www.youtube.com/watch?v=i-dwTuumiPA",
+     "title": "GPT-6.3 Astra made this. All of it.",
+     "channel": "OpenAI",
+     "views": 362360,
+     "age_hours": 21,
+     "relevance": 0.5,
+     "velocity": 17255
     },
     {
      "platform": "youtube",
@@ -1514,22 +1522,22 @@
      "url": "https://www.youtube.com/watch?v=tuOx-IglDtE",
      "title": "GPT-6.3 Astra | First Impressions",
      "channel": "Arena  ",
-     "views": 131560,
-     "age_hours": 15,
+     "views": 143747,
+     "age_hours": 21,
      "relevance": 0.5,
-     "velocity": 8771
+     "velocity": 6845
     },
     {
      "platform": "youtube",
      "kind": "видео",
      "id": "youtube:Y5j_E1g_5r8",
      "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
-     "title": "GPT-6.3 Astra: How I’d Make Money With It",
+     "title": "GPT-6.3 Astra is Unbelievable",
      "channel": "Greg Isenberg",
-     "views": 15735,
-     "age_hours": 6,
-     "relevance": 0.5,
-     "velocity": 2623
+     "views": 31939,
+     "age_hours": 12,
+     "relevance": 0.67,
+     "velocity": 2662
     },
     {
      "platform": "youtube",
@@ -1538,29 +1546,29 @@
      "url": "https://www.youtube.com/watch?v=mbU4brpi3bc",
      "title": "OpenAI Launches GPT-6.3 Astra: It Now Sees and Edits Videos",
      "channel": "Benjamín Cordero",
-     "views": 29869,
-     "age_hours": 12,
+     "views": 35098,
+     "age_hours": 18,
      "relevance": 0.57,
-     "velocity": 2489
+     "velocity": 1950
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:j8TJ8qYjwQs",
-     "url": "https://www.youtube.com/watch?v=j8TJ8qYjwQs",
-     "title": "GPT-6.3 Astra Is INSANE…",
-     "channel": "Fun AI Builds With Mark",
-     "views": 15312,
+     "id": "youtube:SRUtyfs-cD8",
+     "url": "https://www.youtube.com/watch?v=SRUtyfs-cD8",
+     "title": "GPT-6.3 Astra Persistent Mode: I Ran It Overnight",
+     "channel": "Creator Magic",
+     "views": 15804,
      "age_hours": 9,
      "relevance": 0.67,
-     "velocity": 1701
+     "velocity": 1756
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-12T10:36:51.065Z"
+   "searched_at": "2026-12-12T16:38:07.847Z"
   },
   {
    "first_seen": "2026-12-11T18:50:39.696Z",
