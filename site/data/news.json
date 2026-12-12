@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:21:47.968Z",
+ "generated_at": "2026-12-12T19:36:31.652Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: GPT-6.3 Astra",
+   "ok": true
+  },
+  {
+   "source": "tiktok: GPT-6.3 Astra",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai gpt-6.3 astra anthropic",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai gpt-6.3 astra anthropic",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -805,6 +822,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-11T14:41:49.582Z"
+  },
+  {
+   "first_seen": "2026-12-12T19:36:31.652Z",
+   "id": "40356403",
+   "ids": [
+    "40356403",
+    "40364699"
+   ],
+   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-unveils-gpt-63-astra-as-it-seeks-to-keep-pace-with-anthropic/article71806855.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-12 05:47:09",
+   "story_sources": 2,
+   "score_norm": 65,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic-11002324/"
+    }
+   ],
+   "queries": [
+    "GPT-6.3 Astra",
+    "openai gpt-6.3 astra anthropic"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DqJv5m-Tr6s",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+     "title": "Introducing GPT-6.3 Astra",
+     "channel": "OpenAI",
+     "views": 1026007,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 42750
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tuOx-IglDtE",
+     "url": "https://www.youtube.com/watch?v=tuOx-IglDtE",
+     "title": "GPT-6.3 Astra | First Impressions",
+     "channel": "Arena  ",
+     "views": 149349,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 6223
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Y5j_E1g_5r8",
+     "url": "https://www.youtube.com/watch?v=Y5j_E1g_5r8",
+     "title": "GPT-6.3 Astra is Unbelievable",
+     "channel": "Greg Isenberg",
+     "views": 40643,
+     "age_hours": 15,
+     "relevance": 0.67,
+     "velocity": 2710
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5AqzDrkdgh0",
+     "url": "https://www.youtube.com/shorts/5AqzDrkdgh0",
+     "title": "GPT-6.3 Astra Is Here!",
+     "channel": "",
+     "views": 25000,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XubpWLQbqZg",
+     "url": "https://www.youtube.com/shorts/XubpWLQbqZg",
+     "title": "GPT-6.3 Astra is the 3d KING",
+     "channel": "",
+     "views": 18000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iFW34hQgf1o",
+     "url": "https://www.youtube.com/watch?v=iFW34hQgf1o",
+     "title": "NEW GPT-6.3 Astra Is INSANE!",
+     "channel": "Julian Goldie SEO",
+     "views": 2472,
+     "age_hours": 6,
+     "relevance": 0.67,
+     "velocity": 412
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-12T19:36:41.096Z"
   },
   {
    "first_seen": "2026-12-10T19:36:46.754Z",
