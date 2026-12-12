@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T10:11:32.576Z",
+ "generated_at": "2026-12-12T10:23:55.786Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai 42 misses product",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai 42 misses product",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -1375,6 +1384,73 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T18:29:15.959Z"
+  },
+  {
+   "first_seen": "2026-12-12T10:23:55.786Z",
+   "id": "40358632",
+   "ids": [
+    "40358632",
+    "40356226"
+   ],
+   "title": "OpenAI misses product revenue goal by 42%",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-misses-product-revenue-goal-by-42/article71807155.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-12 09:43:58",
+   "story_sources": 2,
+   "score_norm": 53,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+    }
+   ],
+   "queries": [
+    "openai 42 misses product"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0q5W0AyRU1I",
+     "url": "https://www.youtube.com/shorts/0q5W0AyRU1I",
+     "title": "OpenAI Misses Q4 Target By 42% 📉 #shorts",
+     "channel": "",
+     "views": 80,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dsx9wKCocWw",
+     "url": "https://www.youtube.com/shorts/dsx9wKCocWw",
+     "title": "OpenAI Misses Business Sales Target by 42%, WSJ Reports #OpenAI #ChatGPT #Shorts",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pMZf14TiaT8",
+     "url": "https://www.youtube.com/shorts/pMZf14TiaT8",
+     "title": "Why OpenAI Just Missed Its Revenue Goal by 42%",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-12T10:23:59.704Z"
   },
   {
    "first_seen": "2026-12-11T02:19:49.801Z",
