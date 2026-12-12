@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T16:13:12.204Z",
+ "generated_at": "2026-12-12T16:27:05.137Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai 42 misses product",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai 42 misses product",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -1266,7 +1275,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-12 09:43:58",
    "story_sources": 2,
-   "score_norm": 50,
+   "score_norm": 49,
    "related_news": [
     {
      "source_id": "hn",
@@ -1281,11 +1290,23 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:zbv1yFVeFDM",
+     "url": "https://www.youtube.com/shorts/zbv1yFVeFDM",
+     "title": "OpenAI Misses Sales Goal by 42%, SpaceX $50B AI Campus & Midjourney V9 | AI News Part 2",
+     "channel": "",
+     "views": 176,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:0q5W0AyRU1I",
      "url": "https://www.youtube.com/shorts/0q5W0AyRU1I",
      "title": "OpenAI Misses Q4 Target By 42% 📉 #shorts",
      "channel": "",
-     "views": 80,
+     "views": 94,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1297,7 +1318,7 @@
      "url": "https://www.youtube.com/shorts/dsx9wKCocWw",
      "title": "OpenAI Misses Business Sales Target by 42%, WSJ Reports #OpenAI #ChatGPT #Shorts",
      "channel": "",
-     "views": 5,
+     "views": 10,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1309,9 +1330,21 @@
      "url": "https://www.youtube.com/shorts/pMZf14TiaT8",
      "title": "Why OpenAI Just Missed Its Revenue Goal by 42%",
      "channel": "",
-     "views": 1,
+     "views": 8,
      "age_hours": null,
      "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OUKczv11Yt4",
+     "url": "https://www.youtube.com/shorts/OUKczv11Yt4",
+     "title": "OpenAI trailed its fourth-quarter revenue goal for its business product by 42%, according to figures",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.83,
      "velocity": null
     }
    ],
@@ -1319,7 +1352,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-12T10:23:59.704Z"
+   "searched_at": "2026-12-12T16:27:09.181Z"
   },
   {
    "first_seen": "2026-12-11T15:27:35.606Z",
