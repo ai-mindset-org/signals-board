@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T00:33:25.834Z",
+ "generated_at": "2026-12-12T01:02:37.505Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: DeepSeek Weighs 250 Billion IPO Valuation",
+   "ok": true
+  },
+  {
+   "source": "tiktok: DeepSeek Weighs 250 Billion IPO Valuation",
+   "ok": true
+  },
+  {
+   "source": "youtube: deepseek weighs 250 billion",
+   "ok": true
+  },
+  {
+   "source": "tiktok: deepseek weighs 250 billion",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -938,110 +955,6 @@
    "searched_at": "2026-12-10T14:42:09.741Z"
   },
   {
-   "first_seen": "2026-12-09T02:15:14.365Z",
-   "id": "40288520",
-   "ids": [
-    "40288520",
-    "40280303"
-   ],
-   "title": "Google rolls out Gemini AI image tools with Nano Banana 3",
-   "url": "https://www.techinasia.com/news/google-rolls-gemini-ai-image-tools-nano-banana-3",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-09 00:49:01",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nano Banana 3 brings new image tools to Gemini",
-     "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
-    }
-   ],
-   "queries": [
-    "Nano Banana 3",
-    "google gemini nano banana"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Yi4oCQBBYg4",
-     "url": "https://www.youtube.com/watch?v=Yi4oCQBBYg4",
-     "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-     "channel": "Google Gemini",
-     "views": 95283,
-     "age_hours": 20,
-     "relevance": 0.57,
-     "velocity": 4764
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ash4fgzWrQw",
-     "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
-     "title": "Nano Banana 3: First Look at What’s New",
-     "channel": "Runway",
-     "views": 66450,
-     "age_hours": 20,
-     "relevance": 0.5,
-     "velocity": 3323
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:R8wQNWGAOM0",
-     "url": "https://www.youtube.com/shorts/R8wQNWGAOM0",
-     "title": "Nano Banana 3.0",
-     "channel": "",
-     "views": 93000,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:P9YaRyvQHt0",
-     "url": "https://www.youtube.com/shorts/P9YaRyvQHt0",
-     "title": "Nano Banana 3 is a Huge Upgrade",
-     "channel": "",
-     "views": 34000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:hi6jsqg5TtI",
-     "url": "https://www.youtube.com/watch?v=hi6jsqg5TtI",
-     "title": "Google Gemini's Nano Banana 3 imports VIDEO 😱 All about the New Free AI",
-     "channel": "Manual de Inteligência Artificial",
-     "views": 17374,
-     "age_hours": 20,
-     "relevance": 0.56,
-     "velocity": 869
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:P8LZhFWtxlw",
-     "url": "https://www.youtube.com/watch?v=P8LZhFWtxlw",
-     "title": "Nano Banana 3 has arrived in Google Pics. 🍌✨",
-     "channel": "Google Workspace",
-     "views": 7435,
-     "age_hours": 19,
-     "relevance": 0.6,
-     "velocity": 391
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-09T14:29:19.162Z"
-  },
-  {
    "first_seen": "2026-12-10T20:12:11.281Z",
    "id": "40326360",
    "ids": [
@@ -1408,7 +1321,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-11 13:03:18",
    "story_sources": 3,
-   "score_norm": 58,
+   "score_norm": 59,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1838,11 +1751,23 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:cBrNttrd79A",
+     "url": "https://www.youtube.com/shorts/cBrNttrd79A",
+     "title": "DeepSeek Wants $250 Billion. Is It Worth It?",
+     "channel": "",
+     "views": 227,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:5dallqsX00I",
      "url": "https://www.youtube.com/shorts/5dallqsX00I",
      "title": "DeepSeek Targets a $250 Billion IPO",
      "channel": "",
-     "views": 167,
+     "views": 162,
      "age_hours": null,
      "relevance": 0.8,
      "velocity": null
@@ -1854,34 +1779,10 @@
      "url": "https://www.youtube.com/watch?v=ytQtH-ZZWvQ",
      "title": "DeepSeek Wants a $250 Billion IPO: The Hedge Fund Side Project That Shook Nvidia",
      "channel": "Inside Story Daily",
-     "views": 28,
-     "age_hours": 11,
+     "views": 50,
+     "age_hours": 17,
      "relevance": 0.57,
      "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:cBrNttrd79A",
-     "url": "https://www.youtube.com/shorts/cBrNttrd79A",
-     "title": "DeepSeek Wants $250 Billion. Is It Worth It?",
-     "channel": "",
-     "views": 85,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:GYBmmSfSFkk",
-     "url": "https://www.youtube.com/watch?v=GYBmmSfSFkk",
-     "title": "Anthropic Launches Claude Duet and DeepSeek Weighs a $250 Billion IPO | Next in AI",
-     "channel": "Astha La Vista",
-     "views": 12,
-     "age_hours": 5,
-     "relevance": 0.71,
-     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -1890,7 +1791,7 @@
      "url": "https://www.youtube.com/shorts/ImXZrwkUotQ",
      "title": "DeepSeek Wants a $250 Billion IPO",
      "channel": "",
-     "views": 40,
+     "views": 54,
      "age_hours": null,
      "relevance": 0.8,
      "velocity": null
@@ -1902,17 +1803,29 @@
      "url": "https://www.youtube.com/shorts/w7zjZetPt50",
      "title": "DeepSeek Wants to Be Worth $250 BILLION 🤯",
      "channel": "",
-     "views": 40,
+     "views": 50,
      "age_hours": null,
      "relevance": 0.6,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GYBmmSfSFkk",
+     "url": "https://www.youtube.com/watch?v=GYBmmSfSFkk",
+     "title": "Anthropic Launches Claude Duet and DeepSeek Weighs a $250 Billion IPO | Next in AI",
+     "channel": "Astha La Vista",
+     "views": 16,
+     "age_hours": 11,
+     "relevance": 0.71,
+     "velocity": 1
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-11T18:50:47.245Z"
+   "searched_at": "2026-12-12T01:02:46.038Z"
   },
   {
    "first_seen": "2026-12-11T02:19:49.801Z",
