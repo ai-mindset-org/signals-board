@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T01:02:37.505Z",
+ "generated_at": "2026-12-12T01:26:23.806Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: DeepSeek Weighs 250 Billion IPO Valuation",
+   "source": "youtube: openai china quietly sets",
    "ok": true
   },
   {
-   "source": "tiktok: DeepSeek Weighs 250 Billion IPO Valuation",
-   "ok": true
-  },
-  {
-   "source": "youtube: deepseek weighs 250 billion",
-   "ok": true
-  },
-  {
-   "source": "tiktok: deepseek weighs 250 billion",
+   "source": "tiktok: openai china quietly sets",
    "ok": true
   }
  ],
@@ -32,15 +24,21 @@
    "ids": [
     "40350950",
     "40348970",
-    "40348882"
+    "40348882",
+    "40354045"
    ],
    "title": "Introducing GPT‑6.3 Astra",
    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
    "source_id": "openai-blog",
    "published_ts": "2026-12-11 19:00:00",
-   "story_sources": 2,
+   "story_sources": 3,
    "score_norm": 100,
    "related_news": [
+    {
+     "source_id": "simonw",
+     "title": "GPT-6.3 Astra",
+     "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/"
+    },
     {
      "source_id": "hn",
      "title": "GPT-6.3 Astra",
@@ -154,116 +152,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-09T09:40:51.082Z"
-  },
-  {
-   "first_seen": "2026-12-11T19:50:40.945Z",
-   "id": "40349704",
-   "ids": [
-    "40349704",
-    "40349379",
-    "40350007"
-   ],
-   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-   "source_id": "theverge",
-   "published_ts": "2026-12-11 19:00:00",
-   "story_sources": 3,
-   "score_norm": 98,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "OpenAI’s GPT-6.3 Astra Adds Audio and Video Analysis",
-     "url": "https://thedefiant.io/frontier/ai/openai-s-gpt-6-3-astra-adds-audio-and-video-analysis"
-    },
-    {
-     "source_id": "thenewstack",
-     "title": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
-     "url": "https://thenewstack.io/openai-gpt-6-3-astra/"
-    }
-   ],
-   "queries": [
-    "OpenAI’s GPT-6.3 Astra Adds Audio",
-    "openai gpt-6.3 astra adds"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YWg2zL-NL9U",
-     "url": "https://www.youtube.com/shorts/YWg2zL-NL9U",
-     "title": "OpenAI GPT-6.3 Astra Launches With Native Video and Audio | Dec 11, 2026",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:04AimocevjI",
-     "url": "https://www.youtube.com/shorts/04AimocevjI",
-     "title": "OpenAI GPT-6.3 Astra Announced with Native Video",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:AX2gY5oXGcs",
-     "url": "https://www.youtube.com/shorts/AX2gY5oXGcs",
-     "title": "OpenAI's GPT-6.3 Astra now handles video and audio #shorts",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3GeLMSR2TX4",
-     "url": "https://www.youtube.com/shorts/3GeLMSR2TX4",
-     "title": "OpenAI rolls out GPT-6.3 Astra #Shorts",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:cRL7l0ctCCg",
-     "url": "https://www.youtube.com/shorts/cRL7l0ctCCg",
-     "title": "OpenAI says GPT-6.3 Astra made its own launch video from start to finish",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OnURuFibYG4",
-     "url": "https://www.youtube.com/shorts/OnURuFibYG4",
-     "title": "OpenAI says GPT-6.3 Astra natively watches video for 24 hours #Shorts",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-11T19:50:48.666Z"
   },
   {
    "first_seen": "2026-12-10T09:40:45.134Z",
@@ -657,6 +545,116 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-11T07:30:04.087Z"
+  },
+  {
+   "first_seen": "2026-12-11T19:50:40.945Z",
+   "id": "40349704",
+   "ids": [
+    "40349704",
+    "40349379",
+    "40350007"
+   ],
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "source_id": "theverge",
+   "published_ts": "2026-12-11 19:00:00",
+   "story_sources": 3,
+   "score_norm": 74,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "OpenAI’s GPT-6.3 Astra Adds Audio and Video Analysis",
+     "url": "https://thedefiant.io/frontier/ai/openai-s-gpt-6-3-astra-adds-audio-and-video-analysis"
+    },
+    {
+     "source_id": "thenewstack",
+     "title": "OpenAI launches GPT-6.3 Astra with native audio and video understanding",
+     "url": "https://thenewstack.io/openai-gpt-6-3-astra/"
+    }
+   ],
+   "queries": [
+    "OpenAI’s GPT-6.3 Astra Adds Audio",
+    "openai gpt-6.3 astra adds"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YWg2zL-NL9U",
+     "url": "https://www.youtube.com/shorts/YWg2zL-NL9U",
+     "title": "OpenAI GPT-6.3 Astra Launches With Native Video and Audio | Dec 11, 2026",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:04AimocevjI",
+     "url": "https://www.youtube.com/shorts/04AimocevjI",
+     "title": "OpenAI GPT-6.3 Astra Announced with Native Video",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AX2gY5oXGcs",
+     "url": "https://www.youtube.com/shorts/AX2gY5oXGcs",
+     "title": "OpenAI's GPT-6.3 Astra now handles video and audio #shorts",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3GeLMSR2TX4",
+     "url": "https://www.youtube.com/shorts/3GeLMSR2TX4",
+     "title": "OpenAI rolls out GPT-6.3 Astra #Shorts",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cRL7l0ctCCg",
+     "url": "https://www.youtube.com/shorts/cRL7l0ctCCg",
+     "title": "OpenAI says GPT-6.3 Astra made its own launch video from start to finish",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OnURuFibYG4",
+     "url": "https://www.youtube.com/shorts/OnURuFibYG4",
+     "title": "OpenAI says GPT-6.3 Astra natively watches video for 24 hours #Shorts",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-11T19:50:48.666Z"
   },
   {
    "first_seen": "2026-12-10T19:23:38.207Z",
@@ -1309,115 +1307,6 @@
    "searched_at": "2026-12-09T19:37:44.873Z"
   },
   {
-   "first_seen": "2026-12-11T13:13:09.593Z",
-   "id": "40341680",
-   "ids": [
-    "40341680",
-    "40338597",
-    "40342886"
-   ],
-   "title": "OpenAI quietly sets up its first company in mainland China",
-   "url": "https://dailyai.com/2026/12/openai-quietly-sets-up-its-first-company-in-mainland-china/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-11 13:03:18",
-   "story_sources": 3,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI sets up first mainland China subsidiary for supply chain work",
-     "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "OpenAI sets up first mainland China subsidiary",
-     "url": "https://www.thehindubusinessline.com/info-tech/openai-sets-up-first-mainland-china-subsidiary/article71803484.ece"
-    }
-   ],
-   "queries": [
-    "openai china quietly sets"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:2bpzfeDEAo4",
-     "url": "https://www.youtube.com/shorts/2bpzfeDEAo4",
-     "title": "OpenAI Sets Up Its First Mainland China Subsidiary",
-     "channel": "",
-     "views": 42,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mbY47gpIPC4",
-     "url": "https://www.youtube.com/shorts/mbY47gpIPC4",
-     "title": "Why Is the CIA Spying on China for OpenAI?",
-     "channel": "",
-     "views": 36,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ftElZ5rEV80",
-     "url": "https://www.youtube.com/shorts/ftElZ5rEV80",
-     "title": "OpenAI Sets Up Its First Mainland China Subsidiary, Focused on Hardware and Supply Chains #Shorts",
-     "channel": "",
-     "views": 22,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:28T2qR0pZ-A",
-     "url": "https://www.youtube.com/shorts/28T2qR0pZ-A",
-     "title": "OpenAI Just Set Up Its First Company in China #Shorts",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zig-SrXWRmM",
-     "url": "https://www.youtube.com/shorts/zig-SrXWRmM",
-     "title": "500,000 yuan: OpenAI's first company in mainland China #Shorts",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:0cUndSyeVPM",
-     "url": "https://www.youtube.com/shorts/0cUndSyeVPM",
-     "title": "OpenAI Just Opened Its First Mainland China Subsidiary #Shorts",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-11T19:23:31.693Z"
-  },
-  {
    "first_seen": "2026-12-10T05:50:45.591Z",
    "id": "40312593",
    "ids": [
@@ -1618,214 +1507,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-09T18:29:15.959Z"
-  },
-  {
-   "first_seen": "2026-12-11T22:25:49.002Z",
-   "id": "40350565",
-   "ids": [
-    "40350565",
-    "40351884"
-   ],
-   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
-   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
-   "source_id": "eu-the-decoder",
-   "published_ts": "2026-12-11 20:45:53",
-   "story_sources": 2,
-   "score_norm": 52,
-   "related_news": [
-    {
-     "source_id": "x-feeds-feedburner",
-     "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
-     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
-    }
-   ],
-   "queries": [
-    "GPT-6.3 Astra",
-    "openai gpt-6.3 astra launches"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:DqJv5m-Tr6s",
-     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
-     "title": "Introducing GPT-6.3 Astra",
-     "channel": "OpenAI",
-     "views": 281489,
-     "age_hours": 3,
-     "relevance": 0.67,
-     "velocity": 93830
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tuOx-IglDtE",
-     "url": "https://www.youtube.com/watch?v=tuOx-IglDtE",
-     "title": "GPT-6.3 Astra | First Impressions",
-     "channel": "Arena  ",
-     "views": 38531,
-     "age_hours": 3,
-     "relevance": 0.5,
-     "velocity": 12844
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:jgPRijtENYI",
-     "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
-     "title": "GPT-6.3 Astra at work",
-     "channel": "OpenAI",
-     "views": 138,
-     "age_hours": 0.05,
-     "relevance": 0.67,
-     "velocity": 138
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5AqzDrkdgh0",
-     "url": "https://www.youtube.com/shorts/5AqzDrkdgh0",
-     "title": "GPT-6.3 Astra Is Here!",
-     "channel": "",
-     "views": 3100,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2WRs6QTMTBU",
-     "url": "https://www.youtube.com/watch?v=2WRs6QTMTBU",
-     "title": "What Is In GPT-6.3 Astra?",
-     "channel": "Tech Brew Ride Home Podcast",
-     "views": 16,
-     "age_hours": 1,
-     "relevance": 1,
-     "velocity": 16
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:W43UhKmOTpQ",
-     "url": "https://www.youtube.com/shorts/W43UhKmOTpQ",
-     "title": "OpenAI Launches GPT-6.3 Astra, Its Fastest Frontier Model Yet",
-     "channel": "",
-     "views": 289,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-11T22:25:56.702Z"
-  },
-  {
-   "first_seen": "2026-12-11T18:50:39.696Z",
-   "id": "40348626",
-   "ids": [
-    "40348626",
-    "40348525"
-   ],
-   "title": "DeepSeek Weighs $250 Billion IPO Valuation: Reuters",
-   "url": "https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-11 18:05:57",
-   "story_sources": 2,
-   "score_norm": 52,
-   "related_news": [
-    {
-     "source_id": "cee-ain",
-     "title": "DeepSeek plans IPO with $250 billion valuation: what we know",
-     "url": "https://en.ain.ua/2026/12/11/deepseek-plans-ipo-with-250-billion-valuation-what-we-know/"
-    }
-   ],
-   "queries": [
-    "DeepSeek Weighs 250 Billion IPO Valuation",
-    "deepseek weighs 250 billion"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:cBrNttrd79A",
-     "url": "https://www.youtube.com/shorts/cBrNttrd79A",
-     "title": "DeepSeek Wants $250 Billion. Is It Worth It?",
-     "channel": "",
-     "views": 227,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5dallqsX00I",
-     "url": "https://www.youtube.com/shorts/5dallqsX00I",
-     "title": "DeepSeek Targets a $250 Billion IPO",
-     "channel": "",
-     "views": 162,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ytQtH-ZZWvQ",
-     "url": "https://www.youtube.com/watch?v=ytQtH-ZZWvQ",
-     "title": "DeepSeek Wants a $250 Billion IPO: The Hedge Fund Side Project That Shook Nvidia",
-     "channel": "Inside Story Daily",
-     "views": 50,
-     "age_hours": 17,
-     "relevance": 0.57,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ImXZrwkUotQ",
-     "url": "https://www.youtube.com/shorts/ImXZrwkUotQ",
-     "title": "DeepSeek Wants a $250 Billion IPO",
-     "channel": "",
-     "views": 54,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:w7zjZetPt50",
-     "url": "https://www.youtube.com/shorts/w7zjZetPt50",
-     "title": "DeepSeek Wants to Be Worth $250 BILLION 🤯",
-     "channel": "",
-     "views": 50,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:GYBmmSfSFkk",
-     "url": "https://www.youtube.com/watch?v=GYBmmSfSFkk",
-     "title": "Anthropic Launches Claude Duet and DeepSeek Weighs a $250 Billion IPO | Next in AI",
-     "channel": "Astha La Vista",
-     "views": 16,
-     "age_hours": 11,
-     "relevance": 0.71,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-12T01:02:46.038Z"
   },
   {
    "first_seen": "2026-12-11T02:19:49.801Z",
@@ -2220,6 +1901,275 @@
    "searched_at": "2026-12-09T22:12:10.679Z"
   },
   {
+   "first_seen": "2026-12-11T13:13:09.593Z",
+   "id": "40341680",
+   "ids": [
+    "40341680",
+    "40338597",
+    "40342886"
+   ],
+   "title": "OpenAI quietly sets up its first company in mainland China",
+   "url": "https://dailyai.com/2026/12/openai-quietly-sets-up-its-first-company-in-mainland-china/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-11 13:03:18",
+   "story_sources": 3,
+   "score_norm": 44,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI sets up first mainland China subsidiary for supply chain work",
+     "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "OpenAI sets up first mainland China subsidiary",
+     "url": "https://www.thehindubusinessline.com/info-tech/openai-sets-up-first-mainland-china-subsidiary/article71803484.ece"
+    }
+   ],
+   "queries": [
+    "openai china quietly sets"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ftElZ5rEV80",
+     "url": "https://www.youtube.com/watch?v=ftElZ5rEV80",
+     "title": "OpenAI Sets Up Its First Mainland China Subsidiary, Focused on Hardware and Supply Chains #Shorts",
+     "channel": "HeroshyAIScout",
+     "views": 31,
+     "age_hours": 11,
+     "relevance": 0.75,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:28T2qR0pZ-A",
+     "url": "https://www.youtube.com/watch?v=28T2qR0pZ-A",
+     "title": "OpenAI Just Set Up Its First Company in China #Shorts",
+     "channel": "Watts Happening",
+     "views": 7,
+     "age_hours": 11,
+     "relevance": 0.71,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-12T01:26:28.265Z"
+  },
+  {
+   "first_seen": "2026-12-11T22:25:49.002Z",
+   "id": "40350565",
+   "ids": [
+    "40350565",
+    "40351884"
+   ],
+   "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+   "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-11 20:45:53",
+   "story_sources": 2,
+   "score_norm": 39,
+   "related_news": [
+    {
+     "source_id": "x-feeds-feedburner",
+     "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+     "url": "https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode"
+    }
+   ],
+   "queries": [
+    "GPT-6.3 Astra",
+    "openai gpt-6.3 astra launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DqJv5m-Tr6s",
+     "url": "https://www.youtube.com/watch?v=DqJv5m-Tr6s",
+     "title": "Introducing GPT-6.3 Astra",
+     "channel": "OpenAI",
+     "views": 281489,
+     "age_hours": 3,
+     "relevance": 0.67,
+     "velocity": 93830
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tuOx-IglDtE",
+     "url": "https://www.youtube.com/watch?v=tuOx-IglDtE",
+     "title": "GPT-6.3 Astra | First Impressions",
+     "channel": "Arena  ",
+     "views": 38531,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 12844
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:jgPRijtENYI",
+     "url": "https://www.youtube.com/watch?v=jgPRijtENYI",
+     "title": "GPT-6.3 Astra at work",
+     "channel": "OpenAI",
+     "views": 138,
+     "age_hours": 0.05,
+     "relevance": 0.67,
+     "velocity": 138
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5AqzDrkdgh0",
+     "url": "https://www.youtube.com/shorts/5AqzDrkdgh0",
+     "title": "GPT-6.3 Astra Is Here!",
+     "channel": "",
+     "views": 3100,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2WRs6QTMTBU",
+     "url": "https://www.youtube.com/watch?v=2WRs6QTMTBU",
+     "title": "What Is In GPT-6.3 Astra?",
+     "channel": "Tech Brew Ride Home Podcast",
+     "views": 16,
+     "age_hours": 1,
+     "relevance": 1,
+     "velocity": 16
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:W43UhKmOTpQ",
+     "url": "https://www.youtube.com/shorts/W43UhKmOTpQ",
+     "title": "OpenAI Launches GPT-6.3 Astra, Its Fastest Frontier Model Yet",
+     "channel": "",
+     "views": 289,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-11T22:25:56.702Z"
+  },
+  {
+   "first_seen": "2026-12-11T18:50:39.696Z",
+   "id": "40348626",
+   "ids": [
+    "40348626",
+    "40348525"
+   ],
+   "title": "DeepSeek Weighs $250 Billion IPO Valuation: Reuters",
+   "url": "https://thedefiant.io/frontier/ai/deepseek-weighs-250-billion-ipo-valuation-reuters",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-11 18:05:57",
+   "story_sources": 2,
+   "score_norm": 39,
+   "related_news": [
+    {
+     "source_id": "cee-ain",
+     "title": "DeepSeek plans IPO with $250 billion valuation: what we know",
+     "url": "https://en.ain.ua/2026/12/11/deepseek-plans-ipo-with-250-billion-valuation-what-we-know/"
+    }
+   ],
+   "queries": [
+    "DeepSeek Weighs 250 Billion IPO Valuation",
+    "deepseek weighs 250 billion"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cBrNttrd79A",
+     "url": "https://www.youtube.com/shorts/cBrNttrd79A",
+     "title": "DeepSeek Wants $250 Billion. Is It Worth It?",
+     "channel": "",
+     "views": 227,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5dallqsX00I",
+     "url": "https://www.youtube.com/shorts/5dallqsX00I",
+     "title": "DeepSeek Targets a $250 Billion IPO",
+     "channel": "",
+     "views": 162,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ytQtH-ZZWvQ",
+     "url": "https://www.youtube.com/watch?v=ytQtH-ZZWvQ",
+     "title": "DeepSeek Wants a $250 Billion IPO: The Hedge Fund Side Project That Shook Nvidia",
+     "channel": "Inside Story Daily",
+     "views": 50,
+     "age_hours": 17,
+     "relevance": 0.57,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ImXZrwkUotQ",
+     "url": "https://www.youtube.com/shorts/ImXZrwkUotQ",
+     "title": "DeepSeek Wants a $250 Billion IPO",
+     "channel": "",
+     "views": 54,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:w7zjZetPt50",
+     "url": "https://www.youtube.com/shorts/w7zjZetPt50",
+     "title": "DeepSeek Wants to Be Worth $250 BILLION 🤯",
+     "channel": "",
+     "views": 50,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GYBmmSfSFkk",
+     "url": "https://www.youtube.com/watch?v=GYBmmSfSFkk",
+     "title": "Anthropic Launches Claude Duet and DeepSeek Weighs a $250 Billion IPO | Next in AI",
+     "channel": "Astha La Vista",
+     "views": 16,
+     "age_hours": 11,
+     "relevance": 0.71,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-12T01:02:46.038Z"
+  },
+  {
    "first_seen": "2026-12-11T04:41:04.130Z",
    "id": "40333995",
    "ids": [
@@ -2336,7 +2286,7 @@
    "source_id": "sea-yugatech",
    "published_ts": "2026-12-11 15:06:57",
    "story_sources": 2,
-   "score_norm": 35,
+   "score_norm": 26,
    "related_news": [
     {
      "source_id": "cn-technode",
