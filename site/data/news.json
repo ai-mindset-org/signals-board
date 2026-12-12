@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T09:50:06.190Z",
+ "generated_at": "2026-12-12T10:11:32.576Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Introducing GPT‑6.3 Astra",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Introducing GPT‑6.3 Astra",
-   "ok": true
-  },
-  {
-   "source": "youtube: introducing gpt 6.3 astra",
-   "ok": true
-  },
-  {
-   "source": "tiktok: introducing gpt 6.3 astra",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -1786,91 +1769,6 @@
    "searched_at": "2026-12-09T22:12:10.679Z"
   },
   {
-   "first_seen": "2026-12-11T13:13:09.593Z",
-   "id": "40341680",
-   "ids": [
-    "40341680",
-    "40338597",
-    "40342886"
-   ],
-   "title": "OpenAI quietly sets up its first company in mainland China",
-   "url": "https://dailyai.com/2026/12/openai-quietly-sets-up-its-first-company-in-mainland-china/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-11 13:03:18",
-   "story_sources": 3,
-   "score_norm": 46,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI sets up first mainland China subsidiary for supply chain work",
-     "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "OpenAI sets up first mainland China subsidiary",
-     "url": "https://www.thehindubusinessline.com/info-tech/openai-sets-up-first-mainland-china-subsidiary/article71803484.ece"
-    }
-   ],
-   "queries": [
-    "openai china quietly sets"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2bpzfeDEAo4",
-     "url": "https://www.youtube.com/watch?v=2bpzfeDEAo4",
-     "title": "OpenAI Sets Up Its First Mainland China Subsidiary",
-     "channel": "The Flash News",
-     "views": 94,
-     "age_hours": 16,
-     "relevance": 0.86,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zig-SrXWRmM",
-     "url": "https://www.youtube.com/watch?v=zig-SrXWRmM",
-     "title": "500,000 yuan: OpenAI's first company in mainland China #Shorts",
-     "channel": "Chip Signal Daily",
-     "views": 62,
-     "age_hours": 12,
-     "relevance": 0.63,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:28T2qR0pZ-A",
-     "url": "https://www.youtube.com/watch?v=28T2qR0pZ-A",
-     "title": "OpenAI Just Set Up Its First Company in China #Shorts",
-     "channel": "Watts Happening",
-     "views": 9,
-     "age_hours": 17,
-     "relevance": 0.71,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9u7-YccnOiE",
-     "url": "https://www.youtube.com/watch?v=9u7-YccnOiE",
-     "title": "OpenAI Just Opened Its First China Company 🇨🇳🤖",
-     "channel": "Neural Daily",
-     "views": 4,
-     "age_hours": 12,
-     "relevance": 0.8,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-12T07:27:14.817Z"
-  },
-  {
    "first_seen": "2026-12-11T22:25:49.002Z",
    "id": "40350565",
    "ids": [
@@ -2182,6 +2080,86 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-11T22:50:34.327Z"
+  },
+  {
+   "first_seen": "2026-12-11T13:13:09.593Z",
+   "id": "40341680",
+   "ids": [
+    "40341680",
+    "40338597",
+    "40342886"
+   ],
+   "title": "OpenAI quietly sets up its first company in mainland China",
+   "url": "https://dailyai.com/2026/12/openai-quietly-sets-up-its-first-company-in-mainland-china/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-11 13:03:18",
+   "story_sources": 2,
+   "score_norm": 35,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI sets up first mainland China subsidiary for supply chain work",
+     "url": "https://thenextweb.com/news/openai-first-mainland-china-subsidiary"
+    }
+   ],
+   "queries": [
+    "openai china quietly sets"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2bpzfeDEAo4",
+     "url": "https://www.youtube.com/watch?v=2bpzfeDEAo4",
+     "title": "OpenAI Sets Up Its First Mainland China Subsidiary",
+     "channel": "The Flash News",
+     "views": 94,
+     "age_hours": 16,
+     "relevance": 0.86,
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zig-SrXWRmM",
+     "url": "https://www.youtube.com/watch?v=zig-SrXWRmM",
+     "title": "500,000 yuan: OpenAI's first company in mainland China #Shorts",
+     "channel": "Chip Signal Daily",
+     "views": 62,
+     "age_hours": 12,
+     "relevance": 0.63,
+     "velocity": 5
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:28T2qR0pZ-A",
+     "url": "https://www.youtube.com/watch?v=28T2qR0pZ-A",
+     "title": "OpenAI Just Set Up Its First Company in China #Shorts",
+     "channel": "Watts Happening",
+     "views": 9,
+     "age_hours": 17,
+     "relevance": 0.71,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9u7-YccnOiE",
+     "url": "https://www.youtube.com/watch?v=9u7-YccnOiE",
+     "title": "OpenAI Just Opened Its First China Company 🇨🇳🤖",
+     "channel": "Neural Daily",
+     "views": 4,
+     "age_hours": 12,
+     "relevance": 0.8,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-12T07:27:14.817Z"
   },
   {
    "first_seen": "2026-12-11T16:14:54.062Z",
