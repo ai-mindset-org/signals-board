@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:50:55.808Z",
+ "generated_at": "2026-12-13T09:27:28.687Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: openai 42 misses product",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai 42 misses product",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -133,37 +124,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-12T15:50:28.654Z"
-  },
-  {
-   "first_seen": "2026-12-10T09:40:45.134Z",
-   "id": "40315077",
-   "ids": [
-    "40315077",
-    "40296776"
-   ],
-   "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All",
-   "url": "https://www.heise.de/news/Colossus-2-Luftverschmutzung-durch-Elon-Musks-KI-Rechenzentrum-aus-dem-All-11555694.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-   "source_id": "eu-heise",
-   "published_ts": "2026-12-10 09:19:00",
-   "story_sources": 2,
-   "score_norm": 94,
-   "related_news": [
-    {
-     "source_id": "eu-t3n",
-     "title": "Colossus 2: Luftverschmutzung durch Elon Musks KI-Rechenzentrum aus dem All sichtbar",
-     "url": "https://t3n.de/news/colossus-2-luftverschmutzung-durch-elon-musks-ki-rechenzentrum-aus-dem-all-sichtbar-1777734/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
-    }
-   ],
-   "queries": [
-    "Elon Musks KI-Rechenzentrum",
-    "colossus luftverschmutzung elon musks"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-10T09:40:52.875Z"
   },
   {
    "first_seen": "2026-12-11T11:12:49.935Z",
