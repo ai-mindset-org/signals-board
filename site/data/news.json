@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T01:45:04.443Z",
+ "generated_at": "2026-12-13T03:44:08.043Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: GPT-6.3 Astra",
+   "source": "youtube: Nasdaq 100",
    "ok": true
   },
   {
-   "source": "tiktok: GPT-6.3 Astra",
+   "source": "tiktok: Nasdaq 100",
    "ok": true
   },
   {
-   "source": "youtube: openai gpt-6.3 astra anthropic",
+   "source": "youtube: anthropic nasdaq 100 december",
    "ok": true
   },
   {
-   "source": "tiktok: openai gpt-6.3 astra anthropic",
+   "source": "tiktok: anthropic nasdaq 100 december",
    "ok": true
   }
  ],
@@ -328,6 +328,97 @@
    "searched_at": "2026-12-11T07:30:04.087Z"
   },
   {
+   "first_seen": "2026-12-12T10:23:55.786Z",
+   "id": "40358632",
+   "ids": [
+    "40358632",
+    "40356226"
+   ],
+   "title": "OpenAI misses product revenue goal by 42%",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-misses-product-revenue-goal-by-42/article71807155.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-12 09:43:58",
+   "story_sources": 2,
+   "score_norm": 75,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+    }
+   ],
+   "queries": [
+    "openai 42 misses product"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zbv1yFVeFDM",
+     "url": "https://www.youtube.com/shorts/zbv1yFVeFDM",
+     "title": "OpenAI Misses Sales Goal by 42%, SpaceX $50B AI Campus & Midjourney V9 | AI News Part 2",
+     "channel": "",
+     "views": 535,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0q5W0AyRU1I",
+     "url": "https://www.youtube.com/shorts/0q5W0AyRU1I",
+     "title": "OpenAI Misses Q4 Target By 42% 📉 #shorts",
+     "channel": "",
+     "views": 94,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dsx9wKCocWw",
+     "url": "https://www.youtube.com/shorts/dsx9wKCocWw",
+     "title": "OpenAI Misses Business Sales Target by 42%, WSJ Reports #OpenAI #ChatGPT #Shorts",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pMZf14TiaT8",
+     "url": "https://www.youtube.com/shorts/pMZf14TiaT8",
+     "title": "Why OpenAI Just Missed Its Revenue Goal by 42%",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OUKczv11Yt4",
+     "url": "https://www.youtube.com/shorts/OUKczv11Yt4",
+     "title": "OpenAI trailed its fourth-quarter revenue goal for its business product by 42%, according to figures",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-12T22:36:35.087Z"
+  },
+  {
    "first_seen": "2026-12-11T19:50:40.945Z",
    "id": "40349704",
    "ids": [
@@ -436,97 +527,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-12T14:25:06.297Z"
-  },
-  {
-   "first_seen": "2026-12-12T10:23:55.786Z",
-   "id": "40358632",
-   "ids": [
-    "40358632",
-    "40356226"
-   ],
-   "title": "OpenAI misses product revenue goal by 42%",
-   "url": "https://www.thehindubusinessline.com/info-tech/openai-misses-product-revenue-goal-by-42/article71807155.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-12 09:43:58",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
-    }
-   ],
-   "queries": [
-    "openai 42 misses product"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zbv1yFVeFDM",
-     "url": "https://www.youtube.com/shorts/zbv1yFVeFDM",
-     "title": "OpenAI Misses Sales Goal by 42%, SpaceX $50B AI Campus & Midjourney V9 | AI News Part 2",
-     "channel": "",
-     "views": 535,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:0q5W0AyRU1I",
-     "url": "https://www.youtube.com/shorts/0q5W0AyRU1I",
-     "title": "OpenAI Misses Q4 Target By 42% 📉 #shorts",
-     "channel": "",
-     "views": 94,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dsx9wKCocWw",
-     "url": "https://www.youtube.com/shorts/dsx9wKCocWw",
-     "title": "OpenAI Misses Business Sales Target by 42%, WSJ Reports #OpenAI #ChatGPT #Shorts",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:pMZf14TiaT8",
-     "url": "https://www.youtube.com/shorts/pMZf14TiaT8",
-     "title": "Why OpenAI Just Missed Its Revenue Goal by 42%",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OUKczv11Yt4",
-     "url": "https://www.youtube.com/shorts/OUKczv11Yt4",
-     "title": "OpenAI trailed its fourth-quarter revenue goal for its business product by 42%, according to figures",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-12T22:36:35.087Z"
   },
   {
    "first_seen": "2026-12-10T19:23:38.207Z",
@@ -939,7 +939,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-12 04:38:51",
    "story_sources": 2,
-   "score_norm": 64,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "hn",
@@ -959,9 +959,21 @@
      "url": "https://www.youtube.com/shorts/Z1fXW0AplfE",
      "title": "Nasdaq 100 changes take effect before market opens 21 December",
      "channel": "",
-     "views": 50,
+     "views": 67,
      "age_hours": null,
      "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Q0s2BpFgaTg",
+     "url": "https://www.youtube.com/shorts/Q0s2BpFgaTg",
+     "title": "Anthropic Will Join Nasdaq 100 Index This Month",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.67,
      "velocity": null
     },
     {
@@ -971,9 +983,21 @@
      "url": "https://www.youtube.com/shorts/GYL2q9W0IcQ",
      "title": "Anthropic Joins Nasdaq 100 on Dec 21 #Shorts",
      "channel": "",
-     "views": 15,
+     "views": 16,
      "age_hours": null,
      "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Jbv1rnKgF38",
+     "url": "https://www.youtube.com/shorts/Jbv1rnKgF38",
+     "title": "Your Nasdaq Fund Is About to Own Anthropic",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -991,11 +1015,11 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:Jbv1rnKgF38",
-     "url": "https://www.youtube.com/shorts/Jbv1rnKgF38",
-     "title": "Your Nasdaq Fund Is About to Own Anthropic",
+     "id": "youtube:BDFwkwc7aqc",
+     "url": "https://www.youtube.com/shorts/BDFwkwc7aqc",
+     "title": "Anthropic to Join Nasdaq One Hundred on December Twenty First",
      "channel": "",
-     "views": 3,
+     "views": 4,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1005,7 +1029,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-12T21:36:44.695Z"
+   "searched_at": "2026-12-13T03:44:16.046Z"
   },
   {
    "first_seen": "2026-12-10T19:36:46.754Z",
