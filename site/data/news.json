@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T09:19:12.989Z",
+ "generated_at": "2026-12-14T10:28:33.172Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Dario Amodei",
+   "source": "youtube: pulposemi 10.5m 50 raises",
    "ok": true
   },
   {
-   "source": "tiktok: Dario Amodei",
-   "ok": true
-  },
-  {
-   "source": "youtube: dario amodei 60 minutes",
-   "ok": true
-  },
-  {
-   "source": "tiktok: dario amodei 60 minutes",
+   "source": "tiktok: pulposemi 10.5m 50 raises",
    "ok": true
   }
  ],
@@ -245,6 +237,36 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-12T15:50:28.654Z"
+  },
+  {
+   "first_seen": "2026-12-14T10:28:33.172Z",
+   "id": "40385415",
+   "ids": [
+    "40385415",
+    "40385040"
+   ],
+   "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
+   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-14 08:00:00",
+   "story_sources": 2,
+   "score_norm": 94,
+   "related_news": [
+    {
+     "source_id": "eu-siliconrepublic",
+     "title": "Cork spin-out PulpoSemi raises $10.5m to cut AI chip power losses",
+     "url": "https://www.siliconrepublic.com/start-ups/cork-spin-out-pulposemi-raises-10-5m-to-cut-ai-chip-power-losses"
+    }
+   ],
+   "queries": [
+    "pulposemi 10.5m 50 raises"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-14T10:28:36.999Z"
   },
   {
    "first_seen": "2026-12-12T10:23:55.786Z",
@@ -679,7 +701,7 @@
    "source_id": "x-thezvi-substack",
    "published_ts": "2026-12-13 13:31:37",
    "story_sources": 2,
-   "score_norm": 59,
+   "score_norm": 60,
    "related_news": [
     {
      "source_id": "lesswrong-feed",
