@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:19:48.953Z",
+ "generated_at": "2026-12-14T04:45:19.285Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Risk Rises For Anthropic’s",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Risk Rises For Anthropic’s",
+   "ok": true
+  },
+  {
+   "source": "youtube: risk rises anthropic model",
+   "ok": true
+  },
+  {
+   "source": "tiktok: risk rises anthropic model",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
@@ -124,6 +141,110 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-12T15:50:28.654Z"
+  },
+  {
+   "first_seen": "2026-12-14T04:45:19.285Z",
+   "id": "40375362",
+   "ids": [
+    "40375362",
+    "40382141"
+   ],
+   "title": "Risk Rises For Anthropic’s Model 7",
+   "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-13 13:31:37",
+   "story_sources": 2,
+   "score_norm": 89,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Risk Rises For Anthropic’s Model 7",
+     "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+    }
+   ],
+   "queries": [
+    "Risk Rises For Anthropic’s",
+    "risk rises anthropic model"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3e2Nq2iRls0",
+     "url": "https://www.youtube.com/watch?v=3e2Nq2iRls0",
+     "title": "Anthropic's Model 7 Risk Report, Explained - Warning Shots #69",
+     "channel": "The AI Risk Network | AI Safety and Doom Debates",
+     "views": 3583,
+     "age_hours": 7,
+     "relevance": 0.75,
+     "velocity": 512
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:2TM8W66NI_8",
+     "url": "https://www.youtube.com/watch?v=2TM8W66NI_8",
+     "title": "Anthropic's Fable 5.2 is the World’s Best AI Model",
+     "channel": "@mreflow",
+     "views": 163000,
+     "age_hours": 814.1732955555556,
+     "relevance": 0.5,
+     "velocity": 200
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vMpBqGW4RW0",
+     "url": "https://www.youtube.com/shorts/vMpBqGW4RW0",
+     "title": "Anthropic Delays Its Next AI Model as Super Intelligence Risks Rise",
+     "channel": "",
+     "views": 980,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XWQSZ3UpX5c",
+     "url": "https://www.youtube.com/shorts/XWQSZ3UpX5c",
+     "title": "Why did Anthropic just raise its own AI risk rating?",
+     "channel": "",
+     "views": 578,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:a0xcc2S8-hg",
+     "url": "https://www.youtube.com/watch?v=a0xcc2S8-hg",
+     "title": "Risk Rises For Anthropic’s Model 7",
+     "channel": "AskwhoCasts AI",
+     "views": 189,
+     "age_hours": 14,
+     "relevance": 1,
+     "velocity": 14
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:eltRyPz2hkw",
+     "url": "https://www.youtube.com/shorts/eltRyPz2hkw",
+     "title": "Anthropic Stopped Calling This AI Risk \"Low\"",
+     "channel": "",
+     "views": 361,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-14T04:45:26.940Z"
   },
   {
    "first_seen": "2026-12-11T11:12:49.935Z",
