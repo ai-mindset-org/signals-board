@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:13:49.698Z",
+ "generated_at": "2026-12-14T15:29:02.745Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Dario Amodei",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Dario Amodei",
+   "ok": true
+  },
+  {
+   "source": "youtube: dario amodei 60 minutes",
+   "ok": true
+  },
+  {
+   "source": "tiktok: dario amodei 60 minutes",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -261,10 +278,10 @@
      "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
      "title": "Dario Amodei: The 60 Minutes Interview",
      "channel": "60 Minutes",
-     "views": 395693,
-     "age_hours": 8,
+     "views": 637017,
+     "age_hours": 15,
      "relevance": 0.8,
-     "velocity": 49462
+     "velocity": 42468
     },
     {
      "platform": "youtube",
@@ -273,10 +290,10 @@
      "url": "https://www.youtube.com/watch?v=NU5jxzZZocs",
      "title": "dario amodei is back at the desk!",
      "channel": "Saturday Night Live",
-     "views": 112321,
-     "age_hours": 13,
+     "views": 124194,
+     "age_hours": 19,
      "relevance": 0.5,
-     "velocity": 8640
+     "velocity": 6537
     },
     {
      "platform": "youtube",
@@ -285,34 +302,22 @@
      "url": "https://www.youtube.com/watch?v=kyMPTnG22Y4",
      "title": "Dario Amodei on the peril of AI #shorts",
      "channel": "60 Minutes",
-     "views": 18949,
-     "age_hours": 8,
+     "views": 33542,
+     "age_hours": 14,
      "relevance": 0.6,
-     "velocity": 2369
+     "velocity": 2396
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:PbmZz64dCJ0",
-     "url": "https://www.youtube.com/watch?v=PbmZz64dCJ0",
-     "title": "CALYPSO (feat. Dario Amodei)",
-     "channel": "Ari K",
-     "views": 18833,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 785
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
      "id": "youtube:bmcv8h9-vqk",
-     "url": "https://www.youtube.com/shorts/bmcv8h9-vqk",
+     "url": "https://www.youtube.com/watch?v=bmcv8h9-vqk",
      "title": "Dario Amodei on the promise of AI #shorts",
-     "channel": "",
-     "views": 6400,
-     "age_hours": null,
+     "channel": "60 Minutes",
+     "views": 9631,
+     "age_hours": 14,
      "relevance": 0.6,
-     "velocity": null
+     "velocity": 688
     },
     {
      "platform": "youtube",
@@ -321,17 +326,29 @@
      "url": "https://www.youtube.com/watch?v=lroTTDut2SM",
      "title": "Dario Amodei on 60 Minutes: \"AI Can Cure Disease\"",
      "channel": "Reindent",
-     "views": 178,
-     "age_hours": 7,
+     "views": 293,
+     "age_hours": 13,
      "relevance": 0.63,
-     "velocity": 25
+     "velocity": 23
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yqRd-mYboX8",
+     "url": "https://www.youtube.com/watch?v=yqRd-mYboX8",
+     "title": "Amodei Tells 60 Minutes: \"We Don't Know How They Work\" About AI Models #shorts",
+     "channel": "Ears Up News",
+     "views": 15,
+     "age_hours": 2,
+     "relevance": 0.91,
+     "velocity": 8
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-14T09:19:20.463Z"
+   "searched_at": "2026-12-14T15:29:10.746Z"
   },
   {
    "first_seen": "2026-12-14T10:28:33.172Z",
