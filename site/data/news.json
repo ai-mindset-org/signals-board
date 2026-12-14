@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T15:29:02.745Z",
+ "generated_at": "2026-12-14T16:14:55.082Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,39 +7,28 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Dario Amodei",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Dario Amodei",
-   "ok": true
-  },
-  {
-   "source": "youtube: dario amodei 60 minutes",
-   "ok": true
-  },
-  {
-   "source": "tiktok: dario amodei 60 minutes",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
    "id": "40386927",
    "ids": [
     "40386927",
-    "40384750"
+    "40384750",
+    "40391282"
    ],
-   "title": "South Korea launches free state AI to take on ChatGPT",
-   "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-14 10:04:14",
-   "story_sources": 2,
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-14 14:31:53",
+   "story_sources": 3,
    "score_norm": 100,
    "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "South Korea launches free state AI to take on ChatGPT",
+     "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
     {
      "source_id": "eu-tnw",
      "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
@@ -245,140 +234,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-12T15:50:28.654Z"
-  },
-  {
-   "first_seen": "2026-12-14T09:19:12.989Z",
-   "id": "40384748",
-   "ids": [
-    "40384748",
-    "40382220"
-   ],
-   "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work",
-   "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-14 08:45:40",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic says 'we don't know how' AI models work",
-     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
-    }
-   ],
-   "queries": [
-    "Dario Amodei",
-    "dario amodei 60 minutes"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:S3NO9K2mSmU",
-     "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
-     "title": "Dario Amodei: The 60 Minutes Interview",
-     "channel": "60 Minutes",
-     "views": 637017,
-     "age_hours": 15,
-     "relevance": 0.8,
-     "velocity": 42468
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:NU5jxzZZocs",
-     "url": "https://www.youtube.com/watch?v=NU5jxzZZocs",
-     "title": "dario amodei is back at the desk!",
-     "channel": "Saturday Night Live",
-     "views": 124194,
-     "age_hours": 19,
-     "relevance": 0.5,
-     "velocity": 6537
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:kyMPTnG22Y4",
-     "url": "https://www.youtube.com/watch?v=kyMPTnG22Y4",
-     "title": "Dario Amodei on the peril of AI #shorts",
-     "channel": "60 Minutes",
-     "views": 33542,
-     "age_hours": 14,
-     "relevance": 0.6,
-     "velocity": 2396
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bmcv8h9-vqk",
-     "url": "https://www.youtube.com/watch?v=bmcv8h9-vqk",
-     "title": "Dario Amodei on the promise of AI #shorts",
-     "channel": "60 Minutes",
-     "views": 9631,
-     "age_hours": 14,
-     "relevance": 0.6,
-     "velocity": 688
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lroTTDut2SM",
-     "url": "https://www.youtube.com/watch?v=lroTTDut2SM",
-     "title": "Dario Amodei on 60 Minutes: \"AI Can Cure Disease\"",
-     "channel": "Reindent",
-     "views": 293,
-     "age_hours": 13,
-     "relevance": 0.63,
-     "velocity": 23
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:yqRd-mYboX8",
-     "url": "https://www.youtube.com/watch?v=yqRd-mYboX8",
-     "title": "Amodei Tells 60 Minutes: \"We Don't Know How They Work\" About AI Models #shorts",
-     "channel": "Ears Up News",
-     "views": 15,
-     "age_hours": 2,
-     "relevance": 0.91,
-     "velocity": 8
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-14T15:29:10.746Z"
-  },
-  {
-   "first_seen": "2026-12-14T10:28:33.172Z",
-   "id": "40385415",
-   "ids": [
-    "40385415",
-    "40385040"
-   ],
-   "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
-   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
-   "source_id": "eu-tech-eu",
-   "published_ts": "2026-12-14 08:00:00",
-   "story_sources": 2,
-   "score_norm": 85,
-   "related_news": [
-    {
-     "source_id": "eu-siliconrepublic",
-     "title": "Cork spin-out PulpoSemi raises $10.5m to cut AI chip power losses",
-     "url": "https://www.siliconrepublic.com/start-ups/cork-spin-out-pulposemi-raises-10-5m-to-cut-ai-chip-power-losses"
-    }
-   ],
-   "queries": [
-    "pulposemi 10.5m 50 raises"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-14T10:28:36.999Z"
   },
   {
    "first_seen": "2026-12-12T10:23:55.786Z",
@@ -802,6 +657,110 @@
    "searched_at": "2026-12-13T03:44:16.046Z"
   },
   {
+   "first_seen": "2026-12-14T09:19:12.989Z",
+   "id": "40384748",
+   "ids": [
+    "40384748",
+    "40382220"
+   ],
+   "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work",
+   "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-14 08:45:40",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic says 'we don't know how' AI models work",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+    }
+   ],
+   "queries": [
+    "Dario Amodei",
+    "dario amodei 60 minutes"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:S3NO9K2mSmU",
+     "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+     "title": "Dario Amodei: The 60 Minutes Interview",
+     "channel": "60 Minutes",
+     "views": 637017,
+     "age_hours": 15,
+     "relevance": 0.8,
+     "velocity": 42468
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:NU5jxzZZocs",
+     "url": "https://www.youtube.com/watch?v=NU5jxzZZocs",
+     "title": "dario amodei is back at the desk!",
+     "channel": "Saturday Night Live",
+     "views": 124194,
+     "age_hours": 19,
+     "relevance": 0.5,
+     "velocity": 6537
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:kyMPTnG22Y4",
+     "url": "https://www.youtube.com/watch?v=kyMPTnG22Y4",
+     "title": "Dario Amodei on the peril of AI #shorts",
+     "channel": "60 Minutes",
+     "views": 33542,
+     "age_hours": 14,
+     "relevance": 0.6,
+     "velocity": 2396
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bmcv8h9-vqk",
+     "url": "https://www.youtube.com/watch?v=bmcv8h9-vqk",
+     "title": "Dario Amodei on the promise of AI #shorts",
+     "channel": "60 Minutes",
+     "views": 9631,
+     "age_hours": 14,
+     "relevance": 0.6,
+     "velocity": 688
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lroTTDut2SM",
+     "url": "https://www.youtube.com/watch?v=lroTTDut2SM",
+     "title": "Dario Amodei on 60 Minutes: \"AI Can Cure Disease\"",
+     "channel": "Reindent",
+     "views": 293,
+     "age_hours": 13,
+     "relevance": 0.63,
+     "velocity": 23
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yqRd-mYboX8",
+     "url": "https://www.youtube.com/watch?v=yqRd-mYboX8",
+     "title": "Amodei Tells 60 Minutes: \"We Don't Know How They Work\" About AI Models #shorts",
+     "channel": "Ears Up News",
+     "views": 15,
+     "age_hours": 2,
+     "relevance": 0.91,
+     "velocity": 8
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-14T15:29:10.746Z"
+  },
+  {
    "first_seen": "2026-12-14T11:13:20.744Z",
    "id": "40386148",
    "ids": [
@@ -830,6 +789,36 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-14T11:13:24.876Z"
+  },
+  {
+   "first_seen": "2026-12-14T10:28:33.172Z",
+   "id": "40385415",
+   "ids": [
+    "40385415",
+    "40385040"
+   ],
+   "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
+   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-14 08:00:00",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "eu-siliconrepublic",
+     "title": "Cork spin-out PulpoSemi raises $10.5m to cut AI chip power losses",
+     "url": "https://www.siliconrepublic.com/start-ups/cork-spin-out-pulposemi-raises-10-5m-to-cut-ai-chip-power-losses"
+    }
+   ],
+   "queries": [
+    "pulposemi 10.5m 50 raises"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-14T10:28:36.999Z"
   },
   {
    "first_seen": "2026-12-14T04:45:19.285Z",
