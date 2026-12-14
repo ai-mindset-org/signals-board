@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:15:19.764Z",
+ "generated_at": "2026-12-14T18:41:58.953Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: Meta’s Muse With Gemini",
+   "source": "youtube: Apple CEO John Ternus",
    "ok": true
   },
   {
-   "source": "tiktok: Meta’s Muse With Gemini",
+   "source": "tiktok: Apple CEO John Ternus",
    "ok": true
   },
   {
-   "source": "youtube: google takes meta muse",
+   "source": "youtube: apple ceo john ternus",
    "ok": true
   },
   {
-   "source": "tiktok: google takes meta muse",
+   "source": "tiktok: apple ceo john ternus",
+   "ok": true
+  },
+  {
+   "source": "youtube: South Korea",
+   "ok": true
+  },
+  {
+   "source": "tiktok: South Korea",
+   "ok": true
+  },
+  {
+   "source": "youtube: south korea chatgpt launches",
+   "ok": true
+  },
+  {
+   "source": "tiktok: south korea chatgpt launches",
    "ok": true
   }
  ],
@@ -31,15 +47,21 @@
    "id": "40393679",
    "ids": [
     "40393679",
-    "40393896"
+    "40393896",
+    "40394398"
    ],
    "title": "Google Takes on Meta’s Muse With Gemini Agent",
    "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
    "source_id": "wired",
    "published_ts": "2026-12-14 17:01:57",
-   "story_sources": 2,
+   "story_sources": 3,
    "score_norm": 100,
    "related_news": [
+    {
+     "source_id": "x-techcrunch",
+     "title": "Google’s new Gemini agent takes on Muse and Instinct",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
     {
      "source_id": "hn",
      "title": "Google Gemini Agent",
@@ -247,114 +269,84 @@
    "searched_at": "2026-12-12T15:50:28.654Z"
   },
   {
-   "first_seen": "2026-12-14T12:20:04.197Z",
-   "id": "40386927",
+   "first_seen": "2026-12-14T18:41:58.953Z",
+   "id": "40393992",
    "ids": [
-    "40386927",
-    "40384750",
-    "40391282"
+    "40393992",
+    "40389490"
    ],
-   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-   "source_id": "eu-the-decoder",
-   "published_ts": "2026-12-14 14:31:53",
-   "story_sources": 3,
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "source_id": "theverge",
+   "published_ts": "2026-12-14 17:37:01",
+   "story_sources": 2,
    "score_norm": 82,
    "related_news": [
     {
-     "source_id": "x-dailyai",
-     "title": "South Korea launches free state AI to take on ChatGPT",
-     "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
-    },
-    {
-     "source_id": "eu-tnw",
-     "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
-     "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
+     "source_id": "hn",
+     "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily",
+     "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/"
     }
    ],
    "queries": [
-    "South Korea",
-    "south korea chatgpt launches"
+    "Apple CEO John Ternus",
+    "apple ceo john ternus"
    ],
    "videos": [
     {
      "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7mbi2VObQqg",
+     "url": "https://www.youtube.com/watch?v=7mbi2VObQqg",
+     "title": "Apple CEO John Ternus on Germany, AI, and racing his Porsche",
+     "channel": "OMR Podcast",
+     "views": 84258,
+     "age_hours": 24,
+     "relevance": 0.56,
+     "velocity": 3511
+    },
+    {
+     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:Xw0HZTQlcR0",
-     "url": "https://www.youtube.com/shorts/Xw0HZTQlcR0",
-     "title": "Amazing facts about South Korea😱",
+     "id": "youtube:OXi0YJRwtj8",
+     "url": "https://www.youtube.com/shorts/OXi0YJRwtj8",
+     "title": "Apple's CEO Reveals How He Uses Siri AI",
      "channel": "",
-     "views": 40000,
+     "views": 502,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.86,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:v6OKwYaSb0M",
-     "url": "https://www.youtube.com/shorts/v6OKwYaSb0M",
-     "title": "Biggest Brands of South Korea 🇰🇷",
+     "id": "youtube:lcMNQT3h20c",
+     "url": "https://www.youtube.com/shorts/lcMNQT3h20c",
+     "title": "After 25 years at Apple: How John Ternus became CEO",
      "channel": "",
-     "views": 929,
+     "views": 240,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.57,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:FxgYQ8EbVNg",
-     "url": "https://www.youtube.com/watch?v=FxgYQ8EbVNg",
-     "title": "South Korea Launches Free AI Service to Challenge ChatGPT and Foreign Technology Rivals | AI1W",
-     "channel": "News Central",
-     "views": 36,
-     "age_hours": 2,
-     "relevance": 0.75,
-     "velocity": 18
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:EkzxKH514Nw",
-     "url": "https://www.youtube.com/watch?v=EkzxKH514Nw",
-     "title": "South Korea Just Made AI Free for Every Citizen. Here's the Catch.",
-     "channel": "Evolve Automation Agency ",
-     "views": 10,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 10
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:E9wqi15Wd-o",
-     "url": "https://www.youtube.com/watch?v=E9wqi15Wd-o",
-     "title": "South Korea launches free 'AI for All' service to rival ChatGPT",
-     "channel": "Silicon Machines Radio",
-     "views": 5,
-     "age_hours": 2,
-     "relevance": 0.75,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:B-aa0hDXqvk",
-     "url": "https://www.youtube.com/watch?v=B-aa0hDXqvk",
-     "title": "South Korea Launches Government-Backed AI Platform for Public Use | VERTEX",
-     "channel": "VERTEX",
-     "views": 1,
-     "age_hours": 0.7166666666666667,
-     "relevance": 0.5,
-     "velocity": 1
+     "kind": "shorts",
+     "id": "youtube:8L-R1jh33lI",
+     "url": "https://www.youtube.com/shorts/8L-R1jh33lI",
+     "title": "Apple CEO John Ternus denies the company is passive in AI development",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-14T12:20:12.104Z"
+   "searched_at": "2026-12-14T18:42:09.795Z"
   },
   {
    "first_seen": "2026-12-12T10:23:55.786Z",
@@ -778,6 +770,116 @@
    "searched_at": "2026-12-13T03:44:16.046Z"
   },
   {
+   "first_seen": "2026-12-14T12:20:04.197Z",
+   "id": "40386927",
+   "ids": [
+    "40386927",
+    "40384750",
+    "40391282"
+   ],
+   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
+   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-14 14:31:53",
+   "story_sources": 3,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "South Korea launches free state AI to take on ChatGPT",
+     "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
+    },
+    {
+     "source_id": "eu-tnw",
+     "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
+     "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
+    }
+   ],
+   "queries": [
+    "South Korea",
+    "south korea chatgpt launches"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:4HxBH6_s2KU",
+     "url": "https://www.youtube.com/watch?v=4HxBH6_s2KU",
+     "title": "South Korea is giving everyone a free AI agent you can phone #AI #ChatGPT #Shorts",
+     "channel": "Tinker Agents",
+     "views": 82,
+     "age_hours": 2,
+     "relevance": 0.56,
+     "velocity": 41
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3cxg636WOSQ",
+     "url": "https://www.youtube.com/watch?v=3cxg636WOSQ",
+     "title": "South Korea Launches FREE AI for Everyone! 🇰🇷  ChatGPT ku Competition #Shorts",
+     "channel": "Gokul Tech Hub",
+     "views": 28,
+     "age_hours": 3,
+     "relevance": 0.67,
+     "velocity": 9
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:FxgYQ8EbVNg",
+     "url": "https://www.youtube.com/watch?v=FxgYQ8EbVNg",
+     "title": "South Korea Launches Free AI Service to Challenge ChatGPT and Foreign Technology Rivals | AI1W",
+     "channel": "News Central",
+     "views": 61,
+     "age_hours": 9,
+     "relevance": 0.78,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:B-aa0hDXqvk",
+     "url": "https://www.youtube.com/watch?v=B-aa0hDXqvk",
+     "title": "South Korea Launches Free AI Service to Challenge Foreign Rivals Like ChatGPT | VERTEX",
+     "channel": "VERTEX",
+     "views": 25,
+     "age_hours": 7,
+     "relevance": 0.78,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:E9wqi15Wd-o",
+     "url": "https://www.youtube.com/watch?v=E9wqi15Wd-o",
+     "title": "South Korea launches free 'AI for All' service to rival ChatGPT",
+     "channel": "Silicon Machines Radio",
+     "views": 9,
+     "age_hours": 9,
+     "relevance": 0.89,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Ehc5n1jmATo",
+     "url": "https://www.youtube.com/watch?v=Ehc5n1jmATo",
+     "title": "South Korea launches free 'AI for All' service to rival ChatGPT",
+     "channel": "Silicon Machines Radio",
+     "views": 7,
+     "age_hours": 9,
+     "relevance": 0.89,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-14T18:42:17.043Z"
+  },
+  {
    "first_seen": "2026-12-14T11:13:20.744Z",
    "id": "40386148",
    "ids": [
@@ -923,7 +1025,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-14 08:45:40",
    "story_sources": 2,
-   "score_norm": 52,
+   "score_norm": 39,
    "related_news": [
     {
      "source_id": "hn",
@@ -1014,36 +1116,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-14T15:29:10.746Z"
-  },
-  {
-   "first_seen": "2026-12-14T10:28:33.172Z",
-   "id": "40385415",
-   "ids": [
-    "40385415",
-    "40385040"
-   ],
-   "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
-   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
-   "source_id": "eu-tech-eu",
-   "published_ts": "2026-12-14 08:00:00",
-   "story_sources": 2,
-   "score_norm": 49,
-   "related_news": [
-    {
-     "source_id": "eu-siliconrepublic",
-     "title": "Cork spin-out PulpoSemi raises $10.5m to cut AI chip power losses",
-     "url": "https://www.siliconrepublic.com/start-ups/cork-spin-out-pulposemi-raises-10-5m-to-cut-ai-chip-power-losses"
-    }
-   ],
-   "queries": [
-    "pulposemi 10.5m 50 raises"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-14T16:29:58.669Z"
   },
   {
    "first_seen": "2026-12-11T22:25:49.002Z",
@@ -1148,6 +1220,36 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-12T16:38:07.847Z"
+  },
+  {
+   "first_seen": "2026-12-14T10:28:33.172Z",
+   "id": "40385415",
+   "ids": [
+    "40385415",
+    "40385040"
+   ],
+   "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
+   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-14 08:00:00",
+   "story_sources": 2,
+   "score_norm": 37,
+   "related_news": [
+    {
+     "source_id": "eu-siliconrepublic",
+     "title": "Cork spin-out PulpoSemi raises $10.5m to cut AI chip power losses",
+     "url": "https://www.siliconrepublic.com/start-ups/cork-spin-out-pulposemi-raises-10-5m-to-cut-ai-chip-power-losses"
+    }
+   ],
+   "queries": [
+    "pulposemi 10.5m 50 raises"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-14T16:29:58.669Z"
   }
  ]
 }
