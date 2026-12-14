@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T08:19:17.285Z",
+ "generated_at": "2026-12-14T09:19:12.989Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,129 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Dario Amodei",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Dario Amodei",
+   "ok": true
+  },
+  {
+   "source": "youtube: dario amodei 60 minutes",
+   "ok": true
+  },
+  {
+   "source": "tiktok: dario amodei 60 minutes",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-14T09:19:12.989Z",
+   "id": "40384748",
+   "ids": [
+    "40384748",
+    "40382220"
+   ],
+   "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work",
+   "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-14 08:45:40",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic says 'we don't know how' AI models work",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo"
+    }
+   ],
+   "queries": [
+    "Dario Amodei",
+    "dario amodei 60 minutes"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:S3NO9K2mSmU",
+     "url": "https://www.youtube.com/watch?v=S3NO9K2mSmU",
+     "title": "Dario Amodei: The 60 Minutes Interview",
+     "channel": "60 Minutes",
+     "views": 395693,
+     "age_hours": 8,
+     "relevance": 0.8,
+     "velocity": 49462
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:NU5jxzZZocs",
+     "url": "https://www.youtube.com/watch?v=NU5jxzZZocs",
+     "title": "dario amodei is back at the desk!",
+     "channel": "Saturday Night Live",
+     "views": 112321,
+     "age_hours": 13,
+     "relevance": 0.5,
+     "velocity": 8640
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:kyMPTnG22Y4",
+     "url": "https://www.youtube.com/watch?v=kyMPTnG22Y4",
+     "title": "Dario Amodei on the peril of AI #shorts",
+     "channel": "60 Minutes",
+     "views": 18949,
+     "age_hours": 8,
+     "relevance": 0.6,
+     "velocity": 2369
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PbmZz64dCJ0",
+     "url": "https://www.youtube.com/watch?v=PbmZz64dCJ0",
+     "title": "CALYPSO (feat. Dario Amodei)",
+     "channel": "Ari K",
+     "views": 18833,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 785
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bmcv8h9-vqk",
+     "url": "https://www.youtube.com/shorts/bmcv8h9-vqk",
+     "title": "Dario Amodei on the promise of AI #shorts",
+     "channel": "",
+     "views": 6400,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lroTTDut2SM",
+     "url": "https://www.youtube.com/watch?v=lroTTDut2SM",
+     "title": "Dario Amodei on 60 Minutes: \"AI Can Cure Disease\"",
+     "channel": "Reindent",
+     "views": 178,
+     "age_hours": 7,
+     "relevance": 0.63,
+     "velocity": 25
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-14T09:19:20.463Z"
+  },
   {
    "first_seen": "2026-12-11T21:23:32.456Z",
    "id": "40350950",
@@ -124,153 +245,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-12T15:50:28.654Z"
-  },
-  {
-   "first_seen": "2026-12-14T04:45:19.285Z",
-   "id": "40375362",
-   "ids": [
-    "40375362",
-    "40382141"
-   ],
-   "title": "Risk Rises For Anthropic’s Model 7",
-   "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-13 13:31:37",
-   "story_sources": 2,
-   "score_norm": 89,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "Risk Rises For Anthropic’s Model 7",
-     "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
-    }
-   ],
-   "queries": [
-    "Risk Rises For Anthropic’s",
-    "risk rises anthropic model"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3e2Nq2iRls0",
-     "url": "https://www.youtube.com/watch?v=3e2Nq2iRls0",
-     "title": "Anthropic's Model 7 Risk Report, Explained - Warning Shots #69",
-     "channel": "The AI Risk Network | AI Safety and Doom Debates",
-     "views": 3583,
-     "age_hours": 7,
-     "relevance": 0.75,
-     "velocity": 512
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:2TM8W66NI_8",
-     "url": "https://www.youtube.com/watch?v=2TM8W66NI_8",
-     "title": "Anthropic's Fable 5.2 is the World’s Best AI Model",
-     "channel": "@mreflow",
-     "views": 163000,
-     "age_hours": 814.1732955555556,
-     "relevance": 0.5,
-     "velocity": 200
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vMpBqGW4RW0",
-     "url": "https://www.youtube.com/shorts/vMpBqGW4RW0",
-     "title": "Anthropic Delays Its Next AI Model as Super Intelligence Risks Rise",
-     "channel": "",
-     "views": 980,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XWQSZ3UpX5c",
-     "url": "https://www.youtube.com/shorts/XWQSZ3UpX5c",
-     "title": "Why did Anthropic just raise its own AI risk rating?",
-     "channel": "",
-     "views": 578,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:a0xcc2S8-hg",
-     "url": "https://www.youtube.com/watch?v=a0xcc2S8-hg",
-     "title": "Risk Rises For Anthropic’s Model 7",
-     "channel": "AskwhoCasts AI",
-     "views": 189,
-     "age_hours": 14,
-     "relevance": 1,
-     "velocity": 14
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:eltRyPz2hkw",
-     "url": "https://www.youtube.com/shorts/eltRyPz2hkw",
-     "title": "Anthropic Stopped Calling This AI Risk \"Low\"",
-     "channel": "",
-     "views": 361,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-14T04:45:26.940Z"
-  },
-  {
-   "first_seen": "2026-12-11T11:12:49.935Z",
-   "id": "40339726",
-   "ids": [
-    "40339726",
-    "40320115"
-   ],
-   "title": "Obsidian urges organisations to address SaaS governance gaps before scaling AI",
-   "url": "https://www.itweb.co.za/article/obsidian-urges-organisations-to-address-saas-governance-gaps-before-scaling-ai/xnklOvz1XXwq4Ymz",
-   "source_id": "africa-itweb",
-   "published_ts": "2026-12-11 09:03:00",
-   "story_sources": 2,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "za-techcentral",
-     "title": "Address SaaS governance gaps before scaling AI",
-     "url": "https://techcentral.co.za/saas-governance-before-scaling-ai-obsidian/289455/"
-    }
-   ],
-   "queries": [
-    "obsidian saas urges organisations"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:AxQE_ash8b8",
-     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
-     "title": "AI just BROKE SaaS...",
-     "channel": "@WesRoth",
-     "views": 121000,
-     "age_hours": 460.65557222222225,
-     "relevance": 0.67,
-     "velocity": 263
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-11T11:12:54.053Z"
   },
   {
    "first_seen": "2026-12-12T10:23:55.786Z",
@@ -692,6 +666,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-13T03:44:16.046Z"
+  },
+  {
+   "first_seen": "2026-12-14T04:45:19.285Z",
+   "id": "40375362",
+   "ids": [
+    "40375362",
+    "40382141"
+   ],
+   "title": "Risk Rises For Anthropic’s Model 7",
+   "url": "https://thezvi.substack.com/p/risk-rises-for-anthropics-model-7",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-13 13:31:37",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Risk Rises For Anthropic’s Model 7",
+     "url": "https://www.lesswrong.com/posts/3LcxnbcCbktgqypHd/risk-rises-for-anthropic-s-model-7"
+    }
+   ],
+   "queries": [
+    "Risk Rises For Anthropic’s",
+    "risk rises anthropic model"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3e2Nq2iRls0",
+     "url": "https://www.youtube.com/watch?v=3e2Nq2iRls0",
+     "title": "Anthropic's Model 7 Risk Report, Explained - Warning Shots #69",
+     "channel": "The AI Risk Network | AI Safety and Doom Debates",
+     "views": 3583,
+     "age_hours": 7,
+     "relevance": 0.75,
+     "velocity": 512
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:2TM8W66NI_8",
+     "url": "https://www.youtube.com/watch?v=2TM8W66NI_8",
+     "title": "Anthropic's Fable 5.2 is the World’s Best AI Model",
+     "channel": "@mreflow",
+     "views": 163000,
+     "age_hours": 814.1732955555556,
+     "relevance": 0.5,
+     "velocity": 200
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vMpBqGW4RW0",
+     "url": "https://www.youtube.com/shorts/vMpBqGW4RW0",
+     "title": "Anthropic Delays Its Next AI Model as Super Intelligence Risks Rise",
+     "channel": "",
+     "views": 980,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XWQSZ3UpX5c",
+     "url": "https://www.youtube.com/shorts/XWQSZ3UpX5c",
+     "title": "Why did Anthropic just raise its own AI risk rating?",
+     "channel": "",
+     "views": 578,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:a0xcc2S8-hg",
+     "url": "https://www.youtube.com/watch?v=a0xcc2S8-hg",
+     "title": "Risk Rises For Anthropic’s Model 7",
+     "channel": "AskwhoCasts AI",
+     "views": 189,
+     "age_hours": 14,
+     "relevance": 1,
+     "velocity": 14
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:eltRyPz2hkw",
+     "url": "https://www.youtube.com/shorts/eltRyPz2hkw",
+     "title": "Anthropic Stopped Calling This AI Risk \"Low\"",
+     "channel": "",
+     "views": 361,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-14T04:45:26.940Z"
   },
   {
    "first_seen": "2026-12-11T22:25:49.002Z",
