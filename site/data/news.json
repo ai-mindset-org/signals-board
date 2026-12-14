@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T19:10:54.957Z",
+ "generated_at": "2026-12-14T20:13:02.921Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: OpenAI’s Skydive Lets ChatGPT Control",
+   "ok": true
+  },
+  {
+   "source": "tiktok: OpenAI’s Skydive Lets ChatGPT Control",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai skydive lets chatgpt",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai skydive lets chatgpt",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -547,6 +564,110 @@
    "searched_at": "2026-12-14T11:13:24.876Z"
   },
   {
+   "first_seen": "2026-12-14T20:13:02.921Z",
+   "id": "40395263",
+   "ids": [
+    "40395263",
+    "40396005"
+   ],
+   "title": "OpenAI’s Skydive Lets ChatGPT Control a Mac by Voice",
+   "url": "https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-14 19:17:08",
+   "story_sources": 2,
+   "score_norm": 57,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI’s Skydive lets ChatGPT run your Mac by voice at human speed",
+     "url": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
+    }
+   ],
+   "queries": [
+    "OpenAI’s Skydive Lets ChatGPT Control",
+    "openai skydive lets chatgpt"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Y61Z9qrnb1E",
+     "url": "https://www.youtube.com/shorts/Y61Z9qrnb1E",
+     "title": "OpenAI Just Launched Skydive: ChatGPT Controls Your Computer by Voice 🤯 #openai #chatgpt #shorts",
+     "channel": "",
+     "views": 508,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AxjkQxLMNXs",
+     "url": "https://www.youtube.com/shorts/AxjkQxLMNXs",
+     "title": "OpenAI rolls out Skydive computer control in ChatGPT for Mac #Shorts",
+     "channel": "",
+     "views": 105,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:IkhrB-iWamU",
+     "url": "https://www.youtube.com/shorts/IkhrB-iWamU",
+     "title": "OpenAI Skydive: ChatGPT Works Your Mac by Voice #Shorts",
+     "channel": "",
+     "views": 96,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:awTODy1cvRg",
+     "url": "https://www.youtube.com/shorts/awTODy1cvRg",
+     "title": "OpenAI Skydive: ChatGPT Can Now Control Your Mac By Voice",
+     "channel": "",
+     "views": 77,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:aG29EfZuZlU",
+     "url": "https://www.youtube.com/shorts/aG29EfZuZlU",
+     "title": "He Never Used Illustrator. ChatGPT Did It by Voice 🤯 (OpenAI Skydive) #openai #adobe #shorts",
+     "channel": "",
+     "views": 74,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Btcmmh9vnRk",
+     "url": "https://www.youtube.com/shorts/Btcmmh9vnRk",
+     "title": "OpenAI Skydive: ChatGPT for Mac watches your screen and clicks for you",
+     "channel": "",
+     "views": 56,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-14T20:13:10.628Z"
+  },
+  {
    "first_seen": "2026-12-14T12:20:04.197Z",
    "id": "40386927",
    "ids": [
@@ -876,7 +997,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-14 08:45:40",
    "story_sources": 2,
-   "score_norm": 36,
+   "score_norm": 37,
    "related_news": [
     {
      "source_id": "hn",
@@ -980,7 +1101,7 @@
    "source_id": "eu-tech-eu",
    "published_ts": "2026-12-14 08:00:00",
    "story_sources": 2,
-   "score_norm": 34,
+   "score_norm": 35,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
