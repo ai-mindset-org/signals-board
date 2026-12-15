@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T19:21:49.159Z",
+ "generated_at": "2026-12-15T19:37:43.161Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: nvidia china reportedly pauses",
+   "source": "youtube: York Times",
    "ok": true
   },
   {
-   "source": "tiktok: nvidia china reportedly pauses",
+   "source": "tiktok: York Times",
+   "ok": true
+  },
+  {
+   "source": "youtube: york times google enters",
+   "ok": true
+  },
+  {
+   "source": "tiktok: york times google enters",
+   "ok": true
+  },
+  {
+   "source": "youtube: UK PM",
+   "ok": true
+  },
+  {
+   "source": "tiktok: UK PM",
+   "ok": true
+  },
+  {
+   "source": "youtube: uk pm warns dangerous",
+   "ok": true
+  },
+  {
+   "source": "tiktok: uk pm warns dangerous",
    "ok": true
   }
  ],
@@ -682,6 +706,37 @@
    "searched_at": "2026-12-15T04:53:35.867Z"
   },
   {
+   "first_seen": "2026-12-15T19:37:43.161Z",
+   "id": "40417229",
+   "ids": [
+    "40417229",
+    "40410871"
+   ],
+   "title": "New York Times enters AI content partnership with Google",
+   "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
+   "source_id": "engadget",
+   "published_ts": "2026-12-15 19:30:36",
+   "story_sources": 2,
+   "score_norm": 45,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "New York Times signs expanded AI content deal with Google",
+     "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
+    }
+   ],
+   "queries": [
+    "York Times",
+    "york times google enters"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-15T19:37:51.060Z"
+  },
+  {
    "first_seen": "2026-12-15T17:50:22.978Z",
    "id": "40414967",
    "ids": [
@@ -1025,10 +1080,22 @@
      "url": "https://www.youtube.com/watch?v=PgZaERsCoVk",
      "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
      "channel": "BBC News",
-     "views": 1245,
-     "age_hours": 0.4666666666666667,
+     "views": 35932,
+     "age_hours": 6,
      "relevance": 0.75,
-     "velocity": 1245
+     "velocity": 5989
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ElQ_xdkGS9g",
+     "url": "https://www.youtube.com/watch?v=ElQ_xdkGS9g",
+     "title": "UK AI Incident Just Weeks Away? PM Andy Burnham's Warning",
+     "channel": "Saqib Raja Official ",
+     "views": 2073,
+     "age_hours": 3,
+     "relevance": 0.67,
+     "velocity": 691
     },
     {
      "platform": "youtube",
@@ -1037,22 +1104,22 @@
      "url": "https://www.youtube.com/watch?v=Iowe3rqfyhg",
      "title": "UK PM Burnham warns world 'possibly weeks away' from 'dangerous incident' involving AI | AFP",
      "channel": "AFP News Agency",
-     "views": 629,
-     "age_hours": 1,
+     "views": 1643,
+     "age_hours": 7,
      "relevance": 0.62,
-     "velocity": 629
+     "velocity": 235
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:MgEes0hqgr0",
-     "url": "https://www.youtube.com/watch?v=MgEes0hqgr0",
-     "title": "UK PM Says a Dangerous AI Incident Could Be Weeks Away",
-     "channel": "Gareth on Tech",
-     "views": 220,
-     "age_hours": 1,
-     "relevance": 1,
-     "velocity": 220
+     "id": "youtube:8iK6rwq37-8",
+     "url": "https://www.youtube.com/watch?v=8iK6rwq37-8",
+     "title": "UK PM Burnham Warns a 'Dangerous' AI incident could be weeks away",
+     "channel": "DM News English",
+     "views": 980,
+     "age_hours": 7,
+     "relevance": 0.9,
+     "velocity": 140
     },
     {
      "platform": "youtube",
@@ -1061,41 +1128,29 @@
      "url": "https://www.youtube.com/shorts/8BHk1ZaqvIw",
      "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
      "channel": "",
-     "views": 433,
+     "views": 5000,
      "age_hours": null,
      "relevance": 0.75,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:sqMtfKegFiA",
-     "url": "https://www.youtube.com/watch?v=sqMtfKegFiA",
-     "title": "British PM Andy Burnham warns “we are potentially weeks away from a dangerous AI incident.”",
-     "channel": "Brut Africa",
-     "views": 8,
-     "age_hours": 0.8833333333333333,
-     "relevance": 0.58,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Eyk0yS1LhM",
-     "url": "https://www.youtube.com/watch?v=2Eyk0yS1LhM",
-     "title": "UK PM Warns Dangerous AI Incident Could Be Weeks Away, Urges Global Guardrails | VERTEX",
-     "channel": "VERTEX",
-     "views": 3,
-     "age_hours": 0.8166666666666667,
-     "relevance": 0.69,
-     "velocity": 3
+     "kind": "shorts",
+     "id": "youtube:biXqf4K-qh0",
+     "url": "https://www.youtube.com/shorts/biXqf4K-qh0",
+     "title": "British PM warned that a dangerous AI incident could be close.",
+     "channel": "",
+     "views": 3500,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T13:28:49.644Z"
+   "searched_at": "2026-12-15T19:37:58.470Z"
   },
   {
    "first_seen": "2026-12-14T09:19:12.989Z",
