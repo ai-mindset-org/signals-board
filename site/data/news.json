@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T03:16:52.246Z",
+ "generated_at": "2026-12-15T03:43:09.593Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,32 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: deepseek huawei nvidia trains",
+   "ok": true
+  },
+  {
+   "source": "tiktok: deepseek huawei nvidia trains",
+   "ok": true
+  },
+  {
+   "source": "youtube: DeepSeek Says It Trained Flash",
+   "ok": true
+  },
+  {
+   "source": "tiktok: DeepSeek Says It Trained Flash",
+   "ok": true
+  },
+  {
+   "source": "youtube: deepseek trained flash huawei",
+   "ok": true
+  },
+  {
+   "source": "tiktok: deepseek trained flash huawei",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -632,6 +657,109 @@
    "searched_at": "2026-12-13T03:44:16.046Z"
   },
   {
+   "first_seen": "2026-12-15T03:43:09.593Z",
+   "id": "40401693",
+   "ids": [
+    "40401693",
+    "40393978"
+   ],
+   "title": "DeepSeek trains new AI model on Huawei, Nvidia chips",
+   "url": "https://www.techinasia.com/news/deepseek-trains-ai-model-huawei-nvidia-chips",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-15 00:15:00",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "DeepSeek trains its newest model on Huawei Ascend and Nvidia chips",
+     "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
+    }
+   ],
+   "queries": [
+    "deepseek huawei nvidia trains"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iERBaQBT8sI",
+     "url": "https://www.youtube.com/watch?v=iERBaQBT8sI",
+     "title": "Nvidia Halved, Huawei Tops 1T, Yet Warns: Why Can't 1M Chips Fill China's AI Compute Void?",
+     "channel": "明月三千里",
+     "views": 9733,
+     "age_hours": 24,
+     "relevance": 0.57,
+     "velocity": 406
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:pryCaGv8wuo",
+     "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
+     "title": "DeepSeek's New AI Is An Absolute Monster",
+     "channel": "@TwoMinutePapers",
+     "views": 194000,
+     "age_hours": 1125.1803055555556,
+     "relevance": 0.5,
+     "velocity": 172
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Z5xICE4KSKU",
+     "url": "https://www.youtube.com/watch?v=Z5xICE4KSKU",
+     "title": "Nvidia Chips Left Traces in DeepSeek and Alibaba",
+     "channel": "Silicon Valley Confidential",
+     "views": 253,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 11
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:E1XkgF8VYMA",
+     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
+     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 80,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oxNvPANTutg",
+     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
+     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
+     "channel": "",
+     "views": 68,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fe3PK2c4AMc",
+     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
+     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 38,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-15T03:43:13.931Z"
+  },
+  {
    "first_seen": "2026-12-14T20:38:11.313Z",
    "id": "40396345",
    "ids": [
@@ -763,14 +891,14 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:VI85od_a_jk",
-     "url": "https://www.youtube.com/watch?v=VI85od_a_jk",
-     "title": "DeepSeek V4.1 Flash 1214: faster agents, computer use and Nvidia + Huawei",
-     "channel": "iMasters",
-     "views": 71,
-     "age_hours": 3,
+     "id": "youtube:Z2muoxNyEkM",
+     "url": "https://www.youtube.com/watch?v=Z2muoxNyEkM",
+     "title": "DeepSeek Trained V4.1 Flash on NVIDIA and Ascend 950DT GPUs. Here’s What Changed",
+     "channel": "Mr and Mrs Linux",
+     "views": 135,
+     "age_hours": 9,
      "relevance": 0.67,
-     "velocity": 24
+     "velocity": 15
     },
     {
      "platform": "youtube",
@@ -779,22 +907,10 @@
      "url": "https://www.youtube.com/watch?v=AtWNYoJQqiY",
      "title": "DeepSeek V4.1 Flash 1214: Inside Its Computer Use Jump and Huawei Ascend Training",
      "channel": "Vaughan Ashe",
-     "views": 8,
-     "age_hours": 1,
+     "views": 34,
+     "age_hours": 8,
      "relevance": 0.5,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Z2muoxNyEkM",
-     "url": "https://www.youtube.com/watch?v=Z2muoxNyEkM",
-     "title": "DeepSeek Trained V4.1 Flash on NVIDIA and Ascend 950DT GPUs. Here’s What Changed",
-     "channel": "Mr and Mrs Linux",
-     "views": 22,
-     "age_hours": 3,
-     "relevance": 0.67,
-     "velocity": 7
+     "velocity": 4
     },
     {
      "platform": "youtube",
@@ -803,7 +919,31 @@
      "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
      "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
      "channel": "",
-     "views": 61,
+     "views": 80,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oxNvPANTutg",
+     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
+     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
+     "channel": "",
+     "views": 68,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fe3PK2c4AMc",
+     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
+     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 38,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -815,21 +955,9 @@
      "url": "https://www.youtube.com/shorts/--D0cPP5hiE",
      "title": "DeepSeek Updates Flash With Training on Nvidia and Huawei Chips",
      "channel": "",
-     "views": 20,
+     "views": 35,
      "age_hours": null,
      "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:fe3PK2c4AMc",
-     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
-     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -837,7 +965,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-14T21:24:35.187Z"
+   "searched_at": "2026-12-15T03:43:21.122Z"
   },
   {
    "first_seen": "2026-12-14T11:13:20.744Z",
