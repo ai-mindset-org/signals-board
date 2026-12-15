@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:38:20.267Z",
+ "generated_at": "2026-12-15T21:50:21.676Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic runs ai agents",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic runs ai agents",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-15T19:37:43.161Z",
@@ -626,7 +635,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-15 17:31:38",
    "story_sources": 2,
-   "score_norm": 56,
+   "score_norm": 57,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -853,7 +862,7 @@
      "url": "https://www.youtube.com/shorts/7O3Or7cKQrg",
      "title": "Anthropic discovered a big problem with ai agents #aiagents #anthropic #ai #aiautomation #claude",
      "channel": "",
-     "views": 84000,
+     "views": 89000,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -865,10 +874,10 @@
      "url": "https://www.youtube.com/watch?v=YN0MNael3kg",
      "title": "Anthropic Engineer: Stop Building AI Agents. 1 Folder Replaced a Team",
      "channel": "Gumirov Brothers",
-     "views": 7524,
+     "views": 9009,
      "age_hours": 24,
      "relevance": 0.5,
-     "velocity": 314
+     "velocity": 375
     },
     {
      "platform": "youtube",
@@ -878,33 +887,9 @@
      "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
      "channel": "@NateBJones",
      "views": 29000,
-     "age_hours": 104.77209416666666,
+     "age_hours": 110.93875194444445,
      "relevance": 0.5,
-     "velocity": 277
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QEbMkfpXfjM",
-     "url": "https://www.youtube.com/shorts/QEbMkfpXfjM",
-     "title": "Anthropic Engineers Say Stop Building AI Agents—Use Claude Skills Instead #AI #AITools #Claude",
-     "channel": "",
-     "views": 4200,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:gVwYqY19Z8M",
-     "url": "https://www.youtube.com/shorts/gVwYqY19Z8M",
-     "title": "Anthropic engineers favor Claude skills over AI agents #AI #Claude #AITools",
-     "channel": "",
-     "views": 3000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "velocity": 261
     },
     {
      "platform": "youtube",
@@ -917,13 +902,37 @@
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Gtym-RA8ul0",
+     "url": "https://www.youtube.com/shorts/Gtym-RA8ul0",
+     "title": "Anthropic: A Team of AI Agents Does Research 90% Better #claude #aitools #aitutorial #ainews #gpt",
+     "channel": "",
+     "views": 1400,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bWiL4k7OaIY",
+     "url": "https://www.youtube.com/shorts/bWiL4k7OaIY",
+     "title": "Anthropic says don't build agents",
+     "channel": "",
+     "views": 1300,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T15:40:25.829Z"
+   "searched_at": "2026-12-15T21:50:25.797Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
