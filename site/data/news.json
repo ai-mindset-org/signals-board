@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:28:34.640Z",
+ "generated_at": "2026-12-15T13:41:00.241Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,525 +7,58 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Apple CEO John Ternus",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Apple CEO John Ternus",
-   "ok": true
-  },
-  {
-   "source": "youtube: apple ceo john ternus",
-   "ok": true
-  },
-  {
-   "source": "tiktok: apple ceo john ternus",
-   "ok": true
-  },
-  {
-   "source": "youtube: UK PM",
-   "ok": true
-  },
-  {
-   "source": "tiktok: UK PM",
-   "ok": true
-  },
-  {
-   "source": "youtube: uk pm warns dangerous",
-   "ok": true
-  },
-  {
-   "source": "tiktok: uk pm warns dangerous",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
-   "first_seen": "2026-12-14T18:41:58.953Z",
-   "id": "40393992",
+   "first_seen": "2026-12-14T20:38:11.313Z",
+   "id": "40396345",
    "ids": [
-    "40393992",
-    "40389490",
-    "40394428"
+    "40396345",
+    "40396122",
+    "40401572",
+    "40402272",
+    "40409464"
    ],
-   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "source_id": "theverge",
-   "published_ts": "2026-12-14 17:37:01",
-   "story_sources": 3,
+   "title": "UK Orders Meta to Allow Rival AI Agents on WhatsApp",
+   "url": "https://thedefiant.io/frontier/ai/uk-orders-meta-to-allow-rival-ai-agents-on-whatsapp",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-15 12:54:00",
+   "story_sources": 5,
    "score_norm": 100,
    "related_news": [
     {
+     "source_id": "engadget",
+     "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+     "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+    },
+    {
+     "source_id": "in-express-tech",
+     "title": "UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-11006095/"
+    },
+    {
      "source_id": "eu-tnw",
-     "title": "Apple CEO John Ternus says he uses Siri AI ‘many times a day’",
-     "url": "https://thenextweb.com/news/john-ternus-siri-ai-omr-podcast-apple-passive"
+     "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
     },
     {
      "source_id": "hn",
-     "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily",
-     "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/"
+     "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
+     "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
     }
    ],
    "queries": [
-    "Apple CEO John Ternus",
-    "apple ceo john ternus"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7mbi2VObQqg",
-     "url": "https://www.youtube.com/watch?v=7mbi2VObQqg",
-     "title": "Apple CEO John Ternus on Germany, AI, and racing his Porsche",
-     "channel": "OMR Podcast",
-     "views": 110065,
-     "age_hours": 48,
-     "relevance": 0.56,
-     "velocity": 2293
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lcMNQT3h20c",
-     "url": "https://www.youtube.com/shorts/lcMNQT3h20c",
-     "title": "After 25 years at Apple: How John Ternus became CEO",
-     "channel": "",
-     "views": 920,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OXi0YJRwtj8",
-     "url": "https://www.youtube.com/shorts/OXi0YJRwtj8",
-     "title": "Apple's CEO Reveals How He Uses Siri AI",
-     "channel": "",
-     "views": 901,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:eodccCk_clE",
-     "url": "https://www.youtube.com/shorts/eodccCk_clE",
-     "title": "John Ternus talking about Apples approach to AI 🍏 #Apple #AI",
-     "channel": "",
-     "views": 494,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:TAvW7MALEEk",
-     "url": "https://www.youtube.com/shorts/TAvW7MALEEk",
-     "title": "What if you were Apple's CEO for a day?",
-     "channel": "",
-     "views": 99,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8L-R1jh33lI",
-     "url": "https://www.youtube.com/shorts/8L-R1jh33lI",
-     "title": "Apple CEO John Ternus denies the company is passive in AI development",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T13:28:42.423Z"
-  },
-  {
-   "first_seen": "2026-12-14T18:15:19.764Z",
-   "id": "40393679",
-   "ids": [
-    "40393679",
-    "40393896",
-    "40394398"
-   ],
-   "title": "Google Takes on Meta’s Muse With Gemini Agent",
-   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-   "source_id": "wired",
-   "published_ts": "2026-12-14 17:01:57",
-   "story_sources": 3,
-   "score_norm": 93,
-   "related_news": [
-    {
-     "source_id": "x-techcrunch",
-     "title": "Google’s new Gemini agent takes on Muse and Instinct",
-     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-    },
-    {
-     "source_id": "hn",
-     "title": "Google Gemini Agent",
-     "url": "https://twitter.com/GeminiApp/status/2132521556450701476"
-    }
-   ],
-   "queries": [
-    "Meta’s Muse With Gemini",
-    "google takes meta muse"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JhCsNy5Yst8",
-     "url": "https://www.youtube.com/watch?v=JhCsNy5Yst8",
-     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-     "channel": "CNBC Television",
-     "views": 29109,
-     "age_hours": 18,
-     "relevance": 0.67,
-     "velocity": 1617
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5RmYkUJlP_8",
-     "url": "https://www.youtube.com/watch?v=5RmYkUJlP_8",
-     "title": "Can Gemini Agent Beat Meta? | Why Google Is Taking On Muse With a Free AI Agent",
-     "channel": "Life × Create × AI (Shinano Matsumoto)",
-     "views": 1192,
-     "age_hours": 2,
-     "relevance": 0.83,
-     "velocity": 596
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:A6FVqJ8PlLY",
-     "url": "https://www.youtube.com/watch?v=A6FVqJ8PlLY",
-     "title": "Meta's Muse is a smash hit for free and the Gemini Agents arrive (AI News)",
-     "channel": "Territorio Software by Alejandro",
-     "views": 25598,
-     "age_hours": 72,
-     "relevance": 0.5,
-     "velocity": 356
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:4wMIdk9t5oA",
-     "url": "https://www.youtube.com/shorts/4wMIdk9t5oA",
-     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-     "channel": "",
-     "views": 3900,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1WBMEeNpeB4",
-     "url": "https://www.youtube.com/watch?v=1WBMEeNpeB4",
-     "title": "Best Personal AI Agent? 5 Compared (Duet, Dots, Grok Bot, Gemini, Muse)",
-     "channel": "Josh's DevBox",
-     "views": 858,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 36
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0WSiQ48zIEc",
-     "url": "https://www.youtube.com/watch?v=0WSiQ48zIEc",
-     "title": "Google Intelligent Eyewear vs. Meta Muse Charm: Which One Actually Saves Time?",
-     "channel": "Critical Engineer",
-     "views": 224,
-     "age_hours": 48,
-     "relevance": 0.5,
-     "velocity": 5
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T13:14:02.950Z"
-  },
-  {
-   "first_seen": "2026-12-15T13:28:34.640Z",
-   "id": "40409203",
-   "ids": [
-    "40409203",
-    "40408973"
-   ],
-   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-   "source_id": "eu-theregister",
-   "published_ts": "2026-12-15 12:45:00",
-   "story_sources": 2,
-   "score_norm": 86,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Dangerous AI incident could be weeks away, warns UK PM",
-     "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o"
-    }
-   ],
-   "queries": [
-    "UK PM",
-    "uk pm warns dangerous"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:PgZaERsCoVk",
-     "url": "https://www.youtube.com/watch?v=PgZaERsCoVk",
-     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
-     "channel": "BBC News",
-     "views": 1245,
-     "age_hours": 0.4666666666666667,
-     "relevance": 0.75,
-     "velocity": 1245
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Iowe3rqfyhg",
-     "url": "https://www.youtube.com/watch?v=Iowe3rqfyhg",
-     "title": "UK PM Burnham warns world 'possibly weeks away' from 'dangerous incident' involving AI | AFP",
-     "channel": "AFP News Agency",
-     "views": 629,
-     "age_hours": 1,
-     "relevance": 0.62,
-     "velocity": 629
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:MgEes0hqgr0",
-     "url": "https://www.youtube.com/watch?v=MgEes0hqgr0",
-     "title": "UK PM Says a Dangerous AI Incident Could Be Weeks Away",
-     "channel": "Gareth on Tech",
-     "views": 220,
-     "age_hours": 1,
-     "relevance": 1,
-     "velocity": 220
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8BHk1ZaqvIw",
-     "url": "https://www.youtube.com/shorts/8BHk1ZaqvIw",
-     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
-     "channel": "",
-     "views": 433,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:sqMtfKegFiA",
-     "url": "https://www.youtube.com/watch?v=sqMtfKegFiA",
-     "title": "British PM Andy Burnham warns “we are potentially weeks away from a dangerous AI incident.”",
-     "channel": "Brut Africa",
-     "views": 8,
-     "age_hours": 0.8833333333333333,
-     "relevance": 0.58,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Eyk0yS1LhM",
-     "url": "https://www.youtube.com/watch?v=2Eyk0yS1LhM",
-     "title": "UK PM Warns Dangerous AI Incident Could Be Weeks Away, Urges Global Guardrails | VERTEX",
-     "channel": "VERTEX",
-     "views": 3,
-     "age_hours": 0.8166666666666667,
-     "relevance": 0.69,
-     "velocity": 3
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T13:28:49.644Z"
-  },
-  {
-   "first_seen": "2026-12-15T02:42:44.570Z",
-   "id": "40394851",
-   "ids": [
-    "40394851",
-    "40401269"
-   ],
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "source_id": "theverge",
-   "published_ts": "2026-12-14 18:32:19",
-   "story_sources": 2,
-   "score_norm": 77,
-   "related_news": [
-    {
-     "source_id": "sea-lowyat",
-     "title": "Apple Expands Siri AI Capabilities With iOS and iPadOS 27.3 Update",
-     "url": "https://www.lowyat.net/2026/411589/apple-ios-ipados-27-3-siri-ai/"
-    }
-   ],
-   "queries": [
-    "apple 27.3 siri ios"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LxQJGOmjeLI",
-     "url": "https://www.youtube.com/watch?v=LxQJGOmjeLI",
-     "title": "iOS 27.3 is Out! - What's New?",
-     "channel": "zollotech",
-     "views": 205838,
-     "age_hours": 14,
-     "relevance": 0.67,
-     "velocity": 14703
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CVfrK-pwRRc",
-     "url": "https://www.youtube.com/watch?v=CVfrK-pwRRc",
-     "title": "iOS 27.3 Released - What's New?",
-     "channel": "Brandon Butch",
-     "views": 164671,
-     "age_hours": 14,
-     "relevance": 0.67,
-     "velocity": 11762
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:i16pH8GmHVo",
-     "url": "https://www.youtube.com/watch?v=i16pH8GmHVo",
-     "title": "iOS 27.3 正式版來了！正體中文 Siri AI 到底有多強了？健康 App 大改版、Safari 、行事曆與 Apple Music 都有新功能 feat. MAGEASY",
-     "channel": "APPLEFANS蘋果迷",
-     "views": 170856,
-     "age_hours": 18,
-     "relevance": 0.71,
-     "velocity": 9492
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3vFmm4VW8Vs",
-     "url": "https://www.youtube.com/watch?v=3vFmm4VW8Vs",
-     "title": "How to use Siri AI in Vietnamese on iOS 27.3",
-     "channel": "Duy Luân Dễ Thương",
-     "views": 11457,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 2864
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:AVHgV9CRbkc",
-     "url": "https://www.youtube.com/watch?v=AVHgV9CRbkc",
-     "title": "iOS 27.3 - Apple Made it Right!",
-     "channel": "Brandon Butch",
-     "views": 132933,
-     "age_hours": 48,
-     "relevance": 0.6,
-     "velocity": 2769
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:_gFqeNYHP6E",
-     "url": "https://www.youtube.com/watch?v=_gFqeNYHP6E",
-     "title": "iOS 27.3: What’s New? Hands-On with Siri AI, iPhone Duo, and Apple Watch",
-     "channel": "iMoD Official",
-     "views": 15060,
-     "age_hours": 14,
-     "relevance": 0.71,
-     "velocity": 1076
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T08:43:04.877Z"
-  },
-  {
-   "first_seen": "2026-12-15T08:17:39.235Z",
-   "id": "40398620",
-   "ids": [
-    "40398620",
-    "40404664",
-    "40408605"
-   ],
-   "title": "Apple delays new smartwatch AI listening features",
-   "url": "https://www.siliconrepublic.com/business/apple-delays-controversial-smartwatch-ai-listening-features-siri-rewind-live-recap",
-   "source_id": "eu-siliconrepublic",
-   "published_ts": "2026-12-15 11:23:16",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"
-    }
-   ],
-   "queries": [
-    "apple watch delays ai"
+    "uk meta whatsapp orders"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:YyXmI0PaZtw",
-     "url": "https://www.youtube.com/shorts/YyXmI0PaZtw",
-     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+     "id": "youtube:_ycOFLbWDtA",
+     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
+     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
      "channel": "",
-     "views": 3000,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:jTXVJv3TI4A",
-     "url": "https://www.youtube.com/shorts/jTXVJv3TI4A",
-     "title": "Claude is now on Apple Watch",
-     "channel": "",
-     "views": 123,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8DeXo4Le3Ec",
-     "url": "https://www.youtube.com/shorts/8DeXo4Le3Ec",
-     "title": "Apple delays Siri Recap and Live Rewind on Apple Watch indefinitely",
-     "channel": "",
-     "views": 48,
+     "views": 11,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -533,340 +66,69 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:6wSBHBx73zw",
-     "url": "https://www.youtube.com/shorts/6wSBHBx73zw",
-     "title": "Apple Delays Its Always-Listening Watch Features #Shorts",
+     "id": "youtube:nXVAaLWbdcY",
+     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
+     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
      "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wbm1nW7K5_s",
-     "url": "https://www.youtube.com/shorts/wbm1nW7K5_s",
-     "title": "Apple delays Apple Watch AI listening tools",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3vioz8WTD6s",
-     "url": "https://www.youtube.com/shorts/3vioz8WTD6s",
-     "title": "Claude Is on Your Apple Watch Now",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T08:17:44.013Z"
-  },
-  {
-   "first_seen": "2026-12-14T21:24:26.860Z",
-   "id": "40397055",
-   "ids": [
-    "40397055",
-    "40391961",
-    "40407599"
-   ],
-   "title": "DeepSeek updates V4.1 Flash, trained jointly on Nvidia and Huawei Ascend chips",
-   "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/",
-   "source_id": "cn-technode",
-   "published_ts": "2026-12-15 09:07:00",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "DeepSeek Says It Trained Flash on Huawei and Nvidia Chips",
-     "url": "https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips"
-    }
-   ],
-   "queries": [
-    "DeepSeek Says It Trained Flash",
-    "deepseek trained flash huawei"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Z2muoxNyEkM",
-     "url": "https://www.youtube.com/watch?v=Z2muoxNyEkM",
-     "title": "DeepSeek Trained V4.1 Flash on NVIDIA and Ascend 950DT GPUs. Here’s What Changed",
-     "channel": "Mr and Mrs Linux",
-     "views": 207,
-     "age_hours": 16,
-     "relevance": 0.67,
-     "velocity": 13
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:oxNvPANTutg",
-     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
-     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
-     "channel": "",
-     "views": 158,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:AtWNYoJQqiY",
-     "url": "https://www.youtube.com/watch?v=AtWNYoJQqiY",
-     "title": "DeepSeek V4.1 Flash 1214: Inside Its Computer Use Jump and Huawei Ascend Training",
-     "channel": "Vaughan Ashe",
-     "views": 57,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:E1XkgF8VYMA",
-     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
-     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 93,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x78t8xZoi7A",
-     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
-     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
-     "channel": "",
-     "views": 74,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:fe3PK2c4AMc",
-     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
-     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 43,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T09:50:50.244Z"
-  },
-  {
-   "first_seen": "2026-12-15T11:38:44.059Z",
-   "id": "40407627",
-   "ids": [
-    "40407627",
-    "40394291"
-   ],
-   "title": "NVIDIA picks up 14% stake in L&T’s AI compute arm",
-   "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-15 08:37:07",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
-     "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/"
-    }
-   ],
-   "queries": [
-    "nvidia 14 picks up"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-15T11:38:48.286Z"
-  },
-  {
-   "first_seen": "2026-12-15T06:51:17.064Z",
-   "id": "40403761",
-   "ids": [
-    "40403761",
-    "40403798",
-    "40405665",
-    "40403664"
-   ],
-   "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-   "url": "https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-15 06:19:18",
-   "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
-     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-    }
-   ],
-   "queries": [
-    "nvidia us-compliant china reportedly"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:U1KLOEd5dIw",
-     "url": "https://www.youtube.com/watch?v=U1KLOEd5dIw",
-     "title": "Why Nvidia Halted Rule-Compliant AI Chips to China",
-     "channel": "Digital Orbit Labs",
      "views": 4,
-     "age_hours": 2,
-     "relevance": 0.67,
-     "velocity": 2
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:3_9jkoBnWqE",
-     "url": "https://www.youtube.com/watch?v=3_9jkoBnWqE",
-     "title": "Nvidia Pauses China Shipments of AI Chips US Rules Allow, Reuters Reports #shorts",
-     "channel": "The Long Curve 4K",
+     "id": "youtube:xHLTb5Cso2g",
+     "url": "https://www.youtube.com/watch?v=xHLTb5Cso2g",
+     "title": "UK Orders Meta: Rival AI Agents Stay on WhatsApp (For Now)",
+     "channel": "CREWLY",
      "views": 0,
-     "age_hours": 0.21666666666666667,
-     "relevance": 0.63,
+     "age_hours": 0.8333333333333334,
+     "relevance": 0.75,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:K9ormhTknWI",
+     "url": "https://www.youtube.com/watch?v=K9ormhTknWI",
+     "title": "UK orders Meta to keep rival AI agents on WhatsApp during probe",
+     "channel": "Silicon Machines Radio",
+     "views": 0,
+     "age_hours": 2,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ETlkj1NBDGE",
+     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
+     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
+     "channel": "Vaughan Ashe",
+     "views": 3,
+     "age_hours": 72,
+     "relevance": 0.63,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lRC-Suo19B8",
+     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
+     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
+     "channel": "The Thread in Focus",
+     "views": 1,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-15T13:14:06.466Z"
-  },
-  {
-   "first_seen": "2026-12-15T03:43:09.593Z",
-   "id": "40401693",
-   "ids": [
-    "40401693",
-    "40393978"
-   ],
-   "title": "DeepSeek trains new AI model on Huawei, Nvidia chips",
-   "url": "https://www.techinasia.com/news/deepseek-trains-ai-model-huawei-nvidia-chips",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-15 00:15:00",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "DeepSeek trains its newest model on Huawei Ascend and Nvidia chips",
-     "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
-    }
-   ],
-   "queries": [
-    "deepseek huawei nvidia trains"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iERBaQBT8sI",
-     "url": "https://www.youtube.com/watch?v=iERBaQBT8sI",
-     "title": "Nvidia Halved, Huawei Tops 1T, Yet Warns: Why Can't 1M Chips Fill China's AI Compute Void?",
-     "channel": "明月三千里",
-     "views": 9861,
-     "age_hours": 24,
-     "relevance": 0.57,
-     "velocity": 411
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:pryCaGv8wuo",
-     "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
-     "title": "DeepSeek's New AI Is An Absolute Monster",
-     "channel": "@TwoMinutePapers",
-     "views": 194000,
-     "age_hours": 1131.3050891666667,
-     "relevance": 0.5,
-     "velocity": 171
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Z5xICE4KSKU",
-     "url": "https://www.youtube.com/watch?v=Z5xICE4KSKU",
-     "title": "Nvidia Chips Left Traces in DeepSeek and Alibaba",
-     "channel": "Silicon Valley Confidential",
-     "views": 254,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 11
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:oxNvPANTutg",
-     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
-     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
-     "channel": "",
-     "views": 158,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:E1XkgF8VYMA",
-     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
-     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 93,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x78t8xZoi7A",
-     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
-     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
-     "channel": "",
-     "views": 74,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T09:50:43.152Z"
+   "searched_at": "2026-12-15T08:43:08.299Z"
   },
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -1009,167 +271,56 @@
    "searched_at": "2026-12-14T11:13:24.876Z"
   },
   {
-   "first_seen": "2026-12-14T20:38:11.313Z",
-   "id": "40396345",
+   "first_seen": "2026-12-14T18:41:58.953Z",
+   "id": "40393992",
    "ids": [
-    "40396345",
-    "40396122",
-    "40401572",
-    "40402272"
+    "40393992",
+    "40389490",
+    "40394428"
    ],
-   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-15 02:44:35",
-   "story_sources": 2,
+   "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+   "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+   "source_id": "theverge",
+   "published_ts": "2026-12-14 17:37:01",
+   "story_sources": 3,
    "score_norm": 56,
    "related_news": [
     {
      "source_id": "eu-tnw",
-     "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
-     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+     "title": "Apple CEO John Ternus says he uses Siri AI ‘many times a day’",
+     "url": "https://thenextweb.com/news/john-ternus-siri-ai-omr-podcast-apple-passive"
+    },
+    {
+     "source_id": "hn",
+     "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily",
+     "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label/"
     }
    ],
    "queries": [
-    "uk meta whatsapp orders"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_ycOFLbWDtA",
-     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
-     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nXVAaLWbdcY",
-     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
-     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:xHLTb5Cso2g",
-     "url": "https://www.youtube.com/watch?v=xHLTb5Cso2g",
-     "title": "UK Orders Meta: Rival AI Agents Stay on WhatsApp (For Now)",
-     "channel": "CREWLY",
-     "views": 0,
-     "age_hours": 0.8333333333333334,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:K9ormhTknWI",
-     "url": "https://www.youtube.com/watch?v=K9ormhTknWI",
-     "title": "UK orders Meta to keep rival AI agents on WhatsApp during probe",
-     "channel": "Silicon Machines Radio",
-     "views": 0,
-     "age_hours": 2,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ETlkj1NBDGE",
-     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
-     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
-     "channel": "Vaughan Ashe",
-     "views": 3,
-     "age_hours": 72,
-     "relevance": 0.63,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lRC-Suo19B8",
-     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
-     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
-     "channel": "The Thread in Focus",
-     "views": 1,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T08:43:08.299Z"
-  },
-  {
-   "first_seen": "2026-12-14T20:13:02.921Z",
-   "id": "40395263",
-   "ids": [
-    "40395263",
-    "40396005"
-   ],
-   "title": "OpenAI’s Skydive Lets ChatGPT Control a Mac by Voice",
-   "url": "https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-14 19:17:08",
-   "story_sources": 2,
-   "score_norm": 56,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI’s Skydive lets ChatGPT run your Mac by voice at human speed",
-     "url": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
-    }
-   ],
-   "queries": [
-    "OpenAI’s Skydive Lets ChatGPT Control",
-    "openai skydive lets chatgpt"
+    "Apple CEO John Ternus",
+    "apple ceo john ternus"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:Nhs6sTIxsb4",
-     "url": "https://www.youtube.com/watch?v=Nhs6sTIxsb4",
-     "title": "We Let OpenAI Skydive Control a Mac. It Cheated.",
-     "channel": "Alex Volkov from ThursdAI",
-     "views": 418,
-     "age_hours": 4,
-     "relevance": 0.57,
-     "velocity": 105
+     "id": "youtube:7mbi2VObQqg",
+     "url": "https://www.youtube.com/watch?v=7mbi2VObQqg",
+     "title": "Apple CEO John Ternus on Germany, AI, and racing his Porsche",
+     "channel": "OMR Podcast",
+     "views": 110065,
+     "age_hours": 48,
+     "relevance": 0.56,
+     "velocity": 2293
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:rwkaP2wOoiU",
-     "url": "https://www.youtube.com/shorts/rwkaP2wOoiU",
-     "title": "OpenAI's Skydive Lets ChatGPT Use Your Computer",
+     "id": "youtube:lcMNQT3h20c",
+     "url": "https://www.youtube.com/shorts/lcMNQT3h20c",
+     "title": "After 25 years at Apple: How John Ternus became CEO",
      "channel": "",
-     "views": 1400,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:AbISNIUPYdk",
-     "url": "https://www.youtube.com/shorts/AbISNIUPYdk",
-     "title": "OpenAI just announced Skydive: ChatGPT can now use your Mac for you while you talk.",
-     "channel": "",
-     "views": 1400,
+     "views": 920,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -1177,11 +328,23 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:Yd8UbQmWKSc",
-     "url": "https://www.youtube.com/shorts/Yd8UbQmWKSc",
-     "title": "OpenAI Skydive Explained: ChatGPT Can Now Control Your Computer!",
+     "id": "youtube:OXi0YJRwtj8",
+     "url": "https://www.youtube.com/shorts/OXi0YJRwtj8",
+     "title": "Apple's CEO Reveals How He Uses Siri AI",
      "channel": "",
-     "views": 910,
+     "views": 901,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:eodccCk_clE",
+     "url": "https://www.youtube.com/shorts/eodccCk_clE",
+     "title": "John Ternus talking about Apples approach to AI 🍏 #Apple #AI",
+     "channel": "",
+     "views": 494,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -1189,33 +352,33 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:IkhrB-iWamU",
-     "url": "https://www.youtube.com/shorts/IkhrB-iWamU",
-     "title": "OpenAI Skydive: ChatGPT Works Your Mac by Voice #Shorts",
+     "id": "youtube:TAvW7MALEEk",
+     "url": "https://www.youtube.com/shorts/TAvW7MALEEk",
+     "title": "What if you were Apple's CEO for a day?",
      "channel": "",
-     "views": 492,
+     "views": 99,
      "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 0.75,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:AxjkQxLMNXs",
-     "url": "https://www.youtube.com/shorts/AxjkQxLMNXs",
-     "title": "OpenAI rolls out Skydive computer control in ChatGPT for Mac #Shorts",
+     "id": "youtube:8L-R1jh33lI",
+     "url": "https://www.youtube.com/shorts/8L-R1jh33lI",
+     "title": "Apple CEO John Ternus denies the company is passive in AI development",
      "channel": "",
-     "views": 424,
+     "views": 8,
      "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 0.56,
      "velocity": null
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T08:43:15.242Z"
+   "searched_at": "2026-12-15T13:28:42.423Z"
   },
   {
    "first_seen": "2026-12-14T04:45:19.285Z",
@@ -1322,6 +485,220 @@
    "searched_at": "2026-12-14T10:50:32.673Z"
   },
   {
+   "first_seen": "2026-12-14T18:15:19.764Z",
+   "id": "40393679",
+   "ids": [
+    "40393679",
+    "40393896",
+    "40394398"
+   ],
+   "title": "Google Takes on Meta’s Muse With Gemini Agent",
+   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+   "source_id": "wired",
+   "published_ts": "2026-12-14 17:01:57",
+   "story_sources": 3,
+   "score_norm": 52,
+   "related_news": [
+    {
+     "source_id": "x-techcrunch",
+     "title": "Google’s new Gemini agent takes on Muse and Instinct",
+     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Google Gemini Agent",
+     "url": "https://twitter.com/GeminiApp/status/2132521556450701476"
+    }
+   ],
+   "queries": [
+    "Meta’s Muse With Gemini",
+    "google takes meta muse"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JhCsNy5Yst8",
+     "url": "https://www.youtube.com/watch?v=JhCsNy5Yst8",
+     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+     "channel": "CNBC Television",
+     "views": 29109,
+     "age_hours": 18,
+     "relevance": 0.67,
+     "velocity": 1617
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5RmYkUJlP_8",
+     "url": "https://www.youtube.com/watch?v=5RmYkUJlP_8",
+     "title": "Can Gemini Agent Beat Meta? | Why Google Is Taking On Muse With a Free AI Agent",
+     "channel": "Life × Create × AI (Shinano Matsumoto)",
+     "views": 1192,
+     "age_hours": 2,
+     "relevance": 0.83,
+     "velocity": 596
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:A6FVqJ8PlLY",
+     "url": "https://www.youtube.com/watch?v=A6FVqJ8PlLY",
+     "title": "Meta's Muse is a smash hit for free and the Gemini Agents arrive (AI News)",
+     "channel": "Territorio Software by Alejandro",
+     "views": 25598,
+     "age_hours": 72,
+     "relevance": 0.5,
+     "velocity": 356
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:4wMIdk9t5oA",
+     "url": "https://www.youtube.com/shorts/4wMIdk9t5oA",
+     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+     "channel": "",
+     "views": 3900,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1WBMEeNpeB4",
+     "url": "https://www.youtube.com/watch?v=1WBMEeNpeB4",
+     "title": "Best Personal AI Agent? 5 Compared (Duet, Dots, Grok Bot, Gemini, Muse)",
+     "channel": "Josh's DevBox",
+     "views": 858,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 36
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0WSiQ48zIEc",
+     "url": "https://www.youtube.com/watch?v=0WSiQ48zIEc",
+     "title": "Google Intelligent Eyewear vs. Meta Muse Charm: Which One Actually Saves Time?",
+     "channel": "Critical Engineer",
+     "views": 224,
+     "age_hours": 48,
+     "relevance": 0.5,
+     "velocity": 5
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-15T13:14:02.950Z"
+  },
+  {
+   "first_seen": "2026-12-15T13:28:34.640Z",
+   "id": "40409203",
+   "ids": [
+    "40409203",
+    "40408973"
+   ],
+   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+   "source_id": "eu-theregister",
+   "published_ts": "2026-12-15 12:45:00",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Dangerous AI incident could be weeks away, warns UK PM",
+     "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o"
+    }
+   ],
+   "queries": [
+    "UK PM",
+    "uk pm warns dangerous"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PgZaERsCoVk",
+     "url": "https://www.youtube.com/watch?v=PgZaERsCoVk",
+     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
+     "channel": "BBC News",
+     "views": 1245,
+     "age_hours": 0.4666666666666667,
+     "relevance": 0.75,
+     "velocity": 1245
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Iowe3rqfyhg",
+     "url": "https://www.youtube.com/watch?v=Iowe3rqfyhg",
+     "title": "UK PM Burnham warns world 'possibly weeks away' from 'dangerous incident' involving AI | AFP",
+     "channel": "AFP News Agency",
+     "views": 629,
+     "age_hours": 1,
+     "relevance": 0.62,
+     "velocity": 629
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MgEes0hqgr0",
+     "url": "https://www.youtube.com/watch?v=MgEes0hqgr0",
+     "title": "UK PM Says a Dangerous AI Incident Could Be Weeks Away",
+     "channel": "Gareth on Tech",
+     "views": 220,
+     "age_hours": 1,
+     "relevance": 1,
+     "velocity": 220
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8BHk1ZaqvIw",
+     "url": "https://www.youtube.com/shorts/8BHk1ZaqvIw",
+     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
+     "channel": "",
+     "views": 433,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sqMtfKegFiA",
+     "url": "https://www.youtube.com/watch?v=sqMtfKegFiA",
+     "title": "British PM Andy Burnham warns “we are potentially weeks away from a dangerous AI incident.”",
+     "channel": "Brut Africa",
+     "views": 8,
+     "age_hours": 0.8833333333333333,
+     "relevance": 0.58,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Eyk0yS1LhM",
+     "url": "https://www.youtube.com/watch?v=2Eyk0yS1LhM",
+     "title": "UK PM Warns Dangerous AI Incident Could Be Weeks Away, Urges Global Guardrails | VERTEX",
+     "channel": "VERTEX",
+     "views": 3,
+     "age_hours": 0.8166666666666667,
+     "relevance": 0.69,
+     "velocity": 3
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T13:28:49.644Z"
+  },
+  {
    "first_seen": "2026-12-14T22:50:19.585Z",
    "id": "40398360",
    "ids": [
@@ -1388,6 +765,348 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-15T04:53:35.867Z"
+  },
+  {
+   "first_seen": "2026-12-15T02:42:44.570Z",
+   "id": "40394851",
+   "ids": [
+    "40394851",
+    "40401269"
+   ],
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source_id": "theverge",
+   "published_ts": "2026-12-14 18:32:19",
+   "story_sources": 2,
+   "score_norm": 43,
+   "related_news": [
+    {
+     "source_id": "sea-lowyat",
+     "title": "Apple Expands Siri AI Capabilities With iOS and iPadOS 27.3 Update",
+     "url": "https://www.lowyat.net/2026/411589/apple-ios-ipados-27-3-siri-ai/"
+    }
+   ],
+   "queries": [
+    "apple 27.3 siri ios"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LxQJGOmjeLI",
+     "url": "https://www.youtube.com/watch?v=LxQJGOmjeLI",
+     "title": "iOS 27.3 is Out! - What's New?",
+     "channel": "zollotech",
+     "views": 205838,
+     "age_hours": 14,
+     "relevance": 0.67,
+     "velocity": 14703
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:CVfrK-pwRRc",
+     "url": "https://www.youtube.com/watch?v=CVfrK-pwRRc",
+     "title": "iOS 27.3 Released - What's New?",
+     "channel": "Brandon Butch",
+     "views": 164671,
+     "age_hours": 14,
+     "relevance": 0.67,
+     "velocity": 11762
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:i16pH8GmHVo",
+     "url": "https://www.youtube.com/watch?v=i16pH8GmHVo",
+     "title": "iOS 27.3 正式版來了！正體中文 Siri AI 到底有多強了？健康 App 大改版、Safari 、行事曆與 Apple Music 都有新功能 feat. MAGEASY",
+     "channel": "APPLEFANS蘋果迷",
+     "views": 170856,
+     "age_hours": 18,
+     "relevance": 0.71,
+     "velocity": 9492
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3vFmm4VW8Vs",
+     "url": "https://www.youtube.com/watch?v=3vFmm4VW8Vs",
+     "title": "How to use Siri AI in Vietnamese on iOS 27.3",
+     "channel": "Duy Luân Dễ Thương",
+     "views": 11457,
+     "age_hours": 4,
+     "relevance": 0.67,
+     "velocity": 2864
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:AVHgV9CRbkc",
+     "url": "https://www.youtube.com/watch?v=AVHgV9CRbkc",
+     "title": "iOS 27.3 - Apple Made it Right!",
+     "channel": "Brandon Butch",
+     "views": 132933,
+     "age_hours": 48,
+     "relevance": 0.6,
+     "velocity": 2769
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:_gFqeNYHP6E",
+     "url": "https://www.youtube.com/watch?v=_gFqeNYHP6E",
+     "title": "iOS 27.3: What’s New? Hands-On with Siri AI, iPhone Duo, and Apple Watch",
+     "channel": "iMoD Official",
+     "views": 15060,
+     "age_hours": 14,
+     "relevance": 0.71,
+     "velocity": 1076
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-15T08:43:04.877Z"
+  },
+  {
+   "first_seen": "2026-12-15T08:17:39.235Z",
+   "id": "40398620",
+   "ids": [
+    "40398620",
+    "40404664",
+    "40408605"
+   ],
+   "title": "Apple delays new smartwatch AI listening features",
+   "url": "https://www.siliconrepublic.com/business/apple-delays-controversial-smartwatch-ai-listening-features-siri-rewind-live-recap",
+   "source_id": "eu-siliconrepublic",
+   "published_ts": "2026-12-15 11:23:16",
+   "story_sources": 2,
+   "score_norm": 41,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"
+    }
+   ],
+   "queries": [
+    "apple watch delays ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YyXmI0PaZtw",
+     "url": "https://www.youtube.com/shorts/YyXmI0PaZtw",
+     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+     "channel": "",
+     "views": 3000,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jTXVJv3TI4A",
+     "url": "https://www.youtube.com/shorts/jTXVJv3TI4A",
+     "title": "Claude is now on Apple Watch",
+     "channel": "",
+     "views": 123,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8DeXo4Le3Ec",
+     "url": "https://www.youtube.com/shorts/8DeXo4Le3Ec",
+     "title": "Apple delays Siri Recap and Live Rewind on Apple Watch indefinitely",
+     "channel": "",
+     "views": 48,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6wSBHBx73zw",
+     "url": "https://www.youtube.com/shorts/6wSBHBx73zw",
+     "title": "Apple Delays Its Always-Listening Watch Features #Shorts",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wbm1nW7K5_s",
+     "url": "https://www.youtube.com/shorts/wbm1nW7K5_s",
+     "title": "Apple delays Apple Watch AI listening tools",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3vioz8WTD6s",
+     "url": "https://www.youtube.com/shorts/3vioz8WTD6s",
+     "title": "Claude Is on Your Apple Watch Now",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T08:17:44.013Z"
+  },
+  {
+   "first_seen": "2026-12-14T21:24:26.860Z",
+   "id": "40397055",
+   "ids": [
+    "40397055",
+    "40391961",
+    "40407599"
+   ],
+   "title": "DeepSeek updates V4.1 Flash, trained jointly on Nvidia and Huawei Ascend chips",
+   "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/",
+   "source_id": "cn-technode",
+   "published_ts": "2026-12-15 09:07:00",
+   "story_sources": 2,
+   "score_norm": 40,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "DeepSeek Says It Trained Flash on Huawei and Nvidia Chips",
+     "url": "https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips"
+    }
+   ],
+   "queries": [
+    "DeepSeek Says It Trained Flash",
+    "deepseek trained flash huawei"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Z2muoxNyEkM",
+     "url": "https://www.youtube.com/watch?v=Z2muoxNyEkM",
+     "title": "DeepSeek Trained V4.1 Flash on NVIDIA and Ascend 950DT GPUs. Here’s What Changed",
+     "channel": "Mr and Mrs Linux",
+     "views": 207,
+     "age_hours": 16,
+     "relevance": 0.67,
+     "velocity": 13
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oxNvPANTutg",
+     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
+     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
+     "channel": "",
+     "views": 158,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:AtWNYoJQqiY",
+     "url": "https://www.youtube.com/watch?v=AtWNYoJQqiY",
+     "title": "DeepSeek V4.1 Flash 1214: Inside Its Computer Use Jump and Huawei Ascend Training",
+     "channel": "Vaughan Ashe",
+     "views": 57,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:E1XkgF8VYMA",
+     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
+     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 93,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x78t8xZoi7A",
+     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
+     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
+     "channel": "",
+     "views": 74,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fe3PK2c4AMc",
+     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
+     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 43,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T09:50:50.244Z"
+  },
+  {
+   "first_seen": "2026-12-15T11:38:44.059Z",
+   "id": "40407627",
+   "ids": [
+    "40407627",
+    "40394291"
+   ],
+   "title": "NVIDIA picks up 14% stake in L&T’s AI compute arm",
+   "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-15 08:37:07",
+   "story_sources": 2,
+   "score_norm": 39,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+     "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/"
+    }
+   ],
+   "queries": [
+    "nvidia 14 picks up"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-15T11:38:48.286Z"
   },
   {
    "first_seen": "2026-12-14T09:19:12.989Z",
@@ -1494,6 +1213,63 @@
    "searched_at": "2026-12-14T21:37:01.281Z"
   },
   {
+   "first_seen": "2026-12-15T06:51:17.064Z",
+   "id": "40403761",
+   "ids": [
+    "40403761",
+    "40403798",
+    "40405665",
+    "40403664"
+   ],
+   "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+   "url": "https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-15 06:19:18",
+   "story_sources": 2,
+   "score_norm": 35,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    }
+   ],
+   "queries": [
+    "nvidia us-compliant china reportedly"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:U1KLOEd5dIw",
+     "url": "https://www.youtube.com/watch?v=U1KLOEd5dIw",
+     "title": "Why Nvidia Halted Rule-Compliant AI Chips to China",
+     "channel": "Digital Orbit Labs",
+     "views": 4,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3_9jkoBnWqE",
+     "url": "https://www.youtube.com/watch?v=3_9jkoBnWqE",
+     "title": "Nvidia Pauses China Shipments of AI Chips US Rules Allow, Reuters Reports #shorts",
+     "channel": "The Long Curve 4K",
+     "views": 0,
+     "age_hours": 0.21666666666666667,
+     "relevance": 0.63,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T13:14:06.466Z"
+  },
+  {
    "first_seen": "2026-12-14T10:28:33.172Z",
    "id": "40385415",
    "ids": [
@@ -1522,6 +1298,213 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-14T16:29:58.669Z"
+  },
+  {
+   "first_seen": "2026-12-15T03:43:09.593Z",
+   "id": "40401693",
+   "ids": [
+    "40401693",
+    "40393978"
+   ],
+   "title": "DeepSeek trains new AI model on Huawei, Nvidia chips",
+   "url": "https://www.techinasia.com/news/deepseek-trains-ai-model-huawei-nvidia-chips",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-15 00:15:00",
+   "story_sources": 2,
+   "score_norm": 33,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "DeepSeek trains its newest model on Huawei Ascend and Nvidia chips",
+     "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
+    }
+   ],
+   "queries": [
+    "deepseek huawei nvidia trains"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iERBaQBT8sI",
+     "url": "https://www.youtube.com/watch?v=iERBaQBT8sI",
+     "title": "Nvidia Halved, Huawei Tops 1T, Yet Warns: Why Can't 1M Chips Fill China's AI Compute Void?",
+     "channel": "明月三千里",
+     "views": 9861,
+     "age_hours": 24,
+     "relevance": 0.57,
+     "velocity": 411
+    },
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:pryCaGv8wuo",
+     "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
+     "title": "DeepSeek's New AI Is An Absolute Monster",
+     "channel": "@TwoMinutePapers",
+     "views": 194000,
+     "age_hours": 1131.3050891666667,
+     "relevance": 0.5,
+     "velocity": 171
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Z5xICE4KSKU",
+     "url": "https://www.youtube.com/watch?v=Z5xICE4KSKU",
+     "title": "Nvidia Chips Left Traces in DeepSeek and Alibaba",
+     "channel": "Silicon Valley Confidential",
+     "views": 254,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 11
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oxNvPANTutg",
+     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
+     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
+     "channel": "",
+     "views": 158,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:E1XkgF8VYMA",
+     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
+     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 93,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x78t8xZoi7A",
+     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
+     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
+     "channel": "",
+     "views": 74,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-15T09:50:43.152Z"
+  },
+  {
+   "first_seen": "2026-12-14T20:13:02.921Z",
+   "id": "40395263",
+   "ids": [
+    "40395263",
+    "40396005"
+   ],
+   "title": "OpenAI’s Skydive Lets ChatGPT Control a Mac by Voice",
+   "url": "https://thedefiant.io/frontier/ai/openai-s-skydive-lets-chatgpt-control-a-mac-by-voice",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-14 19:17:08",
+   "story_sources": 2,
+   "score_norm": 31,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI’s Skydive lets ChatGPT run your Mac by voice at human speed",
+     "url": "https://thenextweb.com/news/openai-skydive-chatgpt-mac-computer-use-voice"
+    }
+   ],
+   "queries": [
+    "OpenAI’s Skydive Lets ChatGPT Control",
+    "openai skydive lets chatgpt"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Nhs6sTIxsb4",
+     "url": "https://www.youtube.com/watch?v=Nhs6sTIxsb4",
+     "title": "We Let OpenAI Skydive Control a Mac. It Cheated.",
+     "channel": "Alex Volkov from ThursdAI",
+     "views": 418,
+     "age_hours": 4,
+     "relevance": 0.57,
+     "velocity": 105
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rwkaP2wOoiU",
+     "url": "https://www.youtube.com/shorts/rwkaP2wOoiU",
+     "title": "OpenAI's Skydive Lets ChatGPT Use Your Computer",
+     "channel": "",
+     "views": 1400,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AbISNIUPYdk",
+     "url": "https://www.youtube.com/shorts/AbISNIUPYdk",
+     "title": "OpenAI just announced Skydive: ChatGPT can now use your Mac for you while you talk.",
+     "channel": "",
+     "views": 1400,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Yd8UbQmWKSc",
+     "url": "https://www.youtube.com/shorts/Yd8UbQmWKSc",
+     "title": "OpenAI Skydive Explained: ChatGPT Can Now Control Your Computer!",
+     "channel": "",
+     "views": 910,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:IkhrB-iWamU",
+     "url": "https://www.youtube.com/shorts/IkhrB-iWamU",
+     "title": "OpenAI Skydive: ChatGPT Works Your Mac by Voice #Shorts",
+     "channel": "",
+     "views": 492,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:AxjkQxLMNXs",
+     "url": "https://www.youtube.com/shorts/AxjkQxLMNXs",
+     "title": "OpenAI rolls out Skydive computer control in ChatGPT for Mac #Shorts",
+     "channel": "",
+     "views": 424,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T08:43:15.242Z"
   }
  ]
 }
