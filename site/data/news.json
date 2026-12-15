@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T09:50:39.069Z",
+ "generated_at": "2026-12-15T11:38:44.059Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,27 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: deepseek huawei nvidia trains",
+   "source": "youtube: nvidia 14 picks up",
    "ok": true
   },
   {
-   "source": "tiktok: deepseek huawei nvidia trains",
-   "ok": true
-  },
-  {
-   "source": "youtube: DeepSeek Says It Trained Flash",
-   "ok": true
-  },
-  {
-   "source": "tiktok: DeepSeek Says It Trained Flash",
-   "ok": true
-  },
-  {
-   "source": "youtube: deepseek trained flash huawei",
-   "ok": true
-  },
-  {
-   "source": "tiktok: deepseek trained flash huawei",
+   "source": "tiktok: nvidia 14 picks up",
    "ok": true
   }
  ],
@@ -358,6 +342,141 @@
    "searched_at": "2026-12-15T08:43:04.877Z"
   },
   {
+   "first_seen": "2026-12-14T21:24:26.860Z",
+   "id": "40397055",
+   "ids": [
+    "40397055",
+    "40391961",
+    "40407599"
+   ],
+   "title": "DeepSeek updates V4.1 Flash, trained jointly on Nvidia and Huawei Ascend chips",
+   "url": "https://technode.com/2026/12/15/deepseek-updates-v4-1-flash-trained-jointly-on-nvidia-and-huawei-ascend-chips/",
+   "source_id": "cn-technode",
+   "published_ts": "2026-12-15 09:07:00",
+   "story_sources": 2,
+   "score_norm": 74,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "DeepSeek Says It Trained Flash on Huawei and Nvidia Chips",
+     "url": "https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips"
+    }
+   ],
+   "queries": [
+    "DeepSeek Says It Trained Flash",
+    "deepseek trained flash huawei"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Z2muoxNyEkM",
+     "url": "https://www.youtube.com/watch?v=Z2muoxNyEkM",
+     "title": "DeepSeek Trained V4.1 Flash on NVIDIA and Ascend 950DT GPUs. Here’s What Changed",
+     "channel": "Mr and Mrs Linux",
+     "views": 207,
+     "age_hours": 16,
+     "relevance": 0.67,
+     "velocity": 13
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oxNvPANTutg",
+     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
+     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
+     "channel": "",
+     "views": 158,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:AtWNYoJQqiY",
+     "url": "https://www.youtube.com/watch?v=AtWNYoJQqiY",
+     "title": "DeepSeek V4.1 Flash 1214: Inside Its Computer Use Jump and Huawei Ascend Training",
+     "channel": "Vaughan Ashe",
+     "views": 57,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:E1XkgF8VYMA",
+     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
+     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 93,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x78t8xZoi7A",
+     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
+     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
+     "channel": "",
+     "views": 74,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fe3PK2c4AMc",
+     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
+     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
+     "channel": "",
+     "views": 43,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T09:50:50.244Z"
+  },
+  {
+   "first_seen": "2026-12-15T11:38:44.059Z",
+   "id": "40407627",
+   "ids": [
+    "40407627",
+    "40394291"
+   ],
+   "title": "NVIDIA picks up 14% stake in L&T’s AI compute arm",
+   "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-15 08:37:07",
+   "story_sources": 2,
+   "score_norm": 72,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+     "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/"
+    }
+   ],
+   "queries": [
+    "nvidia 14 picks up"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-15T11:38:48.286Z"
+  },
+  {
    "first_seen": "2026-12-15T06:51:17.064Z",
    "id": "40403761",
    "ids": [
@@ -371,7 +490,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-15 06:19:18",
    "story_sources": 2,
-   "score_norm": 65,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "hn",
@@ -530,110 +649,6 @@
    "searched_at": "2026-12-15T09:50:43.152Z"
   },
   {
-   "first_seen": "2026-12-14T21:24:26.860Z",
-   "id": "40397055",
-   "ids": [
-    "40397055",
-    "40391961"
-   ],
-   "title": "DeepSeek Says It Trained Flash on Huawei and Nvidia Chips",
-   "url": "https://thedefiant.io/frontier/ai/deepseek-says-it-trained-flash-on-huawei-and-nvidia-chips",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-14 21:14:54",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "x-dailyai",
-     "title": "DeepSeek trained its new model partly on Huawei chips",
-     "url": "https://dailyai.com/2026/12/deepseek-v4-1-flash-1214-huawei-ascend-nvidia/"
-    }
-   ],
-   "queries": [
-    "DeepSeek Says It Trained Flash",
-    "deepseek trained flash huawei"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Z2muoxNyEkM",
-     "url": "https://www.youtube.com/watch?v=Z2muoxNyEkM",
-     "title": "DeepSeek Trained V4.1 Flash on NVIDIA and Ascend 950DT GPUs. Here’s What Changed",
-     "channel": "Mr and Mrs Linux",
-     "views": 207,
-     "age_hours": 16,
-     "relevance": 0.67,
-     "velocity": 13
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:oxNvPANTutg",
-     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
-     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
-     "channel": "",
-     "views": 158,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:AtWNYoJQqiY",
-     "url": "https://www.youtube.com/watch?v=AtWNYoJQqiY",
-     "title": "DeepSeek V4.1 Flash 1214: Inside Its Computer Use Jump and Huawei Ascend Training",
-     "channel": "Vaughan Ashe",
-     "views": 57,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:E1XkgF8VYMA",
-     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
-     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 93,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x78t8xZoi7A",
-     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
-     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
-     "channel": "",
-     "views": 74,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:fe3PK2c4AMc",
-     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
-     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 43,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T09:50:50.244Z"
-  },
-  {
    "first_seen": "2026-12-14T12:20:04.197Z",
    "id": "40386927",
    "ids": [
@@ -785,7 +800,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-14 22:56:21",
    "story_sources": 2,
-   "score_norm": 57,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "hn",
