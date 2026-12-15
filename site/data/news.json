@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T11:38:44.059Z",
+ "generated_at": "2026-12-15T13:13:55.312Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: nvidia 14 picks up",
+   "source": "youtube: Meta’s Muse With Gemini",
    "ok": true
   },
   {
-   "source": "tiktok: nvidia 14 picks up",
+   "source": "tiktok: Meta’s Muse With Gemini",
+   "ok": true
+  },
+  {
+   "source": "youtube: google takes meta muse",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google takes meta muse",
+   "ok": true
+  },
+  {
+   "source": "youtube: nvidia us-compliant china reportedly",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nvidia us-compliant china reportedly",
    "ok": true
   }
  ],
@@ -166,10 +182,22 @@
      "url": "https://www.youtube.com/watch?v=JhCsNy5Yst8",
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
      "channel": "CNBC Television",
-     "views": 18884,
-     "age_hours": 11,
+     "views": 29109,
+     "age_hours": 18,
      "relevance": 0.67,
-     "velocity": 1717
+     "velocity": 1617
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5RmYkUJlP_8",
+     "url": "https://www.youtube.com/watch?v=5RmYkUJlP_8",
+     "title": "Can Gemini Agent Beat Meta? | Why Google Is Taking On Muse With a Free AI Agent",
+     "channel": "Life × Create × AI (Shinano Matsumoto)",
+     "views": 1192,
+     "age_hours": 2,
+     "relevance": 0.83,
+     "velocity": 596
     },
     {
      "platform": "youtube",
@@ -178,10 +206,10 @@
      "url": "https://www.youtube.com/watch?v=A6FVqJ8PlLY",
      "title": "Meta's Muse is a smash hit for free and the Gemini Agents arrive (AI News)",
      "channel": "Territorio Software by Alejandro",
-     "views": 25343,
+     "views": 25598,
      "age_hours": 72,
      "relevance": 0.5,
-     "velocity": 352
+     "velocity": 356
     },
     {
      "platform": "youtube",
@@ -190,21 +218,9 @@
      "url": "https://www.youtube.com/shorts/4wMIdk9t5oA",
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
      "channel": "",
-     "views": 3100,
+     "views": 3900,
      "age_hours": null,
      "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kV6HN4G8VKI",
-     "url": "https://www.youtube.com/shorts/kV6HN4G8VKI",
-     "title": "Why Amazon BANNED Meta Muse!",
-     "channel": "",
-     "views": 2900,
-     "age_hours": null,
-     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -214,29 +230,29 @@
      "url": "https://www.youtube.com/watch?v=1WBMEeNpeB4",
      "title": "Best Personal AI Agent? 5 Compared (Duet, Dots, Grok Bot, Gemini, Muse)",
      "channel": "Josh's DevBox",
-     "views": 676,
+     "views": 858,
      "age_hours": 24,
      "relevance": 0.5,
-     "velocity": 28
+     "velocity": 36
     },
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Lyt-QOnorkI",
-     "url": "https://www.youtube.com/shorts/Lyt-QOnorkI",
-     "title": "Claude Duet vs Grok Bot vs Meta Muse vs Gemini Minis",
-     "channel": "",
-     "views": 214,
-     "age_hours": null,
+     "kind": "видео",
+     "id": "youtube:0WSiQ48zIEc",
+     "url": "https://www.youtube.com/watch?v=0WSiQ48zIEc",
+     "title": "Google Intelligent Eyewear vs. Meta Muse Charm: Which One Actually Saves Time?",
+     "channel": "Critical Engineer",
+     "views": 224,
+     "age_hours": 48,
      "relevance": 0.5,
-     "velocity": null
+     "velocity": 5
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T06:51:25.147Z"
+   "searched_at": "2026-12-15T13:14:02.950Z"
   },
   {
    "first_seen": "2026-12-15T02:42:44.570Z",
@@ -342,6 +358,110 @@
    "searched_at": "2026-12-15T08:43:04.877Z"
   },
   {
+   "first_seen": "2026-12-15T08:17:39.235Z",
+   "id": "40398620",
+   "ids": [
+    "40398620",
+    "40404664",
+    "40408605"
+   ],
+   "title": "Apple delays new smartwatch AI listening features",
+   "url": "https://www.siliconrepublic.com/business/apple-delays-controversial-smartwatch-ai-listening-features-siri-rewind-live-recap",
+   "source_id": "eu-siliconrepublic",
+   "published_ts": "2026-12-15 11:23:16",
+   "story_sources": 2,
+   "score_norm": 74,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"
+    }
+   ],
+   "queries": [
+    "apple watch delays ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YyXmI0PaZtw",
+     "url": "https://www.youtube.com/shorts/YyXmI0PaZtw",
+     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+     "channel": "",
+     "views": 3000,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jTXVJv3TI4A",
+     "url": "https://www.youtube.com/shorts/jTXVJv3TI4A",
+     "title": "Claude is now on Apple Watch",
+     "channel": "",
+     "views": 123,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8DeXo4Le3Ec",
+     "url": "https://www.youtube.com/shorts/8DeXo4Le3Ec",
+     "title": "Apple delays Siri Recap and Live Rewind on Apple Watch indefinitely",
+     "channel": "",
+     "views": 48,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:6wSBHBx73zw",
+     "url": "https://www.youtube.com/shorts/6wSBHBx73zw",
+     "title": "Apple Delays Its Always-Listening Watch Features #Shorts",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wbm1nW7K5_s",
+     "url": "https://www.youtube.com/shorts/wbm1nW7K5_s",
+     "title": "Apple delays Apple Watch AI listening tools",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3vioz8WTD6s",
+     "url": "https://www.youtube.com/shorts/3vioz8WTD6s",
+     "title": "Claude Is on Your Apple Watch Now",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T08:17:44.013Z"
+  },
+  {
    "first_seen": "2026-12-14T21:24:26.860Z",
    "id": "40397055",
    "ids": [
@@ -354,7 +474,7 @@
    "source_id": "cn-technode",
    "published_ts": "2026-12-15 09:07:00",
    "story_sources": 2,
-   "score_norm": 74,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -458,7 +578,7 @@
    "source_id": "in-medianama",
    "published_ts": "2026-12-15 08:37:07",
    "story_sources": 2,
-   "score_norm": 72,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "in-inc42",
@@ -490,7 +610,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-15 06:19:18",
    "story_sources": 2,
-   "score_norm": 64,
+   "score_norm": 63,
    "related_news": [
     {
      "source_id": "hn",
@@ -499,43 +619,31 @@
     }
    ],
    "queries": [
-    "nvidia china pauses shipments"
+    "nvidia us-compliant china reportedly"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:tcDs2EfYlwY",
-     "url": "https://www.youtube.com/watch?v=tcDs2EfYlwY",
-     "title": "Nvidia Pauses China AI Chip Shipments | $35 Billion Worth Of Orders Face Uncertainty",
-     "channel": "NewsX World",
-     "views": 2,
-     "age_hours": 0.3333333333333333,
-     "relevance": 0.71,
+     "id": "youtube:U1KLOEd5dIw",
+     "url": "https://www.youtube.com/watch?v=U1KLOEd5dIw",
+     "title": "Why Nvidia Halted Rule-Compliant AI Chips to China",
+     "channel": "Digital Orbit Labs",
+     "views": 4,
+     "age_hours": 2,
+     "relevance": 0.67,
      "velocity": 2
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:wufy4rrq4U0",
-     "url": "https://www.youtube.com/watch?v=wufy4rrq4U0",
-     "title": "Nvidia Stops Shipping Export-Compliant AI Chips to China #Shorts",
-     "channel": "Silicon Ledger Daily",
-     "views": 1,
-     "age_hours": 0.21666666666666667,
-     "relevance": 0.71,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:rd_G_f2KUcU",
-     "url": "https://www.youtube.com/watch?v=rd_G_f2KUcU",
-     "title": "Nvidia Just Hit Pause on China AI Chips 🚫🇨🇳",
-     "channel": "Neural Daily",
+     "id": "youtube:3_9jkoBnWqE",
+     "url": "https://www.youtube.com/watch?v=3_9jkoBnWqE",
+     "title": "Nvidia Pauses China Shipments of AI Chips US Rules Allow, Reuters Reports #shorts",
+     "channel": "The Long Curve 4K",
      "views": 0,
-     "age_hours": 0.35,
-     "relevance": 0.67,
+     "age_hours": 0.21666666666666667,
+     "relevance": 0.63,
      "velocity": null
     }
    ],
@@ -543,7 +651,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-15T06:51:28.710Z"
+   "searched_at": "2026-12-15T13:14:06.466Z"
   },
   {
    "first_seen": "2026-12-15T03:43:09.593Z",
@@ -557,7 +665,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-15 00:15:00",
    "story_sources": 2,
-   "score_norm": 60,
+   "score_norm": 59,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -789,109 +897,6 @@
    "searched_at": "2026-12-14T11:13:24.876Z"
   },
   {
-   "first_seen": "2026-12-15T08:17:39.235Z",
-   "id": "40398620",
-   "ids": [
-    "40398620",
-    "40404664"
-   ],
-   "title": "Apple delays Watch AI features that listen to conversations indefinitely",
-   "url": "https://thenextweb.com/news/apple-delays-siri-recap-live-rewind-watch-ai",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-14 22:56:21",
-   "story_sources": 2,
-   "score_norm": 56,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Apple Delays Controversial Watch AI Listening Features Indefinitely",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-14/apple-delays-controversial-watch-ai-listening-features-indefinitely"
-    }
-   ],
-   "queries": [
-    "apple watch delays ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YyXmI0PaZtw",
-     "url": "https://www.youtube.com/shorts/YyXmI0PaZtw",
-     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-     "channel": "",
-     "views": 3000,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:jTXVJv3TI4A",
-     "url": "https://www.youtube.com/shorts/jTXVJv3TI4A",
-     "title": "Claude is now on Apple Watch",
-     "channel": "",
-     "views": 123,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8DeXo4Le3Ec",
-     "url": "https://www.youtube.com/shorts/8DeXo4Le3Ec",
-     "title": "Apple delays Siri Recap and Live Rewind on Apple Watch indefinitely",
-     "channel": "",
-     "views": 48,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:6wSBHBx73zw",
-     "url": "https://www.youtube.com/shorts/6wSBHBx73zw",
-     "title": "Apple Delays Its Always-Listening Watch Features #Shorts",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wbm1nW7K5_s",
-     "url": "https://www.youtube.com/shorts/wbm1nW7K5_s",
-     "title": "Apple delays Apple Watch AI listening tools",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3vioz8WTD6s",
-     "url": "https://www.youtube.com/shorts/3vioz8WTD6s",
-     "title": "Claude Is on Your Apple Watch Now",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T08:17:44.013Z"
-  },
-  {
    "first_seen": "2026-12-14T20:13:02.921Z",
    "id": "40395263",
    "ids": [
@@ -1113,7 +1118,7 @@
    "source_id": "in-express-tech",
    "published_ts": "2026-12-15 04:06:12",
    "story_sources": 2,
-   "score_norm": 54,
+   "score_norm": 53,
    "related_news": [
     {
      "source_id": "hn",
