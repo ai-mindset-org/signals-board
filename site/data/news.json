@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T04:42:12.657Z",
+ "generated_at": "2026-12-15T04:53:27.034Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: DeepSeek-V4.1-Flash-1214 Adds Computer Use",
+   "ok": true
+  },
+  {
+   "source": "tiktok: DeepSeek-V4.1-Flash-1214 Adds Computer Use",
+   "ok": true
+  },
+  {
+   "source": "youtube: deepseek-v4.1-flash-1214 adds computer use",
+   "ok": true
+  },
+  {
+   "source": "tiktok: deepseek-v4.1-flash-1214 adds computer use",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -991,7 +1008,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-14 19:17:08",
    "story_sources": 2,
-   "score_norm": 57,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1219,7 +1236,7 @@
      "url": "https://www.youtube.com/shorts/uGOpqUDY6Go",
      "title": "DeepSeek-V4.1-Flash-1214: would you let an AI use your computer?",
      "channel": "",
-     "views": 68,
+     "views": 136,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1231,7 +1248,7 @@
      "url": "https://www.youtube.com/shorts/a4V68XuV7E8",
      "title": "DeepSeek V4.1 Flash 1214: parallel tool calls and better computer use, MIT weights",
      "channel": "",
-     "views": 29,
+     "views": 80,
      "age_hours": null,
      "relevance": 0.71,
      "velocity": null
@@ -1243,7 +1260,7 @@
      "url": "https://www.youtube.com/shorts/2BCN25xRp5I",
      "title": "DeepSeek can use your computer now",
      "channel": "",
-     "views": 22,
+     "views": 25,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1253,7 +1270,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-14T22:50:27.773Z"
+   "searched_at": "2026-12-15T04:53:35.867Z"
   },
   {
    "first_seen": "2026-12-14T09:19:12.989Z",
