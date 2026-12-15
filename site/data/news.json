@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T14:41:49.998Z",
+ "generated_at": "2026-12-15T14:51:39.316Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,40 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: UK Orders Meta",
+   "ok": true
+  },
+  {
+   "source": "tiktok: UK Orders Meta",
+   "ok": true
+  },
+  {
+   "source": "youtube: uk orders meta allow",
+   "ok": true
+  },
+  {
+   "source": "tiktok: uk orders meta allow",
+   "ok": true
+  },
+  {
+   "source": "youtube: nvidia amazon ft gives",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nvidia amazon ft gives",
+   "ok": true
+  },
+  {
+   "source": "youtube: apple 27.3 siri ios",
+   "ok": true
+  },
+  {
+   "source": "tiktok: apple 27.3 siri ios",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-14T20:38:11.313Z",
@@ -49,42 +82,43 @@
     }
    ],
    "queries": [
-    "uk meta whatsapp orders"
+    "UK Orders Meta",
+    "uk orders meta allow"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:_ycOFLbWDtA",
-     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
-     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
+     "id": "youtube:9YTBT6tpy5k",
+     "url": "https://www.youtube.com/shorts/9YTBT6tpy5k",
+     "title": "UK Orders Meta to Keep Rival AI Agents on WhatsApp",
      "channel": "",
-     "views": 11,
+     "views": 4,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.88,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:nXVAaLWbdcY",
-     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
-     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
+     "id": "youtube:3spPGYMUVY0",
+     "url": "https://www.youtube.com/shorts/3spPGYMUVY0",
+     "title": "UK regulator orders Meta to let rival AI agents use WhatsApp",
      "channel": "",
-     "views": 4,
+     "views": 3,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.88,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:xHLTb5Cso2g",
-     "url": "https://www.youtube.com/watch?v=xHLTb5Cso2g",
-     "title": "UK Orders Meta: Rival AI Agents Stay on WhatsApp (For Now)",
-     "channel": "CREWLY",
-     "views": 0,
-     "age_hours": 0.8333333333333334,
+     "kind": "shorts",
+     "id": "youtube:3jS2NGXYqd4",
+     "url": "https://www.youtube.com/shorts/3jS2NGXYqd4",
+     "title": "Meta Must Keep Rival AI Agents on WhatsApp, UK Rules #shorts",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
      "relevance": 0.75,
      "velocity": null
     },
@@ -95,10 +129,10 @@
      "url": "https://www.youtube.com/watch?v=K9ormhTknWI",
      "title": "UK orders Meta to keep rival AI agents on WhatsApp during probe",
      "channel": "Silicon Machines Radio",
-     "views": 0,
-     "age_hours": 2,
-     "relevance": 0.75,
-     "velocity": null
+     "views": 2,
+     "age_hours": 8,
+     "relevance": 0.88,
+     "velocity": 0
     },
     {
      "platform": "youtube",
@@ -109,27 +143,27 @@
      "channel": "Vaughan Ashe",
      "views": 3,
      "age_hours": 72,
-     "relevance": 0.63,
+     "relevance": 0.75,
      "velocity": 0
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:lRC-Suo19B8",
-     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
-     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
-     "channel": "The Thread in Focus",
-     "views": 1,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 0
+     "id": "youtube:JQddNYmjRqA",
+     "url": "https://www.youtube.com/watch?v=JQddNYmjRqA",
+     "title": "WhatsApp AI Agents: What Meta Can Charge Rivals Under the UK Order",
+     "channel": "Vaughan Ashe",
+     "views": 0,
+     "age_hours": 2,
+     "relevance": 0.63,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-15T08:43:08.299Z"
+   "searched_at": "2026-12-15T14:51:46.758Z"
   },
   {
    "first_seen": "2026-12-15T06:51:17.064Z",
@@ -731,6 +765,73 @@
    "searched_at": "2026-12-15T13:28:49.644Z"
   },
   {
+   "first_seen": "2026-12-15T14:51:39.316Z",
+   "id": "40408204",
+   "ids": [
+    "40408204",
+    "40410972"
+   ],
+   "title": "Nvidia gives Amazon up to a year to pay for AI chips, FT reports",
+   "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-15 11:12:53",
+   "story_sources": 2,
+   "score_norm": 39,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html"
+    }
+   ],
+   "queries": [
+    "nvidia amazon ft gives"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qnmyHfzsGaw",
+     "url": "https://www.youtube.com/watch?v=qnmyHfzsGaw",
+     "title": "Nvidia gives Amazon a year to pay; receivables hit about $63B",
+     "channel": "Silicon Machines Radio",
+     "views": 2,
+     "age_hours": 2,
+     "relevance": 0.63,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:w-hVU3pX5aM",
+     "url": "https://www.youtube.com/watch?v=w-hVU3pX5aM",
+     "title": "Nvidia gives Amazon 364 days to pay for AI chips, FT reports",
+     "channel": "Two Bells",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zPeghbh2dyg",
+     "url": "https://www.youtube.com/watch?v=zPeghbh2dyg",
+     "title": "$NVDA Gives Amazon 364 Days To Pay For AI Chips",
+     "channel": "1 OF 1 HAWK",
+     "views": 3,
+     "age_hours": 8,
+     "relevance": 0.63,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T14:51:50.344Z"
+  },
+  {
    "first_seen": "2026-12-15T02:42:44.570Z",
    "id": "40394851",
    "ids": [
@@ -742,7 +843,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-14 18:32:19",
    "story_sources": 2,
-   "score_norm": 38,
+   "score_norm": 39,
    "related_news": [
     {
      "source_id": "sea-lowyat",
@@ -761,10 +862,22 @@
      "url": "https://www.youtube.com/watch?v=LxQJGOmjeLI",
      "title": "iOS 27.3 is Out! - What's New?",
      "channel": "zollotech",
-     "views": 205838,
-     "age_hours": 14,
+     "views": 248018,
+     "age_hours": 20,
      "relevance": 0.67,
-     "velocity": 14703
+     "velocity": 12401
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iXUhyHqKZtw",
+     "url": "https://www.youtube.com/watch?v=iXUhyHqKZtw",
+     "title": "iOS 27.3 正式版｜兩年來最大更新，Siri AI 終於聽懂中文；Duo 掃臉解鎖被照片騙過｜彼得森",
+     "channel": "彼得森",
+     "views": 35874,
+     "age_hours": 3,
+     "relevance": 0.57,
+     "velocity": 11958
     },
     {
      "platform": "youtube",
@@ -773,10 +886,10 @@
      "url": "https://www.youtube.com/watch?v=CVfrK-pwRRc",
      "title": "iOS 27.3 Released - What's New?",
      "channel": "Brandon Butch",
-     "views": 164671,
-     "age_hours": 14,
+     "views": 216542,
+     "age_hours": 20,
      "relevance": 0.67,
-     "velocity": 11762
+     "velocity": 10827
     },
     {
      "platform": "youtube",
@@ -785,53 +898,41 @@
      "url": "https://www.youtube.com/watch?v=i16pH8GmHVo",
      "title": "iOS 27.3 正式版來了！正體中文 Siri AI 到底有多強了？健康 App 大改版、Safari 、行事曆與 Apple Music 都有新功能 feat. MAGEASY",
      "channel": "APPLEFANS蘋果迷",
-     "views": 170856,
-     "age_hours": 18,
+     "views": 233666,
+     "age_hours": 24,
      "relevance": 0.71,
-     "velocity": 9492
+     "velocity": 9736
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:3vFmm4VW8Vs",
-     "url": "https://www.youtube.com/watch?v=3vFmm4VW8Vs",
-     "title": "How to use Siri AI in Vietnamese on iOS 27.3",
-     "channel": "Duy Luân Dễ Thương",
-     "views": 11457,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 2864
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:AVHgV9CRbkc",
-     "url": "https://www.youtube.com/watch?v=AVHgV9CRbkc",
-     "title": "iOS 27.3 - Apple Made it Right!",
-     "channel": "Brandon Butch",
-     "views": 132933,
-     "age_hours": 48,
-     "relevance": 0.6,
-     "velocity": 2769
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:_gFqeNYHP6E",
-     "url": "https://www.youtube.com/watch?v=_gFqeNYHP6E",
-     "title": "iOS 27.3: What’s New? Hands-On with Siri AI, iPhone Duo, and Apple Watch",
-     "channel": "iMoD Official",
-     "views": 15060,
-     "age_hours": 14,
+     "id": "youtube:9iREuRLgsSw",
+     "url": "https://www.youtube.com/watch?v=9iREuRLgsSw",
+     "title": "12 Must-See Features in iOS 27.3 Update! Siri AI (Traditional Chinese), New Health App, StandBy M...",
+     "channel": "塔科女子 and Belkin台灣",
+     "views": 157355,
+     "age_hours": 24,
      "relevance": 0.71,
-     "velocity": 1076
+     "velocity": 6556
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Ul-U9UNQOuY",
+     "url": "https://www.youtube.com/watch?v=Ul-U9UNQOuY",
+     "title": "iOS 27.3 In-Depth Review: Massive Health App Upgrades! Siri AI & iPhone Duo Face Unlock Explained...",
+     "channel": "かじがや電器店",
+     "views": 11794,
+     "age_hours": 3,
+     "relevance": 0.57,
+     "velocity": 3931
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T08:43:04.877Z"
+   "searched_at": "2026-12-15T14:51:53.964Z"
   },
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -1323,7 +1424,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-15 00:15:00",
    "story_sources": 2,
-   "score_norm": 29,
+   "score_norm": 30,
    "related_news": [
     {
      "source_id": "eu-tnw",
