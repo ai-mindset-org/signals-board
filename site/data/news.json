@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T21:12:19.556Z",
+ "generated_at": "2026-12-15T21:26:14.239Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,33 +7,40 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: UK Orders Meta",
-   "ok": true
-  },
-  {
-   "source": "tiktok: UK Orders Meta",
-   "ok": true
-  },
-  {
-   "source": "youtube: uk orders meta allow",
-   "ok": true
-  },
-  {
-   "source": "tiktok: uk orders meta allow",
-   "ok": true
-  },
-  {
-   "source": "youtube: google gemini mac europe",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google gemini mac europe",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
+  {
+   "first_seen": "2026-12-15T19:37:43.161Z",
+   "id": "40417229",
+   "ids": [
+    "40417229",
+    "40410871",
+    "40418840"
+   ],
+   "title": "The New York Times reaches AI licensing deal with Google",
+   "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "source_id": "theverge",
+   "published_ts": "2026-12-15 21:09:49",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "New York Times signs expanded AI content deal with Google",
+     "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
+    }
+   ],
+   "queries": [
+    "York Times",
+    "york times google enters"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-15T19:37:51.060Z"
+  },
   {
    "first_seen": "2026-12-14T20:38:11.313Z",
    "id": "40396345",
@@ -51,7 +58,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-15 12:54:00",
    "story_sources": 5,
-   "score_norm": 100,
+   "score_norm": 99,
    "related_news": [
     {
      "source_id": "x-techcrunch",
@@ -167,29 +174,20 @@
     "40405665",
     "40403664",
     "40410640",
-    "40413079"
+    "40413079",
+    "40418758"
    ],
-   "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-   "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
-   "source_id": "eu-the-decoder",
-   "published_ts": "2026-12-15 12:10:55",
-   "story_sources": 4,
-   "score_norm": 74,
+   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+   "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+   "source_id": "crypto-decrypt",
+   "published_ts": "2026-12-15 20:26:28",
+   "story_sources": 2,
+   "score_norm": 68,
    "related_news": [
     {
-     "source_id": "eu-tnw",
-     "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
-     "url": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-     "url": "https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
-     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+     "source_id": "eu-the-decoder",
+     "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+     "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
     }
    ],
    "queries": [
@@ -379,7 +377,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-15 20:26:10",
    "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 62,
    "related_news": [
     {
      "source_id": "eu-the-decoder",
@@ -622,7 +620,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-15 17:31:38",
    "story_sources": 2,
-   "score_norm": 57,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -713,37 +711,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-15T17:50:31.284Z"
-  },
-  {
-   "first_seen": "2026-12-15T19:37:43.161Z",
-   "id": "40417229",
-   "ids": [
-    "40417229",
-    "40410871"
-   ],
-   "title": "New York Times enters AI content partnership with Google",
-   "url": "https://www.engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-15 19:30:36",
-   "story_sources": 2,
-   "score_norm": 56,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "New York Times signs expanded AI content deal with Google",
-     "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
-    }
-   ],
-   "queries": [
-    "York Times",
-    "york times google enters"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-15T19:37:51.060Z"
   },
   {
    "first_seen": "2026-12-14T04:45:19.285Z",
@@ -861,7 +828,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-15 14:03:55",
    "story_sources": 2,
-   "score_norm": 54,
+   "score_norm": 53,
    "related_news": [
     {
      "source_id": "eu-tnw",
