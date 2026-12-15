@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T16:32:15.351Z",
+ "generated_at": "2026-12-15T17:50:22.978Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Kling 4.5 Preview",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Kling 4.5 Preview",
+   "ok": true
+  },
+  {
+   "source": "youtube: kling 4.5 preview 45-second",
+   "ok": true
+  },
+  {
+   "source": "tiktok: kling 4.5 preview 45-second",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-14T20:38:11.313Z",
@@ -18,19 +35,25 @@
     "40401572",
     "40402272",
     "40409464",
-    "40410415"
+    "40410415",
+    "40415126"
    ],
    "title": "UK Orders Meta to Allow Rival AI Agents on WhatsApp",
    "url": "https://thedefiant.io/frontier/ai/uk-orders-meta-to-allow-rival-ai-agents-on-whatsapp",
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-15 12:54:00",
-   "story_sources": 6,
+   "story_sources": 7,
    "score_norm": 100,
    "related_news": [
     {
      "source_id": "x-techcrunch",
      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+    },
+    {
+     "source_id": "eu-techmonitor",
+     "title": "CMA orders Meta to allow rival AI agents on WhatsApp",
+     "url": "https://www.techmonitor.ai/news/cma-orders-meta-to-allow-rival-ai-agents-on-whatsapp"
     },
     {
      "source_id": "engadget",
@@ -41,11 +64,6 @@
      "source_id": "eu-tnw",
      "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
      "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
-    },
-    {
-     "source_id": "in-express-tech",
-     "title": "UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-     "url": "https://indianexpress.com/article/technology/tech-news-technology/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-11006095/"
     }
    ],
    "queries": [
@@ -131,75 +149,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-15T14:51:46.758Z"
-  },
-  {
-   "first_seen": "2026-12-15T06:51:17.064Z",
-   "id": "40403761",
-   "ids": [
-    "40403761",
-    "40403798",
-    "40405665",
-    "40403664",
-    "40410640",
-    "40413079"
-   ],
-   "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-   "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
-   "source_id": "eu-the-decoder",
-   "published_ts": "2026-12-15 12:10:55",
-   "story_sources": 4,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
-     "url": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments"
-    },
-    {
-     "source_id": "in-businessline",
-     "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-     "url": "https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
-     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-    }
-   ],
-   "queries": [
-    "nvidia us-compliant china reportedly"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:U1KLOEd5dIw",
-     "url": "https://www.youtube.com/watch?v=U1KLOEd5dIw",
-     "title": "Why Nvidia Halted Rule-Compliant AI Chips to China",
-     "channel": "Digital Orbit Labs",
-     "views": 4,
-     "age_hours": 2,
-     "relevance": 0.67,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3_9jkoBnWqE",
-     "url": "https://www.youtube.com/watch?v=3_9jkoBnWqE",
-     "title": "Nvidia Pauses China Shipments of AI Chips US Rules Allow, Reuters Reports #shorts",
-     "channel": "The Long Curve 4K",
-     "views": 0,
-     "age_hours": 0.21666666666666667,
-     "relevance": 0.63,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T13:14:06.466Z"
   },
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -342,6 +291,75 @@
    "searched_at": "2026-12-14T11:13:24.876Z"
   },
   {
+   "first_seen": "2026-12-15T06:51:17.064Z",
+   "id": "40403761",
+   "ids": [
+    "40403761",
+    "40403798",
+    "40405665",
+    "40403664",
+    "40410640",
+    "40413079"
+   ],
+   "title": "Nvidia halts shipments of four US-compliant AI chips to China",
+   "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-15 12:10:55",
+   "story_sources": 4,
+   "score_norm": 58,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
+     "url": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments"
+    },
+    {
+     "source_id": "in-businessline",
+     "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+     "url": "https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    }
+   ],
+   "queries": [
+    "nvidia us-compliant china reportedly"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:U1KLOEd5dIw",
+     "url": "https://www.youtube.com/watch?v=U1KLOEd5dIw",
+     "title": "Why Nvidia Halted Rule-Compliant AI Chips to China",
+     "channel": "Digital Orbit Labs",
+     "views": 4,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3_9jkoBnWqE",
+     "url": "https://www.youtube.com/watch?v=3_9jkoBnWqE",
+     "title": "Nvidia Pauses China Shipments of AI Chips US Rules Allow, Reuters Reports #shorts",
+     "channel": "The Long Curve 4K",
+     "views": 0,
+     "age_hours": 0.21666666666666667,
+     "relevance": 0.63,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T13:14:06.466Z"
+  },
+  {
    "first_seen": "2026-12-14T04:45:19.285Z",
    "id": "40375362",
    "ids": [
@@ -444,109 +462,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-14T10:50:32.673Z"
-  },
-  {
-   "first_seen": "2026-12-15T15:40:21.621Z",
-   "id": "40411856",
-   "ids": [
-    "40411856",
-    "40409651"
-   ],
-   "title": "Anthropic now runs about 8 AI agents for every employee",
-   "url": "https://dailyai.com/2026/12/anthropic-43000-ai-agents-5300-employees/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-15 14:03:55",
-   "story_sources": 2,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic now runs 43,000 AI agents at once, eight for every employee",
-     "url": "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees"
-    }
-   ],
-   "queries": [
-    "anthropic runs ai agents"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:7O3Or7cKQrg",
-     "url": "https://www.youtube.com/shorts/7O3Or7cKQrg",
-     "title": "Anthropic discovered a big problem with ai agents #aiagents #anthropic #ai #aiautomation #claude",
-     "channel": "",
-     "views": 84000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YN0MNael3kg",
-     "url": "https://www.youtube.com/watch?v=YN0MNael3kg",
-     "title": "Anthropic Engineer: Stop Building AI Agents. 1 Folder Replaced a Team",
-     "channel": "Gumirov Brothers",
-     "views": 7524,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 314
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:E-4eMhOksto",
-     "url": "https://www.youtube.com/watch?v=E-4eMhOksto",
-     "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
-     "channel": "@NateBJones",
-     "views": 29000,
-     "age_hours": 104.77209416666666,
-     "relevance": 0.5,
-     "velocity": 277
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QEbMkfpXfjM",
-     "url": "https://www.youtube.com/shorts/QEbMkfpXfjM",
-     "title": "Anthropic Engineers Say Stop Building AI Agents—Use Claude Skills Instead #AI #AITools #Claude",
-     "channel": "",
-     "views": 4200,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:gVwYqY19Z8M",
-     "url": "https://www.youtube.com/shorts/gVwYqY19Z8M",
-     "title": "Anthropic engineers favor Claude skills over AI agents #AI #Claude #AITools",
-     "channel": "",
-     "views": 3000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yvr881HHjDk",
-     "url": "https://www.youtube.com/shorts/yvr881HHjDk",
-     "title": "OpenAI and Anthropic Have Swarms of 10,000 AI Agents",
-     "channel": "",
-     "views": 2800,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T15:40:25.829Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
@@ -659,6 +574,110 @@
    "searched_at": "2026-12-15T13:14:02.950Z"
   },
   {
+   "first_seen": "2026-12-15T17:50:22.978Z",
+   "id": "40414967",
+   "ids": [
+    "40414967",
+    "40401688"
+   ],
+   "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+   "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-15 17:31:38",
+   "story_sources": 2,
+   "score_norm": 46,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "China’s Kling AI launches video model with 45-second clips",
+     "url": "https://www.techinasia.com/news/chinas-kling-ai-launches-video-model-45second-clips"
+    }
+   ],
+   "queries": [
+    "Kling 4.5 Preview",
+    "kling 4.5 preview 45-second"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9imgfa3yaM8",
+     "url": "https://www.youtube.com/watch?v=9imgfa3yaM8",
+     "title": "Kling 4.5. New Flagship Video Model. Kling AI ",
+     "channel": "Bun Cosmos",
+     "views": 12966,
+     "age_hours": 4,
+     "relevance": 0.67,
+     "velocity": 3242
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:xYfSYzJkx2A",
+     "url": "https://www.youtube.com/watch?v=xYfSYzJkx2A",
+     "title": "ACTION REDEFINED | Kling 4.5 Preview",
+     "channel": "Kling AI",
+     "views": 70074,
+     "age_hours": 24,
+     "relevance": 0.6,
+     "velocity": 2920
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-FIY1MrDv-Y",
+     "url": "https://www.youtube.com/watch?v=-FIY1MrDv-Y",
+     "title": "The City Has 45 Seconds | Kling 4.5 Preview",
+     "channel": "Kling AI",
+     "views": 21217,
+     "age_hours": 17,
+     "relevance": 0.5,
+     "velocity": 1248
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MNvcF_AUpfI",
+     "url": "https://www.youtube.com/watch?v=MNvcF_AUpfI",
+     "title": "Kling 4.5 vs HappyWan on Higgsfield! First 45-Second AI Video Showdown",
+     "channel": "JSFILMZ",
+     "views": 13643,
+     "age_hours": 20,
+     "relevance": 0.5,
+     "velocity": 682
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UyC0hwPHlQc",
+     "url": "https://www.youtube.com/watch?v=UyC0hwPHlQc",
+     "title": "How to Make AI Anime With Kling 4.5 on Higgsfield",
+     "channel": "LaptopDream",
+     "views": 6491,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 361
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7rgBOAX_PGU",
+     "url": "https://www.youtube.com/watch?v=7rgBOAX_PGU",
+     "title": "NEW KLING 4.5 IS AMAZING",
+     "channel": "Sebastian Kamph",
+     "views": 8227,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 343
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-15T17:50:31.284Z"
+  },
+  {
    "first_seen": "2026-12-14T22:50:19.585Z",
    "id": "40398360",
    "ids": [
@@ -727,278 +746,107 @@
    "searched_at": "2026-12-15T04:53:35.867Z"
   },
   {
-   "first_seen": "2026-12-15T13:28:34.640Z",
-   "id": "40409203",
+   "first_seen": "2026-12-15T15:40:21.621Z",
+   "id": "40411856",
    "ids": [
-    "40409203",
-    "40408973"
+    "40411856",
+    "40409651"
    ],
-   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
-   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
-   "source_id": "eu-theregister",
-   "published_ts": "2026-12-15 12:45:00",
+   "title": "Anthropic now runs about 8 AI agents for every employee",
+   "url": "https://dailyai.com/2026/12/anthropic-43000-ai-agents-5300-employees/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-15 14:03:55",
    "story_sources": 2,
-   "score_norm": 42,
+   "score_norm": 43,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "Dangerous AI incident could be weeks away, warns UK PM",
-     "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o"
+     "source_id": "eu-tnw",
+     "title": "Anthropic now runs 43,000 AI agents at once, eight for every employee",
+     "url": "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees"
     }
    ],
    "queries": [
-    "UK PM",
-    "uk pm warns dangerous"
+    "anthropic runs ai agents"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:PgZaERsCoVk",
-     "url": "https://www.youtube.com/watch?v=PgZaERsCoVk",
-     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
-     "channel": "BBC News",
-     "views": 1245,
-     "age_hours": 0.4666666666666667,
-     "relevance": 0.75,
-     "velocity": 1245
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Iowe3rqfyhg",
-     "url": "https://www.youtube.com/watch?v=Iowe3rqfyhg",
-     "title": "UK PM Burnham warns world 'possibly weeks away' from 'dangerous incident' involving AI | AFP",
-     "channel": "AFP News Agency",
-     "views": 629,
-     "age_hours": 1,
-     "relevance": 0.62,
-     "velocity": 629
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:MgEes0hqgr0",
-     "url": "https://www.youtube.com/watch?v=MgEes0hqgr0",
-     "title": "UK PM Says a Dangerous AI Incident Could Be Weeks Away",
-     "channel": "Gareth on Tech",
-     "views": 220,
-     "age_hours": 1,
-     "relevance": 1,
-     "velocity": 220
-    },
-    {
-     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:8BHk1ZaqvIw",
-     "url": "https://www.youtube.com/shorts/8BHk1ZaqvIw",
-     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
+     "id": "youtube:7O3Or7cKQrg",
+     "url": "https://www.youtube.com/shorts/7O3Or7cKQrg",
+     "title": "Anthropic discovered a big problem with ai agents #aiagents #anthropic #ai #aiautomation #claude",
      "channel": "",
-     "views": 433,
+     "views": 84000,
      "age_hours": null,
-     "relevance": 0.75,
+     "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:sqMtfKegFiA",
-     "url": "https://www.youtube.com/watch?v=sqMtfKegFiA",
-     "title": "British PM Andy Burnham warns “we are potentially weeks away from a dangerous AI incident.”",
-     "channel": "Brut Africa",
-     "views": 8,
-     "age_hours": 0.8833333333333333,
-     "relevance": 0.58,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Eyk0yS1LhM",
-     "url": "https://www.youtube.com/watch?v=2Eyk0yS1LhM",
-     "title": "UK PM Warns Dangerous AI Incident Could Be Weeks Away, Urges Global Guardrails | VERTEX",
-     "channel": "VERTEX",
-     "views": 3,
-     "age_hours": 0.8166666666666667,
-     "relevance": 0.69,
-     "velocity": 3
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T13:28:49.644Z"
-  },
-  {
-   "first_seen": "2026-12-15T14:51:39.316Z",
-   "id": "40408204",
-   "ids": [
-    "40408204",
-    "40410972"
-   ],
-   "title": "Nvidia gives Amazon up to a year to pay for AI chips, FT reports",
-   "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-15 11:12:53",
-   "story_sources": 2,
-   "score_norm": 40,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
-     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html"
-    }
-   ],
-   "queries": [
-    "nvidia amazon ft gives"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:qnmyHfzsGaw",
-     "url": "https://www.youtube.com/watch?v=qnmyHfzsGaw",
-     "title": "Nvidia gives Amazon a year to pay; receivables hit about $63B",
-     "channel": "Silicon Machines Radio",
-     "views": 2,
-     "age_hours": 2,
-     "relevance": 0.63,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:w-hVU3pX5aM",
-     "url": "https://www.youtube.com/watch?v=w-hVU3pX5aM",
-     "title": "Nvidia gives Amazon 364 days to pay for AI chips, FT reports",
-     "channel": "Two Bells",
-     "views": 1,
-     "age_hours": 1,
-     "relevance": 0.8,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zPeghbh2dyg",
-     "url": "https://www.youtube.com/watch?v=zPeghbh2dyg",
-     "title": "$NVDA Gives Amazon 364 Days To Pay For AI Chips",
-     "channel": "1 OF 1 HAWK",
-     "views": 3,
-     "age_hours": 8,
-     "relevance": 0.63,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T14:51:50.344Z"
-  },
-  {
-   "first_seen": "2026-12-15T02:42:44.570Z",
-   "id": "40394851",
-   "ids": [
-    "40394851",
-    "40401269"
-   ],
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "source_id": "theverge",
-   "published_ts": "2026-12-14 18:32:19",
-   "story_sources": 2,
-   "score_norm": 40,
-   "related_news": [
-    {
-     "source_id": "sea-lowyat",
-     "title": "Apple Expands Siri AI Capabilities With iOS and iPadOS 27.3 Update",
-     "url": "https://www.lowyat.net/2026/411589/apple-ios-ipados-27-3-siri-ai/"
-    }
-   ],
-   "queries": [
-    "apple 27.3 siri ios"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LxQJGOmjeLI",
-     "url": "https://www.youtube.com/watch?v=LxQJGOmjeLI",
-     "title": "iOS 27.3 is Out! - What's New?",
-     "channel": "zollotech",
-     "views": 248018,
-     "age_hours": 20,
-     "relevance": 0.67,
-     "velocity": 12401
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iXUhyHqKZtw",
-     "url": "https://www.youtube.com/watch?v=iXUhyHqKZtw",
-     "title": "iOS 27.3 正式版｜兩年來最大更新，Siri AI 終於聽懂中文；Duo 掃臉解鎖被照片騙過｜彼得森",
-     "channel": "彼得森",
-     "views": 35874,
-     "age_hours": 3,
-     "relevance": 0.57,
-     "velocity": 11958
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CVfrK-pwRRc",
-     "url": "https://www.youtube.com/watch?v=CVfrK-pwRRc",
-     "title": "iOS 27.3 Released - What's New?",
-     "channel": "Brandon Butch",
-     "views": 216542,
-     "age_hours": 20,
-     "relevance": 0.67,
-     "velocity": 10827
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:i16pH8GmHVo",
-     "url": "https://www.youtube.com/watch?v=i16pH8GmHVo",
-     "title": "iOS 27.3 正式版來了！正體中文 Siri AI 到底有多強了？健康 App 大改版、Safari 、行事曆與 Apple Music 都有新功能 feat. MAGEASY",
-     "channel": "APPLEFANS蘋果迷",
-     "views": 233666,
+     "id": "youtube:YN0MNael3kg",
+     "url": "https://www.youtube.com/watch?v=YN0MNael3kg",
+     "title": "Anthropic Engineer: Stop Building AI Agents. 1 Folder Replaced a Team",
+     "channel": "Gumirov Brothers",
+     "views": 7524,
      "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 9736
+     "relevance": 0.5,
+     "velocity": 314
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9iREuRLgsSw",
-     "url": "https://www.youtube.com/watch?v=9iREuRLgsSw",
-     "title": "12 Must-See Features in iOS 27.3 Update! Siri AI (Traditional Chinese), New Health App, StandBy M...",
-     "channel": "塔科女子 and Belkin台灣",
-     "views": 157355,
-     "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 6556
+     "kind": "с борда",
+     "id": "youtube:E-4eMhOksto",
+     "url": "https://www.youtube.com/watch?v=E-4eMhOksto",
+     "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
+     "channel": "@NateBJones",
+     "views": 29000,
+     "age_hours": 104.77209416666666,
+     "relevance": 0.5,
+     "velocity": 277
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Ul-U9UNQOuY",
-     "url": "https://www.youtube.com/watch?v=Ul-U9UNQOuY",
-     "title": "iOS 27.3 In-Depth Review: Massive Health App Upgrades! Siri AI & iPhone Duo Face Unlock Explained...",
-     "channel": "かじがや電器店",
-     "views": 11794,
-     "age_hours": 3,
-     "relevance": 0.57,
-     "velocity": 3931
+     "kind": "shorts",
+     "id": "youtube:QEbMkfpXfjM",
+     "url": "https://www.youtube.com/shorts/QEbMkfpXfjM",
+     "title": "Anthropic Engineers Say Stop Building AI Agents—Use Claude Skills Instead #AI #AITools #Claude",
+     "channel": "",
+     "views": 4200,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:gVwYqY19Z8M",
+     "url": "https://www.youtube.com/shorts/gVwYqY19Z8M",
+     "title": "Anthropic engineers favor Claude skills over AI agents #AI #Claude #AITools",
+     "channel": "",
+     "views": 3000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yvr881HHjDk",
+     "url": "https://www.youtube.com/shorts/yvr881HHjDk",
+     "title": "OpenAI and Anthropic Have Swarms of 10,000 AI Agents",
+     "channel": "",
+     "views": 2800,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T14:51:53.964Z"
+   "searched_at": "2026-12-15T15:40:25.829Z"
   },
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -1106,6 +954,110 @@
    "searched_at": "2026-12-15T13:28:42.423Z"
   },
   {
+   "first_seen": "2026-12-15T13:28:34.640Z",
+   "id": "40409203",
+   "ids": [
+    "40409203",
+    "40408973"
+   ],
+   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+   "source_id": "eu-theregister",
+   "published_ts": "2026-12-15 12:45:00",
+   "story_sources": 2,
+   "score_norm": 38,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Dangerous AI incident could be weeks away, warns UK PM",
+     "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o"
+    }
+   ],
+   "queries": [
+    "UK PM",
+    "uk pm warns dangerous"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PgZaERsCoVk",
+     "url": "https://www.youtube.com/watch?v=PgZaERsCoVk",
+     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
+     "channel": "BBC News",
+     "views": 1245,
+     "age_hours": 0.4666666666666667,
+     "relevance": 0.75,
+     "velocity": 1245
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Iowe3rqfyhg",
+     "url": "https://www.youtube.com/watch?v=Iowe3rqfyhg",
+     "title": "UK PM Burnham warns world 'possibly weeks away' from 'dangerous incident' involving AI | AFP",
+     "channel": "AFP News Agency",
+     "views": 629,
+     "age_hours": 1,
+     "relevance": 0.62,
+     "velocity": 629
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MgEes0hqgr0",
+     "url": "https://www.youtube.com/watch?v=MgEes0hqgr0",
+     "title": "UK PM Says a Dangerous AI Incident Could Be Weeks Away",
+     "channel": "Gareth on Tech",
+     "views": 220,
+     "age_hours": 1,
+     "relevance": 1,
+     "velocity": 220
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8BHk1ZaqvIw",
+     "url": "https://www.youtube.com/shorts/8BHk1ZaqvIw",
+     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
+     "channel": "",
+     "views": 433,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sqMtfKegFiA",
+     "url": "https://www.youtube.com/watch?v=sqMtfKegFiA",
+     "title": "British PM Andy Burnham warns “we are potentially weeks away from a dangerous AI incident.”",
+     "channel": "Brut Africa",
+     "views": 8,
+     "age_hours": 0.8833333333333333,
+     "relevance": 0.58,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Eyk0yS1LhM",
+     "url": "https://www.youtube.com/watch?v=2Eyk0yS1LhM",
+     "title": "UK PM Warns Dangerous AI Incident Could Be Weeks Away, Urges Global Guardrails | VERTEX",
+     "channel": "VERTEX",
+     "views": 3,
+     "age_hours": 0.8166666666666667,
+     "relevance": 0.69,
+     "velocity": 3
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T13:28:49.644Z"
+  },
+  {
    "first_seen": "2026-12-14T09:19:12.989Z",
    "id": "40384748",
    "ids": [
@@ -1210,6 +1162,236 @@
    "searched_at": "2026-12-14T21:37:01.281Z"
   },
   {
+   "first_seen": "2026-12-15T14:51:39.316Z",
+   "id": "40408204",
+   "ids": [
+    "40408204",
+    "40410972"
+   ],
+   "title": "Nvidia gives Amazon up to a year to pay for AI chips, FT reports",
+   "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-15 11:12:53",
+   "story_sources": 2,
+   "score_norm": 36,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia Gives Amazon Up to a Year to Pay for AI Chips, Report Says",
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-gives-amazon-pay-ai-065551225.html"
+    }
+   ],
+   "queries": [
+    "nvidia amazon ft gives"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qnmyHfzsGaw",
+     "url": "https://www.youtube.com/watch?v=qnmyHfzsGaw",
+     "title": "Nvidia gives Amazon a year to pay; receivables hit about $63B",
+     "channel": "Silicon Machines Radio",
+     "views": 2,
+     "age_hours": 2,
+     "relevance": 0.63,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:w-hVU3pX5aM",
+     "url": "https://www.youtube.com/watch?v=w-hVU3pX5aM",
+     "title": "Nvidia gives Amazon 364 days to pay for AI chips, FT reports",
+     "channel": "Two Bells",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.8,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zPeghbh2dyg",
+     "url": "https://www.youtube.com/watch?v=zPeghbh2dyg",
+     "title": "$NVDA Gives Amazon 364 Days To Pay For AI Chips",
+     "channel": "1 OF 1 HAWK",
+     "views": 3,
+     "age_hours": 8,
+     "relevance": 0.63,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T14:51:50.344Z"
+  },
+  {
+   "first_seen": "2026-12-15T02:42:44.570Z",
+   "id": "40394851",
+   "ids": [
+    "40394851",
+    "40401269"
+   ],
+   "title": "Apple’s iOS 27.3 update expands Siri AI",
+   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+   "source_id": "theverge",
+   "published_ts": "2026-12-14 18:32:19",
+   "story_sources": 2,
+   "score_norm": 36,
+   "related_news": [
+    {
+     "source_id": "sea-lowyat",
+     "title": "Apple Expands Siri AI Capabilities With iOS and iPadOS 27.3 Update",
+     "url": "https://www.lowyat.net/2026/411589/apple-ios-ipados-27-3-siri-ai/"
+    }
+   ],
+   "queries": [
+    "apple 27.3 siri ios"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LxQJGOmjeLI",
+     "url": "https://www.youtube.com/watch?v=LxQJGOmjeLI",
+     "title": "iOS 27.3 is Out! - What's New?",
+     "channel": "zollotech",
+     "views": 248018,
+     "age_hours": 20,
+     "relevance": 0.67,
+     "velocity": 12401
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iXUhyHqKZtw",
+     "url": "https://www.youtube.com/watch?v=iXUhyHqKZtw",
+     "title": "iOS 27.3 正式版｜兩年來最大更新，Siri AI 終於聽懂中文；Duo 掃臉解鎖被照片騙過｜彼得森",
+     "channel": "彼得森",
+     "views": 35874,
+     "age_hours": 3,
+     "relevance": 0.57,
+     "velocity": 11958
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:CVfrK-pwRRc",
+     "url": "https://www.youtube.com/watch?v=CVfrK-pwRRc",
+     "title": "iOS 27.3 Released - What's New?",
+     "channel": "Brandon Butch",
+     "views": 216542,
+     "age_hours": 20,
+     "relevance": 0.67,
+     "velocity": 10827
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:i16pH8GmHVo",
+     "url": "https://www.youtube.com/watch?v=i16pH8GmHVo",
+     "title": "iOS 27.3 正式版來了！正體中文 Siri AI 到底有多強了？健康 App 大改版、Safari 、行事曆與 Apple Music 都有新功能 feat. MAGEASY",
+     "channel": "APPLEFANS蘋果迷",
+     "views": 233666,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 9736
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9iREuRLgsSw",
+     "url": "https://www.youtube.com/watch?v=9iREuRLgsSw",
+     "title": "12 Must-See Features in iOS 27.3 Update! Siri AI (Traditional Chinese), New Health App, StandBy M...",
+     "channel": "塔科女子 and Belkin台灣",
+     "views": 157355,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 6556
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Ul-U9UNQOuY",
+     "url": "https://www.youtube.com/watch?v=Ul-U9UNQOuY",
+     "title": "iOS 27.3 In-Depth Review: Massive Health App Upgrades! Siri AI & iPhone Duo Face Unlock Explained...",
+     "channel": "かじがや電器店",
+     "views": 11794,
+     "age_hours": 3,
+     "relevance": 0.57,
+     "velocity": 3931
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-15T14:51:53.964Z"
+  },
+  {
+   "first_seen": "2026-12-15T11:38:44.059Z",
+   "id": "40407627",
+   "ids": [
+    "40407627",
+    "40394291"
+   ],
+   "title": "NVIDIA picks up 14% stake in L&T’s AI compute arm",
+   "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-15 08:37:07",
+   "story_sources": 2,
+   "score_norm": 35,
+   "related_news": [
+    {
+     "source_id": "in-inc42",
+     "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
+     "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/"
+    }
+   ],
+   "queries": [
+    "nvidia 14 picks up"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-15T11:38:48.286Z"
+  },
+  {
+   "first_seen": "2026-12-14T10:28:33.172Z",
+   "id": "40385415",
+   "ids": [
+    "40385415",
+    "40385040"
+   ],
+   "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
+   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-14 08:00:00",
+   "story_sources": 2,
+   "score_norm": 35,
+   "related_news": [
+    {
+     "source_id": "eu-siliconrepublic",
+     "title": "Cork spin-out PulpoSemi raises $10.5m to cut AI chip power losses",
+     "url": "https://www.siliconrepublic.com/start-ups/cork-spin-out-pulposemi-raises-10-5m-to-cut-ai-chip-power-losses"
+    }
+   ],
+   "queries": [
+    "pulposemi 10.5m 50 raises"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-14T16:29:58.669Z"
+  },
+  {
    "first_seen": "2026-12-15T15:40:21.621Z",
    "id": "40412039",
    "ids": [
@@ -1221,7 +1403,7 @@
    "source_id": "sea-yugatech",
    "published_ts": "2026-12-15 14:07:31",
    "story_sources": 2,
-   "score_norm": 36,
+   "score_norm": 32,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -1325,7 +1507,7 @@
    "source_id": "eu-siliconrepublic",
    "published_ts": "2026-12-15 11:23:16",
    "story_sources": 2,
-   "score_norm": 36,
+   "score_norm": 32,
    "related_news": [
     {
      "source_id": "hn",
@@ -1429,7 +1611,7 @@
    "source_id": "cn-technode",
    "published_ts": "2026-12-15 09:07:00",
    "story_sources": 2,
-   "score_norm": 36,
+   "score_norm": 32,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -1520,66 +1702,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-15T16:15:15.992Z"
-  },
-  {
-   "first_seen": "2026-12-15T11:38:44.059Z",
-   "id": "40407627",
-   "ids": [
-    "40407627",
-    "40394291"
-   ],
-   "title": "NVIDIA picks up 14% stake in L&T’s AI compute arm",
-   "url": "https://www.medianama.com/2026/12/223-nvidia-14-stake-lt-ai-compute-arm/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-15 08:37:07",
-   "story_sources": 2,
-   "score_norm": 35,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "NVIDIA To Pick Up 14% Stake In L&T’s AI Infra Arm For ₹219 Cr",
-     "url": "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/"
-    }
-   ],
-   "queries": [
-    "nvidia 14 picks up"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-15T11:38:48.286Z"
-  },
-  {
-   "first_seen": "2026-12-14T10:28:33.172Z",
-   "id": "40385415",
-   "ids": [
-    "40385415",
-    "40385040"
-   ],
-   "title": "PulpoSemi raises $10.5M to cut power-delivery losses in AI data centres by over 50%",
-   "url": "https://tech.eu/2026/12/14/pulposemi-raises-105m-to-cut-power-delivery-losses-in-ai-data-centres-by-over-50/",
-   "source_id": "eu-tech-eu",
-   "published_ts": "2026-12-14 08:00:00",
-   "story_sources": 2,
-   "score_norm": 35,
-   "related_news": [
-    {
-     "source_id": "eu-siliconrepublic",
-     "title": "Cork spin-out PulpoSemi raises $10.5m to cut AI chip power losses",
-     "url": "https://www.siliconrepublic.com/start-ups/cork-spin-out-pulposemi-raises-10-5m-to-cut-ai-chip-power-losses"
-    }
-   ],
-   "queries": [
-    "pulposemi 10.5m 50 raises"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-14T16:29:58.669Z"
   },
   {
    "first_seen": "2026-12-15T03:43:09.593Z",
