@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T13:13:55.312Z",
+ "generated_at": "2026-12-15T13:28:34.640Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,27 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: Meta’s Muse With Gemini",
+   "source": "youtube: Apple CEO John Ternus",
    "ok": true
   },
   {
-   "source": "tiktok: Meta’s Muse With Gemini",
+   "source": "tiktok: Apple CEO John Ternus",
    "ok": true
   },
   {
-   "source": "youtube: google takes meta muse",
+   "source": "youtube: apple ceo john ternus",
    "ok": true
   },
   {
-   "source": "tiktok: google takes meta muse",
+   "source": "tiktok: apple ceo john ternus",
    "ok": true
   },
   {
-   "source": "youtube: nvidia us-compliant china reportedly",
+   "source": "youtube: UK PM",
    "ok": true
   },
   {
-   "source": "tiktok: nvidia us-compliant china reportedly",
+   "source": "tiktok: UK PM",
+   "ok": true
+  },
+  {
+   "source": "youtube: uk pm warns dangerous",
+   "ok": true
+  },
+  {
+   "source": "tiktok: uk pm warns dangerous",
    "ok": true
   }
  ],
@@ -72,10 +80,10 @@
      "url": "https://www.youtube.com/watch?v=7mbi2VObQqg",
      "title": "Apple CEO John Ternus on Germany, AI, and racing his Porsche",
      "channel": "OMR Podcast",
-     "views": 103025,
-     "age_hours": 24,
+     "views": 110065,
+     "age_hours": 48,
      "relevance": 0.56,
-     "velocity": 4293
+     "velocity": 2293
     },
     {
      "platform": "youtube",
@@ -84,7 +92,7 @@
      "url": "https://www.youtube.com/shorts/lcMNQT3h20c",
      "title": "After 25 years at Apple: How John Ternus became CEO",
      "channel": "",
-     "views": 863,
+     "views": 920,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -96,7 +104,7 @@
      "url": "https://www.youtube.com/shorts/OXi0YJRwtj8",
      "title": "Apple's CEO Reveals How He Uses Siri AI",
      "channel": "",
-     "views": 793,
+     "views": 901,
      "age_hours": null,
      "relevance": 0.86,
      "velocity": null
@@ -108,9 +116,21 @@
      "url": "https://www.youtube.com/shorts/eodccCk_clE",
      "title": "John Ternus talking about Apples approach to AI 🍏 #Apple #AI",
      "channel": "",
-     "views": 478,
+     "views": 494,
      "age_hours": null,
      "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:TAvW7MALEEk",
+     "url": "https://www.youtube.com/shorts/TAvW7MALEEk",
+     "title": "What if you were Apple's CEO for a day?",
+     "channel": "",
+     "views": 99,
+     "age_hours": null,
+     "relevance": 0.75,
      "velocity": null
     },
     {
@@ -120,21 +140,9 @@
      "url": "https://www.youtube.com/shorts/8L-R1jh33lI",
      "title": "Apple CEO John Ternus denies the company is passive in AI development",
      "channel": "",
-     "views": 6,
+     "views": 8,
      "age_hours": null,
      "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:BAiM8RcyIHY",
-     "url": "https://www.youtube.com/shorts/BAiM8RcyIHY",
-     "title": "Apple Nears $5 Trillion as CEO John Ternus Accelerates Siri AI! #shorts",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.6,
      "velocity": null
     }
    ],
@@ -142,7 +150,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T07:15:49.514Z"
+   "searched_at": "2026-12-15T13:28:42.423Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
@@ -253,6 +261,110 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-15T13:14:02.950Z"
+  },
+  {
+   "first_seen": "2026-12-15T13:28:34.640Z",
+   "id": "40409203",
+   "ids": [
+    "40409203",
+    "40408973"
+   ],
+   "title": "UK PM warns dangerous AI incident could be weeks away, still wants tech in every public service",
+   "url": "https://www.theregister.com/public-sector/2026/12/15/uk-pm-warns-dangerous-ai-incident-could-be-weeks-away-still-wants-tech-in-every-public-service/5316631",
+   "source_id": "eu-theregister",
+   "published_ts": "2026-12-15 12:45:00",
+   "story_sources": 2,
+   "score_norm": 86,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Dangerous AI incident could be weeks away, warns UK PM",
+     "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o"
+    }
+   ],
+   "queries": [
+    "UK PM",
+    "uk pm warns dangerous"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PgZaERsCoVk",
+     "url": "https://www.youtube.com/watch?v=PgZaERsCoVk",
+     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
+     "channel": "BBC News",
+     "views": 1245,
+     "age_hours": 0.4666666666666667,
+     "relevance": 0.75,
+     "velocity": 1245
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Iowe3rqfyhg",
+     "url": "https://www.youtube.com/watch?v=Iowe3rqfyhg",
+     "title": "UK PM Burnham warns world 'possibly weeks away' from 'dangerous incident' involving AI | AFP",
+     "channel": "AFP News Agency",
+     "views": 629,
+     "age_hours": 1,
+     "relevance": 0.62,
+     "velocity": 629
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MgEes0hqgr0",
+     "url": "https://www.youtube.com/watch?v=MgEes0hqgr0",
+     "title": "UK PM Says a Dangerous AI Incident Could Be Weeks Away",
+     "channel": "Gareth on Tech",
+     "views": 220,
+     "age_hours": 1,
+     "relevance": 1,
+     "velocity": 220
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8BHk1ZaqvIw",
+     "url": "https://www.youtube.com/shorts/8BHk1ZaqvIw",
+     "title": "Dangerous AI incident could be weeks away, UK PM Andy Burnham warns. #BBCNews",
+     "channel": "",
+     "views": 433,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sqMtfKegFiA",
+     "url": "https://www.youtube.com/watch?v=sqMtfKegFiA",
+     "title": "British PM Andy Burnham warns “we are potentially weeks away from a dangerous AI incident.”",
+     "channel": "Brut Africa",
+     "views": 8,
+     "age_hours": 0.8833333333333333,
+     "relevance": 0.58,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Eyk0yS1LhM",
+     "url": "https://www.youtube.com/watch?v=2Eyk0yS1LhM",
+     "title": "UK PM Warns Dangerous AI Incident Could Be Weeks Away, Urges Global Guardrails | VERTEX",
+     "channel": "VERTEX",
+     "views": 3,
+     "age_hours": 0.8166666666666667,
+     "relevance": 0.69,
+     "velocity": 3
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T13:28:49.644Z"
   },
   {
    "first_seen": "2026-12-15T02:42:44.570Z",
@@ -370,7 +482,7 @@
    "source_id": "eu-siliconrepublic",
    "published_ts": "2026-12-15 11:23:16",
    "story_sources": 2,
-   "score_norm": 74,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "hn",
@@ -897,6 +1009,111 @@
    "searched_at": "2026-12-14T11:13:24.876Z"
   },
   {
+   "first_seen": "2026-12-14T20:38:11.313Z",
+   "id": "40396345",
+   "ids": [
+    "40396345",
+    "40396122",
+    "40401572",
+    "40402272"
+   ],
+   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "source_id": "engadget",
+   "published_ts": "2026-12-15 02:44:35",
+   "story_sources": 2,
+   "score_norm": 56,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+    }
+   ],
+   "queries": [
+    "uk meta whatsapp orders"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_ycOFLbWDtA",
+     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
+     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
+     "channel": "",
+     "views": 11,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nXVAaLWbdcY",
+     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
+     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:xHLTb5Cso2g",
+     "url": "https://www.youtube.com/watch?v=xHLTb5Cso2g",
+     "title": "UK Orders Meta: Rival AI Agents Stay on WhatsApp (For Now)",
+     "channel": "CREWLY",
+     "views": 0,
+     "age_hours": 0.8333333333333334,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:K9ormhTknWI",
+     "url": "https://www.youtube.com/watch?v=K9ormhTknWI",
+     "title": "UK orders Meta to keep rival AI agents on WhatsApp during probe",
+     "channel": "Silicon Machines Radio",
+     "views": 0,
+     "age_hours": 2,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ETlkj1NBDGE",
+     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
+     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
+     "channel": "Vaughan Ashe",
+     "views": 3,
+     "age_hours": 72,
+     "relevance": 0.63,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lRC-Suo19B8",
+     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
+     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
+     "channel": "The Thread in Focus",
+     "views": 1,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T08:43:08.299Z"
+  },
+  {
    "first_seen": "2026-12-14T20:13:02.921Z",
    "id": "40395263",
    "ids": [
@@ -1103,111 +1320,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-14T10:50:32.673Z"
-  },
-  {
-   "first_seen": "2026-12-14T20:38:11.313Z",
-   "id": "40396345",
-   "ids": [
-    "40396345",
-    "40396122",
-    "40401572",
-    "40402272"
-   ],
-   "title": "UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-   "url": "https://indianexpress.com/article/technology/tech-news-technology/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-11006095/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-15 04:06:12",
-   "story_sources": 2,
-   "score_norm": 53,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
-     "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
-    }
-   ],
-   "queries": [
-    "uk meta whatsapp orders"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_ycOFLbWDtA",
-     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
-     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nXVAaLWbdcY",
-     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
-     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:xHLTb5Cso2g",
-     "url": "https://www.youtube.com/watch?v=xHLTb5Cso2g",
-     "title": "UK Orders Meta: Rival AI Agents Stay on WhatsApp (For Now)",
-     "channel": "CREWLY",
-     "views": 0,
-     "age_hours": 0.8333333333333334,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:K9ormhTknWI",
-     "url": "https://www.youtube.com/watch?v=K9ormhTknWI",
-     "title": "UK orders Meta to keep rival AI agents on WhatsApp during probe",
-     "channel": "Silicon Machines Radio",
-     "views": 0,
-     "age_hours": 2,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ETlkj1NBDGE",
-     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
-     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
-     "channel": "Vaughan Ashe",
-     "views": 3,
-     "age_hours": 72,
-     "relevance": 0.63,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lRC-Suo19B8",
-     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
-     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
-     "channel": "The Thread in Focus",
-     "views": 1,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T08:43:08.299Z"
   },
   {
    "first_seen": "2026-12-14T22:50:19.585Z",
