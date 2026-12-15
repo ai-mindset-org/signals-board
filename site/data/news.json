@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T08:43:00.551Z",
+ "generated_at": "2026-12-15T09:50:39.069Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,35 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: apple 27.3 siri ios",
+   "source": "youtube: deepseek huawei nvidia trains",
    "ok": true
   },
   {
-   "source": "tiktok: apple 27.3 siri ios",
+   "source": "tiktok: deepseek huawei nvidia trains",
    "ok": true
   },
   {
-   "source": "youtube: uk meta whatsapp orders",
+   "source": "youtube: DeepSeek Says It Trained Flash",
    "ok": true
   },
   {
-   "source": "tiktok: uk meta whatsapp orders",
+   "source": "tiktok: DeepSeek Says It Trained Flash",
    "ok": true
   },
   {
-   "source": "youtube: OpenAI’s Skydive Lets ChatGPT Control",
+   "source": "youtube: deepseek trained flash huawei",
    "ok": true
   },
   {
-   "source": "tiktok: OpenAI’s Skydive Lets ChatGPT Control",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai skydive lets chatgpt",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai skydive lets chatgpt",
+   "source": "tiktok: deepseek trained flash huawei",
    "ok": true
   }
  ],
@@ -165,7 +157,7 @@
    "source_id": "wired",
    "published_ts": "2026-12-14 17:01:57",
    "story_sources": 3,
-   "score_norm": 92,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "x-techcrunch",
@@ -261,73 +253,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-15T06:51:25.147Z"
-  },
-  {
-   "first_seen": "2026-12-15T06:51:17.064Z",
-   "id": "40403761",
-   "ids": [
-    "40403761",
-    "40403798"
-   ],
-   "title": "Nvidia pauses China shipments of export-compliant AI chips",
-   "url": "https://www.techinasia.com/news/nvidia-pauses-china-shipments-exportcompliant-ai-chips",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-15 06:01:30",
-   "story_sources": 2,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
-     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
-    }
-   ],
-   "queries": [
-    "nvidia china pauses shipments"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tcDs2EfYlwY",
-     "url": "https://www.youtube.com/watch?v=tcDs2EfYlwY",
-     "title": "Nvidia Pauses China AI Chip Shipments | $35 Billion Worth Of Orders Face Uncertainty",
-     "channel": "NewsX World",
-     "views": 2,
-     "age_hours": 0.3333333333333333,
-     "relevance": 0.71,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:wufy4rrq4U0",
-     "url": "https://www.youtube.com/watch?v=wufy4rrq4U0",
-     "title": "Nvidia Stops Shipping Export-Compliant AI Chips to China #Shorts",
-     "channel": "Silicon Ledger Daily",
-     "views": 1,
-     "age_hours": 0.21666666666666667,
-     "relevance": 0.71,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:rd_G_f2KUcU",
-     "url": "https://www.youtube.com/watch?v=rd_G_f2KUcU",
-     "title": "Nvidia Just Hit Pause on China AI Chips 🚫🇨🇳",
-     "channel": "Neural Daily",
-     "views": 0,
-     "age_hours": 0.35,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T06:51:28.710Z"
   },
   {
    "first_seen": "2026-12-15T02:42:44.570Z",
@@ -433,99 +358,65 @@
    "searched_at": "2026-12-15T08:43:04.877Z"
   },
   {
-   "first_seen": "2026-12-12T10:23:55.786Z",
-   "id": "40358632",
+   "first_seen": "2026-12-15T06:51:17.064Z",
+   "id": "40403761",
    "ids": [
-    "40358632",
-    "40356226"
+    "40403761",
+    "40403798",
+    "40405665",
+    "40403664"
    ],
-   "title": "OpenAI misses product revenue goal by 42%",
-   "url": "https://www.thehindubusinessline.com/info-tech/openai-misses-product-revenue-goal-by-42/article71807155.ece",
+   "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+   "url": "https://www.thehindubusinessline.com/info-tech/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say/article71816636.ece",
    "source_id": "in-businessline",
-   "published_ts": "2026-12-12 09:43:58",
+   "published_ts": "2026-12-15 06:19:18",
    "story_sources": 2,
-   "score_norm": 75,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "OpenAI Misses Product Revenue Goal by 42%, Report Says",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says"
+     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
     }
    ],
    "queries": [
-    "openai 42 misses product"
+    "nvidia china pauses shipments"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zbv1yFVeFDM",
-     "url": "https://www.youtube.com/shorts/zbv1yFVeFDM",
-     "title": "OpenAI Misses Sales Goal by 42%, SpaceX $50B AI Campus & Midjourney V9 | AI News Part 2",
-     "channel": "",
-     "views": 651,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:0q5W0AyRU1I",
-     "url": "https://www.youtube.com/shorts/0q5W0AyRU1I",
-     "title": "OpenAI Misses Q4 Target By 42% 📉 #shorts",
-     "channel": "",
-     "views": 94,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:tcDs2EfYlwY",
+     "url": "https://www.youtube.com/watch?v=tcDs2EfYlwY",
+     "title": "Nvidia Pauses China AI Chip Shipments | $35 Billion Worth Of Orders Face Uncertainty",
+     "channel": "NewsX World",
+     "views": 2,
+     "age_hours": 0.3333333333333333,
+     "relevance": 0.71,
+     "velocity": 2
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:nBIV41JXTU4",
-     "url": "https://www.youtube.com/watch?v=nBIV41JXTU4",
-     "title": "OpenAI reportedly misses enterprise sales target by 42%",
-     "channel": "Silicon Machines Radio",
-     "views": 3,
-     "age_hours": 5,
-     "relevance": 0.5,
+     "id": "youtube:wufy4rrq4U0",
+     "url": "https://www.youtube.com/watch?v=wufy4rrq4U0",
+     "title": "Nvidia Stops Shipping Export-Compliant AI Chips to China #Shorts",
+     "channel": "Silicon Ledger Daily",
+     "views": 1,
+     "age_hours": 0.21666666666666667,
+     "relevance": 0.71,
      "velocity": 1
     },
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZDNapX3eSjY",
-     "url": "https://www.youtube.com/shorts/ZDNapX3eSjY",
-     "title": "OpenAI Just Missed Its Target by 42%",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dsx9wKCocWw",
-     "url": "https://www.youtube.com/shorts/dsx9wKCocWw",
-     "title": "OpenAI Misses Business Sales Target by 42%, WSJ Reports #OpenAI #ChatGPT #Shorts",
-     "channel": "",
-     "views": 16,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:pMZf14TiaT8",
-     "url": "https://www.youtube.com/shorts/pMZf14TiaT8",
-     "title": "Why OpenAI Just Missed Its Revenue Goal by 42%",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.8,
+     "kind": "видео",
+     "id": "youtube:rd_G_f2KUcU",
+     "url": "https://www.youtube.com/watch?v=rd_G_f2KUcU",
+     "title": "Nvidia Just Hit Pause on China AI Chips 🚫🇨🇳",
+     "channel": "Neural Daily",
+     "views": 0,
+     "age_hours": 0.35,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -533,7 +424,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-13T04:51:01.196Z"
+   "searched_at": "2026-12-15T06:51:28.710Z"
   },
   {
    "first_seen": "2026-12-15T03:43:09.593Z",
@@ -547,7 +438,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-15 00:15:00",
    "story_sources": 2,
-   "score_norm": 61,
+   "score_norm": 60,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -566,10 +457,10 @@
      "url": "https://www.youtube.com/watch?v=iERBaQBT8sI",
      "title": "Nvidia Halved, Huawei Tops 1T, Yet Warns: Why Can't 1M Chips Fill China's AI Compute Void?",
      "channel": "明月三千里",
-     "views": 9733,
+     "views": 9861,
      "age_hours": 24,
      "relevance": 0.57,
-     "velocity": 406
+     "velocity": 411
     },
     {
      "platform": "youtube",
@@ -579,9 +470,9 @@
      "title": "DeepSeek's New AI Is An Absolute Monster",
      "channel": "@TwoMinutePapers",
      "views": 194000,
-     "age_hours": 1125.1803055555556,
+     "age_hours": 1131.3050891666667,
      "relevance": 0.5,
-     "velocity": 172
+     "velocity": 171
     },
     {
      "platform": "youtube",
@@ -590,22 +481,10 @@
      "url": "https://www.youtube.com/watch?v=Z5xICE4KSKU",
      "title": "Nvidia Chips Left Traces in DeepSeek and Alibaba",
      "channel": "Silicon Valley Confidential",
-     "views": 253,
+     "views": 254,
      "age_hours": 24,
      "relevance": 0.5,
      "velocity": 11
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:E1XkgF8VYMA",
-     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
-     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 80,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
     },
     {
      "platform": "youtube",
@@ -614,7 +493,7 @@
      "url": "https://www.youtube.com/shorts/oxNvPANTutg",
      "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
      "channel": "",
-     "views": 68,
+     "views": 158,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -622,11 +501,23 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:fe3PK2c4AMc",
-     "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
-     "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
+     "id": "youtube:E1XkgF8VYMA",
+     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
+     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
      "channel": "",
-     "views": 38,
+     "views": 93,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:x78t8xZoi7A",
+     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
+     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
+     "channel": "",
+     "views": 74,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -636,7 +527,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T03:43:13.931Z"
+   "searched_at": "2026-12-15T09:50:43.152Z"
   },
   {
    "first_seen": "2026-12-14T21:24:26.860Z",
@@ -670,10 +561,22 @@
      "url": "https://www.youtube.com/watch?v=Z2muoxNyEkM",
      "title": "DeepSeek Trained V4.1 Flash on NVIDIA and Ascend 950DT GPUs. Here’s What Changed",
      "channel": "Mr and Mrs Linux",
-     "views": 135,
-     "age_hours": 9,
+     "views": 207,
+     "age_hours": 16,
      "relevance": 0.67,
-     "velocity": 15
+     "velocity": 13
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:oxNvPANTutg",
+     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
+     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
+     "channel": "",
+     "views": 158,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
     },
     {
      "platform": "youtube",
@@ -682,8 +585,8 @@
      "url": "https://www.youtube.com/watch?v=AtWNYoJQqiY",
      "title": "DeepSeek V4.1 Flash 1214: Inside Its Computer Use Jump and Huawei Ascend Training",
      "channel": "Vaughan Ashe",
-     "views": 34,
-     "age_hours": 8,
+     "views": 57,
+     "age_hours": 14,
      "relevance": 0.5,
      "velocity": 4
     },
@@ -694,7 +597,7 @@
      "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
      "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
      "channel": "",
-     "views": 80,
+     "views": 93,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -702,13 +605,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:oxNvPANTutg",
-     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
-     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
+     "id": "youtube:x78t8xZoi7A",
+     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
+     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
      "channel": "",
-     "views": 68,
+     "views": 74,
      "age_hours": null,
-     "relevance": 0.67,
+     "relevance": 1,
      "velocity": null
     },
     {
@@ -718,21 +621,9 @@
      "url": "https://www.youtube.com/shorts/fe3PK2c4AMc",
      "title": "DeepSeek's New Free AI Was Trained Partly on Huawei Chips #Shorts",
      "channel": "",
-     "views": 38,
+     "views": 43,
      "age_hours": null,
      "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:--D0cPP5hiE",
-     "url": "https://www.youtube.com/shorts/--D0cPP5hiE",
-     "title": "DeepSeek Updates Flash With Training on Nvidia and Huawei Chips",
-     "channel": "",
-     "views": 35,
-     "age_hours": null,
-     "relevance": 0.83,
      "velocity": null
     }
    ],
@@ -740,7 +631,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-15T03:43:21.122Z"
+   "searched_at": "2026-12-15T09:50:50.244Z"
   },
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -1090,111 +981,6 @@
    "searched_at": "2026-12-15T08:43:15.242Z"
   },
   {
-   "first_seen": "2026-12-14T20:38:11.313Z",
-   "id": "40396345",
-   "ids": [
-    "40396345",
-    "40396122",
-    "40401572",
-    "40402272"
-   ],
-   "title": "UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
-   "url": "https://indianexpress.com/article/technology/tech-news-technology/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-11006095/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-15 04:06:12",
-   "story_sources": 2,
-   "score_norm": 55,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
-     "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
-    }
-   ],
-   "queries": [
-    "uk meta whatsapp orders"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_ycOFLbWDtA",
-     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
-     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nXVAaLWbdcY",
-     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
-     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:xHLTb5Cso2g",
-     "url": "https://www.youtube.com/watch?v=xHLTb5Cso2g",
-     "title": "UK Orders Meta: Rival AI Agents Stay on WhatsApp (For Now)",
-     "channel": "CREWLY",
-     "views": 0,
-     "age_hours": 0.8333333333333334,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:K9ormhTknWI",
-     "url": "https://www.youtube.com/watch?v=K9ormhTknWI",
-     "title": "UK orders Meta to keep rival AI agents on WhatsApp during probe",
-     "channel": "Silicon Machines Radio",
-     "views": 0,
-     "age_hours": 2,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ETlkj1NBDGE",
-     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
-     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
-     "channel": "Vaughan Ashe",
-     "views": 3,
-     "age_hours": 72,
-     "relevance": 0.63,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lRC-Suo19B8",
-     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
-     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
-     "channel": "The Thread in Focus",
-     "views": 1,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T08:43:08.299Z"
-  },
-  {
    "first_seen": "2026-12-14T04:45:19.285Z",
    "id": "40375362",
    "ids": [
@@ -1297,6 +1083,111 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-14T10:50:32.673Z"
+  },
+  {
+   "first_seen": "2026-12-14T20:38:11.313Z",
+   "id": "40396345",
+   "ids": [
+    "40396345",
+    "40396122",
+    "40401572",
+    "40402272"
+   ],
+   "title": "UK’s competition watchdog orders Meta to allow rival AI agents to operate on WhatsApp",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/uks-competition-watchdog-orders-meta-to-allow-rival-ai-agents-to-operate-on-whatsapp-11006095/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-12-15 04:06:12",
+   "story_sources": 2,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
+     "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
+    }
+   ],
+   "queries": [
+    "uk meta whatsapp orders"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_ycOFLbWDtA",
+     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
+     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
+     "channel": "",
+     "views": 11,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nXVAaLWbdcY",
+     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
+     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:xHLTb5Cso2g",
+     "url": "https://www.youtube.com/watch?v=xHLTb5Cso2g",
+     "title": "UK Orders Meta: Rival AI Agents Stay on WhatsApp (For Now)",
+     "channel": "CREWLY",
+     "views": 0,
+     "age_hours": 0.8333333333333334,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:K9ormhTknWI",
+     "url": "https://www.youtube.com/watch?v=K9ormhTknWI",
+     "title": "UK orders Meta to keep rival AI agents on WhatsApp during probe",
+     "channel": "Silicon Machines Radio",
+     "views": 0,
+     "age_hours": 2,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ETlkj1NBDGE",
+     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
+     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
+     "channel": "Vaughan Ashe",
+     "views": 3,
+     "age_hours": 72,
+     "relevance": 0.63,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lRC-Suo19B8",
+     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
+     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
+     "channel": "The Thread in Focus",
+     "views": 1,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T08:43:08.299Z"
   },
   {
    "first_seen": "2026-12-14T22:50:19.585Z",
