@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T05:51:29.293Z",
+ "generated_at": "2026-12-15T06:51:17.064Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,32 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Meta’s Muse With Gemini",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Meta’s Muse With Gemini",
+   "ok": true
+  },
+  {
+   "source": "youtube: google takes meta muse",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google takes meta muse",
+   "ok": true
+  },
+  {
+   "source": "youtube: nvidia china pauses shipments",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nvidia china pauses shipments",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -145,10 +170,10 @@
      "url": "https://www.youtube.com/watch?v=JhCsNy5Yst8",
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
      "channel": "CNBC Television",
-     "views": 10479,
-     "age_hours": 5,
+     "views": 18884,
+     "age_hours": 11,
      "relevance": 0.67,
-     "velocity": 2096
+     "velocity": 1717
     },
     {
      "platform": "youtube",
@@ -157,10 +182,10 @@
      "url": "https://www.youtube.com/watch?v=A6FVqJ8PlLY",
      "title": "Meta's Muse is a smash hit for free and the Gemini Agents arrive (AI News)",
      "channel": "Territorio Software by Alejandro",
-     "views": 24945,
+     "views": 25343,
      "age_hours": 72,
      "relevance": 0.5,
-     "velocity": 346
+     "velocity": 352
     },
     {
      "platform": "youtube",
@@ -169,9 +194,21 @@
      "url": "https://www.youtube.com/shorts/4wMIdk9t5oA",
      "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
      "channel": "",
-     "views": 861,
+     "views": 3100,
      "age_hours": null,
      "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kV6HN4G8VKI",
+     "url": "https://www.youtube.com/shorts/kV6HN4G8VKI",
+     "title": "Why Amazon BANNED Meta Muse!",
+     "channel": "",
+     "views": 2900,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -181,22 +218,10 @@
      "url": "https://www.youtube.com/watch?v=1WBMEeNpeB4",
      "title": "Best Personal AI Agent? 5 Compared (Duet, Dots, Grok Bot, Gemini, Muse)",
      "channel": "Josh's DevBox",
-     "views": 527,
+     "views": 676,
      "age_hours": 24,
      "relevance": 0.5,
-     "velocity": 22
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rt2zRkgCPwg",
-     "url": "https://www.youtube.com/shorts/rt2zRkgCPwg",
-     "title": "Meet my Ai agent @muse  by @meta  ✨",
-     "channel": "",
-     "views": 642,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "velocity": 28
     },
     {
      "platform": "youtube",
@@ -205,7 +230,7 @@
      "url": "https://www.youtube.com/shorts/Lyt-QOnorkI",
      "title": "Claude Duet vs Grok Bot vs Meta Muse vs Gemini Minis",
      "channel": "",
-     "views": 205,
+     "views": 214,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -215,7 +240,74 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-15T00:34:27.938Z"
+   "searched_at": "2026-12-15T06:51:25.147Z"
+  },
+  {
+   "first_seen": "2026-12-15T06:51:17.064Z",
+   "id": "40403761",
+   "ids": [
+    "40403761",
+    "40403798"
+   ],
+   "title": "Nvidia pauses China shipments of export-compliant AI chips",
+   "url": "https://www.techinasia.com/news/nvidia-pauses-china-shipments-exportcompliant-ai-chips",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-15 06:01:30",
+   "story_sources": 2,
+   "score_norm": 80,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
+     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+    }
+   ],
+   "queries": [
+    "nvidia china pauses shipments"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tcDs2EfYlwY",
+     "url": "https://www.youtube.com/watch?v=tcDs2EfYlwY",
+     "title": "Nvidia Pauses China AI Chip Shipments | $35 Billion Worth Of Orders Face Uncertainty",
+     "channel": "NewsX World",
+     "views": 2,
+     "age_hours": 0.3333333333333333,
+     "relevance": 0.71,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:wufy4rrq4U0",
+     "url": "https://www.youtube.com/watch?v=wufy4rrq4U0",
+     "title": "Nvidia Stops Shipping Export-Compliant AI Chips to China #Shorts",
+     "channel": "Silicon Ledger Daily",
+     "views": 1,
+     "age_hours": 0.21666666666666667,
+     "relevance": 0.71,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rd_G_f2KUcU",
+     "url": "https://www.youtube.com/watch?v=rd_G_f2KUcU",
+     "title": "Nvidia Just Hit Pause on China AI Chips 🚫🇨🇳",
+     "channel": "Neural Daily",
+     "views": 0,
+     "age_hours": 0.35,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T06:51:28.710Z"
   },
   {
    "first_seen": "2026-12-15T02:42:44.570Z",
@@ -435,7 +527,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-15 00:15:00",
    "story_sources": 2,
-   "score_norm": 62,
+   "score_norm": 61,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -784,7 +876,7 @@
    "source_id": "in-express-tech",
    "published_ts": "2026-12-15 04:06:12",
    "story_sources": 2,
-   "score_norm": 57,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "hn",
