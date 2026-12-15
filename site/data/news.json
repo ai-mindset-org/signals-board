@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T02:42:44.570Z",
+ "generated_at": "2026-12-15T03:16:52.246Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: apple 27.3 siri ios",
-   "ok": true
-  },
-  {
-   "source": "tiktok: apple 27.3 siri ios",
-   "ok": true
-  },
-  {
-   "source": "youtube: uk meta whatsapp orders",
-   "ok": true
-  },
-  {
-   "source": "tiktok: uk meta whatsapp orders",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -649,6 +632,110 @@
    "searched_at": "2026-12-13T03:44:16.046Z"
   },
   {
+   "first_seen": "2026-12-14T20:38:11.313Z",
+   "id": "40396345",
+   "ids": [
+    "40396345",
+    "40396122",
+    "40401572"
+   ],
+   "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+   "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+   "source_id": "engadget",
+   "published_ts": "2026-12-15 02:44:35",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
+     "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures"
+    }
+   ],
+   "queries": [
+    "uk meta whatsapp orders"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_ycOFLbWDtA",
+     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
+     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
+     "channel": "",
+     "views": 11,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nXVAaLWbdcY",
+     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
+     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ETlkj1NBDGE",
+     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
+     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
+     "channel": "Vaughan Ashe",
+     "views": 3,
+     "age_hours": 72,
+     "relevance": 0.7,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lRC-Suo19B8",
+     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
+     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
+     "channel": "The Thread in Focus",
+     "views": 1,
+     "age_hours": 24,
+     "relevance": 0.63,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:gfEUXbeQzwY",
+     "url": "https://www.youtube.com/watch?v=gfEUXbeQzwY",
+     "title": "Meta Bans Rival AI Agents on WhatsApp — UK Fights Back",
+     "channel": "Kamal Thakulla",
+     "views": 2,
+     "age_hours": 6,
+     "relevance": 0.67,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:j_YX2xtwi7k",
+     "url": "https://www.youtube.com/watch?v=j_YX2xtwi7k",
+     "title": "📱 UK Opens Probe Into Meta Blocking Rival AI Agents on WhatsApp",
+     "channel": "TEKTHRILL",
+     "views": 1,
+     "age_hours": 72,
+     "relevance": 0.78,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-15T02:42:52.624Z"
+  },
+  {
    "first_seen": "2026-12-14T21:24:26.860Z",
    "id": "40397055",
    "ids": [
@@ -1099,109 +1186,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-14T10:50:32.673Z"
-  },
-  {
-   "first_seen": "2026-12-14T20:38:11.313Z",
-   "id": "40396345",
-   "ids": [
-    "40396345",
-    "40396122"
-   ],
-   "title": "UK orders Meta to keep rival AI agents on WhatsApp during its probe",
-   "url": "https://thenextweb.com/news/cma-orders-meta-whatsapp-rival-ai-agents-interim-measures",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-14 20:13:39",
-   "story_sources": 2,
-   "score_norm": 53,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "UK competition regulator orders Meta to allow rival AI agents on WhatsApp",
-     "url": "https://www.reuters.com/technology/uks-competition-watchdog-orders-meta-allow-rival-ai-agents-operate-whatsapp-2026-12-14/"
-    }
-   ],
-   "queries": [
-    "uk meta whatsapp orders"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_ycOFLbWDtA",
-     "url": "https://www.youtube.com/shorts/_ycOFLbWDtA",
-     "title": "UK regulator may order Meta to keep rival AI assistants on WhatsApp; nothing is ordered yet",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nXVAaLWbdcY",
-     "url": "https://www.youtube.com/shorts/nXVAaLWbdcY",
-     "title": "UK Regulator Orders Meta to Keep Rival AIs on WhatsApp",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ETlkj1NBDGE",
-     "url": "https://www.youtube.com/watch?v=ETlkj1NBDGE",
-     "title": "Meta WhatsApp AI Probe: Why the UK May Order Rival AI Agents Back In",
-     "channel": "Vaughan Ashe",
-     "views": 3,
-     "age_hours": 72,
-     "relevance": 0.7,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lRC-Suo19B8",
-     "url": "https://www.youtube.com/watch?v=lRC-Suo19B8",
-     "title": "Is Meta Locking Rival AI Out of WhatsApp? What the UK Record Says",
-     "channel": "The Thread in Focus",
-     "views": 1,
-     "age_hours": 24,
-     "relevance": 0.63,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:gfEUXbeQzwY",
-     "url": "https://www.youtube.com/watch?v=gfEUXbeQzwY",
-     "title": "Meta Bans Rival AI Agents on WhatsApp — UK Fights Back",
-     "channel": "Kamal Thakulla",
-     "views": 2,
-     "age_hours": 6,
-     "relevance": 0.67,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:j_YX2xtwi7k",
-     "url": "https://www.youtube.com/watch?v=j_YX2xtwi7k",
-     "title": "📱 UK Opens Probe Into Meta Blocking Rival AI Agents on WhatsApp",
-     "channel": "TEKTHRILL",
-     "views": 1,
-     "age_hours": 72,
-     "relevance": 0.78,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T02:42:52.624Z"
   },
   {
    "first_seen": "2026-12-14T22:50:19.585Z",
