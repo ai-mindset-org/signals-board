@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T23:19:41.783Z",
+ "generated_at": "2026-12-16T23:49:34.746Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: photoshop lightroom let disable",
+   "source": "youtube: EU Court Voids Decision",
    "ok": true
   },
   {
-   "source": "tiktok: photoshop lightroom let disable",
+   "source": "tiktok: EU Court Voids Decision",
+   "ok": true
+  },
+  {
+   "source": "youtube: eu court voids decision",
+   "ok": true
+  },
+  {
+   "source": "tiktok: eu court voids decision",
    "ok": true
   }
  ],
@@ -2138,12 +2146,25 @@
     "EU Court Voids Decision",
     "eu court voids decision"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Nqa4nc12M-8",
+     "url": "https://www.youtube.com/watch?v=Nqa4nc12M-8",
+     "title": "$NVDA Wins EU Court Fight Over Run:ai Deal",
+     "channel": "1 OF 1 HAWK",
+     "views": 0,
+     "age_hours": 11,
+     "relevance": 0.63,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-16T17:35:40.622Z"
+   "searched_at": "2026-12-16T23:49:42.797Z"
   },
   {
    "first_seen": "2026-12-15T15:40:21.621Z",
