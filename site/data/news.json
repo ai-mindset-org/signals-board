@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T15:49:28.807Z",
+ "generated_at": "2026-12-16T16:09:31.372Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: gemini mac computer use",
+   "source": "youtube: York Times",
    "ok": true
   },
   {
-   "source": "tiktok: gemini mac computer use",
+   "source": "tiktok: York Times",
+   "ok": true
+  },
+  {
+   "source": "youtube: york times google licenses",
+   "ok": true
+  },
+  {
+   "source": "tiktok: york times google licenses",
    "ok": true
   }
  ],
@@ -134,6 +142,110 @@
    "searched_at": "2026-12-16T15:49:32.818Z"
   },
   {
+   "first_seen": "2026-12-16T16:09:31.372Z",
+   "id": "40433521",
+   "ids": [
+    "40433521",
+    "40414883"
+   ],
+   "title": "The New York Times licenses its journalism to Google’s AI products",
+   "url": "https://thenextweb.com/news/new-york-times-google-ai-licensing-deal",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-16 15:08:58",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "The New York Times will let Google train AI on its journalism",
+     "url": "https://dailyai.com/2026/12/new-york-times-google-ai-licensing-deal/"
+    }
+   ],
+   "queries": [
+    "York Times",
+    "york times google licenses"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:486znNvyd5Y",
+     "url": "https://www.youtube.com/watch?v=486znNvyd5Y",
+     "title": "Google Can Now Train AI on New York Times Articles #Shorts",
+     "channel": "TechPing",
+     "views": 52,
+     "age_hours": 2,
+     "relevance": 0.57,
+     "velocity": 26
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:reoObe9tJTs",
+     "url": "https://www.youtube.com/watch?v=reoObe9tJTs",
+     "title": "New York Times licenses its journalism to Google for AI platforms",
+     "channel": "BoardRead",
+     "views": 125,
+     "age_hours": 22,
+     "relevance": 0.86,
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bj-CcCUTN4w",
+     "url": "https://www.youtube.com/watch?v=bj-CcCUTN4w",
+     "title": "The New York Times Partners With Google on Multiyear AI Licensing Deal",
+     "channel": "Qnews24h",
+     "views": 13,
+     "age_hours": 8,
+     "relevance": 0.57,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:YAftku6Gw2g",
+     "url": "https://www.youtube.com/watch?v=YAftku6Gw2g",
+     "title": "The New York Times Signs AI Licensing Deal With Google #Shorts",
+     "channel": "KEN TECH",
+     "views": 9,
+     "age_hours": 14,
+     "relevance": 0.57,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Cci55x1p5Jc",
+     "url": "https://www.youtube.com/watch?v=Cci55x1p5Jc",
+     "title": "New York Times now licenses its content to Google's AI, and your answers may change",
+     "channel": "ClipperPrime News",
+     "views": 0,
+     "age_hours": 18,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0HXxGTM4dMc",
+     "url": "https://www.youtube.com/watch?v=0HXxGTM4dMc",
+     "title": "The New York Times licenses content to Google for AI",
+     "channel": "Daily Byte News",
+     "views": 5,
+     "age_hours": 15,
+     "relevance": 0.83,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T16:09:40.014Z"
+  },
+  {
    "first_seen": "2026-12-15T19:37:43.161Z",
    "id": "40417229",
    "ids": [
@@ -237,37 +349,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T13:49:44.622Z"
-  },
-  {
-   "first_seen": "2026-12-16T11:20:08.184Z",
-   "id": "40427579",
-   "ids": [
-    "40427579",
-    "40428672"
-   ],
-   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
-   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 08:56:17",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
-     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
-    }
-   ],
-   "queries": [
-    "EU Court Voids Decision",
-    "eu court voids decision"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-16T11:20:15.894Z"
   },
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -411,6 +492,37 @@
   },
   {
    "first_seen": "2026-12-16T11:20:08.184Z",
+   "id": "40427579",
+   "ids": [
+    "40427579",
+    "40428672"
+   ],
+   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 08:56:17",
+   "story_sources": 2,
+   "score_norm": 58,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
+     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+    }
+   ],
+   "queries": [
+    "EU Court Voids Decision",
+    "eu court voids decision"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-16T11:20:15.894Z"
+  },
+  {
+   "first_seen": "2026-12-16T11:20:08.184Z",
    "id": "40428670",
    "ids": [
     "40428670",
@@ -421,7 +533,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-16 10:08:04",
    "story_sources": 2,
-   "score_norm": 56,
+   "score_norm": 55,
    "related_news": [
     {
      "source_id": "in-inc42",
