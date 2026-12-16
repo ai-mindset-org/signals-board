@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T14:36:04.312Z",
+ "generated_at": "2026-12-16T15:49:28.807Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: gemini mac computer use",
+   "ok": true
+  },
+  {
+   "source": "tiktok: gemini mac computer use",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-15T21:12:19.556Z",
@@ -53,9 +62,9 @@
      "title": "This is the greatest setup for controlling my computer from my phone.  I use Screens 5 to see my Mac and Tailscale to securely connect both devices from anywhere.  I built a native iOS app called Mac ",
      "channel": "@rileybrown.ai",
      "views": 51600,
-     "age_hours": 27.869096111111112,
+     "age_hours": 34.09272694444444,
      "relevance": 0.6,
-     "velocity": 1852
+     "velocity": 1514
     },
     {
      "platform": "youtube",
@@ -64,7 +73,7 @@
      "url": "https://www.youtube.com/shorts/Eq2rf9yMN_Q",
      "title": "Gemini's Computer Use Is Now Free on Mac",
      "channel": "",
-     "views": 305,
+     "views": 325,
      "age_hours": null,
      "relevance": 1,
      "velocity": null
@@ -76,7 +85,7 @@
      "url": "https://www.youtube.com/shorts/P1uVn37-AFs",
      "title": "Google makes Gemini computer-use free on Mac, adds Apple app integrations #Shorts",
      "channel": "",
-     "views": 189,
+     "views": 195,
      "age_hours": null,
      "relevance": 0.6,
      "velocity": null
@@ -84,13 +93,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:B-7Epx91cjI",
-     "url": "https://www.youtube.com/shorts/B-7Epx91cjI",
-     "title": "Gemini Desktop Agent Is Now Free on Mac",
+     "id": "youtube:ywIxYlww0bI",
+     "url": "https://www.youtube.com/shorts/ywIxYlww0bI",
+     "title": "Gemini Computer Use Is Free on Mac! Run Background Tasks Without Locking Your Mouse",
      "channel": "",
-     "views": 168,
+     "views": 56,
      "age_hours": null,
-     "relevance": 0.6,
+     "relevance": 1,
      "velocity": null
     },
     {
@@ -100,29 +109,29 @@
      "url": "https://www.youtube.com/shorts/WOQ_I-dFhFI",
      "title": "Google Just Made Gemini's Mac Computer Use FREE",
      "channel": "",
-     "views": 47,
+     "views": 56,
      "age_hours": null,
      "relevance": 1,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3cqmeNbS7Fo",
-     "url": "https://www.youtube.com/watch?v=3cqmeNbS7Fo",
-     "title": "Free Gemini Mac Computer Use: Check App Permissions Before Your First Task",
-     "channel": "Circuit Current",
-     "views": 4,
-     "age_hours": 5,
+     "kind": "shorts",
+     "id": "youtube:7gayRHiU7F8",
+     "url": "https://www.youtube.com/shorts/7gayRHiU7F8",
+     "title": "Gemini Mac Computer Use Is Free: Who Gets It?",
+     "channel": "",
+     "views": 44,
+     "age_hours": null,
      "relevance": 1,
-     "velocity": 1
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-16T09:36:07.747Z"
+   "searched_at": "2026-12-16T15:49:32.818Z"
   },
   {
    "first_seen": "2026-12-15T19:37:43.161Z",
@@ -645,109 +654,6 @@
    "searched_at": "2026-12-15T13:14:02.950Z"
   },
   {
-   "first_seen": "2026-12-16T05:36:41.132Z",
-   "id": "40425012",
-   "ids": [
-    "40425012",
-    "40419570"
-   ],
-   "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-16 04:23:01",
-   "story_sources": 2,
-   "score_norm": 47,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-     "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
-    }
-   ],
-   "queries": [
-    "anthropic openai meta russian"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lpD1iaZIj6A",
-     "url": "https://www.youtube.com/watch?v=lpD1iaZIj6A",
-     "title": "Anthropic OpenAI Meta: Russian AI recruitment scam exposed #shorts",
-     "channel": "I4U AI News",
-     "views": 28,
-     "age_hours": 15,
-     "relevance": 0.56,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:jgayk3_ml6A",
-     "url": "https://www.youtube.com/watch?v=jgayk3_ml6A",
-     "title": "Anthropic, OpenAI & Meta Shut Down a Russian AI War Trap #openai #ai #anthropic #meta",
-     "channel": "Inference Engine",
-     "views": 18,
-     "age_hours": 9,
-     "relevance": 0.56,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1ExRFKXT1OI",
-     "url": "https://www.youtube.com/watch?v=1ExRFKXT1OI",
-     "title": "Inside the Anthropic & OpenAI Standoff on Russian AI Scam",
-     "channel": "Global Pulse 24",
-     "views": 10,
-     "age_hours": 16,
-     "relevance": 0.57,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1IYFCgT8_hs",
-     "url": "https://www.youtube.com/watch?v=1IYFCgT8_hs",
-     "title": "AI Was Used to Trick People Into War: Anthropic, OpenAI and Meta Expose It #shorts",
-     "channel": "İyi, Kötü ve Yapay Zeka",
-     "views": 5,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:rTqN-al_KKA",
-     "url": "https://www.youtube.com/watch?v=rTqN-al_KKA",
-     "title": "Russian Firm Used AI to Lure Men Into War, AI Giants Say 🚨🤖",
-     "channel": "Neural Daily",
-     "views": 1,
-     "age_hours": 1,
-     "relevance": 0.75,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:K2cYnuvHsxg",
-     "url": "https://www.youtube.com/watch?v=K2cYnuvHsxg",
-     "title": "AI Giants Bust Russian Plot to Lure Men Into Ukraine War",
-     "channel": "Nr5 News",
-     "views": 1,
-     "age_hours": 2,
-     "relevance": 0.56,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T11:49:24.502Z"
-  },
-  {
    "first_seen": "2026-12-15T06:51:17.064Z",
    "id": "40403761",
    "ids": [
@@ -857,6 +763,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T13:49:48.177Z"
+  },
+  {
+   "first_seen": "2026-12-16T05:36:41.132Z",
+   "id": "40425012",
+   "ids": [
+    "40425012",
+    "40419570"
+   ],
+   "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-16 04:23:01",
+   "story_sources": 2,
+   "score_norm": 46,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+     "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+    }
+   ],
+   "queries": [
+    "anthropic openai meta russian"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lpD1iaZIj6A",
+     "url": "https://www.youtube.com/watch?v=lpD1iaZIj6A",
+     "title": "Anthropic OpenAI Meta: Russian AI recruitment scam exposed #shorts",
+     "channel": "I4U AI News",
+     "views": 28,
+     "age_hours": 15,
+     "relevance": 0.56,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:jgayk3_ml6A",
+     "url": "https://www.youtube.com/watch?v=jgayk3_ml6A",
+     "title": "Anthropic, OpenAI & Meta Shut Down a Russian AI War Trap #openai #ai #anthropic #meta",
+     "channel": "Inference Engine",
+     "views": 18,
+     "age_hours": 9,
+     "relevance": 0.56,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1ExRFKXT1OI",
+     "url": "https://www.youtube.com/watch?v=1ExRFKXT1OI",
+     "title": "Inside the Anthropic & OpenAI Standoff on Russian AI Scam",
+     "channel": "Global Pulse 24",
+     "views": 10,
+     "age_hours": 16,
+     "relevance": 0.57,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1IYFCgT8_hs",
+     "url": "https://www.youtube.com/watch?v=1IYFCgT8_hs",
+     "title": "AI Was Used to Trick People Into War: Anthropic, OpenAI and Meta Expose It #shorts",
+     "channel": "İyi, Kötü ve Yapay Zeka",
+     "views": 5,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rTqN-al_KKA",
+     "url": "https://www.youtube.com/watch?v=rTqN-al_KKA",
+     "title": "Russian Firm Used AI to Lure Men Into War, AI Giants Say 🚨🤖",
+     "channel": "Neural Daily",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.75,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:K2cYnuvHsxg",
+     "url": "https://www.youtube.com/watch?v=K2cYnuvHsxg",
+     "title": "AI Giants Bust Russian Plot to Lure Men Into Ukraine War",
+     "channel": "Nr5 News",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 0.56,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T11:49:24.502Z"
   },
   {
    "first_seen": "2026-12-14T22:50:19.585Z",
