@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:35:55.708Z",
+ "generated_at": "2026-12-16T17:08:30.051Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,31 +9,45 @@
  },
  "search_report": [
   {
-   "source": "youtube: ai-hulud dieser virus ki-coding-agenten",
+   "source": "youtube: photoshop lightroom let disable",
    "ok": true
   },
   {
-   "source": "tiktok: ai-hulud dieser virus ki-coding-agenten",
-   "ok": true
-  },
-  {
-   "source": "youtube: Dario Amodei Downplays Misalignment",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Dario Amodei Downplays Misalignment",
-   "ok": true
-  },
-  {
-   "source": "youtube: dario amodei downplays misalignment",
-   "ok": true
-  },
-  {
-   "source": "tiktok: dario amodei downplays misalignment",
+   "source": "tiktok: photoshop lightroom let disable",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-16T17:08:30.051Z",
+   "id": "40434773",
+   "ids": [
+    "40434773",
+    "40431567"
+   ],
+   "title": "Photoshop and Lightroom will let you disable generative AI",
+   "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+   "source_id": "theverge",
+   "published_ts": "2026-12-16 15:45:27",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+     "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    }
+   ],
+   "queries": [
+    "photoshop lightroom let disable"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-16T17:08:34.168Z"
+  },
   {
    "first_seen": "2026-12-15T21:12:19.556Z",
    "id": "40418542",
@@ -48,7 +62,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-15 21:45:14",
    "story_sources": 4,
-   "score_norm": 100,
+   "score_norm": 97,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -510,7 +524,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-16 08:56:17",
    "story_sources": 2,
-   "score_norm": 58,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -541,7 +555,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-16 10:08:04",
    "story_sources": 2,
-   "score_norm": 55,
+   "score_norm": 53,
    "related_news": [
     {
      "source_id": "in-inc42",
@@ -644,7 +658,7 @@
    "source_id": "eu-heise",
    "published_ts": "2026-12-16 11:04:00",
    "story_sources": 2,
-   "score_norm": 52,
+   "score_norm": 50,
    "related_news": [
     {
      "source_id": "eu-t3n",
@@ -699,7 +713,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-16 12:10:57",
    "story_sources": 2,
-   "score_norm": 50,
+   "score_norm": 48,
    "related_news": [
     {
      "source_id": "hn",
@@ -766,37 +780,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T16:36:06.520Z"
-  },
-  {
-   "first_seen": "2026-12-16T06:40:19.594Z",
-   "id": "40423042",
-   "ids": [
-    "40423042",
-    "40425390"
-   ],
-   "title": "Oracle to Refund $13.3B After US AI Chip Curbs",
-   "url": "https://thedefiant.io/frontier/ai/oracle-to-refund-13-3b-after-us-ai-chip-curbs",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 01:48:35",
-   "story_sources": 2,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
-     "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"
-    }
-   ],
-   "queries": [
-    "Refund 13.3B After US",
-    "oracle refund 13.3b us"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-16T12:49:41.770Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
@@ -909,6 +892,37 @@
    "searched_at": "2026-12-15T13:14:02.950Z"
   },
   {
+   "first_seen": "2026-12-16T06:40:19.594Z",
+   "id": "40423042",
+   "ids": [
+    "40423042",
+    "40425390"
+   ],
+   "title": "Oracle to Refund $13.3B After US AI Chip Curbs",
+   "url": "https://thedefiant.io/frontier/ai/oracle-to-refund-13-3b-after-us-ai-chip-curbs",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 01:48:35",
+   "story_sources": 2,
+   "score_norm": 46,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
+     "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"
+    }
+   ],
+   "queries": [
+    "Refund 13.3B After US",
+    "oracle refund 13.3b us"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-16T12:49:41.770Z"
+  },
+  {
    "first_seen": "2026-12-15T06:51:17.064Z",
    "id": "40403761",
    "ids": [
@@ -928,7 +942,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-16 04:42:21",
    "story_sources": 2,
-   "score_norm": 47,
+   "score_norm": 46,
    "related_news": [
     {
      "source_id": "in-express-tech",
@@ -1018,109 +1032,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T13:49:48.177Z"
-  },
-  {
-   "first_seen": "2026-12-16T05:36:41.132Z",
-   "id": "40425012",
-   "ids": [
-    "40425012",
-    "40419570"
-   ],
-   "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-16 04:23:01",
-   "story_sources": 2,
-   "score_norm": 46,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-     "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
-    }
-   ],
-   "queries": [
-    "anthropic openai meta russian"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lpD1iaZIj6A",
-     "url": "https://www.youtube.com/watch?v=lpD1iaZIj6A",
-     "title": "Anthropic OpenAI Meta: Russian AI recruitment scam exposed #shorts",
-     "channel": "I4U AI News",
-     "views": 28,
-     "age_hours": 15,
-     "relevance": 0.56,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:jgayk3_ml6A",
-     "url": "https://www.youtube.com/watch?v=jgayk3_ml6A",
-     "title": "Anthropic, OpenAI & Meta Shut Down a Russian AI War Trap #openai #ai #anthropic #meta",
-     "channel": "Inference Engine",
-     "views": 18,
-     "age_hours": 9,
-     "relevance": 0.56,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1ExRFKXT1OI",
-     "url": "https://www.youtube.com/watch?v=1ExRFKXT1OI",
-     "title": "Inside the Anthropic & OpenAI Standoff on Russian AI Scam",
-     "channel": "Global Pulse 24",
-     "views": 10,
-     "age_hours": 16,
-     "relevance": 0.57,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1IYFCgT8_hs",
-     "url": "https://www.youtube.com/watch?v=1IYFCgT8_hs",
-     "title": "AI Was Used to Trick People Into War: Anthropic, OpenAI and Meta Expose It #shorts",
-     "channel": "İyi, Kötü ve Yapay Zeka",
-     "views": 5,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:rTqN-al_KKA",
-     "url": "https://www.youtube.com/watch?v=rTqN-al_KKA",
-     "title": "Russian Firm Used AI to Lure Men Into War, AI Giants Say 🚨🤖",
-     "channel": "Neural Daily",
-     "views": 1,
-     "age_hours": 1,
-     "relevance": 0.75,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:K2cYnuvHsxg",
-     "url": "https://www.youtube.com/watch?v=K2cYnuvHsxg",
-     "title": "AI Giants Bust Russian Plot to Lure Men Into Ukraine War",
-     "channel": "Nr5 News",
-     "views": 1,
-     "age_hours": 2,
-     "relevance": 0.56,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T11:49:24.502Z"
   },
   {
    "first_seen": "2026-12-14T22:50:19.585Z",
@@ -1303,6 +1214,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T09:36:14.738Z"
+  },
+  {
+   "first_seen": "2026-12-16T05:36:41.132Z",
+   "id": "40425012",
+   "ids": [
+    "40425012",
+    "40419570"
+   ],
+   "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-16 04:23:01",
+   "story_sources": 2,
+   "score_norm": 45,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
+     "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+    }
+   ],
+   "queries": [
+    "anthropic openai meta russian"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lpD1iaZIj6A",
+     "url": "https://www.youtube.com/watch?v=lpD1iaZIj6A",
+     "title": "Anthropic OpenAI Meta: Russian AI recruitment scam exposed #shorts",
+     "channel": "I4U AI News",
+     "views": 28,
+     "age_hours": 15,
+     "relevance": 0.56,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:jgayk3_ml6A",
+     "url": "https://www.youtube.com/watch?v=jgayk3_ml6A",
+     "title": "Anthropic, OpenAI & Meta Shut Down a Russian AI War Trap #openai #ai #anthropic #meta",
+     "channel": "Inference Engine",
+     "views": 18,
+     "age_hours": 9,
+     "relevance": 0.56,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1ExRFKXT1OI",
+     "url": "https://www.youtube.com/watch?v=1ExRFKXT1OI",
+     "title": "Inside the Anthropic & OpenAI Standoff on Russian AI Scam",
+     "channel": "Global Pulse 24",
+     "views": 10,
+     "age_hours": 16,
+     "relevance": 0.57,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1IYFCgT8_hs",
+     "url": "https://www.youtube.com/watch?v=1IYFCgT8_hs",
+     "title": "AI Was Used to Trick People Into War: Anthropic, OpenAI and Meta Expose It #shorts",
+     "channel": "İyi, Kötü ve Yapay Zeka",
+     "views": 5,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rTqN-al_KKA",
+     "url": "https://www.youtube.com/watch?v=rTqN-al_KKA",
+     "title": "Russian Firm Used AI to Lure Men Into War, AI Giants Say 🚨🤖",
+     "channel": "Neural Daily",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.75,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:K2cYnuvHsxg",
+     "url": "https://www.youtube.com/watch?v=K2cYnuvHsxg",
+     "title": "AI Giants Bust Russian Plot to Lure Men Into Ukraine War",
+     "channel": "Nr5 News",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 0.56,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T11:49:24.502Z"
   },
   {
    "first_seen": "2026-12-15T20:12:39.457Z",
