@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:36:41.132Z",
+ "generated_at": "2026-12-16T06:40:19.594Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: anthropic openai meta russian",
+   "source": "youtube: Refund 13.3B After US",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic openai meta russian",
+   "source": "tiktok: Refund 13.3B After US",
+   "ok": true
+  },
+  {
+   "source": "youtube: oracle refund 13.3b us",
+   "ok": true
+  },
+  {
+   "source": "tiktok: oracle refund 13.3b us",
    "ok": true
   }
  ],
@@ -483,6 +491,37 @@
    "searched_at": "2026-12-14T10:50:32.673Z"
   },
   {
+   "first_seen": "2026-12-16T06:40:19.594Z",
+   "id": "40423042",
+   "ids": [
+    "40423042",
+    "40425390"
+   ],
+   "title": "Oracle to Refund $13.3B After US AI Chip Curbs",
+   "url": "https://thedefiant.io/frontier/ai/oracle-to-refund-13-3b-after-us-ai-chip-curbs",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 01:48:35",
+   "story_sources": 2,
+   "score_norm": 49,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
+     "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"
+    }
+   ],
+   "queries": [
+    "Refund 13.3B After US",
+    "oracle refund 13.3b us"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-16T06:40:27.169Z"
+  },
+  {
    "first_seen": "2026-12-16T05:36:41.132Z",
    "id": "40425012",
    "ids": [
@@ -854,6 +893,62 @@
    "searched_at": "2026-12-16T03:23:13.215Z"
   },
   {
+   "first_seen": "2026-12-15T20:12:39.457Z",
+   "id": "40417669",
+   "ids": [
+    "40417669",
+    "40405666"
+   ],
+   "title": "Anthropic Takes 15-Year Lease on Sydney Data Center",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-takes-15-year-lease-on-sydney-data-center",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-15 19:31:24",
+   "story_sources": 2,
+   "score_norm": 41,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
+     "url": "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie"
+    }
+   ],
+   "queries": [
+    "Anthropic Takes 15-Year Lease",
+    "anthropic takes 15-year lease"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Ej9C3iq2PHs",
+     "url": "https://www.youtube.com/shorts/Ej9C3iq2PHs",
+     "title": "Anthropic Is Renting a Whole Data Center in Sydney",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JhU740YpFeg",
+     "url": "https://www.youtube.com/shorts/JhU740YpFeg",
+     "title": "Anthropic just signed a 15-year lease on an entire Sydney data centre...",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T02:13:27.807Z"
+  },
+  {
    "first_seen": "2026-12-15T06:51:17.064Z",
    "id": "40403761",
    "ids": [
@@ -962,62 +1057,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T01:38:10.960Z"
-  },
-  {
-   "first_seen": "2026-12-15T20:12:39.457Z",
-   "id": "40417669",
-   "ids": [
-    "40417669",
-    "40405666"
-   ],
-   "title": "Anthropic Takes 15-Year Lease on Sydney Data Center",
-   "url": "https://thedefiant.io/frontier/ai/anthropic-takes-15-year-lease-on-sydney-data-center",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-15 19:31:24",
-   "story_sources": 2,
-   "score_norm": 40,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
-     "url": "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie"
-    }
-   ],
-   "queries": [
-    "Anthropic Takes 15-Year Lease",
-    "anthropic takes 15-year lease"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Ej9C3iq2PHs",
-     "url": "https://www.youtube.com/shorts/Ej9C3iq2PHs",
-     "title": "Anthropic Is Renting a Whole Data Center in Sydney",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:JhU740YpFeg",
-     "url": "https://www.youtube.com/shorts/JhU740YpFeg",
-     "title": "Anthropic just signed a 15-year lease on an entire Sydney data centre...",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T02:13:27.807Z"
   },
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
