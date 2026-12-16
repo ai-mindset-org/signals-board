@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T11:49:20.523Z",
+ "generated_at": "2026-12-16T12:14:22.726Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic openai meta russian",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic openai meta russian",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-15T21:12:19.556Z",
@@ -648,6 +639,116 @@
    "searched_at": "2026-12-16T06:40:27.169Z"
   },
   {
+   "first_seen": "2026-12-15T06:51:17.064Z",
+   "id": "40403761",
+   "ids": [
+    "40403761",
+    "40403798",
+    "40405665",
+    "40403664",
+    "40410640",
+    "40413079",
+    "40418758",
+    "40424339",
+    "40425011"
+   ],
+   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules, sources say",
+   "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-16 04:42:21",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "Nvidia halts China shipments of several AI chips that meet US export rules",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-11007633/"
+    }
+   ],
+   "queries": [
+    "nvidia china u.s halts"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:j0RItBElgXE",
+     "url": "https://www.youtube.com/watch?v=j0RItBElgXE",
+     "title": "Nvidia suspends China deliveries of more AI chips: sources",
+     "channel": "Reuters",
+     "views": 3572,
+     "age_hours": 17,
+     "relevance": 0.71,
+     "velocity": 210
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:__-zlPYQXBg",
+     "url": "https://www.youtube.com/watch?v=__-zlPYQXBg",
+     "title": "Nvidia Stops Legal China Chips. Why?",
+     "channel": "GTV ROCK",
+     "views": 1380,
+     "age_hours": 23,
+     "relevance": 0.6,
+     "velocity": 60
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:pSFsNXBUdF4",
+     "url": "https://www.youtube.com/watch?v=pSFsNXBUdF4",
+     "title": "NVIDIA halts shipments of AI chips to China 🚨",
+     "channel": "TheUnum",
+     "views": 1132,
+     "age_hours": 22,
+     "relevance": 1,
+     "velocity": 51
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Pq0wjgascwQ",
+     "url": "https://www.youtube.com/watch?v=Pq0wjgascwQ",
+     "title": "Nvidia Halts China AI Chip Shipments — $35 Billion of Orders Frozen",
+     "channel": "World News Xpress TV",
+     "views": 132,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 26
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:2Qj_ICDLdMk",
+     "url": "https://www.youtube.com/watch?v=2Qj_ICDLdMk",
+     "title": "Nvidia reportedly halts China AI chips that US rules allow",
+     "channel": "Quantized News: AI News & Explainers",
+     "views": 50,
+     "age_hours": 4,
+     "relevance": 0.67,
+     "velocity": 13
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iJhcbCNBdq8",
+     "url": "https://www.youtube.com/watch?v=iJhcbCNBdq8",
+     "title": "Nvidia Just Paused China Chips It's Allowed to Sell",
+     "channel": "Runday AI",
+     "views": 149,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 8
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T07:49:36.630Z"
+  },
+  {
    "first_seen": "2026-12-14T18:15:19.764Z",
    "id": "40393679",
    "ids": [
@@ -1041,116 +1142,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T09:36:14.738Z"
-  },
-  {
-   "first_seen": "2026-12-15T06:51:17.064Z",
-   "id": "40403761",
-   "ids": [
-    "40403761",
-    "40403798",
-    "40405665",
-    "40403664",
-    "40410640",
-    "40413079",
-    "40418758",
-    "40424339",
-    "40425011"
-   ],
-   "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
-   "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-12-15 20:26:28",
-   "story_sources": 2,
-   "score_norm": 42,
-   "related_news": [
-    {
-     "source_id": "eu-the-decoder",
-     "title": "Nvidia halts shipments of four US-compliant AI chips to China",
-     "url": "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china/"
-    }
-   ],
-   "queries": [
-    "nvidia china u.s halts"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:j0RItBElgXE",
-     "url": "https://www.youtube.com/watch?v=j0RItBElgXE",
-     "title": "Nvidia suspends China deliveries of more AI chips: sources",
-     "channel": "Reuters",
-     "views": 3572,
-     "age_hours": 17,
-     "relevance": 0.71,
-     "velocity": 210
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:__-zlPYQXBg",
-     "url": "https://www.youtube.com/watch?v=__-zlPYQXBg",
-     "title": "Nvidia Stops Legal China Chips. Why?",
-     "channel": "GTV ROCK",
-     "views": 1380,
-     "age_hours": 23,
-     "relevance": 0.6,
-     "velocity": 60
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:pSFsNXBUdF4",
-     "url": "https://www.youtube.com/watch?v=pSFsNXBUdF4",
-     "title": "NVIDIA halts shipments of AI chips to China 🚨",
-     "channel": "TheUnum",
-     "views": 1132,
-     "age_hours": 22,
-     "relevance": 1,
-     "velocity": 51
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Pq0wjgascwQ",
-     "url": "https://www.youtube.com/watch?v=Pq0wjgascwQ",
-     "title": "Nvidia Halts China AI Chip Shipments — $35 Billion of Orders Frozen",
-     "channel": "World News Xpress TV",
-     "views": 132,
-     "age_hours": 5,
-     "relevance": 0.5,
-     "velocity": 26
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Qj_ICDLdMk",
-     "url": "https://www.youtube.com/watch?v=2Qj_ICDLdMk",
-     "title": "Nvidia reportedly halts China AI chips that US rules allow",
-     "channel": "Quantized News: AI News & Explainers",
-     "views": 50,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 13
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iJhcbCNBdq8",
-     "url": "https://www.youtube.com/watch?v=iJhcbCNBdq8",
-     "title": "Nvidia Just Paused China Chips It's Allowed to Sell",
-     "channel": "Runday AI",
-     "views": 149,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 8
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T07:49:36.630Z"
   },
   {
    "first_seen": "2026-12-15T20:12:39.457Z",
