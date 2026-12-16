@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T12:14:22.726Z",
+ "generated_at": "2026-12-16T12:49:34.226Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Refund 13.3B After US",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Refund 13.3B After US",
+   "ok": true
+  },
+  {
+   "source": "youtube: oracle refund 13.3b us",
+   "ok": true
+  },
+  {
+   "source": "tiktok: oracle refund 13.3b us",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-15T21:12:19.556Z",
@@ -125,37 +142,6 @@
    "searched_at": "2026-12-16T09:36:07.747Z"
   },
   {
-   "first_seen": "2026-12-16T11:20:08.184Z",
-   "id": "40427579",
-   "ids": [
-    "40427579",
-    "40428672"
-   ],
-   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
-   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 08:56:17",
-   "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
-     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
-    }
-   ],
-   "queries": [
-    "EU Court Voids Decision",
-    "eu court voids decision"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-16T11:20:15.894Z"
-  },
-  {
    "first_seen": "2026-12-15T19:37:43.161Z",
    "id": "40417229",
    "ids": [
@@ -259,6 +245,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T07:49:33.097Z"
+  },
+  {
+   "first_seen": "2026-12-16T11:20:08.184Z",
+   "id": "40427579",
+   "ids": [
+    "40427579",
+    "40428672"
+   ],
+   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 08:56:17",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
+     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+    }
+   ],
+   "queries": [
+    "EU Court Voids Decision",
+    "eu court voids decision"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-16T11:20:15.894Z"
   },
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -412,7 +429,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-16 10:08:04",
    "story_sources": 2,
-   "score_norm": 58,
+   "score_norm": 57,
    "related_news": [
     {
      "source_id": "in-inc42",
@@ -636,7 +653,7 @@
     "code": "gap",
     "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-16T06:40:27.169Z"
+   "searched_at": "2026-12-16T12:49:41.770Z"
   },
   {
    "first_seen": "2026-12-15T06:51:17.064Z",
