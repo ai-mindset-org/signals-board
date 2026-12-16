@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T22:09:17.071Z",
+ "generated_at": "2026-12-16T23:19:41.783Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: muse meta can talk",
+   "source": "youtube: photoshop lightroom let disable",
    "ok": true
   },
   {
-   "source": "tiktok: muse meta can talk",
+   "source": "tiktok: photoshop lightroom let disable",
    "ok": true
   }
  ],
@@ -719,12 +719,25 @@
    "queries": [
     "photoshop lightroom let disable"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vI_JZ6du7Lo",
+     "url": "https://www.youtube.com/shorts/vI_JZ6du7Lo",
+     "title": "Adobe Photoshop Lightroom: Generative AI Band Kaise Kare #shorts",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-16T17:08:34.168Z"
+   "searched_at": "2026-12-16T23:19:46.906Z"
   },
   {
    "first_seen": "2026-12-16T20:35:40.362Z",
@@ -2102,6 +2115,37 @@
    "searched_at": "2026-12-14T16:29:58.669Z"
   },
   {
+   "first_seen": "2026-12-16T11:20:08.184Z",
+   "id": "40427579",
+   "ids": [
+    "40427579",
+    "40428672"
+   ],
+   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 08:56:17",
+   "story_sources": 2,
+   "score_norm": 34,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
+     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+    }
+   ],
+   "queries": [
+    "EU Court Voids Decision",
+    "eu court voids decision"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-16T17:35:40.622Z"
+  },
+  {
    "first_seen": "2026-12-15T15:40:21.621Z",
    "id": "40411856",
    "ids": [
@@ -2203,37 +2247,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-16T04:12:00.376Z"
-  },
-  {
-   "first_seen": "2026-12-16T11:20:08.184Z",
-   "id": "40427579",
-   "ids": [
-    "40427579",
-    "40428672"
-   ],
-   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
-   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 08:56:17",
-   "story_sources": 2,
-   "score_norm": 33,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
-     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
-    }
-   ],
-   "queries": [
-    "EU Court Voids Decision",
-    "eu court voids decision"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-16T17:35:40.622Z"
   },
   {
    "first_seen": "2026-12-16T01:37:59.382Z",
