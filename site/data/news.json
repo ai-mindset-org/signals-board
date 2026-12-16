@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:37:12.768Z",
+ "generated_at": "2026-12-16T19:50:02.000Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Why I Believe Anthropic Is Not Trustworthy",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Why I Believe Anthropic Is Not Trustworthy",
+   "ok": true
+  },
+  {
+   "source": "youtube: linkpost believe anthropic not",
+   "ok": true
+  },
+  {
+   "source": "tiktok: linkpost believe anthropic not",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-16T18:35:50.324Z",
@@ -333,6 +350,116 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T13:49:44.622Z"
+  },
+  {
+   "first_seen": "2026-12-16T18:49:31.860Z",
+   "id": "40436653",
+   "ids": [
+    "40436653",
+    "40436703",
+    "40437719"
+   ],
+   "title": "Google’s Gemini Titanium found 100+ zero-days in 48 hours",
+   "url": "https://dailyai.com/2026/12/google-gemini-titanium-cyber-model-zero-days/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-16 18:04:42",
+   "story_sources": 3,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+     "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Alerts of the day: Google's Gemini Titanium finds 100 zero-days in 48 hours",
+     "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1ymi8ru/ai_alerts_of_the_day_googles_gemini_titanium/"
+    }
+   ],
+   "queries": [
+    "Google’s Gemini Titanium",
+    "google gemini titanium 100"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:osv6ZWx_vd0",
+     "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
+     "title": "Gemini Titanium: Google's New Cybersecurity Model",
+     "channel": "",
+     "views": 997,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UXiuQb-ohf8",
+     "url": "https://www.youtube.com/watch?v=UXiuQb-ohf8",
+     "title": "Introducing Gemini Titanium",
+     "channel": "Signal Spike",
+     "views": 20,
+     "age_hours": 1,
+     "relevance": 0.67,
+     "velocity": 20
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Vw3BuLYuHes",
+     "url": "https://www.youtube.com/shorts/Vw3BuLYuHes",
+     "title": "Google Gemini Agent Is Here!",
+     "channel": "",
+     "views": 586,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:YHkOnpMU6O4",
+     "url": "https://www.youtube.com/watch?v=YHkOnpMU6O4",
+     "title": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
+     "channel": "AI Code",
+     "views": 6,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YK9yJe1EMJo",
+     "url": "https://www.youtube.com/shorts/YK9yJe1EMJo",
+     "title": "Google's Gemini Titanium found 100+ zero-days in 48 hours",
+     "channel": "",
+     "views": 88,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HAdN--f4X6g",
+     "url": "https://www.youtube.com/shorts/HAdN--f4X6g",
+     "title": "The AI Google Won't Release 🔐 Gemini Titanium",
+     "channel": "",
+     "views": 77,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T18:49:39.616Z"
   },
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -998,110 +1125,6 @@
    "searched_at": "2026-12-16T17:49:50.018Z"
   },
   {
-   "first_seen": "2026-12-16T18:49:31.860Z",
-   "id": "40436653",
-   "ids": [
-    "40436653",
-    "40436703"
-   ],
-   "title": "Google’s Gemini Titanium found 100+ zero-days in 48 hours",
-   "url": "https://dailyai.com/2026/12/google-gemini-titanium-cyber-model-zero-days/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-16 18:04:42",
-   "story_sources": 2,
-   "score_norm": 44,
-   "related_news": [
-    {
-     "source_id": "thenewstack",
-     "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
-     "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
-    }
-   ],
-   "queries": [
-    "Google’s Gemini Titanium",
-    "google gemini titanium 100"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:osv6ZWx_vd0",
-     "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
-     "title": "Gemini Titanium: Google's New Cybersecurity Model",
-     "channel": "",
-     "views": 997,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UXiuQb-ohf8",
-     "url": "https://www.youtube.com/watch?v=UXiuQb-ohf8",
-     "title": "Introducing Gemini Titanium",
-     "channel": "Signal Spike",
-     "views": 20,
-     "age_hours": 1,
-     "relevance": 0.67,
-     "velocity": 20
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Vw3BuLYuHes",
-     "url": "https://www.youtube.com/shorts/Vw3BuLYuHes",
-     "title": "Google Gemini Agent Is Here!",
-     "channel": "",
-     "views": 586,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YHkOnpMU6O4",
-     "url": "https://www.youtube.com/watch?v=YHkOnpMU6O4",
-     "title": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
-     "channel": "AI Code",
-     "views": 6,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YK9yJe1EMJo",
-     "url": "https://www.youtube.com/shorts/YK9yJe1EMJo",
-     "title": "Google's Gemini Titanium found 100+ zero-days in 48 hours",
-     "channel": "",
-     "views": 88,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HAdN--f4X6g",
-     "url": "https://www.youtube.com/shorts/HAdN--f4X6g",
-     "title": "The AI Google Won't Release 🔐 Gemini Titanium",
-     "channel": "",
-     "views": 77,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T18:49:39.616Z"
-  },
-  {
    "first_seen": "2026-12-15T20:12:39.457Z",
    "id": "40417669",
    "ids": [
@@ -1192,6 +1215,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T08:16:16.279Z"
+  },
+  {
+   "first_seen": "2026-12-16T19:50:02.000Z",
+   "id": "40437698",
+   "ids": [
+    "40437698",
+    "40435334"
+   ],
+   "title": "Linkpost: Why I Believe Anthropic Is Not Trustworthy",
+   "url": "https://www.lesswrong.com/posts/eJhgwJe3qZY46mDEA/linkpost-why-i-believe-anthropic-is-not-trustworthy",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-16 19:15:16",
+   "story_sources": 2,
+   "score_norm": 39,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "I Believe Anthropic Is Not Trustworthy",
+     "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy"
+    }
+   ],
+   "queries": [
+    "Why I Believe Anthropic Is Not Trustworthy",
+    "linkpost believe anthropic not"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-16T19:50:09.745Z"
   },
   {
    "first_seen": "2026-12-14T18:41:58.953Z",
@@ -1955,7 +2009,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-16 08:56:17",
    "story_sources": 2,
-   "score_norm": 32,
+   "score_norm": 33,
    "related_news": [
     {
      "source_id": "eu-tnw",
