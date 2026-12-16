@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:09:31.372Z",
+ "generated_at": "2026-12-16T16:35:55.708Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: York Times",
+   "source": "youtube: ai-hulud dieser virus ki-coding-agenten",
    "ok": true
   },
   {
-   "source": "tiktok: York Times",
+   "source": "tiktok: ai-hulud dieser virus ki-coding-agenten",
    "ok": true
   },
   {
-   "source": "youtube: york times google licenses",
+   "source": "youtube: Dario Amodei Downplays Misalignment",
    "ok": true
   },
   {
-   "source": "tiktok: york times google licenses",
+   "source": "tiktok: Dario Amodei Downplays Misalignment",
+   "ok": true
+  },
+  {
+   "source": "youtube: dario amodei downplays misalignment",
+   "ok": true
+  },
+  {
+   "source": "tiktok: dario amodei downplays misalignment",
    "ok": true
   }
  ],
@@ -153,7 +161,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-16 15:08:58",
    "story_sources": 2,
-   "score_norm": 67,
+   "score_norm": 66,
    "related_news": [
     {
      "source_id": "x-dailyai",
@@ -623,6 +631,141 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T11:20:19.474Z"
+  },
+  {
+   "first_seen": "2026-12-16T16:35:55.708Z",
+   "id": "40434168",
+   "ids": [
+    "40434168",
+    "40429248"
+   ],
+   "title": "AI-Hulud: Dieser neuartige Virus zielt auf KI-Coding-Agenten",
+   "url": "https://www.heise.de/news/AI-Hulud-Dieser-neuartige-Virus-zielt-auf-KI-Coding-Agenten-11563000.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+   "source_id": "eu-heise",
+   "published_ts": "2026-12-16 11:04:00",
+   "story_sources": 2,
+   "score_norm": 52,
+   "related_news": [
+    {
+     "source_id": "eu-t3n",
+     "title": "AI-Hulud: Dieser neuartige Virus zielt auf KI-Coding-Agenten",
+     "url": "https://t3n.de/news/ai-hulud-virus-ki-coding-agenten-1778821/?utm_source=rss&utm_medium=newsFeed&utm_campaign=newsFeed"
+    }
+   ],
+   "queries": [
+    "ai-hulud dieser virus ki-coding-agenten"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:WfiqAQw3lFU",
+     "url": "https://www.youtube.com/watch?v=WfiqAQw3lFU",
+     "title": "Virus AI-Hulud zielt auf KI-Coding-Agenten",
+     "channel": "KI_in_30",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 1,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OCZPiU6c0CE",
+     "url": "https://www.youtube.com/watch?v=OCZPiU6c0CE",
+     "title": "AI-Hulud: Malware zielt auf KI-Coding-Agenten über GitHub-Repositories",
+     "channel": "Klartext-KI",
+     "views": 0,
+     "age_hours": 0.7333333333333333,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T16:35:59.650Z"
+  },
+  {
+   "first_seen": "2026-12-16T16:35:55.708Z",
+   "id": "40434267",
+   "ids": [
+    "40434267",
+    "40429626"
+   ],
+   "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+   "url": "https://www.lesswrong.com/posts/ehK3em3HxLe4TGGpi/dario-amodei-downplays-misalignment-and-existential-ai-risks",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-16 12:10:57",
+   "story_sources": 2,
+   "score_norm": 50,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+     "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment"
+    }
+   ],
+   "queries": [
+    "Dario Amodei Downplays Misalignment",
+    "dario amodei downplays misalignment"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_F8hOeeImGU",
+     "url": "https://www.youtube.com/shorts/_F8hOeeImGU",
+     "title": "Dario Amodei Warns About the AI He's Building",
+     "channel": "",
+     "views": 120,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:am1luy48fG8",
+     "url": "https://www.youtube.com/watch?v=am1luy48fG8",
+     "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+     "channel": "AskwhoCasts AI",
+     "views": 8,
+     "age_hours": 3,
+     "relevance": 1,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qqGex0Jg82M",
+     "url": "https://www.youtube.com/shorts/qqGex0Jg82M",
+     "title": "Dario Amodei on the Risk of Falling Behind in AI",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ffkURNkKAcY",
+     "url": "https://www.youtube.com/shorts/ffkURNkKAcY",
+     "title": "Anthropic CEO Dario Amodei on AI #artificialintelligence",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T16:36:06.520Z"
   },
   {
    "first_seen": "2026-12-16T06:40:19.594Z",
