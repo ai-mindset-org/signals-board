@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:35:32.172Z",
+ "generated_at": "2026-12-16T13:49:36.809Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,32 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: York Times",
+   "ok": true
+  },
+  {
+   "source": "tiktok: York Times",
+   "ok": true
+  },
+  {
+   "source": "youtube: york times google reaches",
+   "ok": true
+  },
+  {
+   "source": "tiktok: york times google reaches",
+   "ok": true
+  },
+  {
+   "source": "youtube: nvidia china u.s halts",
+   "ok": true
+  },
+  {
+   "source": "tiktok: nvidia china u.s halts",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-15T21:12:19.556Z",
@@ -157,19 +182,7 @@
      "url": "https://www.youtube.com/shorts/reoObe9tJTs",
      "title": "New York Times licenses its journalism to Google for AI platforms",
      "channel": "",
-     "views": 116,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OiRvnipWL5c",
-     "url": "https://www.youtube.com/shorts/OiRvnipWL5c",
-     "title": "The New York Times Strikes AI Content Partnership with Google #Shorts",
-     "channel": "",
-     "views": 41,
+     "views": 123,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -181,9 +194,21 @@
      "url": "https://www.youtube.com/shorts/1MXTOLlzyQc",
      "title": "The New York Times just made an AI deal with Google 📰 #shorts",
      "channel": "",
-     "views": 31,
+     "views": 56,
      "age_hours": null,
      "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:486znNvyd5Y",
+     "url": "https://www.youtube.com/shorts/486znNvyd5Y",
+     "title": "Google Can Now Train AI on New York Times Articles #Shorts",
+     "channel": "",
+     "views": 47,
+     "age_hours": null,
+     "relevance": 0.57,
      "velocity": null
     },
     {
@@ -193,21 +218,9 @@
      "url": "https://www.youtube.com/shorts/T3ZYFH0WJeo",
      "title": "NEW YORK TIMES JUST LET GOOGLE USE ITS JOURNALISM IN AI — WHILE STILL SUING OPENAI #Shorts",
      "channel": "",
-     "views": 28,
+     "views": 45,
      "age_hours": null,
      "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:q0aVfeWk9wA",
-     "url": "https://www.youtube.com/shorts/q0aVfeWk9wA",
-     "title": "AI: The New York Times sues SpaceX over Grok",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -217,9 +230,21 @@
      "url": "https://www.youtube.com/shorts/YAftku6Gw2g",
      "title": "The New York Times Signs AI Licensing Deal With Google #Shorts",
      "channel": "",
-     "views": 8,
+     "views": 9,
      "age_hours": null,
      "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0HXxGTM4dMc",
+     "url": "https://www.youtube.com/shorts/0HXxGTM4dMc",
+     "title": "The New York Times licenses content to Google for AI",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -227,7 +252,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-16T07:49:33.097Z"
+   "searched_at": "2026-12-16T13:49:44.622Z"
   },
   {
    "first_seen": "2026-12-16T11:20:08.184Z",
@@ -572,10 +597,10 @@
      "url": "https://www.youtube.com/watch?v=j0RItBElgXE",
      "title": "Nvidia suspends China deliveries of more AI chips: sources",
      "channel": "Reuters",
-     "views": 3572,
-     "age_hours": 17,
+     "views": 3755,
+     "age_hours": 23,
      "relevance": 0.71,
-     "velocity": 210
+     "velocity": 163
     },
     {
      "platform": "youtube",
@@ -584,34 +609,22 @@
      "url": "https://www.youtube.com/watch?v=__-zlPYQXBg",
      "title": "Nvidia Stops Legal China Chips. Why?",
      "channel": "GTV ROCK",
-     "views": 1380,
-     "age_hours": 23,
+     "views": 1390,
+     "age_hours": 24,
      "relevance": 0.6,
-     "velocity": 60
+     "velocity": 58
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:pSFsNXBUdF4",
-     "url": "https://www.youtube.com/watch?v=pSFsNXBUdF4",
-     "title": "NVIDIA halts shipments of AI chips to China 🚨",
-     "channel": "TheUnum",
-     "views": 1132,
-     "age_hours": 22,
-     "relevance": 1,
-     "velocity": 51
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Pq0wjgascwQ",
-     "url": "https://www.youtube.com/watch?v=Pq0wjgascwQ",
-     "title": "Nvidia Halts China AI Chip Shipments — $35 Billion of Orders Frozen",
-     "channel": "World News Xpress TV",
-     "views": 132,
-     "age_hours": 5,
+     "id": "youtube:ES0yVTsbpxs",
+     "url": "https://www.youtube.com/watch?v=ES0yVTsbpxs",
+     "title": "Nvidia Just Stopped Selling Legal AI Chips to China. Why? #Shorts",
+     "channel": "NeoDev",
+     "views": 245,
+     "age_hours": 18,
      "relevance": 0.5,
-     "velocity": 26
+     "velocity": 14
     },
     {
      "platform": "youtube",
@@ -620,10 +633,10 @@
      "url": "https://www.youtube.com/watch?v=2Qj_ICDLdMk",
      "title": "Nvidia reportedly halts China AI chips that US rules allow",
      "channel": "Quantized News: AI News & Explainers",
-     "views": 50,
-     "age_hours": 4,
+     "views": 68,
+     "age_hours": 10,
      "relevance": 0.67,
-     "velocity": 13
+     "velocity": 7
     },
     {
      "platform": "youtube",
@@ -632,17 +645,29 @@
      "url": "https://www.youtube.com/watch?v=iJhcbCNBdq8",
      "title": "Nvidia Just Paused China Chips It's Allowed to Sell",
      "channel": "Runday AI",
-     "views": 149,
-     "age_hours": 18,
+     "views": 153,
+     "age_hours": 24,
      "relevance": 0.5,
-     "velocity": 8
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5YueSJ6GKZ8",
+     "url": "https://www.youtube.com/watch?v=5YueSJ6GKZ8",
+     "title": "Nvidia halts China shipments of export-compliant AI chips",
+     "channel": "Two Source News",
+     "views": 53,
+     "age_hours": 18,
+     "relevance": 0.86,
+     "velocity": 3
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-16T07:49:36.630Z"
+   "searched_at": "2026-12-16T13:49:48.177Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
