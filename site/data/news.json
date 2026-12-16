@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T19:50:02.000Z",
+ "generated_at": "2026-12-16T20:35:40.362Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Why I Believe Anthropic Is Not Trustworthy",
+   "source": "youtube: Report From UK Lawmakers",
    "ok": true
   },
   {
-   "source": "tiktok: Why I Believe Anthropic Is Not Trustworthy",
+   "source": "tiktok: Report From UK Lawmakers",
    "ok": true
   },
   {
-   "source": "youtube: linkpost believe anthropic not",
+   "source": "youtube: anthropic withholds full report",
    "ok": true
   },
   {
-   "source": "tiktok: linkpost believe anthropic not",
+   "source": "tiktok: anthropic withholds full report",
    "ok": true
   }
  ],
@@ -630,6 +630,62 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-16T17:08:34.168Z"
+  },
+  {
+   "first_seen": "2026-12-16T20:35:40.362Z",
+   "id": "40438178",
+   "ids": [
+    "40438178",
+    "40438316"
+   ],
+   "title": "Anthropic Withholds Full AI Report From UK Lawmakers",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-withholds-full-ai-report-from-uk-lawmakers",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 20:04:31",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+     "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers"
+    }
+   ],
+   "queries": [
+    "Report From UK Lawmakers",
+    "anthropic withholds full report"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:n_29wv9C-og",
+     "url": "https://www.youtube.com/watch?v=n_29wv9C-og",
+     "title": "A Private Room to Read an AI Report? What UK Lawmakers Want to See",
+     "channel": "Pistache Does Life",
+     "views": 46,
+     "age_hours": 7,
+     "relevance": 0.57,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Kb3XsqKJHsI",
+     "url": "https://www.youtube.com/watch?v=Kb3XsqKJHsI",
+     "title": "City AM Says Anthropic Again Withheld the Full METR Report From UK Lawmakers.",
+     "channel": "EODHD Financial APIs ",
+     "views": 17,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T20:35:48.213Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
