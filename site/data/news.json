@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:36:23.287Z",
+ "generated_at": "2026-12-17T03:49:35.996Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Report From UK Lawmakers",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Report From UK Lawmakers",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic withholds full report",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic withholds full report",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-16T18:35:50.324Z",
@@ -675,36 +658,6 @@
    "searched_at": "2026-12-15T07:15:56.712Z"
   },
   {
-   "first_seen": "2026-12-14T11:13:20.744Z",
-   "id": "40386148",
-   "ids": [
-    "40386148",
-    "40379903"
-   ],
-   "title": "UN outlines AI’s potential for child harm in new report",
-   "url": "https://indianexpress.com/article/technology/tech-news-technology/un-outlines-ais-potential-for-child-harm-in-new-report-11004686/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-14 03:39:14",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "U.N. Outlines A.I.'S Potential for Child Harm in New Report",
-     "url": "https://www.nytimes.com/2026/12/13/technology/un-ai-children.html"
-    }
-   ],
-   "queries": [
-    "un outlines ai potential"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-14T11:13:24.876Z"
-  },
-  {
    "first_seen": "2026-12-16T17:08:30.051Z",
    "id": "40434773",
    "ids": [
@@ -759,7 +712,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-16 21:23:24",
    "story_sources": 2,
-   "score_norm": 50,
+   "score_norm": 49,
    "related_news": [
     {
      "source_id": "hn",
@@ -850,62 +803,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T01:38:13.391Z"
-  },
-  {
-   "first_seen": "2026-12-16T20:35:40.362Z",
-   "id": "40438178",
-   "ids": [
-    "40438178",
-    "40438316"
-   ],
-   "title": "Anthropic Withholds Full AI Report From UK Lawmakers",
-   "url": "https://thedefiant.io/frontier/ai/anthropic-withholds-full-ai-report-from-uk-lawmakers",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 20:04:31",
-   "story_sources": 2,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "crypto-decrypt",
-     "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-     "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers"
-    }
-   ],
-   "queries": [
-    "Report From UK Lawmakers",
-    "anthropic withholds full report"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:n_29wv9C-og",
-     "url": "https://www.youtube.com/watch?v=n_29wv9C-og",
-     "title": "A Private Room to Read an AI Report? What UK Lawmakers Want to See",
-     "channel": "Pistache Does Life",
-     "views": 49,
-     "age_hours": 13,
-     "relevance": 0.57,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Kb3XsqKJHsI",
-     "url": "https://www.youtube.com/watch?v=Kb3XsqKJHsI",
-     "title": "City AM Says Anthropic Again Withheld the Full METR Report From UK Lawmakers.",
-     "channel": "EODHD Financial APIs ",
-     "views": 17,
-     "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-17T02:36:30.984Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
@@ -1016,6 +913,62 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-15T13:14:02.950Z"
+  },
+  {
+   "first_seen": "2026-12-16T20:35:40.362Z",
+   "id": "40438178",
+   "ids": [
+    "40438178",
+    "40438316"
+   ],
+   "title": "Anthropic Withholds Full AI Report From UK Lawmakers",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-withholds-full-ai-report-from-uk-lawmakers",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 20:04:31",
+   "story_sources": 2,
+   "score_norm": 47,
+   "related_news": [
+    {
+     "source_id": "crypto-decrypt",
+     "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
+     "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers"
+    }
+   ],
+   "queries": [
+    "Report From UK Lawmakers",
+    "anthropic withholds full report"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:n_29wv9C-og",
+     "url": "https://www.youtube.com/watch?v=n_29wv9C-og",
+     "title": "A Private Room to Read an AI Report? What UK Lawmakers Want to See",
+     "channel": "Pistache Does Life",
+     "views": 49,
+     "age_hours": 13,
+     "relevance": 0.57,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Kb3XsqKJHsI",
+     "url": "https://www.youtube.com/watch?v=Kb3XsqKJHsI",
+     "title": "City AM Says Anthropic Again Withheld the Full METR Report From UK Lawmakers.",
+     "channel": "EODHD Financial APIs ",
+     "views": 17,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-17T02:36:30.984Z"
   },
   {
    "first_seen": "2026-12-15T21:12:19.556Z",
@@ -2088,6 +2041,50 @@
    "searched_at": "2026-12-15T14:51:53.964Z"
   },
   {
+   "first_seen": "2026-12-16T11:20:08.184Z",
+   "id": "40427579",
+   "ids": [
+    "40427579",
+    "40428672"
+   ],
+   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
+   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-16 08:56:17",
+   "story_sources": 2,
+   "score_norm": 35,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
+     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
+    }
+   ],
+   "queries": [
+    "EU Court Voids Decision",
+    "eu court voids decision"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Nqa4nc12M-8",
+     "url": "https://www.youtube.com/watch?v=Nqa4nc12M-8",
+     "title": "$NVDA Wins EU Court Fight Over Run:ai Deal",
+     "channel": "1 OF 1 HAWK",
+     "views": 0,
+     "age_hours": 11,
+     "relevance": 0.63,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-16T23:49:42.797Z"
+  },
+  {
    "first_seen": "2026-12-15T17:50:22.978Z",
    "id": "40414967",
    "ids": [
@@ -2250,50 +2247,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-14T16:29:58.669Z"
-  },
-  {
-   "first_seen": "2026-12-16T11:20:08.184Z",
-   "id": "40427579",
-   "ids": [
-    "40427579",
-    "40428672"
-   ],
-   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
-   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 08:56:17",
-   "story_sources": 2,
-   "score_norm": 34,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
-     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
-    }
-   ],
-   "queries": [
-    "EU Court Voids Decision",
-    "eu court voids decision"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Nqa4nc12M-8",
-     "url": "https://www.youtube.com/watch?v=Nqa4nc12M-8",
-     "title": "$NVDA Wins EU Court Fight Over Run:ai Deal",
-     "channel": "1 OF 1 HAWK",
-     "views": 0,
-     "age_hours": 11,
-     "relevance": 0.63,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T23:49:42.797Z"
   },
   {
    "first_seen": "2026-12-15T15:40:21.621Z",
