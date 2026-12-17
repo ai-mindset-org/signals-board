@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T10:35:24.790Z",
+ "generated_at": "2026-12-17T10:49:36.046Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: google ftc 1b settles",
+   "source": "youtube: anthropic 17b nvidia early",
    "ok": true
   },
   {
-   "source": "tiktok: google ftc 1b settles",
+   "source": "tiktok: anthropic 17b nvidia early",
+   "ok": true
+  },
+  {
+   "source": "youtube: Gemini Titanium",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Gemini Titanium",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini titanium unveils",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini titanium unveils",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic arm widen standard",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic arm widen standard",
    "ok": true
   }
  ],
@@ -842,12 +866,37 @@
    "queries": [
     "anthropic 17b nvidia early"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:93oz8OcaPDk",
+     "url": "https://www.youtube.com/watch?v=93oz8OcaPDk",
+     "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+     "channel": "Bloomberg Television",
+     "views": 2744,
+     "age_hours": 4,
+     "relevance": 0.57,
+     "velocity": 686
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3AiehftFzo4",
+     "url": "https://www.youtube.com/watch?v=3AiehftFzo4",
+     "title": "Anthropic Borrows $17B to Buy Nvidia? #anthropic #nvidia #ai",
+     "channel": "Learn Unfiltered ",
+     "views": 7,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 1
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T04:36:18.397Z"
+   "searched_at": "2026-12-17T10:49:40.130Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
@@ -876,12 +925,24 @@
    "videos": [
     {
      "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:gZdKl3qxFuo",
+     "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
+     "title": "Google JUST locked Gemini away...",
+     "channel": "Wes Roth",
+     "views": 16893,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 8447
+    },
+    {
+     "platform": "youtube",
      "kind": "shorts",
      "id": "youtube:osv6ZWx_vd0",
      "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
      "title": "Gemini Titanium: Google's New Cybersecurity Model",
      "channel": "",
-     "views": 35000,
+     "views": 69000,
      "age_hours": null,
      "relevance": 1,
      "velocity": null
@@ -889,38 +950,14 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:HMKRscKhkBc",
-     "url": "https://www.youtube.com/watch?v=HMKRscKhkBc",
-     "title": "Gemini Titanium is here !",
-     "channel": "Data Science in your pocket",
-     "views": 1964,
-     "age_hours": 11,
-     "relevance": 0.67,
-     "velocity": 179
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:C40oU9QwBkI",
-     "url": "https://www.youtube.com/watch?v=C40oU9QwBkI",
-     "title": "Gemini Titanium vs Neon ",
-     "channel": "Data Science in your pocket",
-     "views": 923,
-     "age_hours": 11,
+     "id": "youtube:H64PMSXRASw",
+     "url": "https://www.youtube.com/watch?v=H64PMSXRASw",
+     "title": "Google Gemini Titanium Cyber Defense Explained",
+     "channel": "Upshot Firm",
+     "views": 819,
+     "age_hours": 2,
      "relevance": 0.5,
-     "velocity": 84
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:4VvKrxxZHOo",
-     "url": "https://www.youtube.com/watch?v=4VvKrxxZHOo",
-     "title": "Google's Gemini Titanium: A Gated Cyber Defense Model and Its Benchmarks",
-     "channel": "AI Research Roundup",
-     "views": 837,
-     "age_hours": 10,
-     "relevance": 0.57,
-     "velocity": 84
+     "velocity": 410
     },
     {
      "platform": "youtube",
@@ -929,10 +966,10 @@
      "url": "https://www.youtube.com/watch?v=I9j9W4KzlI8",
      "title": "Google Unveils 'Gemini Titanium', an AI Specialized in Cybersecurity [Foreign Media Headlines]",
      "channel": "SBS Biz 뉴스",
-     "views": 414,
-     "age_hours": 5,
+     "views": 2601,
+     "age_hours": 11,
      "relevance": 0.86,
-     "velocity": 83
+     "velocity": 236
     },
     {
      "platform": "youtube",
@@ -941,17 +978,29 @@
      "url": "https://www.youtube.com/watch?v=nxARuG6SEXE",
      "title": "Gemini Titanium is here.",
      "channel": "AI Fabio",
-     "views": 224,
-     "age_hours": 3,
+     "views": 1652,
+     "age_hours": 9,
      "relevance": 0.67,
-     "velocity": 75
+     "velocity": 184
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HMKRscKhkBc",
+     "url": "https://www.youtube.com/watch?v=HMKRscKhkBc",
+     "title": "Gemini Titanium is here !",
+     "channel": "Data Science in your pocket",
+     "views": 2555,
+     "age_hours": 17,
+     "relevance": 0.67,
+     "velocity": 150
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-17T04:36:25.538Z"
+   "searched_at": "2026-12-17T10:49:47.138Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
@@ -965,7 +1014,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-17 00:45:33",
    "story_sources": 2,
-   "score_norm": 50,
+   "score_norm": 49,
    "related_news": [
     {
      "source_id": "hn",
@@ -984,7 +1033,7 @@
      "url": "https://www.youtube.com/shorts/um7XisBQIm8",
      "title": "Anthropic's AI Agents Now Outnumber Its Staff 8 to 1",
      "channel": "",
-     "views": 222,
+     "views": 225,
      "age_hours": null,
      "relevance": 0.6,
      "velocity": null
@@ -996,8 +1045,32 @@
      "url": "https://www.youtube.com/shorts/kX_wrYPNfNY",
      "title": "Anthropic Arm Model Hardware Standard: Agents Programming Robots, Research Preview",
      "channel": "",
-     "views": 12,
+     "views": 25,
      "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qiWBENn4WDc",
+     "url": "https://www.youtube.com/shorts/qiWBENn4WDc",
+     "title": "Arm and Anthropic expand robot control standard",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:EQfqDvEgdUE",
+     "url": "https://www.youtube.com/watch?v=EQfqDvEgdUE",
+     "title": "Daily AI News: Anthropic & Arm Hardware Standard, Gemini Titanium, 4 States Sue",
+     "channel": "best-ai dot org",
+     "views": 0,
+     "age_hours": 1,
      "relevance": 0.63,
      "velocity": null
     },
@@ -1008,17 +1081,17 @@
      "url": "https://www.youtube.com/watch?v=jqFNsGEJLqE",
      "title": "Anthropic and Arm Expand Model Hardware Standard, Promoting AI Agent Connection to Factory Robots...",
      "channel": "AI Radio",
-     "views": 0,
-     "age_hours": 6,
+     "views": 1,
+     "age_hours": 12,
      "relevance": 0.63,
-     "velocity": null
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T04:36:29.088Z"
+   "searched_at": "2026-12-17T10:49:50.579Z"
   },
   {
    "first_seen": "2026-12-17T10:35:24.790Z",
