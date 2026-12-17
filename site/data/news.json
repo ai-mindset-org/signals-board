@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:49:21.679Z",
+ "generated_at": "2026-12-17T10:19:50.191Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Report From UK Lawmakers",
+   "source": "youtube: muse meta can talk",
    "ok": true
   },
   {
-   "source": "tiktok: Report From UK Lawmakers",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic withholds full report",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic withholds full report",
+   "source": "tiktok: muse meta can talk",
    "ok": true
   }
  ],
@@ -259,7 +251,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-16 21:23:24",
    "story_sources": 3,
-   "score_norm": 65,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "in-express-tech",
@@ -387,10 +379,10 @@
      "url": "https://www.youtube.com/watch?v=TKL48H97XQU",
      "title": "Muse on Ray-Ban Meta Glasses (How It Works & Setup)",
      "channel": "Shervin Shares Reviews",
-     "views": 1032,
-     "age_hours": 4,
+     "views": 3200,
+     "age_hours": 10,
      "relevance": 0.5,
-     "velocity": 258
+     "velocity": 320
     },
     {
      "platform": "youtube",
@@ -399,7 +391,7 @@
      "url": "https://www.youtube.com/shorts/n1oZcerh1Rw",
      "title": "Meta's Muse AI Is in Messenger Now. It Can Shop, With Your Approval.",
      "channel": "",
-     "views": 254,
+     "views": 278,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -407,23 +399,35 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:-TLeFEyYZmw",
-     "url": "https://www.youtube.com/shorts/-TLeFEyYZmw",
-     "title": "Meta Muse: 3 Free Things You Can Do With AI Right Now #Shorts",
+     "id": "youtube:kq-BMOqPJOc",
+     "url": "https://www.youtube.com/shorts/kq-BMOqPJOc",
+     "title": "Meta just took #1 in AI video (Muse Video 2)",
      "channel": "",
-     "views": 228,
+     "views": 177,
      "age_hours": null,
-     "relevance": 0.57,
+     "relevance": 0.6,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:jDgRxzzmPNA",
-     "url": "https://www.youtube.com/shorts/jDgRxzzmPNA",
-     "title": "$299 to Talk to Your AI?! Muse Charm Explained",
+     "id": "youtube:RuPSu_onHN4",
+     "url": "https://www.youtube.com/shorts/RuPSu_onHN4",
+     "title": "Meta Muse Is Now on Windows",
      "channel": "",
-     "views": 88,
+     "views": 150,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:uMLgWbej9BI",
+     "url": "https://www.youtube.com/shorts/uMLgWbej9BI",
+     "title": "Meta's Muse Now Makes AI Videos With Sound",
+     "channel": "",
+     "views": 99,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -435,21 +439,9 @@
      "url": "https://www.youtube.com/shorts/NzLVU-PDJKE",
      "title": "Meta is rolling out its AI assistant Muse on its smart glasses in the US",
      "channel": "",
-     "views": 40,
+     "views": 97,
      "age_hours": null,
      "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:eKyK0Mk4oRk",
-     "url": "https://www.youtube.com/shorts/eKyK0Mk4oRk",
-     "title": "Muse AI Beta on Meta Glasses: Gains and Gaps",
-     "channel": "",
-     "views": 26,
-     "age_hours": null,
-     "relevance": 0.57,
      "velocity": null
     }
    ],
@@ -457,7 +449,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T04:12:54.988Z"
+   "searched_at": "2026-12-17T10:19:54.639Z"
   },
   {
    "first_seen": "2026-12-15T19:37:43.161Z",
@@ -563,116 +555,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T13:49:44.622Z"
-  },
-  {
-   "first_seen": "2026-12-16T18:49:31.860Z",
-   "id": "40436653",
-   "ids": [
-    "40436653",
-    "40436703",
-    "40437719"
-   ],
-   "title": "Google’s Gemini Titanium found 100+ zero-days in 48 hours",
-   "url": "https://dailyai.com/2026/12/google-gemini-titanium-cyber-model-zero-days/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-16 18:04:42",
-   "story_sources": 3,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "thenewstack",
-     "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
-     "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
-    },
-    {
-     "source_id": "hn",
-     "title": "Alerts of the day: Google's Gemini Titanium finds 100 zero-days in 48 hours",
-     "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1ymi8ru/ai_alerts_of_the_day_googles_gemini_titanium/"
-    }
-   ],
-   "queries": [
-    "Google’s Gemini Titanium",
-    "google gemini titanium 100"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:osv6ZWx_vd0",
-     "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
-     "title": "Gemini Titanium: Google's New Cybersecurity Model",
-     "channel": "",
-     "views": 44000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ePk_0Zs3z7w",
-     "url": "https://www.youtube.com/shorts/ePk_0Zs3z7w",
-     "title": "Google Gemini Titanium: 100 Zero-Days Found in 48 Hours",
-     "channel": "",
-     "views": 1000,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UXiuQb-ohf8",
-     "url": "https://www.youtube.com/watch?v=UXiuQb-ohf8",
-     "title": "Introducing Gemini Titanium",
-     "channel": "Signal Spike",
-     "views": 329,
-     "age_hours": 13,
-     "relevance": 0.67,
-     "velocity": 25
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QGEXrj6-O-4",
-     "url": "https://www.youtube.com/shorts/QGEXrj6-O-4",
-     "title": "Google's Gemini Titanium finds 100+ critical flaws in 48 hours | Breaking News, Dec. 16",
-     "channel": "",
-     "views": 405,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YHkOnpMU6O4",
-     "url": "https://www.youtube.com/watch?v=YHkOnpMU6O4",
-     "title": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
-     "channel": "AI Code",
-     "views": 128,
-     "age_hours": 13,
-     "relevance": 0.5,
-     "velocity": 10
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YK9yJe1EMJo",
-     "url": "https://www.youtube.com/shorts/YK9yJe1EMJo",
-     "title": "Google's Gemini Titanium found 100+ zero-days in 48 hours",
-     "channel": "",
-     "views": 334,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-17T07:10:30.521Z"
   },
   {
    "first_seen": "2026-12-14T12:20:04.197Z",
@@ -785,6 +667,116 @@
    "searched_at": "2026-12-15T07:15:56.712Z"
   },
   {
+   "first_seen": "2026-12-16T18:49:31.860Z",
+   "id": "40436653",
+   "ids": [
+    "40436653",
+    "40436703",
+    "40437719"
+   ],
+   "title": "Google’s Gemini Titanium found 100+ zero-days in 48 hours",
+   "url": "https://dailyai.com/2026/12/google-gemini-titanium-cyber-model-zero-days/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-16 18:04:42",
+   "story_sources": 3,
+   "score_norm": 58,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days",
+     "url": "https://thenewstack.io/gemini-titanium-cybersecurity-model/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Alerts of the day: Google's Gemini Titanium finds 100 zero-days in 48 hours",
+     "url": "https://www.reddit.com/r/ArtificialInteligence/comments/1ymi8ru/ai_alerts_of_the_day_googles_gemini_titanium/"
+    }
+   ],
+   "queries": [
+    "Google’s Gemini Titanium",
+    "google gemini titanium 100"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:osv6ZWx_vd0",
+     "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
+     "title": "Gemini Titanium: Google's New Cybersecurity Model",
+     "channel": "",
+     "views": 44000,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ePk_0Zs3z7w",
+     "url": "https://www.youtube.com/shorts/ePk_0Zs3z7w",
+     "title": "Google Gemini Titanium: 100 Zero-Days Found in 48 Hours",
+     "channel": "",
+     "views": 1000,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UXiuQb-ohf8",
+     "url": "https://www.youtube.com/watch?v=UXiuQb-ohf8",
+     "title": "Introducing Gemini Titanium",
+     "channel": "Signal Spike",
+     "views": 329,
+     "age_hours": 13,
+     "relevance": 0.67,
+     "velocity": 25
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QGEXrj6-O-4",
+     "url": "https://www.youtube.com/shorts/QGEXrj6-O-4",
+     "title": "Google's Gemini Titanium finds 100+ critical flaws in 48 hours | Breaking News, Dec. 16",
+     "channel": "",
+     "views": 405,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:YHkOnpMU6O4",
+     "url": "https://www.youtube.com/watch?v=YHkOnpMU6O4",
+     "title": "Google Gemini Titanium Found 140 Hidden Flaws in Chromium",
+     "channel": "AI Code",
+     "views": 128,
+     "age_hours": 13,
+     "relevance": 0.5,
+     "velocity": 10
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YK9yJe1EMJo",
+     "url": "https://www.youtube.com/shorts/YK9yJe1EMJo",
+     "title": "Google's Gemini Titanium found 100+ zero-days in 48 hours",
+     "channel": "",
+     "views": 334,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-17T07:10:30.521Z"
+  },
+  {
    "first_seen": "2026-12-16T17:08:30.051Z",
    "id": "40434773",
    "ids": [
@@ -839,7 +831,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-17 01:24:28",
    "story_sources": 2,
-   "score_norm": 52,
+   "score_norm": 51,
    "related_news": [
     {
      "source_id": "eu-tnw",
