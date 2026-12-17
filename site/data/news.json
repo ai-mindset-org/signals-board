@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T01:38:05.678Z",
+ "generated_at": "2026-12-17T02:14:55.529Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: SpaceX Is Developing",
+   "source": "youtube: Why I Believe Anthropic Is Not Trustworthy",
    "ok": true
   },
   {
-   "source": "tiktok: SpaceX Is Developing",
+   "source": "tiktok: Why I Believe Anthropic Is Not Trustworthy",
    "ok": true
   },
   {
-   "source": "youtube: spacex developing chip broadcom",
+   "source": "youtube: linkpost believe anthropic not",
    "ok": true
   },
   {
-   "source": "tiktok: spacex developing chip broadcom",
+   "source": "tiktok: linkpost believe anthropic not",
    "ok": true
   }
  ],
@@ -1677,12 +1677,37 @@
     "Why I Believe Anthropic Is Not Trustworthy",
     "linkpost believe anthropic not"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:luoaG0pK0qY",
+     "url": "https://www.youtube.com/watch?v=luoaG0pK0qY",
+     "title": "Former Anthropic safety lead says company is not trustworthy in sworn statement",
+     "channel": "RuntimeWire",
+     "views": 0,
+     "age_hours": 4,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zhQZnxUyLc0",
+     "url": "https://www.youtube.com/watch?v=zhQZnxUyLc0",
+     "title": "Former Anthropic safety lead says company is not trustworthy in sworn statement #Shorts",
+     "channel": "RuntimeWire",
+     "views": 1,
+     "age_hours": 4,
+     "relevance": 0.6,
+     "velocity": 0
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-16T19:50:09.745Z"
+   "searched_at": "2026-12-17T02:15:07.607Z"
   },
   {
    "first_seen": "2026-12-15T13:28:34.640Z",
