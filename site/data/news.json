@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:35:36.923Z",
+ "generated_at": "2026-12-17T17:08:58.508Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: google 1b gemini coughs",
+   "source": "youtube: Gemini Titanium",
    "ok": true
   },
   {
-   "source": "tiktok: google 1b gemini coughs",
+   "source": "tiktok: Gemini Titanium",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini titanium launches",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini titanium launches",
    "ok": true
   }
  ],
@@ -690,7 +698,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-16 18:04:42",
    "story_sources": 3,
-   "score_norm": 54,
+   "score_norm": 55,
    "related_news": [
     {
      "source_id": "thenewstack",
@@ -811,7 +819,7 @@
    ],
    "queries": [
     "Gemini Titanium",
-    "google gemini titanium unveils"
+    "google gemini titanium launches"
    ],
    "videos": [
     {
@@ -819,12 +827,12 @@
      "kind": "видео",
      "id": "youtube:gZdKl3qxFuo",
      "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
-     "title": "Google JUST locked Gemini away...",
+     "title": "Google's Gemini Titanium is WILD...",
      "channel": "Wes Roth",
-     "views": 16893,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 8447
+     "views": 65643,
+     "age_hours": 9,
+     "relevance": 0.75,
+     "velocity": 7294
     },
     {
      "platform": "youtube",
@@ -833,22 +841,10 @@
      "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
      "title": "Gemini Titanium: Google's New Cybersecurity Model",
      "channel": "",
-     "views": 69000,
+     "views": 110000,
      "age_hours": null,
-     "relevance": 1,
+     "relevance": 0.8,
      "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:H64PMSXRASw",
-     "url": "https://www.youtube.com/watch?v=H64PMSXRASw",
-     "title": "Google Gemini Titanium Cyber Defense Explained",
-     "channel": "Upshot Firm",
-     "views": 819,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 410
     },
     {
      "platform": "youtube",
@@ -857,22 +853,10 @@
      "url": "https://www.youtube.com/watch?v=I9j9W4KzlI8",
      "title": "Google Unveils 'Gemini Titanium', an AI Specialized in Cybersecurity [Foreign Media Headlines]",
      "channel": "SBS Biz 뉴스",
-     "views": 2601,
-     "age_hours": 11,
-     "relevance": 0.86,
-     "velocity": 236
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nxARuG6SEXE",
-     "url": "https://www.youtube.com/watch?v=nxARuG6SEXE",
-     "title": "Gemini Titanium is here.",
-     "channel": "AI Fabio",
-     "views": 1652,
-     "age_hours": 9,
-     "relevance": 0.67,
-     "velocity": 184
+     "views": 3002,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 167
     },
     {
      "platform": "youtube",
@@ -881,17 +865,41 @@
      "url": "https://www.youtube.com/watch?v=HMKRscKhkBc",
      "title": "Gemini Titanium is here !",
      "channel": "Data Science in your pocket",
-     "views": 2555,
-     "age_hours": 17,
+     "views": 2920,
+     "age_hours": 24,
      "relevance": 0.67,
-     "velocity": 150
+     "velocity": 122
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:4VvKrxxZHOo",
+     "url": "https://www.youtube.com/watch?v=4VvKrxxZHOo",
+     "title": "Google's Gemini Titanium: A Gated Cyber Defense Model and Its Benchmarks",
+     "channel": "AI Research Roundup",
+     "views": 1484,
+     "age_hours": 22,
+     "relevance": 0.63,
+     "velocity": 67
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:C40oU9QwBkI",
+     "url": "https://www.youtube.com/watch?v=C40oU9QwBkI",
+     "title": "Gemini Titanium vs Neon ",
+     "channel": "Data Science in your pocket",
+     "views": 1280,
+     "age_hours": 23,
+     "relevance": 0.5,
+     "velocity": 56
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-17T10:49:47.138Z"
+   "searched_at": "2026-12-17T17:09:06.754Z"
   },
   {
    "first_seen": "2026-12-16T20:35:40.362Z",
@@ -948,116 +956,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T14:49:40.254Z"
-  },
-  {
-   "first_seen": "2026-12-14T18:15:19.764Z",
-   "id": "40393679",
-   "ids": [
-    "40393679",
-    "40393896",
-    "40394398"
-   ],
-   "title": "Google Takes on Meta’s Muse With Gemini Agent",
-   "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-   "source_id": "wired",
-   "published_ts": "2026-12-14 17:01:57",
-   "story_sources": 3,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "x-techcrunch",
-     "title": "Google’s new Gemini agent takes on Muse and Instinct",
-     "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
-    },
-    {
-     "source_id": "hn",
-     "title": "Google Gemini Agent",
-     "url": "https://twitter.com/GeminiApp/status/2132521556450701476"
-    }
-   ],
-   "queries": [
-    "Meta’s Muse With Gemini",
-    "google takes meta muse"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JhCsNy5Yst8",
-     "url": "https://www.youtube.com/watch?v=JhCsNy5Yst8",
-     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-     "channel": "CNBC Television",
-     "views": 29109,
-     "age_hours": 18,
-     "relevance": 0.67,
-     "velocity": 1617
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5RmYkUJlP_8",
-     "url": "https://www.youtube.com/watch?v=5RmYkUJlP_8",
-     "title": "Can Gemini Agent Beat Meta? | Why Google Is Taking On Muse With a Free AI Agent",
-     "channel": "Life × Create × AI (Shinano Matsumoto)",
-     "views": 1192,
-     "age_hours": 2,
-     "relevance": 0.83,
-     "velocity": 596
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:A6FVqJ8PlLY",
-     "url": "https://www.youtube.com/watch?v=A6FVqJ8PlLY",
-     "title": "Meta's Muse is a smash hit for free and the Gemini Agents arrive (AI News)",
-     "channel": "Territorio Software by Alejandro",
-     "views": 25598,
-     "age_hours": 72,
-     "relevance": 0.5,
-     "velocity": 356
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:4wMIdk9t5oA",
-     "url": "https://www.youtube.com/shorts/4wMIdk9t5oA",
-     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-     "channel": "",
-     "views": 3900,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1WBMEeNpeB4",
-     "url": "https://www.youtube.com/watch?v=1WBMEeNpeB4",
-     "title": "Best Personal AI Agent? 5 Compared (Duet, Dots, Grok Bot, Gemini, Muse)",
-     "channel": "Josh's DevBox",
-     "views": 858,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 36
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0WSiQ48zIEc",
-     "url": "https://www.youtube.com/watch?v=0WSiQ48zIEc",
-     "title": "Google Intelligent Eyewear vs. Meta Muse Charm: Which One Actually Saves Time?",
-     "channel": "Critical Engineer",
-     "views": 224,
-     "age_hours": 48,
-     "relevance": 0.5,
-     "velocity": 5
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T13:14:02.950Z"
   },
   {
    "first_seen": "2026-12-15T21:12:19.556Z",
