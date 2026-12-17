@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:35:44.439Z",
+ "generated_at": "2026-12-17T14:49:32.558Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Report From UK Lawmakers",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Report From UK Lawmakers",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic withholds full report",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic withholds full report",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
@@ -481,7 +498,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-16 18:04:42",
    "story_sources": 3,
-   "score_norm": 64,
+   "score_norm": 65,
    "related_news": [
     {
      "source_id": "thenewstack",
@@ -1064,7 +1081,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-17 00:45:33",
    "story_sources": 2,
-   "score_norm": 53,
+   "score_norm": 54,
    "related_news": [
     {
      "source_id": "hn",
@@ -1382,9 +1399,9 @@
      "title": "A Private Room to Read an AI Report? What UK Lawmakers Want to See",
      "channel": "Pistache Does Life",
      "views": 49,
-     "age_hours": 19,
+     "age_hours": 24,
      "relevance": 0.57,
-     "velocity": 3
+     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -1403,7 +1420,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T08:49:29.360Z"
+   "searched_at": "2026-12-17T14:49:40.254Z"
   },
   {
    "first_seen": "2026-12-14T18:15:19.764Z",
