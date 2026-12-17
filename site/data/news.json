@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T14:10:02.325Z",
+ "generated_at": "2026-12-17T14:35:44.439Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: SpaceX Is Developing",
-   "ok": true
-  },
-  {
-   "source": "tiktok: SpaceX Is Developing",
-   "ok": true
-  },
-  {
-   "source": "youtube: spacex developing chip broadcom",
-   "ok": true
-  },
-  {
-   "source": "tiktok: spacex developing chip broadcom",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
@@ -40,7 +23,7 @@
    "source_id": "eu-techmonitor",
    "published_ts": "2026-12-17 09:42:11",
    "story_sources": 3,
-   "score_norm": 84,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -804,116 +787,6 @@
    "searched_at": "2026-12-16T13:49:44.622Z"
   },
   {
-   "first_seen": "2026-12-14T12:20:04.197Z",
-   "id": "40386927",
-   "ids": [
-    "40386927",
-    "40384750",
-    "40391282"
-   ],
-   "title": "South Korea launches free, government-backed AI service to rival ChatGPT",
-   "url": "https://the-decoder.com/south-korea-launches-free-government-backed-ai-service-to-rival-chatgpt/",
-   "source_id": "eu-the-decoder",
-   "published_ts": "2026-12-14 14:31:53",
-   "story_sources": 3,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "x-dailyai",
-     "title": "South Korea launches free state AI to take on ChatGPT",
-     "url": "https://dailyai.com/2026/12/south-korea-free-state-ai-for-all-chatgpt/"
-    },
-    {
-     "source_id": "eu-tnw",
-     "title": "South Korea’s free ‘AI for All’ service launches Tuesday to rival ChatGPT",
-     "url": "https://thenextweb.com/news/south-korea-ai-for-all-free-service-launch"
-    }
-   ],
-   "queries": [
-    "South Korea",
-    "south korea chatgpt launches"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vBEFWdJhi6g",
-     "url": "https://www.youtube.com/shorts/vBEFWdJhi6g",
-     "title": "North Korea VS South Korea",
-     "channel": "",
-     "views": 226000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:4HxBH6_s2KU",
-     "url": "https://www.youtube.com/watch?v=4HxBH6_s2KU",
-     "title": "South Korea is giving everyone a free AI agent you can phone #AI #ChatGPT #Shorts",
-     "channel": "Tinker Agents",
-     "views": 114,
-     "age_hours": 14,
-     "relevance": 0.56,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:B-aa0hDXqvk",
-     "url": "https://www.youtube.com/watch?v=B-aa0hDXqvk",
-     "title": "South Korea Launches Government-Backed AI Platform for Public Use | VERTEX",
-     "channel": "VERTEX",
-     "views": 88,
-     "age_hours": 19,
-     "relevance": 0.56,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:FxgYQ8EbVNg",
-     "url": "https://www.youtube.com/watch?v=FxgYQ8EbVNg",
-     "title": "South Korea Launches Free AI Service to Challenge ChatGPT and Foreign Technology Rivals | AI1W",
-     "channel": "News Central",
-     "views": 94,
-     "age_hours": 21,
-     "relevance": 0.78,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:E9wqi15Wd-o",
-     "url": "https://www.youtube.com/watch?v=E9wqi15Wd-o",
-     "title": "South Korea launches free 'AI for All' service to rival ChatGPT",
-     "channel": "Silicon Machines Radio",
-     "views": 22,
-     "age_hours": 21,
-     "relevance": 0.89,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Ehc5n1jmATo",
-     "url": "https://www.youtube.com/watch?v=Ehc5n1jmATo",
-     "title": "South Korea launches free 'AI for All' service to rival ChatGPT",
-     "channel": "Silicon Machines Radio",
-     "views": 18,
-     "age_hours": 21,
-     "relevance": 0.89,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T07:15:56.712Z"
-  },
-  {
    "first_seen": "2026-12-17T13:49:09.793Z",
    "id": "40450836",
    "ids": [
@@ -1017,61 +890,6 @@
    "searched_at": "2026-12-17T13:49:14.397Z"
   },
   {
-   "first_seen": "2026-12-17T04:36:14.029Z",
-   "id": "40444254",
-   "ids": [
-    "40444254",
-    "40434806"
-   ],
-   "title": "Anthropic in early talks to raise $17b for Nvidia chips",
-   "url": "https://www.techinasia.com/news/anthropic-early-talks-raise-17b-nvidia-chips",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-17 01:24:28",
-   "story_sources": 2,
-   "score_norm": 55,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
-     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
-    }
-   ],
-   "queries": [
-    "anthropic 17b nvidia early"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:93oz8OcaPDk",
-     "url": "https://www.youtube.com/watch?v=93oz8OcaPDk",
-     "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
-     "channel": "Bloomberg Television",
-     "views": 2744,
-     "age_hours": 4,
-     "relevance": 0.57,
-     "velocity": 686
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3AiehftFzo4",
-     "url": "https://www.youtube.com/watch?v=3AiehftFzo4",
-     "title": "Anthropic Borrows $17B to Buy Nvidia? #anthropic #nvidia #ai",
-     "channel": "Learn Unfiltered ",
-     "views": 7,
-     "age_hours": 5,
-     "relevance": 0.5,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-17T10:49:40.130Z"
-  },
-  {
    "first_seen": "2026-12-16T18:35:50.324Z",
    "id": "40436357",
    "ids": [
@@ -1087,7 +905,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-17 04:33:49",
    "story_sources": 2,
-   "score_norm": 55,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -1178,6 +996,61 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T13:11:27.474Z"
+  },
+  {
+   "first_seen": "2026-12-17T04:36:14.029Z",
+   "id": "40444254",
+   "ids": [
+    "40444254",
+    "40434806"
+   ],
+   "title": "Anthropic in early talks to raise $17b for Nvidia chips",
+   "url": "https://www.techinasia.com/news/anthropic-early-talks-raise-17b-nvidia-chips",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-17 01:24:28",
+   "story_sources": 2,
+   "score_norm": 55,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+    }
+   ],
+   "queries": [
+    "anthropic 17b nvidia early"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:93oz8OcaPDk",
+     "url": "https://www.youtube.com/watch?v=93oz8OcaPDk",
+     "title": "Anthropic Seeks $17B Financing Deal for Nvidia Chips",
+     "channel": "Bloomberg Television",
+     "views": 2744,
+     "age_hours": 4,
+     "relevance": 0.57,
+     "velocity": 686
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3AiehftFzo4",
+     "url": "https://www.youtube.com/watch?v=3AiehftFzo4",
+     "title": "Anthropic Borrows $17B to Buy Nvidia? #anthropic #nvidia #ai",
+     "channel": "Learn Unfiltered ",
+     "views": 7,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-17T10:49:40.130Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
