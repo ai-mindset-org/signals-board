@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T18:10:36.102Z",
+ "generated_at": "2026-12-17T18:36:16.040Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,47 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic 100m claude offers",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic 100m claude offers",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-17T18:36:16.040Z",
+   "id": "40456553",
+   "ids": [
+    "40456553",
+    "40455403"
+   ],
+   "title": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
+   "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-17 18:03:38",
+   "story_sources": 2,
+   "score_norm": 98,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas"
+    }
+   ],
+   "queries": [
+    "anthropic 100m claude offers"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-17T18:36:21.329Z"
+  },
   {
    "first_seen": "2026-12-16T18:35:50.324Z",
    "id": "40436357",
@@ -26,7 +65,7 @@
    "source_id": "in-medianama",
    "published_ts": "2026-12-17 12:35:24",
    "story_sources": 2,
-   "score_norm": 72,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "eu-lemonde-pixels",
@@ -2284,109 +2323,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-15T14:51:50.344Z"
-  },
-  {
-   "first_seen": "2026-12-15T02:42:44.570Z",
-   "id": "40394851",
-   "ids": [
-    "40394851",
-    "40401269"
-   ],
-   "title": "Apple’s iOS 27.3 update expands Siri AI",
-   "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "source_id": "theverge",
-   "published_ts": "2026-12-14 18:32:19",
-   "story_sources": 2,
-   "score_norm": 36,
-   "related_news": [
-    {
-     "source_id": "sea-lowyat",
-     "title": "Apple Expands Siri AI Capabilities With iOS and iPadOS 27.3 Update",
-     "url": "https://www.lowyat.net/2026/411589/apple-ios-ipados-27-3-siri-ai/"
-    }
-   ],
-   "queries": [
-    "apple 27.3 siri ios"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LxQJGOmjeLI",
-     "url": "https://www.youtube.com/watch?v=LxQJGOmjeLI",
-     "title": "iOS 27.3 is Out! - What's New?",
-     "channel": "zollotech",
-     "views": 248018,
-     "age_hours": 20,
-     "relevance": 0.67,
-     "velocity": 12401
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iXUhyHqKZtw",
-     "url": "https://www.youtube.com/watch?v=iXUhyHqKZtw",
-     "title": "iOS 27.3 正式版｜兩年來最大更新，Siri AI 終於聽懂中文；Duo 掃臉解鎖被照片騙過｜彼得森",
-     "channel": "彼得森",
-     "views": 35874,
-     "age_hours": 3,
-     "relevance": 0.57,
-     "velocity": 11958
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CVfrK-pwRRc",
-     "url": "https://www.youtube.com/watch?v=CVfrK-pwRRc",
-     "title": "iOS 27.3 Released - What's New?",
-     "channel": "Brandon Butch",
-     "views": 216542,
-     "age_hours": 20,
-     "relevance": 0.67,
-     "velocity": 10827
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:i16pH8GmHVo",
-     "url": "https://www.youtube.com/watch?v=i16pH8GmHVo",
-     "title": "iOS 27.3 正式版來了！正體中文 Siri AI 到底有多強了？健康 App 大改版、Safari 、行事曆與 Apple Music 都有新功能 feat. MAGEASY",
-     "channel": "APPLEFANS蘋果迷",
-     "views": 233666,
-     "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 9736
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9iREuRLgsSw",
-     "url": "https://www.youtube.com/watch?v=9iREuRLgsSw",
-     "title": "12 Must-See Features in iOS 27.3 Update! Siri AI (Traditional Chinese), New Health App, StandBy M...",
-     "channel": "塔科女子 and Belkin台灣",
-     "views": 157355,
-     "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 6556
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Ul-U9UNQOuY",
-     "url": "https://www.youtube.com/watch?v=Ul-U9UNQOuY",
-     "title": "iOS 27.3 In-Depth Review: Massive Health App Upgrades! Siri AI & iPhone Duo Face Unlock Explained...",
-     "channel": "かじがや電器店",
-     "views": 11794,
-     "age_hours": 3,
-     "relevance": 0.57,
-     "velocity": 3931
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T14:51:53.964Z"
   },
   {
    "first_seen": "2026-12-16T11:20:08.184Z",
