@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T04:12:50.821Z",
+ "generated_at": "2026-12-17T04:36:14.029Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,27 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: muse meta can talk",
+   "source": "youtube: anthropic 17b nvidia early",
    "ok": true
   },
   {
-   "source": "tiktok: muse meta can talk",
+   "source": "tiktok: anthropic 17b nvidia early",
    "ok": true
   },
   {
-   "source": "youtube: Cut Off Her Parents",
+   "source": "youtube: Gemini Titanium",
    "ok": true
   },
   {
-   "source": "tiktok: Cut Off Her Parents",
+   "source": "tiktok: Gemini Titanium",
    "ok": true
   },
   {
-   "source": "youtube: lawsuit google told neurodivergent",
+   "source": "youtube: google gemini titanium unveils",
    "ok": true
   },
   {
-   "source": "tiktok: lawsuit google told neurodivergent",
+   "source": "tiktok: google gemini titanium unveils",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic arm widen standard",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic arm widen standard",
    "ok": true
   }
  ],
@@ -724,6 +732,207 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T23:19:46.906Z"
+  },
+  {
+   "first_seen": "2026-12-17T04:36:14.029Z",
+   "id": "40444254",
+   "ids": [
+    "40444254",
+    "40434806"
+   ],
+   "title": "Anthropic in early talks to raise $17b for Nvidia chips",
+   "url": "https://www.techinasia.com/news/anthropic-early-talks-raise-17b-nvidia-chips",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-17 01:24:28",
+   "story_sources": 2,
+   "score_norm": 53,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
+     "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+    }
+   ],
+   "queries": [
+    "anthropic 17b nvidia early"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-17T04:36:18.397Z"
+  },
+  {
+   "first_seen": "2026-12-17T04:36:14.029Z",
+   "id": "40444257",
+   "ids": [
+    "40444257",
+    "40443523"
+   ],
+   "title": "Google unveils Gemini Titanium AI model for cybersecurity",
+   "url": "https://www.techinasia.com/news/google-unveils-gemini-titanium-ai-model-cybersecurity",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-17 00:54:18",
+   "story_sources": 2,
+   "score_norm": 52,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "Google unveils Gemini Titanium, a new AI model designed to find and fix cybersecurity threats",
+     "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-unveils-gemini-titanium-cybersecurity-threats-11009288/"
+    }
+   ],
+   "queries": [
+    "Gemini Titanium",
+    "google gemini titanium unveils"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:osv6ZWx_vd0",
+     "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
+     "title": "Gemini Titanium: Google's New Cybersecurity Model",
+     "channel": "",
+     "views": 35000,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HMKRscKhkBc",
+     "url": "https://www.youtube.com/watch?v=HMKRscKhkBc",
+     "title": "Gemini Titanium is here !",
+     "channel": "Data Science in your pocket",
+     "views": 1964,
+     "age_hours": 11,
+     "relevance": 0.67,
+     "velocity": 179
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:C40oU9QwBkI",
+     "url": "https://www.youtube.com/watch?v=C40oU9QwBkI",
+     "title": "Gemini Titanium vs Neon ",
+     "channel": "Data Science in your pocket",
+     "views": 923,
+     "age_hours": 11,
+     "relevance": 0.5,
+     "velocity": 84
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:4VvKrxxZHOo",
+     "url": "https://www.youtube.com/watch?v=4VvKrxxZHOo",
+     "title": "Google's Gemini Titanium: A Gated Cyber Defense Model and Its Benchmarks",
+     "channel": "AI Research Roundup",
+     "views": 837,
+     "age_hours": 10,
+     "relevance": 0.57,
+     "velocity": 84
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:I9j9W4KzlI8",
+     "url": "https://www.youtube.com/watch?v=I9j9W4KzlI8",
+     "title": "Google Unveils 'Gemini Titanium', an AI Specialized in Cybersecurity [Foreign Media Headlines]",
+     "channel": "SBS Biz 뉴스",
+     "views": 414,
+     "age_hours": 5,
+     "relevance": 0.86,
+     "velocity": 83
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nxARuG6SEXE",
+     "url": "https://www.youtube.com/watch?v=nxARuG6SEXE",
+     "title": "Gemini Titanium is here.",
+     "channel": "AI Fabio",
+     "views": 224,
+     "age_hours": 3,
+     "relevance": 0.67,
+     "velocity": 75
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-17T04:36:25.538Z"
+  },
+  {
+   "first_seen": "2026-12-17T04:36:14.029Z",
+   "id": "40444259",
+   "ids": [
+    "40444259",
+    "40438490"
+   ],
+   "title": "Anthropic, Arm widen standard for AI agents to run hardware",
+   "url": "https://www.techinasia.com/news/anthropic-arm-widen-standard-ai-agents-run-hardware",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-17 00:45:33",
+   "story_sources": 2,
+   "score_norm": 51,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic and Arm Co-Developed Model Hardware Standard for AI Agents",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices"
+    }
+   ],
+   "queries": [
+    "anthropic arm widen standard"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:um7XisBQIm8",
+     "url": "https://www.youtube.com/shorts/um7XisBQIm8",
+     "title": "Anthropic's AI Agents Now Outnumber Its Staff 8 to 1",
+     "channel": "",
+     "views": 222,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kX_wrYPNfNY",
+     "url": "https://www.youtube.com/shorts/kX_wrYPNfNY",
+     "title": "Anthropic Arm Model Hardware Standard: Agents Programming Robots, Research Preview",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:jqFNsGEJLqE",
+     "url": "https://www.youtube.com/watch?v=jqFNsGEJLqE",
+     "title": "Anthropic and Arm Expand Model Hardware Standard, Promoting AI Agent Connection to Factory Robots...",
+     "channel": "AI Radio",
+     "views": 0,
+     "age_hours": 6,
+     "relevance": 0.63,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-17T04:36:29.088Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
