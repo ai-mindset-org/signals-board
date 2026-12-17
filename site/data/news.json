@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:49:09.793Z",
+ "generated_at": "2026-12-17T14:10:02.325Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: us states sue ai",
+   "source": "youtube: SpaceX Is Developing",
    "ok": true
   },
   {
-   "source": "tiktok: us states sue ai",
+   "source": "tiktok: SpaceX Is Developing",
+   "ok": true
+  },
+  {
+   "source": "youtube: spacex developing chip broadcom",
+   "ok": true
+  },
+  {
+   "source": "tiktok: spacex developing chip broadcom",
    "ok": true
   }
  ],
@@ -173,7 +181,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-16 21:23:24",
    "story_sources": 3,
-   "score_norm": 69,
+   "score_norm": 70,
    "related_news": [
     {
      "source_id": "in-express-tech",
@@ -194,38 +202,14 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:TQ8sqTjOrPo",
-     "url": "https://www.youtube.com/watch?v=TQ8sqTjOrPo",
-     "title": "Musk’s New Chip Strategy! Is SpaceX Partnering with Broadcom for Custom AI Chips to Reduce Relian...",
-     "channel": "三立財經iNEWS",
-     "views": 408,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 102
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
      "id": "youtube:gG2wPZXpd5E",
      "url": "https://www.youtube.com/watch?v=gG2wPZXpd5E",
      "title": "SpaceX Is Building Its Own AI Chip — Why Is Broadcom the Real Winner?",
      "channel": "XingAI Invest",
-     "views": 965,
-     "age_hours": 10,
+     "views": 970,
+     "age_hours": 16,
      "relevance": 0.67,
-     "velocity": 97
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8eC1f8AwxGQ",
-     "url": "https://www.youtube.com/watch?v=8eC1f8AwxGQ",
-     "title": "Elon Musk's SpaceX develops in-house AI chip",
-     "channel": "Hype Atlas",
-     "views": 226,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 25
+     "velocity": 61
     },
     {
      "platform": "youtube",
@@ -234,10 +218,34 @@
      "url": "https://www.youtube.com/shorts/AyqNLi7SASk",
      "title": "Elon Musk's SpaceX Secretly Building Its Own AI Chip to Break Free from Nvidia #shorts",
      "channel": "",
-     "views": 321,
+     "views": 1000,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MpkURXfN53Q",
+     "url": "https://www.youtube.com/watch?v=MpkURXfN53Q",
+     "title": "SpaceX and Broadcom Reportedly Developing an AI Chip | Alps Global News",
+     "channel": "ALPS Global News | AGN",
+     "views": 200,
+     "age_hours": 9,
+     "relevance": 0.83,
+     "velocity": 22
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:8eC1f8AwxGQ",
+     "url": "https://www.youtube.com/watch?v=8eC1f8AwxGQ",
+     "title": "Elon Musk's SpaceX develops in-house AI chip",
+     "channel": "Hype Atlas",
+     "views": 254,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 17
     },
     {
      "platform": "youtube",
@@ -246,29 +254,29 @@
      "url": "https://www.youtube.com/shorts/XE70LqIZBNI",
      "title": "Reuters: SpaceX Eyes Custom AI Chip With Broadcom, Musk Says \"Not True\" #SPCX #AVGO #SpaceX #AIChips",
      "channel": "",
-     "views": 188,
+     "views": 326,
      "age_hours": null,
      "relevance": 0.83,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5uSHBjOOwvU",
-     "url": "https://www.youtube.com/shorts/5uSHBjOOwvU",
-     "title": "Musk's Double Bombshell: SpaceX AI Chip vs Nvidia &Tesla EU Approval! #Tech #shorts #spacex #invidia",
-     "channel": "",
-     "views": 180,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:ipoOOcVGzWY",
+     "url": "https://www.youtube.com/watch?v=ipoOOcVGzWY",
+     "title": "SpaceX is designing its own AI chip with Broadcom, Reuters reports.",
+     "channel": "EODHD Financial APIs ",
+     "views": 54,
+     "age_hours": 16,
+     "relevance": 0.83,
+     "velocity": 3
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T07:49:41.196Z"
+   "searched_at": "2026-12-17T14:10:10.082Z"
   },
   {
    "first_seen": "2026-12-16T22:09:17.071Z",
@@ -282,7 +290,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-16 18:30:00",
    "story_sources": 2,
-   "score_norm": 69,
+   "score_norm": 70,
    "related_news": [
     {
      "source_id": "engadget",
@@ -490,7 +498,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-16 18:04:42",
    "story_sources": 3,
-   "score_norm": 63,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "thenewstack",
@@ -599,7 +607,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-16 15:45:27",
    "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "hn",
@@ -1377,7 +1385,7 @@
    "source_id": "x-techcrunch",
    "published_ts": "2026-12-16 20:38:07",
    "story_sources": 2,
-   "score_norm": 51,
+   "score_norm": 52,
    "related_news": [
     {
      "source_id": "in-express-tech",
