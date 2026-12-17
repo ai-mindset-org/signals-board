@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T20:20:28.356Z",
+ "generated_at": "2026-12-17T22:35:28.983Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,23 +9,53 @@
  },
  "search_report": [
   {
-   "source": "youtube: Quick Write",
+   "source": "youtube: Mistral 5 Nano",
    "ok": true
   },
   {
-   "source": "tiktok: Quick Write",
+   "source": "tiktok: Mistral 5 Nano",
    "ok": true
   },
   {
-   "source": "youtube: claude quick write feature",
+   "source": "youtube: mistral nano flash",
    "ok": true
   },
   {
-   "source": "tiktok: claude quick write feature",
+   "source": "tiktok: mistral nano flash",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-17T18:36:16.040Z",
+   "id": "40456553",
+   "ids": [
+    "40456553",
+    "40455403"
+   ],
+   "title": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
+   "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-17 18:03:38",
+   "story_sources": 2,
+   "score_norm": 93,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
+     "url": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas"
+    }
+   ],
+   "queries": [
+    "anthropic 100m claude offers"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-17T18:36:21.329Z"
+  },
   {
    "first_seen": "2026-12-17T20:20:28.356Z",
    "id": "40458212",
@@ -38,7 +68,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-17 20:02:05",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "zdnet-ai",
@@ -131,34 +161,114 @@
    "searched_at": "2026-12-17T20:20:36.598Z"
   },
   {
-   "first_seen": "2026-12-17T18:36:16.040Z",
-   "id": "40456553",
+   "first_seen": "2026-12-17T22:35:28.983Z",
+   "id": "40460364",
    "ids": [
-    "40456553",
-    "40455403"
+    "40460364",
+    "40455790",
+    "40453594"
    ],
-   "title": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
-   "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-17 18:03:38",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "source_id": "x-hnrss-org",
+   "published_ts": "2026-12-17 18:33:57",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 88,
    "related_news": [
     {
-     "source_id": "x-thedefiant-io",
-     "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
-     "url": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas"
+     "source_id": "hn",
+     "title": "Mistral 5 Flash",
+     "url": "https://docs.mistral.ai/models/mistral-5-flash"
+    },
+    {
+     "source_id": "hn",
+     "title": "Mistral 5 Flash and Nano",
+     "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
     }
    ],
    "queries": [
-    "anthropic 100m claude offers"
+    "Mistral 5 Nano",
+    "mistral nano flash"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:dAPD3ENa1Qc",
+     "url": "https://www.youtube.com/watch?v=dAPD3ENa1Qc",
+     "title": "🔴 Mistral Nano",
+     "channel": "Unbiased Bob",
+     "views": 2974,
+     "age_hours": 1,
+     "relevance": 1,
+     "velocity": 2974
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:410sYc5eDY4",
+     "url": "https://www.youtube.com/watch?v=410sYc5eDY4",
+     "title": "Mistral 5 Nano and Flash, aka the NemoChonks are Here",
+     "channel": "Fahd Mirza",
+     "views": 627,
+     "age_hours": 2,
+     "relevance": 1,
+     "velocity": 314
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JXXS321_8iE",
+     "url": "https://www.youtube.com/watch?v=JXXS321_8iE",
+     "title": "Mistral 5 Flash & Nano vs DeepSeek, Claude, Gemini: Cheap but Smart?",
+     "channel": "ModelProbe",
+     "views": 1167,
+     "age_hours": 6,
+     "relevance": 1,
+     "velocity": 195
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bCa_c9Mh_oA",
+     "url": "https://www.youtube.com/watch?v=bCa_c9Mh_oA",
+     "title": "Mistral 5 Nano and Flash: Benchmarks, Price and the Licence Catch",
+     "channel": "Mr and Mrs Linux",
+     "views": 127,
+     "age_hours": 1,
+     "relevance": 1,
+     "velocity": 127
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:arUxU9csnwQ",
+     "url": "https://www.youtube.com/watch?v=arUxU9csnwQ",
+     "title": "Mistral 5 Flash vs Claude Haiku 5.5: Launch Day Chess",
+     "channel": "Frontier Traces",
+     "views": 270,
+     "age_hours": 5,
+     "relevance": 0.67,
+     "velocity": 54
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:_-Zt1Pk--Zo",
+     "url": "https://www.youtube.com/watch?v=_-Zt1Pk--Zo",
+     "title": "Mistral 5 Nano: 95B Open Model on One H100, With a License Catch",
+     "channel": "VRAM REPORT",
+     "views": 31,
+     "age_hours": 1,
+     "relevance": 0.67,
+     "velocity": 31
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T18:36:21.329Z"
+   "searched_at": "2026-12-17T22:35:36.590Z"
   },
   {
    "first_seen": "2026-12-17T19:49:22.152Z",
@@ -172,7 +282,7 @@
    "source_id": "x-thezvi-substack",
    "published_ts": "2026-12-17 13:57:00",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 72,
    "related_news": [
     {
      "source_id": "lesswrong-feed",
@@ -481,7 +591,7 @@
    "source_id": "in-medianama",
    "published_ts": "2026-12-17 12:35:24",
    "story_sources": 2,
-   "score_norm": 71,
+   "score_norm": 70,
    "related_news": [
     {
      "source_id": "eu-lemonde-pixels",
