@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T08:14:11.540Z",
+ "generated_at": "2026-12-17T08:25:54.979Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Why I Believe Anthropic Is Not Trustworthy",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Why I Believe Anthropic Is Not Trustworthy",
+   "ok": true
+  },
+  {
+   "source": "youtube: linkpost believe anthropic not",
+   "ok": true
+  },
+  {
+   "source": "tiktok: linkpost believe anthropic not",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-16T18:35:50.324Z",
@@ -2024,33 +2041,45 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:luoaG0pK0qY",
-     "url": "https://www.youtube.com/watch?v=luoaG0pK0qY",
-     "title": "Former Anthropic safety lead says company is not trustworthy in sworn statement",
-     "channel": "RuntimeWire",
-     "views": 0,
-     "age_hours": 4,
+     "id": "youtube:4k6J1wLJ_dg",
+     "url": "https://www.youtube.com/watch?v=4k6J1wLJ_dg",
+     "title": "Former Anthropic Safety Lead: \"Anthropic Is Not Trustworthy\"",
+     "channel": "Mr and Mrs Linux",
+     "views": 34,
+     "age_hours": 11,
+     "relevance": 0.6,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zhQZnxUyLc0",
+     "url": "https://www.youtube.com/shorts/zhQZnxUyLc0",
+     "title": "Former Anthropic safety lead says company is not trustworthy in sworn statement #Shorts",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
      "relevance": 0.6,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:zhQZnxUyLc0",
-     "url": "https://www.youtube.com/watch?v=zhQZnxUyLc0",
-     "title": "Former Anthropic safety lead says company is not trustworthy in sworn statement #Shorts",
+     "id": "youtube:luoaG0pK0qY",
+     "url": "https://www.youtube.com/watch?v=luoaG0pK0qY",
+     "title": "Former Anthropic safety lead says company is not trustworthy in sworn statement",
      "channel": "RuntimeWire",
-     "views": 1,
-     "age_hours": 4,
+     "views": 0,
+     "age_hours": 10,
      "relevance": 0.6,
-     "velocity": 0
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T02:15:07.607Z"
+   "searched_at": "2026-12-17T08:26:02.764Z"
   },
   {
    "first_seen": "2026-12-15T13:28:34.640Z",
