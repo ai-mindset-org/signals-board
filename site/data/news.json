@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:11:19.571Z",
+ "generated_at": "2026-12-17T13:35:21.069Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,35 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: 1B FTC",
+   "source": "youtube: Formula 1",
    "ok": true
   },
   {
-   "source": "tiktok: 1B FTC",
+   "source": "tiktok: Formula 1",
    "ok": true
   },
   {
-   "source": "youtube: google search 1b ftc",
+   "source": "youtube: formula deepmind vertical 15m",
    "ok": true
   },
   {
-   "source": "tiktok: google search 1b ftc",
-   "ok": true
-  },
-  {
-   "source": "youtube: Google’s Gemini Titanium",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Google’s Gemini Titanium",
-   "ok": true
-  },
-  {
-   "source": "youtube: google gemini titanium 100",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google gemini titanium 100",
+   "source": "tiktok: formula deepmind vertical 15m",
    "ok": true
   }
  ],
@@ -157,6 +141,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T13:11:27.474Z"
+  },
+  {
+   "first_seen": "2026-12-17T13:35:21.069Z",
+   "id": "40450420",
+   "ids": [
+    "40450420",
+    "40450560"
+   ],
+   "title": "Formula 1 and DeepMind veterans launch Vertical with $15M to build an autonomous engineer",
+   "url": "https://tech.eu/2026/12/17/formula-1-and-deepmind-veterans-launch-vertical-with-15m-to-build-an-autonomous-engineer/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-17 12:00:00",
+   "story_sources": 2,
+   "score_norm": 68,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "F1 and DeepMind veterans raise $15M to build an autonomous engineer",
+     "url": "https://thenextweb.com/news/vertical-15m-seed-autonomous-engineer"
+    }
+   ],
+   "queries": [
+    "Formula 1",
+    "formula deepmind vertical 15m"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-17T13:35:28.831Z"
   },
   {
    "first_seen": "2026-12-16T16:09:31.372Z",
@@ -915,7 +930,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-17 01:24:28",
    "story_sources": 2,
-   "score_norm": 51,
+   "score_norm": 50,
    "related_news": [
     {
      "source_id": "eu-tnw",
