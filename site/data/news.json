@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T12:49:15.519Z",
+ "generated_at": "2026-12-18T13:09:42.038Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic 100m claude offers",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic 100m claude offers",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-18T12:38:39.279Z",
@@ -235,7 +244,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-17 18:03:38",
    "story_sources": 3,
-   "score_norm": 82,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -255,23 +264,11 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:2e_QMQHi6e0",
-     "url": "https://www.youtube.com/shorts/2e_QMQHi6e0",
-     "title": "Claude Conjectures: $100M AI Biology Catalog",
-     "channel": "",
-     "views": 722,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
      "id": "youtube:WepF1VTa8_Y",
      "url": "https://www.youtube.com/shorts/WepF1VTa8_Y",
      "title": "Anthropic Offers Up to $100M to Test Claude's Ideas #Shorts",
      "channel": "",
-     "views": 225,
+     "views": 239,
      "age_hours": null,
      "relevance": 0.75,
      "velocity": null
@@ -283,7 +280,7 @@
      "url": "https://www.youtube.com/shorts/yr51KaX7Lq8",
      "title": "Anthropic: up to $100 million to test Claude's biology ideas",
      "channel": "",
-     "views": 162,
+     "views": 234,
      "age_hours": null,
      "relevance": 0.63,
      "velocity": null
@@ -295,7 +292,7 @@
      "url": "https://www.youtube.com/shorts/Tj55LE03kLM",
      "title": "Claude Conjectures: Anthropic Offers Up to $100M to Test Research Ideas",
      "channel": "",
-     "views": 105,
+     "views": 111,
      "age_hours": null,
      "relevance": 0.75,
      "velocity": null
@@ -307,21 +304,33 @@
      "url": "https://www.youtube.com/shorts/S4ALAWRlMb8",
      "title": "Claude Conjectures: Anthropic Puts Up $100M to Test AI Science Ideas",
      "channel": "",
-     "views": 73,
+     "views": 91,
      "age_hours": null,
      "relevance": 0.63,
      "velocity": null
     },
     {
      "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:kdWl3Al1BGQ",
+     "url": "https://www.youtube.com/watch?v=kdWl3Al1BGQ",
+     "title": "Anthropic Puts Up to $100M Behind 270 AI Biology Ideas",
+     "channel": "Obsidian Brief",
+     "views": 6,
+     "age_hours": 8,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:hhGXML1tN2M",
-     "url": "https://www.youtube.com/shorts/hhGXML1tN2M",
-     "title": "Anthropic is offering $100M for what?! 🧪",
+     "id": "youtube:DeAWIR_VpxI",
+     "url": "https://www.youtube.com/shorts/DeAWIR_VpxI",
+     "title": "Anthropic is offering up to $100 million to test the science ideas Claude found on its own",
      "channel": "",
-     "views": 45,
+     "views": 35,
      "age_hours": null,
-     "relevance": 0.67,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -329,7 +338,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-18T06:51:05.169Z"
+   "searched_at": "2026-12-18T13:09:47.317Z"
   },
   {
    "first_seen": "2026-12-18T04:49:24.297Z",
@@ -2056,120 +2065,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T10:49:40.130Z"
-  },
-  {
-   "first_seen": "2026-12-14T20:38:11.313Z",
-   "id": "40396345",
-   "ids": [
-    "40396345",
-    "40396122",
-    "40401572",
-    "40402272",
-    "40409464",
-    "40410415",
-    "40415126"
-   ],
-   "title": "UK Orders Meta to Allow Rival AI Agents on WhatsApp",
-   "url": "https://thedefiant.io/frontier/ai/uk-orders-meta-to-allow-rival-ai-agents-on-whatsapp",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-15 12:54:00",
-   "story_sources": 3,
-   "score_norm": 46,
-   "related_news": [
-    {
-     "source_id": "x-techcrunch",
-     "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-     "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-    },
-    {
-     "source_id": "eu-techmonitor",
-     "title": "CMA orders Meta to allow rival AI agents on WhatsApp",
-     "url": "https://www.techmonitor.ai/news/cma-orders-meta-to-allow-rival-ai-agents-on-whatsapp"
-    }
-   ],
-   "queries": [
-    "UK Orders Meta",
-    "uk orders meta allow"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5j2l_FTnlGU",
-     "url": "https://www.youtube.com/shorts/5j2l_FTnlGU",
-     "title": "UK orders Meta to keep AI rivals on WhatsApp | 5 days into probe",
-     "channel": "",
-     "views": 558,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bWtaJo64FBA",
-     "url": "https://www.youtube.com/watch?v=bWtaJo64FBA",
-     "title": "Rival AI on WhatsApp: UK CMA’s order to Meta (Dec 14)",
-     "channel": "The Only Tech Show",
-     "views": 82,
-     "age_hours": 24,
-     "relevance": 0.63,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:QTkKNAHMXQU",
-     "url": "https://www.youtube.com/watch?v=QTkKNAHMXQU",
-     "title": "UK to Meta: open up WhatsApp",
-     "channel": "AI Brief - English",
-     "views": 26,
-     "age_hours": 16,
-     "relevance": 0.6,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3jS2NGXYqd4",
-     "url": "https://www.youtube.com/shorts/3jS2NGXYqd4",
-     "title": "Meta Must Keep Rival AI Agents on WhatsApp, UK Rules #shorts",
-     "channel": "",
-     "views": 53,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:R3QosnBBkv4",
-     "url": "https://www.youtube.com/shorts/R3QosnBBkv4",
-     "title": "UK orders Meta to open WhatsApp to rival AI agents",
-     "channel": "",
-     "views": 48,
-     "age_hours": null,
-     "relevance": 0.88,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:SnqL1yzrYE4",
-     "url": "https://www.youtube.com/shorts/SnqL1yzrYE4",
-     "title": "Meta Kicked Rival AI Out of WhatsApp. Britain Ordered It Back In.",
-     "channel": "",
-     "views": 38,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T09:36:14.738Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
