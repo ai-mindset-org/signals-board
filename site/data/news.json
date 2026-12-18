@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T18:13:14.213Z",
+ "generated_at": "2026-12-18T18:25:21.375Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Introducing GPT-Live-1.2",
+   "source": "youtube: savitar 45m raises sell",
    "ok": true
   },
   {
-   "source": "tiktok: Introducing GPT-Live-1.2",
-   "ok": true
-  },
-  {
-   "source": "youtube: introducing gpt-live-1.2 full-duplex video",
-   "ok": true
-  },
-  {
-   "source": "tiktok: introducing gpt-live-1.2 full-duplex video",
+   "source": "tiktok: savitar 45m raises sell",
    "ok": true
   }
  ],
@@ -647,6 +639,36 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-17T19:35:45.064Z"
+  },
+  {
+   "first_seen": "2026-12-18T18:25:21.375Z",
+   "id": "40476288",
+   "ids": [
+    "40476288",
+    "40472613"
+   ],
+   "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
+   "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-18 16:50:33",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "siliconangle-ai",
+     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
+    }
+   ],
+   "queries": [
+    "savitar 45m raises sell"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-18T18:25:25.535Z"
   },
   {
    "first_seen": "2026-12-17T22:35:28.983Z",
@@ -1777,7 +1799,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-17 18:29:37",
    "story_sources": 2,
-   "score_norm": 55,
+   "score_norm": 56,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
