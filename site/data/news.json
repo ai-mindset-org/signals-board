@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T02:25:24.647Z",
+ "generated_at": "2026-12-18T03:24:08.631Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,43 +7,32 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Quick Write",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Quick Write",
-   "ok": true
-  },
-  {
-   "source": "youtube: claude quick write feature",
-   "ok": true
-  },
-  {
-   "source": "tiktok: claude quick write feature",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
    "id": "40456553",
    "ids": [
     "40456553",
-    "40455403"
+    "40455403",
+    "40463787"
    ],
    "title": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
    "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/",
    "source_id": "x-dailyai",
    "published_ts": "2026-12-17 18:03:38",
-   "story_sources": 2,
-   "score_norm": 80,
+   "story_sources": 3,
+   "score_norm": 100,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
      "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
      "url": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas"
+    },
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
+     "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
     }
    ],
    "queries": [
@@ -141,7 +130,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-17 20:02:05",
    "story_sources": 2,
-   "score_norm": 78,
+   "score_norm": 74,
    "related_news": [
     {
      "source_id": "zdnet-ai",
@@ -246,7 +235,7 @@
    "source_id": "x-hnrss-org",
    "published_ts": "2026-12-17 18:33:57",
    "story_sources": 2,
-   "score_norm": 75,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "hn",
