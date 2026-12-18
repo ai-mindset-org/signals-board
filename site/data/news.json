@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:20:03.249Z",
+ "generated_at": "2026-12-18T10:49:39.409Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: Releases Mistral 5 Flash",
+   "source": "youtube: mistral nvidia previews open-weight",
    "ok": true
   },
   {
-   "source": "tiktok: Releases Mistral 5 Flash",
+   "source": "tiktok: mistral nvidia previews open-weight",
    "ok": true
   },
   {
-   "source": "youtube: mistral releases flash nano",
+   "source": "youtube: Mistral 5 Nano",
    "ok": true
   },
   {
-   "source": "tiktok: mistral releases flash nano",
+   "source": "tiktok: Mistral 5 Nano",
+   "ok": true
+  },
+  {
+   "source": "youtube: mistral nano flash",
+   "ok": true
+  },
+  {
+   "source": "tiktok: mistral nano flash",
    "ok": true
   }
  ],
@@ -117,7 +125,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-18 08:24:50",
    "story_sources": 2,
-   "score_norm": 97,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -349,21 +357,9 @@
      "url": "https://www.youtube.com/shorts/8VtA8l1yF6s",
      "title": "Mistral 5: 422B Open Model Built With Nvidia",
      "channel": "",
-     "views": 41,
+     "views": 49,
      "age_hours": null,
      "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8Ea1fxPDNaw",
-     "url": "https://www.youtube.com/shorts/8Ea1fxPDNaw",
-     "title": "Mistral AI just launched Mistral 5 Nano and Flash, open models built with Nvidia.",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.71,
      "velocity": null
     },
     {
@@ -373,9 +369,21 @@
      "url": "https://www.youtube.com/shorts/hQ8R6lvu-dE",
      "title": "Mistral 5 Nano & Flash: Open-Weight Models Co-Built with NVIDIA",
      "channel": "",
-     "views": 4,
+     "views": 37,
      "age_hours": null,
      "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8Ea1fxPDNaw",
+     "url": "https://www.youtube.com/shorts/8Ea1fxPDNaw",
+     "title": "Mistral AI just launched Mistral 5 Nano and Flash, open models built with Nvidia.",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 0.71,
      "velocity": null
     },
     {
@@ -385,7 +393,7 @@
      "url": "https://www.youtube.com/shorts/34Vc2EscrHw",
      "title": "Mistral Nano and Flash 5: open-weight models trained with Nvidia #Shorts",
      "channel": "",
-     "views": 4,
+     "views": 13,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -397,7 +405,7 @@
      "url": "https://www.youtube.com/shorts/QKuJ7smAzZw",
      "title": "Mistral Just Released 2 Powerful New AI Models! #MistralAI #Mistral5 #NVIDIA #AIModels",
      "channel": "",
-     "views": 2,
+     "views": 6,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -405,13 +413,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:IJm7L6673mk",
-     "url": "https://www.youtube.com/shorts/IJm7L6673mk",
-     "title": "French AI start-up Mistral released two open-weight AI models on Thursday, 17 December #Shorts",
+     "id": "youtube:Kxw7gQ6EpE0",
+     "url": "https://www.youtube.com/shorts/Kxw7gQ6EpE0",
+     "title": "Mistral Launches Nano and Flash Open-Weight Models",
      "channel": "",
      "views": 0,
      "age_hours": null,
-     "relevance": 0.57,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -419,7 +427,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-18T04:49:28.388Z"
+   "searched_at": "2026-12-18T10:49:43.762Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
@@ -905,14 +913,38 @@
     {
      "platform": "youtube",
      "kind": "видео",
+     "id": "youtube:y51nKVgTsm8",
+     "url": "https://www.youtube.com/watch?v=y51nKVgTsm8",
+     "title": "AI: Mistral unveils its 5 Flash and Nano models",
+     "channel": "BFM Business",
+     "views": 3082,
+     "age_hours": 4,
+     "relevance": 1,
+     "velocity": 771
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5dOI_U5iAwo",
+     "url": "https://www.youtube.com/watch?v=5dOI_U5iAwo",
+     "title": "Mistral 5 Flash & Nano are the new Open-weights king? (Fully Tested)",
+     "channel": "AICodeKing",
+     "views": 1583,
+     "age_hours": 3,
+     "relevance": 1,
+     "velocity": 528
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
      "id": "youtube:dAPD3ENa1Qc",
      "url": "https://www.youtube.com/watch?v=dAPD3ENa1Qc",
      "title": "🔴 Mistral Nano",
      "channel": "Unbiased Bob",
-     "views": 5283,
-     "age_hours": 7,
+     "views": 5710,
+     "age_hours": 13,
      "relevance": 1,
-     "velocity": 755
+     "velocity": 439
     },
     {
      "platform": "youtube",
@@ -921,10 +953,10 @@
      "url": "https://www.youtube.com/watch?v=410sYc5eDY4",
      "title": "Mistral 5 Nano and Flash, aka the NemoChonks are Here",
      "channel": "Fahd Mirza",
-     "views": 4081,
-     "age_hours": 8,
+     "views": 5953,
+     "age_hours": 14,
      "relevance": 1,
-     "velocity": 510
+     "velocity": 425
     },
     {
      "platform": "youtube",
@@ -933,53 +965,29 @@
      "url": "https://www.youtube.com/watch?v=JXXS321_8iE",
      "title": "Mistral 5 Flash & Nano vs DeepSeek, Claude, Gemini: Cheap but Smart?",
      "channel": "ModelProbe",
-     "views": 3039,
-     "age_hours": 12,
+     "views": 3527,
+     "age_hours": 18,
      "relevance": 1,
-     "velocity": 253
+     "velocity": 196
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:R7ukzUUFyMU",
-     "url": "https://www.youtube.com/watch?v=R7ukzUUFyMU",
-     "title": "Mistral 5 Flash: Is France catching up with China?",
+     "id": "youtube:ufqJflxvORI",
+     "url": "https://www.youtube.com/watch?v=ufqJflxvORI",
+     "title": "Mistral NeMo Nano: Paris vs. San Francisco?",
      "channel": "DigitalNovator",
-     "views": 1122,
-     "age_hours": 5,
+     "views": 368,
+     "age_hours": 2,
      "relevance": 0.67,
-     "velocity": 224
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:oGVEEab70NE",
-     "url": "https://www.youtube.com/watch?v=oGVEEab70NE",
-     "title": "France Beats the US in Open-Weight Models: Mistral 5 Flash & Nano",
-     "channel": "토목엔지니어 돌종",
-     "views": 722,
-     "age_hours": 4,
-     "relevance": 1,
-     "velocity": 181
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:arUxU9csnwQ",
-     "url": "https://www.youtube.com/watch?v=arUxU9csnwQ",
-     "title": "Mistral 5 Flash vs Claude Haiku 5.5: Launch Day Chess",
-     "channel": "Frontier Traces",
-     "views": 790,
-     "age_hours": 11,
-     "relevance": 0.67,
-     "velocity": 72
+     "velocity": 184
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-18T04:36:39.671Z"
+   "searched_at": "2026-12-18T10:49:50.985Z"
   },
   {
    "first_seen": "2026-12-16T16:09:31.372Z",
