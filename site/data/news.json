@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T14:20:33.694Z",
+ "generated_at": "2026-12-18T15:50:37.318Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: mistral china takes aim",
+   "ok": true
+  },
+  {
+   "source": "tiktok: mistral china takes aim",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -1545,7 +1554,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-17 18:29:37",
    "story_sources": 2,
-   "score_norm": 51,
+   "score_norm": 52,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
@@ -1564,10 +1573,10 @@
      "url": "https://www.youtube.com/watch?v=kDBVycMOCVM",
      "title": "Mistral 5 Nano and Flash: New Open Models Target China",
      "channel": "AI Shipped",
-     "views": 2,
-     "age_hours": 0.75,
+     "views": 23,
+     "age_hours": 6,
      "relevance": 0.57,
-     "velocity": 2
+     "velocity": 4
     },
     {
      "platform": "youtube",
@@ -1576,8 +1585,8 @@
      "url": "https://www.youtube.com/watch?v=067SiNBxOsU",
      "title": "Mistral drops two open AI models to take on China",
      "channel": "Lyra Hart | AI News",
-     "views": 14,
-     "age_hours": 6,
+     "views": 18,
+     "age_hours": 12,
      "relevance": 0.75,
      "velocity": 2
     },
@@ -1589,28 +1598,16 @@
      "title": "Today in AI: Mistral takes aim at China’s open, Thinking Machines launches its real-time #Shorts",
      "channel": "Prompt Brief",
      "views": 0,
-     "age_hours": 6,
+     "age_hours": 12,
      "relevance": 0.67,
      "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:c58FBMlWgpE",
-     "url": "https://www.youtube.com/watch?v=c58FBMlWgpE",
-     "title": "Mistral vs China: The Ultimate AI Battle for Global Dominance",
-     "channel": "codeWithShash",
-     "views": 3,
-     "age_hours": 7,
-     "relevance": 0.5,
-     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-18T09:49:27.903Z"
+   "searched_at": "2026-12-18T15:50:41.896Z"
   },
   {
    "first_seen": "2026-12-16T20:35:40.362Z",
