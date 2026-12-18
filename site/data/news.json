@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:49:20.197Z",
+ "generated_at": "2026-12-18T23:08:09.614Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: us china ai-fuelled wsj",
+   "ok": true
+  },
+  {
+   "source": "tiktok: us china ai-fuelled wsj",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
@@ -125,7 +134,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-18 08:00:00",
    "story_sources": 2,
-   "score_norm": 89,
+   "score_norm": 90,
    "related_news": [
     {
      "source_id": "hn",
@@ -1012,25 +1021,13 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:rkzuboXJGcU",
-     "url": "https://www.youtube.com/watch?v=rkzuboXJGcU",
-     "title": "AI is speeding up cyberattacks on U.S. banks, the WSJ reports.",
-     "channel": "EODHD Financial APIs ",
-     "views": 23,
-     "age_hours": 15,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OlhfgQwsKFs",
-     "url": "https://www.youtube.com/watch?v=OlhfgQwsKFs",
-     "title": "US Banks Suspect China and Others Behind AI Cyberattacks, WSJ Reports",
-     "channel": "World Brief",
+     "id": "youtube:MLfza-AmkNo",
+     "url": "https://www.youtube.com/watch?v=MLfza-AmkNo",
+     "title": "US Megabanks Suspect China Is Behind a Wave of AI-Powered Cyberattacks: WSJ #Shorts",
+     "channel": "Silicon Ledger Daily",
      "views": 0,
-     "age_hours": 11,
-     "relevance": 0.89,
+     "age_hours": 1,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -1038,7 +1035,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-18T16:49:36.421Z"
+   "searched_at": "2026-12-18T23:08:14.047Z"
   },
   {
    "first_seen": "2026-12-16T17:08:30.051Z",
@@ -1155,7 +1152,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-18 12:22:40",
    "story_sources": 2,
-   "score_norm": 62,
+   "score_norm": 63,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -1667,7 +1664,7 @@
    "source_id": "in-yourstory",
    "published_ts": "2026-12-18 12:22:19",
    "story_sources": 2,
-   "score_norm": 58,
+   "score_norm": 59,
    "related_news": [
     {
      "source_id": "in-businessline",
