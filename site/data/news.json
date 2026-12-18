@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:35:14.610Z",
+ "generated_at": "2026-12-18T18:13:14.213Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Introducing GPT-Live-1.2",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Introducing GPT-Live-1.2",
+   "ok": true
+  },
+  {
+   "source": "youtube: introducing gpt-live-1.2 full-duplex video",
+   "ok": true
+  },
+  {
+   "source": "tiktok: introducing gpt-live-1.2 full-duplex video",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
@@ -111,6 +128,68 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T17:09:10.016Z"
+  },
+  {
+   "first_seen": "2026-12-18T18:13:14.213Z",
+   "id": "40475578",
+   "ids": [
+    "40475578",
+    "40474952",
+    "40473593"
+   ],
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-18 08:00:00",
+   "story_sources": 2,
+   "score_norm": 86,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "GPT-Live 1.2 [video]",
+     "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+    },
+    {
+     "source_id": "hn",
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    }
+   ],
+   "queries": [
+    "Introducing GPT-Live-1.2",
+    "introducing gpt-live-1.2 full-duplex video"
+   ],
+   "videos": [
+    {
+     "platform": "tiktok",
+     "kind": "с борда",
+     "id": "tiktok:7713688018053303583",
+     "url": "https://www.tiktok.com/@rileybrown.ai/video/7713688018053303583",
+     "title": "Introducing v2.video, the GitHub for agentic video editing.",
+     "channel": "@rileybrown.ai",
+     "views": 35200,
+     "age_hours": 454.07101222222224,
+     "relevance": 0.5,
+     "velocity": 78
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iNx2oJe-6uE",
+     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
+     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
+     "channel": "Forever Desk",
+     "views": 17,
+     "age_hours": 0.7166666666666667,
+     "relevance": 0.5,
+     "velocity": 17
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-18T18:13:21.645Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -1063,7 +1142,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-18 12:22:40",
    "story_sources": 2,
-   "score_norm": 61,
+   "score_norm": 62,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -1668,7 +1747,7 @@
    "source_id": "in-yourstory",
    "published_ts": "2026-12-18 12:22:19",
    "story_sources": 2,
-   "score_norm": 57,
+   "score_norm": 58,
    "related_news": [
     {
      "source_id": "in-businessline",
@@ -1914,6 +1993,109 @@
    "searched_at": "2026-12-18T16:21:09.721Z"
   },
   {
+   "first_seen": "2026-12-18T04:49:24.297Z",
+   "id": "40464610",
+   "ids": [
+    "40464610",
+    "40457184"
+   ],
+   "title": "Mistral previews open-weight AI models built with Nvidia",
+   "url": "https://www.techinasia.com/news/mistral-previews-openweight-ai-models-built-nvidia",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-18 03:09:44",
+   "story_sources": 2,
+   "score_norm": 47,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
+     "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+    }
+   ],
+   "queries": [
+    "mistral nvidia previews open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ecDQifHe-c4",
+     "url": "https://www.youtube.com/watch?v=ecDQifHe-c4",
+     "title": "Mistral unveils Nano and Flash open-weight models in Mistral",
+     "channel": "FreeLLMArena",
+     "views": 2,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hQ8R6lvu-dE",
+     "url": "https://www.youtube.com/shorts/hQ8R6lvu-dE",
+     "title": "Mistral 5 Nano & Flash: Open-Weight Models Co-Built with NVIDIA",
+     "channel": "",
+     "views": 60,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8VtA8l1yF6s",
+     "url": "https://www.youtube.com/shorts/8VtA8l1yF6s",
+     "title": "Mistral 5: 422B Open Model Built With Nvidia",
+     "channel": "",
+     "views": 57,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:34Vc2EscrHw",
+     "url": "https://www.youtube.com/shorts/34Vc2EscrHw",
+     "title": "Mistral Nano and Flash 5: open-weight models trained with Nvidia #Shorts",
+     "channel": "",
+     "views": 19,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Kxw7gQ6EpE0",
+     "url": "https://www.youtube.com/shorts/Kxw7gQ6EpE0",
+     "title": "Mistral Launches Nano and Flash Open-Weight Models",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VrOFyh1S8Gw",
+     "url": "https://www.youtube.com/shorts/VrOFyh1S8Gw",
+     "title": "Mistral Releases Open-Weight AI Models",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T17:09:13.533Z"
+  },
+  {
    "first_seen": "2026-12-15T21:12:19.556Z",
    "id": "40418542",
    "ids": [
@@ -2022,109 +2204,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-16T15:49:32.818Z"
-  },
-  {
-   "first_seen": "2026-12-18T04:49:24.297Z",
-   "id": "40464610",
-   "ids": [
-    "40464610",
-    "40457184"
-   ],
-   "title": "Mistral previews open-weight AI models built with Nvidia",
-   "url": "https://www.techinasia.com/news/mistral-previews-openweight-ai-models-built-nvidia",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-18 03:09:44",
-   "story_sources": 2,
-   "score_norm": 46,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
-     "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
-    }
-   ],
-   "queries": [
-    "mistral nvidia previews open-weight"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ecDQifHe-c4",
-     "url": "https://www.youtube.com/watch?v=ecDQifHe-c4",
-     "title": "Mistral unveils Nano and Flash open-weight models in Mistral",
-     "channel": "FreeLLMArena",
-     "views": 2,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hQ8R6lvu-dE",
-     "url": "https://www.youtube.com/shorts/hQ8R6lvu-dE",
-     "title": "Mistral 5 Nano & Flash: Open-Weight Models Co-Built with NVIDIA",
-     "channel": "",
-     "views": 60,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8VtA8l1yF6s",
-     "url": "https://www.youtube.com/shorts/8VtA8l1yF6s",
-     "title": "Mistral 5: 422B Open Model Built With Nvidia",
-     "channel": "",
-     "views": 57,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:34Vc2EscrHw",
-     "url": "https://www.youtube.com/shorts/34Vc2EscrHw",
-     "title": "Mistral Nano and Flash 5: open-weight models trained with Nvidia #Shorts",
-     "channel": "",
-     "views": 19,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Kxw7gQ6EpE0",
-     "url": "https://www.youtube.com/shorts/Kxw7gQ6EpE0",
-     "title": "Mistral Launches Nano and Flash Open-Weight Models",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:VrOFyh1S8Gw",
-     "url": "https://www.youtube.com/shorts/VrOFyh1S8Gw",
-     "title": "Mistral Releases Open-Weight AI Models",
-     "channel": "",
-     "views": 7,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-18T17:09:13.533Z"
   },
   {
    "first_seen": "2026-12-17T13:49:09.793Z",
