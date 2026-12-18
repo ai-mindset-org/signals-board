@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:09:05.540Z",
+ "generated_at": "2026-12-18T17:35:14.610Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,140 +7,8 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: openai chatgpt adds live",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai chatgpt adds live",
-   "ok": true
-  },
-  {
-   "source": "youtube: mistral nvidia previews open-weight",
-   "ok": true
-  },
-  {
-   "source": "tiktok: mistral nvidia previews open-weight",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
-  {
-   "first_seen": "2026-12-17T18:36:16.040Z",
-   "id": "40456553",
-   "ids": [
-    "40456553",
-    "40455403",
-    "40463787",
-    "40471761"
-   ],
-   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
-   "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
-   "source_id": "crypto-decrypt",
-   "published_ts": "2026-12-18 13:07:43",
-   "story_sources": 4,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "x-dailyai",
-     "title": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
-     "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/"
-    },
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Anthropic Offers Grants to Test Claude’s Biology Ideas",
-     "url": "https://thedefiant.io/frontier/ai/anthropic-offers-grants-to-test-claude-s-biology-ideas"
-    },
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
-     "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
-    }
-   ],
-   "queries": [
-    "anthropic 100m claude offers"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:WepF1VTa8_Y",
-     "url": "https://www.youtube.com/shorts/WepF1VTa8_Y",
-     "title": "Anthropic Offers Up to $100M to Test Claude's Ideas #Shorts",
-     "channel": "",
-     "views": 239,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yr51KaX7Lq8",
-     "url": "https://www.youtube.com/shorts/yr51KaX7Lq8",
-     "title": "Anthropic: up to $100 million to test Claude's biology ideas",
-     "channel": "",
-     "views": 234,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Tj55LE03kLM",
-     "url": "https://www.youtube.com/shorts/Tj55LE03kLM",
-     "title": "Claude Conjectures: Anthropic Offers Up to $100M to Test Research Ideas",
-     "channel": "",
-     "views": 111,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:S4ALAWRlMb8",
-     "url": "https://www.youtube.com/shorts/S4ALAWRlMb8",
-     "title": "Claude Conjectures: Anthropic Puts Up $100M to Test AI Science Ideas",
-     "channel": "",
-     "views": 91,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:kdWl3Al1BGQ",
-     "url": "https://www.youtube.com/watch?v=kdWl3Al1BGQ",
-     "title": "Anthropic Puts Up to $100M Behind 270 AI Biology Ideas",
-     "channel": "Obsidian Brief",
-     "views": 6,
-     "age_hours": 8,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:DeAWIR_VpxI",
-     "url": "https://www.youtube.com/shorts/DeAWIR_VpxI",
-     "title": "Anthropic is offering up to $100 million to test the science ideas Claude found on its own",
-     "channel": "",
-     "views": 35,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-18T13:09:47.317Z"
-  },
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
    "id": "40474570",
@@ -153,7 +21,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-18 16:00:00",
    "story_sources": 2,
-   "score_norm": 98,
+   "score_norm": 100,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -243,6 +111,116 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T17:09:10.016Z"
+  },
+  {
+   "first_seen": "2026-12-17T18:36:16.040Z",
+   "id": "40456553",
+   "ids": [
+    "40456553",
+    "40455403",
+    "40463787",
+    "40471761"
+   ],
+   "title": "Morning Minute: Anthropic Offers $100M to Test Claude’s Biology Ideas",
+   "url": "https://decrypt.co/385368/morning-minute-anthropic-offers-100m-to-test-claudes-biology-ideas",
+   "source_id": "crypto-decrypt",
+   "published_ts": "2026-12-18 13:07:43",
+   "story_sources": 3,
+   "score_norm": 84,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "Anthropic offers $100m to test hundreds of Claude’s biology ideas",
+     "url": "https://dailyai.com/2026/12/anthropic-claude-conjectures-biology-100m-grants/"
+    },
+    {
+     "source_id": "eu-tnw",
+     "title": "Anthropic offers $100M to test hundreds of biology ideas found by Claude",
+     "url": "https://thenextweb.com/news/anthropic-claude-conjectures-biology-100m-grants"
+    }
+   ],
+   "queries": [
+    "anthropic 100m claude offers"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:WepF1VTa8_Y",
+     "url": "https://www.youtube.com/shorts/WepF1VTa8_Y",
+     "title": "Anthropic Offers Up to $100M to Test Claude's Ideas #Shorts",
+     "channel": "",
+     "views": 239,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yr51KaX7Lq8",
+     "url": "https://www.youtube.com/shorts/yr51KaX7Lq8",
+     "title": "Anthropic: up to $100 million to test Claude's biology ideas",
+     "channel": "",
+     "views": 234,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Tj55LE03kLM",
+     "url": "https://www.youtube.com/shorts/Tj55LE03kLM",
+     "title": "Claude Conjectures: Anthropic Offers Up to $100M to Test Research Ideas",
+     "channel": "",
+     "views": 111,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:S4ALAWRlMb8",
+     "url": "https://www.youtube.com/shorts/S4ALAWRlMb8",
+     "title": "Claude Conjectures: Anthropic Puts Up $100M to Test AI Science Ideas",
+     "channel": "",
+     "views": 91,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:kdWl3Al1BGQ",
+     "url": "https://www.youtube.com/watch?v=kdWl3Al1BGQ",
+     "title": "Anthropic Puts Up to $100M Behind 270 AI Biology Ideas",
+     "channel": "Obsidian Brief",
+     "views": 6,
+     "age_hours": 8,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:DeAWIR_VpxI",
+     "url": "https://www.youtube.com/shorts/DeAWIR_VpxI",
+     "title": "Anthropic is offering up to $100 million to test the science ideas Claude found on its own",
+     "channel": "",
+     "views": 35,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T13:09:47.317Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
@@ -916,6 +894,61 @@
    "searched_at": "2026-12-17T13:11:34.815Z"
   },
   {
+   "first_seen": "2026-12-18T16:49:32.087Z",
+   "id": "40474420",
+   "ids": [
+    "40474420",
+    "40463144"
+   ],
+   "title": "US banks suspect China behind AI-fuelled cyberattacks, WSJ reports",
+   "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-18 15:42:11",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+     "url": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports"
+    }
+   ],
+   "queries": [
+    "us china ai-fuelled wsj"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rkzuboXJGcU",
+     "url": "https://www.youtube.com/watch?v=rkzuboXJGcU",
+     "title": "AI is speeding up cyberattacks on U.S. banks, the WSJ reports.",
+     "channel": "EODHD Financial APIs ",
+     "views": 23,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OlhfgQwsKFs",
+     "url": "https://www.youtube.com/watch?v=OlhfgQwsKFs",
+     "title": "US Banks Suspect China and Others Behind AI Cyberattacks, WSJ Reports",
+     "channel": "World Brief",
+     "views": 0,
+     "age_hours": 11,
+     "relevance": 0.89,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T16:49:36.421Z"
+  },
+  {
    "first_seen": "2026-12-16T17:08:30.051Z",
    "id": "40434773",
    "ids": [
@@ -1019,51 +1052,76 @@
    "searched_at": "2026-12-17T11:35:57.287Z"
   },
   {
-   "first_seen": "2026-12-18T16:49:32.087Z",
-   "id": "40474420",
+   "first_seen": "2026-12-18T13:49:20.734Z",
+   "id": "40471113",
    "ids": [
-    "40474420",
-    "40463144"
+    "40471113",
+    "40467356"
    ],
-   "title": "US banks suspect China behind AI-fuelled cyberattacks, WSJ reports",
-   "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-18 15:42:11",
+   "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
+   "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-18 12:22:40",
    "story_sources": 2,
-   "score_norm": 62,
+   "score_norm": 61,
    "related_news": [
     {
-     "source_id": "x-thedefiant-io",
-     "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
-     "url": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports"
+     "source_id": "sea-techinasia",
+     "title": "Huawei targets 2 million AI chip shipments in 2027",
+     "url": "https://www.techinasia.com/news/huawei-targets-2-million-ai-chip-shipments-in-2027"
     }
    ],
    "queries": [
-    "us china ai-fuelled wsj"
+    "Huawei Targets Over 2 Million",
+    "reuters huawei targets million"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:rkzuboXJGcU",
-     "url": "https://www.youtube.com/watch?v=rkzuboXJGcU",
-     "title": "AI is speeding up cyberattacks on U.S. banks, the WSJ reports.",
-     "channel": "EODHD Financial APIs ",
-     "views": 23,
-     "age_hours": 15,
-     "relevance": 0.5,
-     "velocity": 2
+     "kind": "shorts",
+     "id": "youtube:JZNwqXu6Hj0",
+     "url": "https://www.youtube.com/shorts/JZNwqXu6Hj0",
+     "title": "Huawei Shipped 1 Million AI Chips. But... | CPA #Shorts",
+     "channel": "",
+     "views": 39,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OlhfgQwsKFs",
-     "url": "https://www.youtube.com/watch?v=OlhfgQwsKFs",
-     "title": "US Banks Suspect China and Others Behind AI Cyberattacks, WSJ Reports",
-     "channel": "World Brief",
+     "kind": "shorts",
+     "id": "youtube:qQtVYMeGDbI",
+     "url": "https://www.youtube.com/shorts/qQtVYMeGDbI",
+     "title": "Huawei Shipped 1 Million AI Chips Under a US Ban",
+     "channel": "",
+     "views": 33,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lXUMZ5e0Ymk",
+     "url": "https://www.youtube.com/shorts/lXUMZ5e0Ymk",
+     "title": "Huawei Wants Two Million AI Chips. Memory Is the Wall.",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:epieFt43dFM",
+     "url": "https://www.youtube.com/shorts/epieFt43dFM",
+     "title": "Huawei targets 2 million AI chips, but memory is scarce #Shorts #worldnews",
+     "channel": "",
      "views": 0,
-     "age_hours": 11,
-     "relevance": 0.89,
+     "age_hours": null,
+     "relevance": 0.71,
      "velocity": null
     }
    ],
@@ -1071,7 +1129,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-18T16:49:36.421Z"
+   "searched_at": "2026-12-18T13:49:28.445Z"
   },
   {
    "first_seen": "2026-12-17T20:20:28.356Z",
@@ -1496,86 +1554,6 @@
    "searched_at": "2026-12-16T13:49:44.622Z"
   },
   {
-   "first_seen": "2026-12-18T13:49:20.734Z",
-   "id": "40471113",
-   "ids": [
-    "40471113",
-    "40467356"
-   ],
-   "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
-   "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-18 12:22:40",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Huawei targets 2 million AI chip shipments in 2027",
-     "url": "https://www.techinasia.com/news/huawei-targets-2-million-ai-chip-shipments-in-2027"
-    }
-   ],
-   "queries": [
-    "Huawei Targets Over 2 Million",
-    "reuters huawei targets million"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:JZNwqXu6Hj0",
-     "url": "https://www.youtube.com/shorts/JZNwqXu6Hj0",
-     "title": "Huawei Shipped 1 Million AI Chips. But... | CPA #Shorts",
-     "channel": "",
-     "views": 39,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qQtVYMeGDbI",
-     "url": "https://www.youtube.com/shorts/qQtVYMeGDbI",
-     "title": "Huawei Shipped 1 Million AI Chips Under a US Ban",
-     "channel": "",
-     "views": 33,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lXUMZ5e0Ymk",
-     "url": "https://www.youtube.com/shorts/lXUMZ5e0Ymk",
-     "title": "Huawei Wants Two Million AI Chips. Memory Is the Wall.",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:epieFt43dFM",
-     "url": "https://www.youtube.com/shorts/epieFt43dFM",
-     "title": "Huawei targets 2 million AI chips, but memory is scarce #Shorts #worldnews",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-18T13:49:28.445Z"
-  },
-  {
    "first_seen": "2026-12-17T19:49:22.152Z",
    "id": "40457762",
    "ids": [
@@ -1690,7 +1668,7 @@
    "source_id": "in-yourstory",
    "published_ts": "2026-12-18 12:22:19",
    "story_sources": 2,
-   "score_norm": 56,
+   "score_norm": 57,
    "related_news": [
     {
      "source_id": "in-businessline",
@@ -1720,7 +1698,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-17 18:29:37",
    "story_sources": 2,
-   "score_norm": 53,
+   "score_norm": 55,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
@@ -1843,7 +1821,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-18 08:24:50",
    "story_sources": 2,
-   "score_norm": 48,
+   "score_norm": 49,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -2046,6 +2024,109 @@
    "searched_at": "2026-12-16T15:49:32.818Z"
   },
   {
+   "first_seen": "2026-12-18T04:49:24.297Z",
+   "id": "40464610",
+   "ids": [
+    "40464610",
+    "40457184"
+   ],
+   "title": "Mistral previews open-weight AI models built with Nvidia",
+   "url": "https://www.techinasia.com/news/mistral-previews-openweight-ai-models-built-nvidia",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-18 03:09:44",
+   "story_sources": 2,
+   "score_norm": 46,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
+     "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
+    }
+   ],
+   "queries": [
+    "mistral nvidia previews open-weight"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ecDQifHe-c4",
+     "url": "https://www.youtube.com/watch?v=ecDQifHe-c4",
+     "title": "Mistral unveils Nano and Flash open-weight models in Mistral",
+     "channel": "FreeLLMArena",
+     "views": 2,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hQ8R6lvu-dE",
+     "url": "https://www.youtube.com/shorts/hQ8R6lvu-dE",
+     "title": "Mistral 5 Nano & Flash: Open-Weight Models Co-Built with NVIDIA",
+     "channel": "",
+     "views": 60,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8VtA8l1yF6s",
+     "url": "https://www.youtube.com/shorts/8VtA8l1yF6s",
+     "title": "Mistral 5: 422B Open Model Built With Nvidia",
+     "channel": "",
+     "views": 57,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:34Vc2EscrHw",
+     "url": "https://www.youtube.com/shorts/34Vc2EscrHw",
+     "title": "Mistral Nano and Flash 5: open-weight models trained with Nvidia #Shorts",
+     "channel": "",
+     "views": 19,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Kxw7gQ6EpE0",
+     "url": "https://www.youtube.com/shorts/Kxw7gQ6EpE0",
+     "title": "Mistral Launches Nano and Flash Open-Weight Models",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VrOFyh1S8Gw",
+     "url": "https://www.youtube.com/shorts/VrOFyh1S8Gw",
+     "title": "Mistral Releases Open-Weight AI Models",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T17:09:13.533Z"
+  },
+  {
    "first_seen": "2026-12-17T13:49:09.793Z",
    "id": "40450836",
    "ids": [
@@ -2202,109 +2283,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T10:49:40.130Z"
-  },
-  {
-   "first_seen": "2026-12-18T04:49:24.297Z",
-   "id": "40464610",
-   "ids": [
-    "40464610",
-    "40457184"
-   ],
-   "title": "Mistral previews open-weight AI models built with Nvidia",
-   "url": "https://www.techinasia.com/news/mistral-previews-openweight-ai-models-built-nvidia",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-18 03:09:44",
-   "story_sources": 2,
-   "score_norm": 45,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Mistral previews Mistral 5, two open-weight models built with Nvidia",
-     "url": "https://thenextweb.com/news/mistral-5-nano-flash-open-weight-nvidia"
-    }
-   ],
-   "queries": [
-    "mistral nvidia previews open-weight"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ecDQifHe-c4",
-     "url": "https://www.youtube.com/watch?v=ecDQifHe-c4",
-     "title": "Mistral unveils Nano and Flash open-weight models in Mistral",
-     "channel": "FreeLLMArena",
-     "views": 2,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hQ8R6lvu-dE",
-     "url": "https://www.youtube.com/shorts/hQ8R6lvu-dE",
-     "title": "Mistral 5 Nano & Flash: Open-Weight Models Co-Built with NVIDIA",
-     "channel": "",
-     "views": 60,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8VtA8l1yF6s",
-     "url": "https://www.youtube.com/shorts/8VtA8l1yF6s",
-     "title": "Mistral 5: 422B Open Model Built With Nvidia",
-     "channel": "",
-     "views": 57,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:34Vc2EscrHw",
-     "url": "https://www.youtube.com/shorts/34Vc2EscrHw",
-     "title": "Mistral Nano and Flash 5: open-weight models trained with Nvidia #Shorts",
-     "channel": "",
-     "views": 19,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Kxw7gQ6EpE0",
-     "url": "https://www.youtube.com/shorts/Kxw7gQ6EpE0",
-     "title": "Mistral Launches Nano and Flash Open-Weight Models",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:VrOFyh1S8Gw",
-     "url": "https://www.youtube.com/shorts/VrOFyh1S8Gw",
-     "title": "Mistral Releases Open-Weight AI Models",
-     "channel": "",
-     "views": 7,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-18T17:09:13.533Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
@@ -3032,110 +3010,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T23:49:42.797Z"
-  },
-  {
-   "first_seen": "2026-12-15T17:50:22.978Z",
-   "id": "40414967",
-   "ids": [
-    "40414967",
-    "40401688"
-   ],
-   "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
-   "url": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
-   "source_id": "eu-the-decoder",
-   "published_ts": "2026-12-15 17:31:38",
-   "story_sources": 2,
-   "score_norm": 35,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "China’s Kling AI launches video model with 45-second clips",
-     "url": "https://www.techinasia.com/news/chinas-kling-ai-launches-video-model-45second-clips"
-    }
-   ],
-   "queries": [
-    "Kling 4.5 Preview",
-    "kling 4.5 preview 45-second"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:xYfSYzJkx2A",
-     "url": "https://www.youtube.com/watch?v=xYfSYzJkx2A",
-     "title": "ACTION REDEFINED | Kling 4.5 Preview",
-     "channel": "Kling AI",
-     "views": 101452,
-     "age_hours": 24,
-     "relevance": 0.6,
-     "velocity": 4227
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:-FIY1MrDv-Y",
-     "url": "https://www.youtube.com/watch?v=-FIY1MrDv-Y",
-     "title": "The City Has 45 Seconds | Kling 4.5 Preview",
-     "channel": "Kling AI",
-     "views": 36959,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1540
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Qa1LZOZQmok",
-     "url": "https://www.youtube.com/watch?v=Qa1LZOZQmok",
-     "title": "S-O-D-A | Kling 4.5 Preview",
-     "channel": "Kling AI",
-     "views": 17173,
-     "age_hours": 24,
-     "relevance": 0.75,
-     "velocity": 716
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:MNvcF_AUpfI",
-     "url": "https://www.youtube.com/watch?v=MNvcF_AUpfI",
-     "title": "Kling 4.5 vs HappyWan on Higgsfield! First 45-Second AI Video Showdown",
-     "channel": "JSFILMZ",
-     "views": 15873,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 661
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:UyC0hwPHlQc",
-     "url": "https://www.youtube.com/watch?v=UyC0hwPHlQc",
-     "title": "Kling 4.5 Is Insane… Watch This",
-     "channel": "LaptopDream",
-     "views": 9994,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 416
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:pIOWIMgs_tM",
-     "url": "https://www.youtube.com/shorts/pIOWIMgs_tM",
-     "title": "Introducing Kling 4.5 Preview | 45-Second AI Video on Higgsfield",
-     "channel": "",
-     "views": 8500,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-16T00:28:43.772Z"
   },
   {
    "first_seen": "2026-12-16T11:20:08.184Z",
