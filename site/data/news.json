@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T04:12:11.993Z",
+ "generated_at": "2026-12-18T04:36:31.750Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Mistral 5 Nano",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Mistral 5 Nano",
+   "ok": true
+  },
+  {
+   "source": "youtube: mistral nano flash",
+   "ok": true
+  },
+  {
+   "source": "tiktok: mistral nano flash",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -260,10 +277,10 @@
      "url": "https://www.youtube.com/watch?v=dAPD3ENa1Qc",
      "title": "🔴 Mistral Nano",
      "channel": "Unbiased Bob",
-     "views": 2974,
-     "age_hours": 1,
+     "views": 5283,
+     "age_hours": 7,
      "relevance": 1,
-     "velocity": 2974
+     "velocity": 755
     },
     {
      "platform": "youtube",
@@ -272,10 +289,10 @@
      "url": "https://www.youtube.com/watch?v=410sYc5eDY4",
      "title": "Mistral 5 Nano and Flash, aka the NemoChonks are Here",
      "channel": "Fahd Mirza",
-     "views": 627,
-     "age_hours": 2,
+     "views": 4081,
+     "age_hours": 8,
      "relevance": 1,
-     "velocity": 314
+     "velocity": 510
     },
     {
      "platform": "youtube",
@@ -284,22 +301,34 @@
      "url": "https://www.youtube.com/watch?v=JXXS321_8iE",
      "title": "Mistral 5 Flash & Nano vs DeepSeek, Claude, Gemini: Cheap but Smart?",
      "channel": "ModelProbe",
-     "views": 1167,
-     "age_hours": 6,
+     "views": 3039,
+     "age_hours": 12,
      "relevance": 1,
-     "velocity": 195
+     "velocity": 253
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:bCa_c9Mh_oA",
-     "url": "https://www.youtube.com/watch?v=bCa_c9Mh_oA",
-     "title": "Mistral 5 Nano and Flash: Benchmarks, Price and the Licence Catch",
-     "channel": "Mr and Mrs Linux",
-     "views": 127,
-     "age_hours": 1,
+     "id": "youtube:R7ukzUUFyMU",
+     "url": "https://www.youtube.com/watch?v=R7ukzUUFyMU",
+     "title": "Mistral 5 Flash: Is France catching up with China?",
+     "channel": "DigitalNovator",
+     "views": 1122,
+     "age_hours": 5,
+     "relevance": 0.67,
+     "velocity": 224
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:oGVEEab70NE",
+     "url": "https://www.youtube.com/watch?v=oGVEEab70NE",
+     "title": "France Beats the US in Open-Weight Models: Mistral 5 Flash & Nano",
+     "channel": "토목엔지니어 돌종",
+     "views": 722,
+     "age_hours": 4,
      "relevance": 1,
-     "velocity": 127
+     "velocity": 181
     },
     {
      "platform": "youtube",
@@ -308,29 +337,17 @@
      "url": "https://www.youtube.com/watch?v=arUxU9csnwQ",
      "title": "Mistral 5 Flash vs Claude Haiku 5.5: Launch Day Chess",
      "channel": "Frontier Traces",
-     "views": 270,
-     "age_hours": 5,
+     "views": 790,
+     "age_hours": 11,
      "relevance": 0.67,
-     "velocity": 54
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:_-Zt1Pk--Zo",
-     "url": "https://www.youtube.com/watch?v=_-Zt1Pk--Zo",
-     "title": "Mistral 5 Nano: 95B Open Model on One H100, With a License Catch",
-     "channel": "VRAM REPORT",
-     "views": 31,
-     "age_hours": 1,
-     "relevance": 0.67,
-     "velocity": 31
+     "velocity": 72
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T22:35:36.590Z"
+   "searched_at": "2026-12-18T04:36:39.671Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
