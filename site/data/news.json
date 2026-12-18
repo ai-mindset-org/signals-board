@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:25:40.722Z",
+ "generated_at": "2026-12-18T00:45:24.698Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic 100m claude offers",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic 100m claude offers",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -32,12 +41,85 @@
    "queries": [
     "anthropic 100m claude offers"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2e_QMQHi6e0",
+     "url": "https://www.youtube.com/shorts/2e_QMQHi6e0",
+     "title": "Claude Conjectures: $100M AI Biology Catalog",
+     "channel": "",
+     "views": 268,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:WepF1VTa8_Y",
+     "url": "https://www.youtube.com/shorts/WepF1VTa8_Y",
+     "title": "Anthropic Offers Up to $100M to Test Claude's Ideas #Shorts",
+     "channel": "",
+     "views": 171,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Tj55LE03kLM",
+     "url": "https://www.youtube.com/shorts/Tj55LE03kLM",
+     "title": "Claude Conjectures: Anthropic Offers Up to $100M to Test Research Ideas",
+     "channel": "",
+     "views": 96,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tnX230WYayc",
+     "url": "https://www.youtube.com/shorts/tnX230WYayc",
+     "title": "Claude Conjectures: Anthropic's open catalog of AI-found biology leads, with up to $100M in grants",
+     "channel": "",
+     "views": 15,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GNOCY04VV9A",
+     "url": "https://www.youtube.com/shorts/GNOCY04VV9A",
+     "title": "Anthropic offers 100 million dollars in grants for Claude biology research",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hhGXML1tN2M",
+     "url": "https://www.youtube.com/shorts/hhGXML1tN2M",
+     "title": "Anthropic is offering $100M for what?! 🧪",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-17T18:36:21.329Z"
+   "searched_at": "2026-12-18T00:45:28.829Z"
   },
   {
    "first_seen": "2026-12-17T20:20:28.356Z",
@@ -1115,6 +1197,114 @@
    "searched_at": "2026-12-17T17:09:06.754Z"
   },
   {
+   "first_seen": "2026-12-16T18:35:50.324Z",
+   "id": "40436357",
+   "ids": [
+    "40436357",
+    "40435871",
+    "40435661",
+    "40433579",
+    "40450940",
+    "40446089",
+    "40452471"
+   ],
+   "title": "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement",
+   "url": "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-17 12:35:24",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "eu-lemonde-pixels",
+     "title": "Google to pay $1 billion US settlement, let schools turn off AI search features",
+     "url": "https://www.lemonde.fr/en/pixels/article/2026/12/17/google-to-pay-1-billion-penalty-let-schools-turn-off-ai-search-features_6806199_13.html"
+    }
+   ],
+   "queries": [
+    "google search ftc let"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:AWu3BnLwXFc",
+     "url": "https://www.youtube.com/watch?v=AWu3BnLwXFc",
+     "title": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
+     "channel": "CBS News",
+     "views": 33365,
+     "age_hours": 18,
+     "relevance": 0.67,
+     "velocity": 1854
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PDvDeOf6wDw",
+     "url": "https://www.youtube.com/watch?v=PDvDeOf6wDw",
+     "title": "POLICY REVERSAL: Google LETS schools disable AI in search after FTC settlement",
+     "channel": "Fox Business Clips",
+     "views": 930,
+     "age_hours": 3,
+     "relevance": 0.6,
+     "velocity": 310
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:D9OilNiLTek",
+     "url": "https://www.youtube.com/watch?v=D9OilNiLTek",
+     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+     "channel": "CNBC Television",
+     "views": 693,
+     "age_hours": 3,
+     "relevance": 0.55,
+     "velocity": 231
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qAn-1yRAa9w",
+     "url": "https://www.youtube.com/watch?v=qAn-1yRAa9w",
+     "title": "BIG WIN! Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+     "channel": "Scrolling 2 Death",
+     "views": 1806,
+     "age_hours": 22,
+     "relevance": 0.5,
+     "velocity": 82
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ENfsrj1Fz-c",
+     "url": "https://www.youtube.com/watch?v=ENfsrj1Fz-c",
+     "title": "Google's $1 Billion FTC Settlement Over Gemini and Kids",
+     "channel": "CountToFive",
+     "views": 506,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 56
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OJIOMg-wRaU",
+     "url": "https://www.youtube.com/watch?v=OJIOMg-wRaU",
+     "title": "Google to pay $1 billion in fines, let parents, schools opt out of AI search results",
+     "channel": "CBS Chicago",
+     "views": 875,
+     "age_hours": 20,
+     "relevance": 0.5,
+     "velocity": 44
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-17T19:19:56.808Z"
+  },
+  {
    "first_seen": "2026-12-15T19:37:43.161Z",
    "id": "40417229",
    "ids": [
@@ -1218,114 +1408,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T13:49:44.622Z"
-  },
-  {
-   "first_seen": "2026-12-16T18:35:50.324Z",
-   "id": "40436357",
-   "ids": [
-    "40436357",
-    "40435871",
-    "40435661",
-    "40433579",
-    "40450940",
-    "40446089",
-    "40452471"
-   ],
-   "title": "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement",
-   "url": "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-17 12:35:24",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "eu-lemonde-pixels",
-     "title": "Google to pay $1 billion US settlement, let schools turn off AI search features",
-     "url": "https://www.lemonde.fr/en/pixels/article/2026/12/17/google-to-pay-1-billion-penalty-let-schools-turn-off-ai-search-features_6806199_13.html"
-    }
-   ],
-   "queries": [
-    "google search ftc let"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:AWu3BnLwXFc",
-     "url": "https://www.youtube.com/watch?v=AWu3BnLwXFc",
-     "title": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
-     "channel": "CBS News",
-     "views": 33365,
-     "age_hours": 18,
-     "relevance": 0.67,
-     "velocity": 1854
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:PDvDeOf6wDw",
-     "url": "https://www.youtube.com/watch?v=PDvDeOf6wDw",
-     "title": "POLICY REVERSAL: Google LETS schools disable AI in search after FTC settlement",
-     "channel": "Fox Business Clips",
-     "views": 930,
-     "age_hours": 3,
-     "relevance": 0.6,
-     "velocity": 310
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:D9OilNiLTek",
-     "url": "https://www.youtube.com/watch?v=D9OilNiLTek",
-     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "channel": "CNBC Television",
-     "views": 693,
-     "age_hours": 3,
-     "relevance": 0.55,
-     "velocity": 231
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:qAn-1yRAa9w",
-     "url": "https://www.youtube.com/watch?v=qAn-1yRAa9w",
-     "title": "BIG WIN! Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "channel": "Scrolling 2 Death",
-     "views": 1806,
-     "age_hours": 22,
-     "relevance": 0.5,
-     "velocity": 82
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ENfsrj1Fz-c",
-     "url": "https://www.youtube.com/watch?v=ENfsrj1Fz-c",
-     "title": "Google's $1 Billion FTC Settlement Over Gemini and Kids",
-     "channel": "CountToFive",
-     "views": 506,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 56
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OJIOMg-wRaU",
-     "url": "https://www.youtube.com/watch?v=OJIOMg-wRaU",
-     "title": "Google to pay $1 billion in fines, let parents, schools opt out of AI search results",
-     "channel": "CBS Chicago",
-     "views": 875,
-     "age_hours": 20,
-     "relevance": 0.5,
-     "velocity": 44
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-17T19:19:56.808Z"
   },
   {
    "first_seen": "2026-12-16T20:35:40.362Z",
