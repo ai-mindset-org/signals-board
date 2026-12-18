@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T22:35:28.983Z",
+ "generated_at": "2026-12-18T00:25:40.722Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Mistral 5 Nano",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Mistral 5 Nano",
-   "ok": true
-  },
-  {
-   "source": "youtube: mistral nano flash",
-   "ok": true
-  },
-  {
-   "source": "tiktok: mistral nano flash",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -38,7 +21,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-17 18:03:38",
    "story_sources": 2,
-   "score_norm": 93,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -68,7 +51,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-17 20:02:05",
    "story_sources": 2,
-   "score_norm": 92,
+   "score_norm": 78,
    "related_news": [
     {
      "source_id": "zdnet-ai",
@@ -173,7 +156,7 @@
    "source_id": "x-hnrss-org",
    "published_ts": "2026-12-17 18:33:57",
    "story_sources": 2,
-   "score_norm": 88,
+   "score_norm": 74,
    "related_news": [
     {
      "source_id": "hn",
@@ -269,97 +252,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T22:35:36.590Z"
-  },
-  {
-   "first_seen": "2026-12-17T19:49:22.152Z",
-   "id": "40457762",
-   "ids": [
-    "40457762",
-    "40452517"
-   ],
-   "title": "AI #199: Lighting a Fire",
-   "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-17 13:57:00",
-   "story_sources": 2,
-   "score_norm": 72,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "AI #199: Lighting a Fire",
-     "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
-    }
-   ],
-   "queries": [
-    "199 lighting fire ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5MS90P8E4r4",
-     "url": "https://www.youtube.com/watch?v=5MS90P8E4r4",
-     "title": "AI #199: Lighting a Fire",
-     "channel": "AskwhoCasts AI",
-     "views": 23,
-     "age_hours": 4,
-     "relevance": 1,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:iYieBAeRLe4",
-     "url": "https://www.youtube.com/shorts/iYieBAeRLe4",
-     "title": "This AI set itself on fire to win the game",
-     "channel": "",
-     "views": 136,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ubV7Hn9EQEY",
-     "url": "https://www.youtube.com/shorts/ubV7Hn9EQEY",
-     "title": "This AI kept catching fire. And still outscored humans.",
-     "channel": "",
-     "views": 28,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:A0son-ry9K4",
-     "url": "https://www.youtube.com/watch?v=A0son-ry9K4",
-     "title": "AI #199: Lighting a Fire – From Powerful Assistants to the Question of Hu… | SARC-FM · AI radio live",
-     "channel": "Arno Selhorst",
-     "views": null,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:u32OB0iduX8",
-     "url": "https://www.youtube.com/watch?v=u32OB0iduX8",
-     "title": "AI #199: Lighting a Fire – Von leistungsfähigen Assistenten zur Frage men… | SARC-FM · KI-Radio live",
-     "channel": "Arno Selhorst",
-     "views": null,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-17T19:49:26.319Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
@@ -573,114 +465,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T16:21:52.721Z"
-  },
-  {
-   "first_seen": "2026-12-16T18:35:50.324Z",
-   "id": "40436357",
-   "ids": [
-    "40436357",
-    "40435871",
-    "40435661",
-    "40433579",
-    "40450940",
-    "40446089",
-    "40452471"
-   ],
-   "title": "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement",
-   "url": "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/",
-   "source_id": "in-medianama",
-   "published_ts": "2026-12-17 12:35:24",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "eu-lemonde-pixels",
-     "title": "Google to pay $1 billion US settlement, let schools turn off AI search features",
-     "url": "https://www.lemonde.fr/en/pixels/article/2026/12/17/google-to-pay-1-billion-penalty-let-schools-turn-off-ai-search-features_6806199_13.html"
-    }
-   ],
-   "queries": [
-    "google search ftc let"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:AWu3BnLwXFc",
-     "url": "https://www.youtube.com/watch?v=AWu3BnLwXFc",
-     "title": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
-     "channel": "CBS News",
-     "views": 33365,
-     "age_hours": 18,
-     "relevance": 0.67,
-     "velocity": 1854
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:PDvDeOf6wDw",
-     "url": "https://www.youtube.com/watch?v=PDvDeOf6wDw",
-     "title": "POLICY REVERSAL: Google LETS schools disable AI in search after FTC settlement",
-     "channel": "Fox Business Clips",
-     "views": 930,
-     "age_hours": 3,
-     "relevance": 0.6,
-     "velocity": 310
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:D9OilNiLTek",
-     "url": "https://www.youtube.com/watch?v=D9OilNiLTek",
-     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "channel": "CNBC Television",
-     "views": 693,
-     "age_hours": 3,
-     "relevance": 0.55,
-     "velocity": 231
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:qAn-1yRAa9w",
-     "url": "https://www.youtube.com/watch?v=qAn-1yRAa9w",
-     "title": "BIG WIN! Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-     "channel": "Scrolling 2 Death",
-     "views": 1806,
-     "age_hours": 22,
-     "relevance": 0.5,
-     "velocity": 82
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ENfsrj1Fz-c",
-     "url": "https://www.youtube.com/watch?v=ENfsrj1Fz-c",
-     "title": "Google's $1 Billion FTC Settlement Over Gemini and Kids",
-     "channel": "CountToFive",
-     "views": 506,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 56
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OJIOMg-wRaU",
-     "url": "https://www.youtube.com/watch?v=OJIOMg-wRaU",
-     "title": "Google to pay $1 billion in fines, let parents, schools opt out of AI search results",
-     "channel": "CBS Chicago",
-     "views": 875,
-     "age_hours": 20,
-     "relevance": 0.5,
-     "velocity": 44
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-17T19:19:56.808Z"
   },
   {
    "first_seen": "2026-12-17T16:35:36.923Z",
@@ -1134,6 +918,97 @@
    "searched_at": "2026-12-17T11:35:57.287Z"
   },
   {
+   "first_seen": "2026-12-17T19:49:22.152Z",
+   "id": "40457762",
+   "ids": [
+    "40457762",
+    "40452517"
+   ],
+   "title": "AI #199: Lighting a Fire",
+   "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-17 13:57:00",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "AI #199: Lighting a Fire",
+     "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
+    }
+   ],
+   "queries": [
+    "199 lighting fire ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5MS90P8E4r4",
+     "url": "https://www.youtube.com/watch?v=5MS90P8E4r4",
+     "title": "AI #199: Lighting a Fire",
+     "channel": "AskwhoCasts AI",
+     "views": 23,
+     "age_hours": 4,
+     "relevance": 1,
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iYieBAeRLe4",
+     "url": "https://www.youtube.com/shorts/iYieBAeRLe4",
+     "title": "This AI set itself on fire to win the game",
+     "channel": "",
+     "views": 136,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ubV7Hn9EQEY",
+     "url": "https://www.youtube.com/shorts/ubV7Hn9EQEY",
+     "title": "This AI kept catching fire. And still outscored humans.",
+     "channel": "",
+     "views": 28,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:A0son-ry9K4",
+     "url": "https://www.youtube.com/watch?v=A0son-ry9K4",
+     "title": "AI #199: Lighting a Fire – From Powerful Assistants to the Question of Hu… | SARC-FM · AI radio live",
+     "channel": "Arno Selhorst",
+     "views": null,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:u32OB0iduX8",
+     "url": "https://www.youtube.com/watch?v=u32OB0iduX8",
+     "title": "AI #199: Lighting a Fire – Von leistungsfähigen Assistenten zur Frage men… | SARC-FM · KI-Radio live",
+     "channel": "Arno Selhorst",
+     "views": null,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-17T19:49:26.319Z"
+  },
+  {
    "first_seen": "2026-12-17T04:36:14.029Z",
    "id": "40444257",
    "ids": [
@@ -1343,6 +1218,114 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T13:49:44.622Z"
+  },
+  {
+   "first_seen": "2026-12-16T18:35:50.324Z",
+   "id": "40436357",
+   "ids": [
+    "40436357",
+    "40435871",
+    "40435661",
+    "40433579",
+    "40450940",
+    "40446089",
+    "40452471"
+   ],
+   "title": "Google to let schools and parents turn off AI in Search for children under proposed FTC settlement",
+   "url": "https://www.medianama.com/2026/12/223-google-schools-parents-ai-search-ftc-settlement/",
+   "source_id": "in-medianama",
+   "published_ts": "2026-12-17 12:35:24",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "eu-lemonde-pixels",
+     "title": "Google to pay $1 billion US settlement, let schools turn off AI search features",
+     "url": "https://www.lemonde.fr/en/pixels/article/2026/12/17/google-to-pay-1-billion-penalty-let-schools-turn-off-ai-search-features_6806199_13.html"
+    }
+   ],
+   "queries": [
+    "google search ftc let"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:AWu3BnLwXFc",
+     "url": "https://www.youtube.com/watch?v=AWu3BnLwXFc",
+     "title": "Google agrees to pay $1 billion, allow schools to turn off AI search features in FTC settlement",
+     "channel": "CBS News",
+     "views": 33365,
+     "age_hours": 18,
+     "relevance": 0.67,
+     "velocity": 1854
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PDvDeOf6wDw",
+     "url": "https://www.youtube.com/watch?v=PDvDeOf6wDw",
+     "title": "POLICY REVERSAL: Google LETS schools disable AI in search after FTC settlement",
+     "channel": "Fox Business Clips",
+     "views": 930,
+     "age_hours": 3,
+     "relevance": 0.6,
+     "velocity": 310
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:D9OilNiLTek",
+     "url": "https://www.youtube.com/watch?v=D9OilNiLTek",
+     "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+     "channel": "CNBC Television",
+     "views": 693,
+     "age_hours": 3,
+     "relevance": 0.55,
+     "velocity": 231
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qAn-1yRAa9w",
+     "url": "https://www.youtube.com/watch?v=qAn-1yRAa9w",
+     "title": "BIG WIN! Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+     "channel": "Scrolling 2 Death",
+     "views": 1806,
+     "age_hours": 22,
+     "relevance": 0.5,
+     "velocity": 82
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ENfsrj1Fz-c",
+     "url": "https://www.youtube.com/watch?v=ENfsrj1Fz-c",
+     "title": "Google's $1 Billion FTC Settlement Over Gemini and Kids",
+     "channel": "CountToFive",
+     "views": 506,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 56
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OJIOMg-wRaU",
+     "url": "https://www.youtube.com/watch?v=OJIOMg-wRaU",
+     "title": "Google to pay $1 billion in fines, let parents, schools opt out of AI search results",
+     "channel": "CBS Chicago",
+     "views": 875,
+     "age_hours": 20,
+     "relevance": 0.5,
+     "velocity": 44
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-17T19:19:56.808Z"
   },
   {
    "first_seen": "2026-12-16T20:35:40.362Z",
@@ -3435,109 +3418,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T17:35:44.189Z"
-  },
-  {
-   "first_seen": "2026-12-15T03:43:09.593Z",
-   "id": "40401693",
-   "ids": [
-    "40401693",
-    "40393978"
-   ],
-   "title": "DeepSeek trains new AI model on Huawei, Nvidia chips",
-   "url": "https://www.techinasia.com/news/deepseek-trains-ai-model-huawei-nvidia-chips",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-15 00:15:00",
-   "story_sources": 2,
-   "score_norm": 30,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "DeepSeek trains its newest model on Huawei Ascend and Nvidia chips",
-     "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"
-    }
-   ],
-   "queries": [
-    "deepseek huawei nvidia trains"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iERBaQBT8sI",
-     "url": "https://www.youtube.com/watch?v=iERBaQBT8sI",
-     "title": "Nvidia Halved, Huawei Tops 1T, Yet Warns: Why Can't 1M Chips Fill China's AI Compute Void?",
-     "channel": "明月三千里",
-     "views": 9861,
-     "age_hours": 24,
-     "relevance": 0.57,
-     "velocity": 411
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:pryCaGv8wuo",
-     "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
-     "title": "DeepSeek's New AI Is An Absolute Monster",
-     "channel": "@TwoMinutePapers",
-     "views": 194000,
-     "age_hours": 1131.3050891666667,
-     "relevance": 0.5,
-     "velocity": 171
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Z5xICE4KSKU",
-     "url": "https://www.youtube.com/watch?v=Z5xICE4KSKU",
-     "title": "Nvidia Chips Left Traces in DeepSeek and Alibaba",
-     "channel": "Silicon Valley Confidential",
-     "views": 254,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 11
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:oxNvPANTutg",
-     "url": "https://www.youtube.com/shorts/oxNvPANTutg",
-     "title": "DeepSeek 1214: Open Model Trained Partly on Huawei Chips",
-     "channel": "",
-     "views": 158,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:E1XkgF8VYMA",
-     "url": "https://www.youtube.com/shorts/E1XkgF8VYMA",
-     "title": "DeepSeek's New Model Was Trained on Huawei Chips #Shorts",
-     "channel": "",
-     "views": 93,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:x78t8xZoi7A",
-     "url": "https://www.youtube.com/shorts/x78t8xZoi7A",
-     "title": "DeepSeek V4.1 Flash 1214: trained on Nvidia and Huawei chips",
-     "channel": "",
-     "views": 74,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-15T09:50:43.152Z"
   },
   {
    "first_seen": "2026-12-16T16:35:55.708Z",
