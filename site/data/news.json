@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:49:20.734Z",
+ "generated_at": "2026-12-18T14:10:08.204Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Huawei Targets Over 2 Million",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Huawei Targets Over 2 Million",
-   "ok": true
-  },
-  {
-   "source": "youtube: reuters huawei targets million",
-   "ok": true
-  },
-  {
-   "source": "tiktok: reuters huawei targets million",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-18T13:49:20.734Z",
@@ -227,7 +210,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-18 08:24:50",
    "story_sources": 2,
-   "score_norm": 78,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -332,7 +315,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-17 18:03:38",
    "story_sources": 3,
-   "score_norm": 78,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -2984,212 +2967,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-16T00:28:43.772Z"
-  },
-  {
-   "first_seen": "2026-12-15T15:40:21.621Z",
-   "id": "40411856",
-   "ids": [
-    "40411856",
-    "40409651"
-   ],
-   "title": "Anthropic now runs about 8 AI agents for every employee",
-   "url": "https://dailyai.com/2026/12/anthropic-43000-ai-agents-5300-employees/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-15 14:03:55",
-   "story_sources": 2,
-   "score_norm": 34,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Anthropic now runs 43,000 AI agents at once, eight for every employee",
-     "url": "https://thenextweb.com/news/anthropic-ai-agents-43000-outnumber-employees"
-    }
-   ],
-   "queries": [
-    "anthropic runs ai agents"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YN0MNael3kg",
-     "url": "https://www.youtube.com/watch?v=YN0MNael3kg",
-     "title": "Anthropic Engineer: Stop Building AI Agents. 1 Folder Replaced a Team",
-     "channel": "Gumirov Brothers",
-     "views": 11726,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 489
-    },
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:E-4eMhOksto",
-     "url": "https://www.youtube.com/watch?v=E-4eMhOksto",
-     "title": "Your Boss Wants An AI Swarm Because Anthropic Used 16 Agents To Build A Compiler. Now What?",
-     "channel": "@NateBJones",
-     "views": 29000,
-     "age_hours": 117.29835694444445,
-     "relevance": 0.5,
-     "velocity": 247
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Gtym-RA8ul0",
-     "url": "https://www.youtube.com/shorts/Gtym-RA8ul0",
-     "title": "Anthropic: A Team of AI Agents Does Research 90% Better #claude #aitools #aitutorial #ainews #gpt",
-     "channel": "",
-     "views": 1500,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:bWiL4k7OaIY",
-     "url": "https://www.youtube.com/shorts/bWiL4k7OaIY",
-     "title": "Anthropic says don't build agents",
-     "channel": "",
-     "views": 1300,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zUHWdv6Yz6Y",
-     "url": "https://www.youtube.com/shorts/zUHWdv6Yz6Y",
-     "title": "Anthropic Runs 43,000 AI Agents With 5,300 People: Top 3 AI Stories Today",
-     "channel": "",
-     "views": 992,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:bPufrzsxYVE",
-     "url": "https://www.youtube.com/shorts/bPufrzsxYVE",
-     "title": "Anthropic Stopped Building AI Agents. Here’s Why",
-     "channel": "",
-     "views": 974,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-16T04:12:00.376Z"
-  },
-  {
-   "first_seen": "2026-12-15T15:40:21.621Z",
-   "id": "40412039",
-   "ids": [
-    "40412039",
-    "40403763"
-   ],
-   "title": "Google rolls out Gemini Agent for background tasks",
-   "url": "https://www.yugatech.com/news/google-rolls-out-gemini-agent-for-background-tasks/#utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=google-rolls-out-gemini-agent-for-background-tasks",
-   "source_id": "sea-yugatech",
-   "published_ts": "2026-12-15 14:07:31",
-   "story_sources": 2,
-   "score_norm": 32,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Google rolls out free Gemini Agent to run tasks across apps",
-     "url": "https://www.techinasia.com/news/google-rolls-free-gemini-agent-run-tasks-apps"
-    }
-   ],
-   "queries": [
-    "google gemini rolls out"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:IAtFEVha87U",
-     "url": "https://www.youtube.com/shorts/IAtFEVha87U",
-     "title": "Google's NEW Gemini Agent Changes EVERYTHING!",
-     "channel": "",
-     "views": 3100,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:T6khWmQDPzQ",
-     "url": "https://www.youtube.com/shorts/T6khWmQDPzQ",
-     "title": "Google's New Gemini Agent: How It Works, Step by Step",
-     "channel": "",
-     "views": 209,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yafaCIvDHls",
-     "url": "https://www.youtube.com/shorts/yafaCIvDHls",
-     "title": "Google Gemini Agent: Shops, Calls Stores For You",
-     "channel": "",
-     "views": 186,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:9oEZfh3ls6Y",
-     "url": "https://www.youtube.com/shorts/9oEZfh3ls6Y",
-     "title": "Google Rolls Out Free Gemini Agent in the Gemini App",
-     "channel": "",
-     "views": 128,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hKwpc24ZGM0",
-     "url": "https://www.youtube.com/shorts/hKwpc24ZGM0",
-     "title": "Google Gemini Agent just launched 🤖",
-     "channel": "",
-     "views": 107,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:0GHq5DhNyW0",
-     "url": "https://www.youtube.com/shorts/0GHq5DhNyW0",
-     "title": "Google Rolls Out Gemini Agent for Personal Use in Four Countries",
-     "channel": "",
-     "views": 46,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-15T15:40:29.399Z"
   },
   {
    "first_seen": "2026-12-16T11:20:08.184Z",
