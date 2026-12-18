@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T10:09:57.271Z",
+ "generated_at": "2026-12-18T10:20:03.249Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Releases Mistral 5 Flash",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Releases Mistral 5 Flash",
+   "ok": true
+  },
+  {
+   "source": "youtube: mistral releases flash nano",
+   "ok": true
+  },
+  {
+   "source": "tiktok: mistral releases flash nano",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-18T09:49:23.743Z",
@@ -87,6 +104,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T09:49:27.903Z"
+  },
+  {
+   "first_seen": "2026-12-18T10:20:03.249Z",
+   "id": "40467805",
+   "ids": [
+    "40467805",
+    "40457007"
+   ],
+   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+   "source_id": "in-marktechpost",
+   "published_ts": "2026-12-18 08:24:50",
+   "story_sources": 2,
+   "score_norm": 97,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
+     "url": "https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models"
+    }
+   ],
+   "queries": [
+    "Releases Mistral 5 Flash",
+    "mistral releases flash nano"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:57bfHP8gG0k",
+     "url": "https://www.youtube.com/shorts/57bfHP8gG0k",
+     "title": "Mistral 5 Nano and Flash: What Hardware Do You Need?",
+     "channel": "",
+     "views": 135,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KAl_7zdBAL0",
+     "url": "https://www.youtube.com/shorts/KAl_7zdBAL0",
+     "title": "Mistral 5 Nano and Flash: Mistral Dropped Its New AI as a Torrent #Shorts",
+     "channel": "",
+     "views": 135,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Sg64yWzEbWg",
+     "url": "https://www.youtube.com/watch?v=Sg64yWzEbWg",
+     "title": "Mistral 5 Open-Weight Models: Nano and Flash Priced as Commodity",
+     "channel": "Agorà Intelligence",
+     "views": 3,
+     "age_hours": 2,
+     "relevance": 0.71,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_du1zjB_JRY",
+     "url": "https://www.youtube.com/shorts/_du1zjB_JRY",
+     "title": "Mistral 5 Nano and Flash: New AI Models Explained",
+     "channel": "",
+     "views": 45,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:j3UuQp3zrow",
+     "url": "https://www.youtube.com/shorts/j3UuQp3zrow",
+     "title": "Mistral 5 Flash and Nano: Open Models, Smaller Than Rivals",
+     "channel": "",
+     "views": 36,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hQ8R6lvu-dE",
+     "url": "https://www.youtube.com/shorts/hQ8R6lvu-dE",
+     "title": "Mistral 5 Nano & Flash: Open-Weight Models Co-Built with NVIDIA",
+     "channel": "",
+     "views": 36,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T10:20:11.036Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
