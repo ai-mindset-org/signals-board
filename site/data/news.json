@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:21:01.518Z",
+ "generated_at": "2026-12-18T16:49:32.087Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Releases Mistral 5 Flash",
+   "source": "youtube: us china ai-fuelled wsj",
    "ok": true
   },
   {
-   "source": "tiktok: Releases Mistral 5 Flash",
-   "ok": true
-  },
-  {
-   "source": "youtube: mistral releases flash nano",
-   "ok": true
-  },
-  {
-   "source": "tiktok: mistral releases flash nano",
+   "source": "tiktok: us china ai-fuelled wsj",
    "ok": true
   }
  ],
@@ -916,6 +908,61 @@
    "searched_at": "2026-12-17T11:35:57.287Z"
   },
   {
+   "first_seen": "2026-12-18T16:49:32.087Z",
+   "id": "40474420",
+   "ids": [
+    "40474420",
+    "40463144"
+   ],
+   "title": "US banks suspect China behind AI-fuelled cyberattacks, WSJ reports",
+   "url": "https://thenextweb.com/news/ai-cyberattacks-us-banks-china-state-actors-wsj",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-18 15:42:11",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "US Banks Face AI-Assisted Cyberattacks, WSJ Reports",
+     "url": "https://thedefiant.io/frontier/ai/us-banks-face-ai-assisted-cyberattacks-wsj-reports"
+    }
+   ],
+   "queries": [
+    "us china ai-fuelled wsj"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rkzuboXJGcU",
+     "url": "https://www.youtube.com/watch?v=rkzuboXJGcU",
+     "title": "AI is speeding up cyberattacks on U.S. banks, the WSJ reports.",
+     "channel": "EODHD Financial APIs ",
+     "views": 23,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OlhfgQwsKFs",
+     "url": "https://www.youtube.com/watch?v=OlhfgQwsKFs",
+     "title": "US Banks Suspect China and Others Behind AI Cyberattacks, WSJ Reports",
+     "channel": "World Brief",
+     "views": 0,
+     "age_hours": 11,
+     "relevance": 0.89,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T16:49:36.421Z"
+  },
+  {
    "first_seen": "2026-12-17T20:20:28.356Z",
    "id": "40458212",
    "ids": [
@@ -1562,7 +1609,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-17 18:29:37",
    "story_sources": 2,
-   "score_norm": 52,
+   "score_norm": 53,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
@@ -1685,7 +1732,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-18 08:24:50",
    "story_sources": 2,
-   "score_norm": 47,
+   "score_norm": 48,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
