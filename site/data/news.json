@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:49:32.087Z",
+ "generated_at": "2026-12-18T17:09:05.540Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: us china ai-fuelled wsj",
+   "source": "youtube: openai chatgpt adds live",
    "ok": true
   },
   {
-   "source": "tiktok: us china ai-fuelled wsj",
+   "source": "tiktok: openai chatgpt adds live",
+   "ok": true
+  },
+  {
+   "source": "youtube: mistral nvidia previews open-weight",
+   "ok": true
+  },
+  {
+   "source": "tiktok: mistral nvidia previews open-weight",
    "ok": true
   }
  ],
@@ -132,6 +140,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T13:09:47.317Z"
+  },
+  {
+   "first_seen": "2026-12-18T17:09:05.540Z",
+   "id": "40474570",
+   "ids": [
+    "40474570",
+    "40473873"
+   ],
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-18 16:00:00",
+   "story_sources": 2,
+   "score_norm": 98,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
+     "url": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2"
+    }
+   ],
+   "queries": [
+    "openai chatgpt adds live"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DpPDwdoL07U",
+     "url": "https://www.youtube.com/watch?v=DpPDwdoL07U",
+     "title": "OpenAI's Skydive lets ChatGPT run your Mac live, and testers are split",
+     "channel": "Yesterday in AI",
+     "views": 207,
+     "age_hours": 72,
+     "relevance": 0.5,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wrUdUQx6Smg",
+     "url": "https://www.youtube.com/shorts/wrUdUQx6Smg",
+     "title": "OpenAI's ChatGPT Can Now Watch Your Screen Live. There's A Catch. #OpenAI #ChatGPT",
+     "channel": "",
+     "views": 80,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:jVB_NW5ovH0",
+     "url": "https://www.youtube.com/shorts/jVB_NW5ovH0",
+     "title": "ChatGPT Went Live: Skydive Streams Your Whole Mac #openai #chatgpt #skydive #aiagents #computersuse",
+     "channel": "",
+     "views": 33,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2Ipm6OSvOKg",
+     "url": "https://www.youtube.com/shorts/2Ipm6OSvOKg",
+     "title": "ChatGPT can now drive your Mac from live video (OpenAI Skydive)",
+     "channel": "",
+     "views": 28,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dKHMQn2lC98",
+     "url": "https://www.youtube.com/shorts/dKHMQn2lC98",
+     "title": "OpenAI GPT-Live-1.2 Lets ChatGPT Listen, Speak and See Live Video",
+     "channel": "",
+     "views": 18,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:y70zvwPdVdU",
+     "url": "https://www.youtube.com/shorts/y70zvwPdVdU",
+     "title": "OpenAI Launches Live Video Chat in ChatGPT Powered by GPT-Live-1.2 #Shorts",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T17:09:10.016Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
@@ -2118,15 +2229,15 @@
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8VtA8l1yF6s",
-     "url": "https://www.youtube.com/shorts/8VtA8l1yF6s",
-     "title": "Mistral 5: 422B Open Model Built With Nvidia",
-     "channel": "",
-     "views": 49,
-     "age_hours": null,
+     "kind": "видео",
+     "id": "youtube:ecDQifHe-c4",
+     "url": "https://www.youtube.com/watch?v=ecDQifHe-c4",
+     "title": "Mistral unveils Nano and Flash open-weight models in Mistral",
+     "channel": "FreeLLMArena",
+     "views": 2,
+     "age_hours": 1,
      "relevance": 0.5,
-     "velocity": null
+     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -2135,7 +2246,7 @@
      "url": "https://www.youtube.com/shorts/hQ8R6lvu-dE",
      "title": "Mistral 5 Nano & Flash: Open-Weight Models Co-Built with NVIDIA",
      "channel": "",
-     "views": 37,
+     "views": 60,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -2143,13 +2254,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:8Ea1fxPDNaw",
-     "url": "https://www.youtube.com/shorts/8Ea1fxPDNaw",
-     "title": "Mistral AI just launched Mistral 5 Nano and Flash, open models built with Nvidia.",
+     "id": "youtube:8VtA8l1yF6s",
+     "url": "https://www.youtube.com/shorts/8VtA8l1yF6s",
+     "title": "Mistral 5: 422B Open Model Built With Nvidia",
      "channel": "",
-     "views": 23,
+     "views": 57,
      "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -2159,19 +2270,7 @@
      "url": "https://www.youtube.com/shorts/34Vc2EscrHw",
      "title": "Mistral Nano and Flash 5: open-weight models trained with Nvidia #Shorts",
      "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QKuJ7smAzZw",
-     "url": "https://www.youtube.com/shorts/QKuJ7smAzZw",
-     "title": "Mistral Just Released 2 Powerful New AI Models! #MistralAI #Mistral5 #NVIDIA #AIModels",
-     "channel": "",
-     "views": 6,
+     "views": 19,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -2183,9 +2282,21 @@
      "url": "https://www.youtube.com/shorts/Kxw7gQ6EpE0",
      "title": "Mistral Launches Nano and Flash Open-Weight Models",
      "channel": "",
-     "views": 0,
+     "views": 8,
      "age_hours": null,
      "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VrOFyh1S8Gw",
+     "url": "https://www.youtube.com/shorts/VrOFyh1S8Gw",
+     "title": "Mistral Releases Open-Weight AI Models",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.8,
      "velocity": null
     }
    ],
@@ -2193,7 +2304,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-18T10:49:43.762Z"
+   "searched_at": "2026-12-18T17:09:13.533Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
