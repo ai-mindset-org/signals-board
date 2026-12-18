@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:35:25.042Z",
+ "generated_at": "2026-12-18T12:38:39.279Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,47 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: truecaller taskgenie acquire developer",
+   "ok": true
+  },
+  {
+   "source": "tiktok: truecaller taskgenie acquire developer",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-18T12:38:39.279Z",
+   "id": "40470096",
+   "ids": [
+    "40470096",
+    "40467523"
+   ],
+   "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+   "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+   "source_id": "in-yourstory",
+   "published_ts": "2026-12-18 12:22:19",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Truecaller to acquire AI call assistant maker TaskGenie",
+     "url": "https://www.thehindubusinessline.com/info-tech/truecaller-to-acquire-ai-call-assistant-maker-taskgenie/article71830365.ece"
+    }
+   ],
+   "queries": [
+    "truecaller taskgenie acquire developer"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-18T12:38:44.170Z"
+  },
   {
    "first_seen": "2026-12-18T09:49:23.743Z",
    "id": "40456910",
@@ -21,7 +60,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-17 18:29:37",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 89,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
@@ -100,7 +139,7 @@
    "source_id": "in-marktechpost",
    "published_ts": "2026-12-18 08:24:50",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -205,7 +244,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-17 18:03:38",
    "story_sources": 3,
-   "score_norm": 93,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -313,7 +352,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-18 03:09:44",
    "story_sources": 2,
-   "score_norm": 87,
+   "score_norm": 77,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -752,109 +791,6 @@
    "searched_at": "2026-12-17T19:35:45.064Z"
   },
   {
-   "first_seen": "2026-12-17T20:20:28.356Z",
-   "id": "40458212",
-   "ids": [
-    "40458212",
-    "40457446"
-   ],
-   "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
-   "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
-   "source_id": "zdnet-ai",
-   "published_ts": "2026-12-17 18:00:00",
-   "story_sources": 2,
-   "score_norm": 68,
-   "related_news": [
-    {
-     "source_id": "eu-the-decoder",
-     "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
-     "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
-    }
-   ],
-   "queries": [
-    "claude quick write feature"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:bDhBiNczPDU",
-     "url": "https://www.youtube.com/shorts/bDhBiNczPDU",
-     "title": "Claude Quick Write: Dictate Into Almost Any App on Your Computer",
-     "channel": "",
-     "views": 208,
-     "age_hours": null,
-     "relevance": 0.88,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YtQHSJGsRS8",
-     "url": "https://www.youtube.com/shorts/YtQHSJGsRS8",
-     "title": "Claude Quick Write: talk instead of type in almost any app",
-     "channel": "",
-     "views": 173,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:bKoIR4OISPk",
-     "url": "https://www.youtube.com/shorts/bKoIR4OISPk",
-     "title": "Claude Quick Write: Talk Instead of Type in Almost Any App",
-     "channel": "",
-     "views": 128,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qviA64MfIWA",
-     "url": "https://www.youtube.com/shorts/qviA64MfIWA",
-     "title": "Claude Quick Write: Talk Instead of Typing",
-     "channel": "",
-     "views": 101,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mMFW_piCbWE",
-     "url": "https://www.youtube.com/shorts/mMFW_piCbWE",
-     "title": "Claude launches quick write: talk instead of type in almost any app #shorts",
-     "channel": "",
-     "views": 88,
-     "age_hours": null,
-     "relevance": 0.55,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:X2IJV4gNk-c",
-     "url": "https://www.youtube.com/shorts/X2IJV4gNk-c",
-     "title": "Claude Quick Write TYPES For You In ANY App — FREE Plan! #Shorts",
-     "channel": "",
-     "views": 85,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-18T08:36:40.646Z"
-  },
-  {
    "first_seen": "2026-12-17T22:35:28.983Z",
    "id": "40460364",
    "ids": [
@@ -1280,6 +1216,109 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-17T11:35:57.287Z"
+  },
+  {
+   "first_seen": "2026-12-17T20:20:28.356Z",
+   "id": "40458212",
+   "ids": [
+    "40458212",
+    "40457446"
+   ],
+   "title": "Claude’s new ‘quick write’ feature lets you dictate text in almost any app – how to try it",
+   "url": "https://www.zdnet.com/innovation/claude-quick-write-dictation-email-voice/",
+   "source_id": "zdnet-ai",
+   "published_ts": "2026-12-17 18:00:00",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "eu-the-decoder",
+     "title": "Claude's new Quick Write feature lets you dictate into almost any desktop app",
+     "url": "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app/"
+    }
+   ],
+   "queries": [
+    "claude quick write feature"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bDhBiNczPDU",
+     "url": "https://www.youtube.com/shorts/bDhBiNczPDU",
+     "title": "Claude Quick Write: Dictate Into Almost Any App on Your Computer",
+     "channel": "",
+     "views": 208,
+     "age_hours": null,
+     "relevance": 0.88,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YtQHSJGsRS8",
+     "url": "https://www.youtube.com/shorts/YtQHSJGsRS8",
+     "title": "Claude Quick Write: talk instead of type in almost any app",
+     "channel": "",
+     "views": 173,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bKoIR4OISPk",
+     "url": "https://www.youtube.com/shorts/bKoIR4OISPk",
+     "title": "Claude Quick Write: Talk Instead of Type in Almost Any App",
+     "channel": "",
+     "views": 128,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qviA64MfIWA",
+     "url": "https://www.youtube.com/shorts/qviA64MfIWA",
+     "title": "Claude Quick Write: Talk Instead of Typing",
+     "channel": "",
+     "views": 101,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mMFW_piCbWE",
+     "url": "https://www.youtube.com/shorts/mMFW_piCbWE",
+     "title": "Claude launches quick write: talk instead of type in almost any app #shorts",
+     "channel": "",
+     "views": 88,
+     "age_hours": null,
+     "relevance": 0.55,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:X2IJV4gNk-c",
+     "url": "https://www.youtube.com/shorts/X2IJV4gNk-c",
+     "title": "Claude Quick Write TYPES For You In ANY App — FREE Plan! #Shorts",
+     "channel": "",
+     "views": 85,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-18T08:36:40.646Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
