@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T08:22:15.971Z",
+ "generated_at": "2026-12-19T09:09:43.279Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Huawei Targets Over 2 Million",
+   "source": "youtube: staying measuring loop human",
    "ok": true
   },
   {
-   "source": "tiktok: Huawei Targets Over 2 Million",
-   "ok": true
-  },
-  {
-   "source": "youtube: reuters huawei targets million",
-   "ok": true
-  },
-  {
-   "source": "tiktok: reuters huawei targets million",
+   "source": "tiktok: staying measuring loop human",
    "ok": true
   }
  ],
@@ -88,7 +80,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-18 16:00:00",
    "story_sources": 3,
-   "score_norm": 99,
+   "score_norm": 100,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -2032,6 +2024,36 @@
    "searched_at": "2026-12-18T15:50:41.896Z"
   },
   {
+   "first_seen": "2026-12-19T09:09:43.279Z",
+   "id": "40486317",
+   "ids": [
+    "40486317",
+    "40478153"
+   ],
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-18 11:30:00",
+   "story_sources": 2,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated Al research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    }
+   ],
+   "queries": [
+    "staying measuring loop human"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-19T09:09:49.655Z"
+  },
+  {
    "first_seen": "2026-12-16T20:35:40.362Z",
    "id": "40438178",
    "ids": [
@@ -3085,50 +3107,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T08:26:02.764Z"
-  },
-  {
-   "first_seen": "2026-12-16T11:20:08.184Z",
-   "id": "40427579",
-   "ids": [
-    "40427579",
-    "40428672"
-   ],
-   "title": "EU Court Voids Decision to Review Nvidia’s Run:ai Deal",
-   "url": "https://thedefiant.io/frontier/regulation/eu-court-voids-decision-to-review-nvidia-s-run-ai-deal",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 08:56:17",
-   "story_sources": 2,
-   "score_norm": 35,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "EU court rules Brussels was wrong to review Nvidia’s Run:ai deal",
-     "url": "https://thenextweb.com/news/eu-court-nvidia-runai-merger-review-annulled"
-    }
-   ],
-   "queries": [
-    "EU Court Voids Decision",
-    "eu court voids decision"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Nqa4nc12M-8",
-     "url": "https://www.youtube.com/watch?v=Nqa4nc12M-8",
-     "title": "$NVDA Wins EU Court Fight Over Run:ai Deal",
-     "channel": "1 OF 1 HAWK",
-     "views": 0,
-     "age_hours": 11,
-     "relevance": 0.63,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T23:49:42.797Z"
   },
   {
    "first_seen": "2026-12-16T11:20:08.184Z",
