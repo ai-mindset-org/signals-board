@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T06:37:43.221Z",
+ "generated_at": "2026-12-19T06:49:37.799Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Introducing GPT-Live-1.2",
+   "source": "youtube: saas savitar 45m firm",
    "ok": true
   },
   {
-   "source": "tiktok: Introducing GPT-Live-1.2",
-   "ok": true
-  },
-  {
-   "source": "youtube: introducing gpt-live-1.2 full-duplex video",
-   "ok": true
-  },
-  {
-   "source": "tiktok: introducing gpt-live-1.2 full-duplex video",
+   "source": "tiktok: saas savitar 45m firm",
    "ok": true
   }
  ],
@@ -53,14 +45,27 @@
     }
    ],
    "queries": [
-    "savitar 45m raises sell"
+    "saas savitar 45m firm"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:AxQE_ash8b8",
+     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
+     "title": "AI just BROKE SaaS...",
+     "channel": "@WesRoth",
+     "views": 121000,
+     "age_hours": 648.2687755555555,
+     "relevance": 0.67,
+     "velocity": 187
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-19T00:43:35.073Z"
+   "searched_at": "2026-12-19T06:49:41.585Z"
   },
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
@@ -75,7 +80,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-18 16:00:00",
    "story_sources": 3,
-   "score_norm": 96,
+   "score_norm": 97,
    "related_news": [
     {
      "source_id": "sea-techinasia",
