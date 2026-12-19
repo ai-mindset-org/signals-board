@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:19:59.069Z",
+ "generated_at": "2026-12-19T15:34:52.494Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: where did time go",
+   "ok": true
+  },
+  {
+   "source": "tiktok: where did time go",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -2826,10 +2835,10 @@
      "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
      "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
      "channel": "Dans Le Gris",
-     "views": 2989,
-     "age_hours": 21,
+     "views": 3381,
+     "age_hours": 24,
      "relevance": 0.5,
-     "velocity": 142
+     "velocity": 141
     },
     {
      "platform": "youtube",
@@ -2838,22 +2847,10 @@
      "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
      "title": "Cochran Staats   \"Where did the Time Go \"",
      "channel": "dcproject2000",
-     "views": 64,
+     "views": 66,
      "age_hours": 24,
      "relevance": 0.67,
      "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Ga1FX16hTc4",
-     "url": "https://www.youtube.com/watch?v=Ga1FX16hTc4",
-     "title": "Where Did All The Time Go",
-     "channel": "Ken Morton - Topic",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
     },
     {
      "platform": "youtube",
@@ -2865,18 +2862,6 @@
      "views": 4,
      "age_hours": null,
      "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:USbZiMxJyuw",
-     "url": "https://www.youtube.com/watch?v=USbZiMxJyuw",
-     "title": "Where In The Hell Did The Time Go",
-     "channel": "Steven M. Orasco - Topic",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.8,
      "velocity": null
     },
     {
@@ -2896,7 +2881,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-19T09:20:29.487Z"
+   "searched_at": "2026-12-19T15:35:00.873Z"
   },
   {
    "first_seen": "2026-12-17T06:40:23.824Z",
