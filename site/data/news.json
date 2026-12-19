@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T23:19:57.417Z",
+ "generated_at": "2026-12-19T00:24:22.243Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: openai chatgpt adds live",
+   "source": "youtube: Introducing GPT-Live-1.2",
    "ok": true
   },
   {
-   "source": "tiktok: openai chatgpt adds live",
+   "source": "tiktok: Introducing GPT-Live-1.2",
+   "ok": true
+  },
+  {
+   "source": "youtube: introducing gpt-live-1.2 full-duplex video",
+   "ok": true
+  },
+  {
+   "source": "tiktok: introducing gpt-live-1.2 full-duplex video",
    "ok": true
   }
  ],
@@ -160,9 +168,9 @@
      "title": "Introducing v2.video, the GitHub for agentic video editing.",
      "channel": "@rileybrown.ai",
      "views": 35200,
-     "age_hours": 454.07101222222224,
+     "age_hours": 460.2590936111111,
      "relevance": 0.5,
-     "velocity": 78
+     "velocity": 76
     },
     {
      "platform": "youtube",
@@ -171,17 +179,65 @@
      "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
      "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
      "channel": "Forever Desk",
-     "views": 17,
-     "age_hours": 0.7166666666666667,
+     "views": 96,
+     "age_hours": 6,
      "relevance": 0.5,
-     "velocity": 17
+     "velocity": 16
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:N6vMes5IXmI",
+     "url": "https://www.youtube.com/watch?v=N6vMes5IXmI",
+     "title": "OpenAI GPT-Live-1.2 Live Video, Screen Share & WebRTC API",
+     "channel": "CryptoTech",
+     "views": 7,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ZNgGYcZZ61s",
+     "url": "https://www.youtube.com/watch?v=ZNgGYcZZ61s",
+     "title": "OpenAI adds live video to ChatGPT with GPT-Live-1.2",
+     "channel": "Silicon Machines Radio",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:D4pk5xlOXrU",
+     "url": "https://www.youtube.com/watch?v=D4pk5xlOXrU",
+     "title": "GPT-Live-1.2 Launches Full-Duplex Video",
+     "channel": "Time To Tech",
+     "views": 3,
+     "age_hours": 2,
+     "relevance": 0.75,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:wzqqF3SOyJQ",
+     "url": "https://www.youtube.com/watch?v=wzqqF3SOyJQ",
+     "title": "AI News Dec 18: OpenAI GPT-Live-1.2 live video",
+     "channel": "Developer312",
+     "views": 5,
+     "age_hours": 4,
+     "relevance": 0.5,
+     "velocity": 1
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-18T18:13:21.645Z"
+   "searched_at": "2026-12-19T00:24:38.738Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
