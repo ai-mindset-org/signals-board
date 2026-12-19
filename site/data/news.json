@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:52:42.343Z",
+ "generated_at": "2026-12-19T01:49:31.686Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: truecaller taskgenie acquire developer",
+   "source": "youtube: Intelligent UI",
    "ok": true
   },
   {
-   "source": "tiktok: truecaller taskgenie acquire developer",
+   "source": "tiktok: Intelligent UI",
+   "ok": true
+  },
+  {
+   "source": "youtube: intelligent ui chatgpt we",
+   "ok": true
+  },
+  {
+   "source": "tiktok: intelligent ui chatgpt we",
    "ok": true
   }
  ],
@@ -134,7 +142,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-18 08:00:00",
    "story_sources": 2,
-   "score_norm": 90,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "hn",
@@ -340,6 +348,68 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T13:09:47.317Z"
+  },
+  {
+   "first_seen": "2026-12-19T01:49:31.686Z",
+   "id": "40482412",
+   "ids": [
+    "40482412",
+    "40477364",
+    "40474932"
+   ],
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-18 08:00:00",
+   "story_sources": 2,
+   "score_norm": 73,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
+     "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
+    },
+    {
+     "source_id": "hn",
+     "title": "How We Built Intelligent UI in ChatGPT",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+    }
+   ],
+   "queries": [
+    "Intelligent UI",
+    "intelligent ui chatgpt we"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JP9hCTSAdaM",
+     "url": "https://www.youtube.com/shorts/JP9hCTSAdaM",
+     "title": "ChatGPT Intelligent UI: answers now build their own interface",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Fp0QwbfqX0o",
+     "url": "https://www.youtube.com/shorts/Fp0QwbfqX0o",
+     "title": "OpenAI: How we built Intelligent UI in ChatGPT",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T01:49:39.378Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
@@ -3090,37 +3160,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T16:36:06.520Z"
-  },
-  {
-   "first_seen": "2026-12-16T06:40:19.594Z",
-   "id": "40423042",
-   "ids": [
-    "40423042",
-    "40425390"
-   ],
-   "title": "Oracle to Refund $13.3B After US AI Chip Curbs",
-   "url": "https://thedefiant.io/frontier/ai/oracle-to-refund-13-3b-after-us-ai-chip-curbs",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 01:48:35",
-   "story_sources": 2,
-   "score_norm": 27,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Oracle to refund $13.3B to customers after US tightens AI chip export rules",
-     "url": "https://www.ft.com/content/00e1b0e3-8b59-4d4b-8d4c-5c09c3a7ee01"
-    }
-   ],
-   "queries": [
-    "Refund 13.3B After US",
-    "oracle refund 13.3b us"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-16T12:49:41.770Z"
   },
   {
    "first_seen": "2026-12-15T06:51:17.064Z",
