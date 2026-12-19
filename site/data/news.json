@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T04:35:53.358Z",
+ "generated_at": "2026-12-19T04:49:21.658Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -14,15 +14,21 @@
    "id": "40474570",
    "ids": [
     "40474570",
-    "40473873"
+    "40473873",
+    "40484039"
    ],
    "title": "OpenAI adds live video chat to ChatGPT",
    "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
    "source_id": "techcrunch",
    "published_ts": "2026-12-18 16:00:00",
-   "story_sources": 2,
+   "story_sources": 3,
    "score_norm": 100,
    "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "OpenAI adds live video, screen sharing to ChatGPT voice",
+     "url": "https://www.techinasia.com/news/openai-adds-live-video-screen-sharing-chatgpt-voice"
+    },
     {
      "source_id": "x-thedefiant-io",
      "title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
@@ -111,116 +117,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T23:20:01.582Z"
-  },
-  {
-   "first_seen": "2026-12-18T18:13:14.213Z",
-   "id": "40475578",
-   "ids": [
-    "40475578",
-    "40474952",
-    "40473593"
-   ],
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "url": "https://openai.com/index/introducing-gpt-live-1-2",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-18 08:00:00",
-   "story_sources": 2,
-   "score_norm": 92,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "GPT-Live 1.2 [video]",
-     "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
-    },
-    {
-     "source_id": "hn",
-     "title": "GPT‑Live‑1.2 with full-duplex video",
-     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
-    }
-   ],
-   "queries": [
-    "Introducing GPT-Live-1.2",
-    "introducing gpt-live-1.2 full-duplex video"
-   ],
-   "videos": [
-    {
-     "platform": "tiktok",
-     "kind": "с борда",
-     "id": "tiktok:7713688018053303583",
-     "url": "https://www.tiktok.com/@rileybrown.ai/video/7713688018053303583",
-     "title": "Introducing v2.video, the GitHub for agentic video editing.",
-     "channel": "@rileybrown.ai",
-     "views": 35200,
-     "age_hours": 460.2590936111111,
-     "relevance": 0.5,
-     "velocity": 76
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iNx2oJe-6uE",
-     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
-     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
-     "channel": "Forever Desk",
-     "views": 96,
-     "age_hours": 6,
-     "relevance": 0.5,
-     "velocity": 16
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:N6vMes5IXmI",
-     "url": "https://www.youtube.com/watch?v=N6vMes5IXmI",
-     "title": "OpenAI GPT-Live-1.2 Live Video, Screen Share & WebRTC API",
-     "channel": "CryptoTech",
-     "views": 7,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 7
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ZNgGYcZZ61s",
-     "url": "https://www.youtube.com/watch?v=ZNgGYcZZ61s",
-     "title": "OpenAI adds live video to ChatGPT with GPT-Live-1.2",
-     "channel": "Silicon Machines Radio",
-     "views": 8,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:D4pk5xlOXrU",
-     "url": "https://www.youtube.com/watch?v=D4pk5xlOXrU",
-     "title": "GPT-Live-1.2 Launches Full-Duplex Video",
-     "channel": "Time To Tech",
-     "views": 3,
-     "age_hours": 2,
-     "relevance": 0.75,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:wzqqF3SOyJQ",
-     "url": "https://www.youtube.com/watch?v=wzqqF3SOyJQ",
-     "title": "AI News Dec 18: OpenAI GPT-Live-1.2 live video",
-     "channel": "Developer312",
-     "views": 5,
-     "age_hours": 4,
-     "relevance": 0.5,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-19T00:24:38.738Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -331,147 +227,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T13:09:47.317Z"
-  },
-  {
-   "first_seen": "2026-12-19T03:11:55.532Z",
-   "id": "40482896",
-   "ids": [
-    "40482896",
-    "40482985"
-   ],
-   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
-   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-19 02:24:35",
-   "story_sources": 2,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "A naturalistic study of AI goal drift across real-world goals",
-     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
-    }
-   ],
-   "queries": [
-    "where did time go"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0YCVNc6Vx4k",
-     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
-     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
-     "channel": "Dans Le Gris",
-     "views": 2560,
-     "age_hours": 15,
-     "relevance": 0.5,
-     "velocity": 171
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:paq2Wk2SCuk",
-     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
-     "title": "Cochran Staats   \"Where did the Time Go \"",
-     "channel": "dcproject2000",
-     "views": 60,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LelVNakTBS8",
-     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
-     "title": "Where Did the Time Go",
-     "channel": "ShiningNote - Topic",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cYfpWqw_fUs",
-     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
-     "title": "Where Did The Time Go?",
-     "channel": "JaySaax - Topic",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T03:11:59.534Z"
-  },
-  {
-   "first_seen": "2026-12-19T01:49:31.686Z",
-   "id": "40482412",
-   "ids": [
-    "40482412",
-    "40477364",
-    "40474932"
-   ],
-   "title": "How we built Intelligent UI in ChatGPT",
-   "url": "https://openai.com/index/how-we-built-intelligent-ui",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-18 08:00:00",
-   "story_sources": 2,
-   "score_norm": 74,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
-     "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
-    },
-    {
-     "source_id": "hn",
-     "title": "How We Built Intelligent UI in ChatGPT",
-     "url": "https://openai.com/index/how-we-built-intelligent-ui/"
-    }
-   ],
-   "queries": [
-    "Intelligent UI",
-    "intelligent ui chatgpt we"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:JP9hCTSAdaM",
-     "url": "https://www.youtube.com/shorts/JP9hCTSAdaM",
-     "title": "ChatGPT Intelligent UI: answers now build their own interface",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Fp0QwbfqX0o",
-     "url": "https://www.youtube.com/shorts/Fp0QwbfqX0o",
-     "title": "OpenAI: How we built Intelligent UI in ChatGPT",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T01:49:39.378Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
@@ -685,6 +440,116 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T16:21:52.721Z"
+  },
+  {
+   "first_seen": "2026-12-18T18:13:14.213Z",
+   "id": "40475578",
+   "ids": [
+    "40475578",
+    "40474952",
+    "40473593"
+   ],
+   "title": "Introducing GPT-Live-1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-18 08:00:00",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "GPT-Live 1.2 [video]",
+     "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y"
+    },
+    {
+     "source_id": "hn",
+     "title": "GPT‑Live‑1.2 with full-duplex video",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    }
+   ],
+   "queries": [
+    "Introducing GPT-Live-1.2",
+    "introducing gpt-live-1.2 full-duplex video"
+   ],
+   "videos": [
+    {
+     "platform": "tiktok",
+     "kind": "с борда",
+     "id": "tiktok:7713688018053303583",
+     "url": "https://www.tiktok.com/@rileybrown.ai/video/7713688018053303583",
+     "title": "Introducing v2.video, the GitHub for agentic video editing.",
+     "channel": "@rileybrown.ai",
+     "views": 35200,
+     "age_hours": 460.2590936111111,
+     "relevance": 0.5,
+     "velocity": 76
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iNx2oJe-6uE",
+     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
+     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
+     "channel": "Forever Desk",
+     "views": 96,
+     "age_hours": 6,
+     "relevance": 0.5,
+     "velocity": 16
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:N6vMes5IXmI",
+     "url": "https://www.youtube.com/watch?v=N6vMes5IXmI",
+     "title": "OpenAI GPT-Live-1.2 Live Video, Screen Share & WebRTC API",
+     "channel": "CryptoTech",
+     "views": 7,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ZNgGYcZZ61s",
+     "url": "https://www.youtube.com/watch?v=ZNgGYcZZ61s",
+     "title": "OpenAI adds live video to ChatGPT with GPT-Live-1.2",
+     "channel": "Silicon Machines Radio",
+     "views": 8,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:D4pk5xlOXrU",
+     "url": "https://www.youtube.com/watch?v=D4pk5xlOXrU",
+     "title": "GPT-Live-1.2 Launches Full-Duplex Video",
+     "channel": "Time To Tech",
+     "views": 3,
+     "age_hours": 2,
+     "relevance": 0.75,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:wzqqF3SOyJQ",
+     "url": "https://www.youtube.com/watch?v=wzqqF3SOyJQ",
+     "title": "AI News Dec 18: OpenAI GPT-Live-1.2 live video",
+     "channel": "Developer312",
+     "views": 5,
+     "age_hours": 4,
+     "relevance": 0.5,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-19T00:24:38.738Z"
   },
   {
    "first_seen": "2026-12-17T16:35:36.923Z",
@@ -1035,36 +900,6 @@
    "searched_at": "2026-12-16T16:09:40.014Z"
   },
   {
-   "first_seen": "2026-12-18T18:25:21.375Z",
-   "id": "40476288",
-   "ids": [
-    "40476288",
-    "40472613"
-   ],
-   "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
-   "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-18 16:50:33",
-   "story_sources": 2,
-   "score_norm": 65,
-   "related_news": [
-    {
-     "source_id": "siliconangle-ai",
-     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
-     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
-    }
-   ],
-   "queries": [
-    "savitar 45m raises sell"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-19T00:43:35.073Z"
-  },
-  {
    "first_seen": "2026-12-16T18:49:31.860Z",
    "id": "40436653",
    "ids": [
@@ -1218,110 +1053,6 @@
    "searched_at": "2026-12-18T23:08:14.047Z"
   },
   {
-   "first_seen": "2026-12-18T13:49:20.734Z",
-   "id": "40471113",
-   "ids": [
-    "40471113",
-    "40467356"
-   ],
-   "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
-   "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-18 12:22:40",
-   "story_sources": 2,
-   "score_norm": 64,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Huawei targets 2 million AI chip shipments in 2027",
-     "url": "https://www.techinasia.com/news/huawei-targets-2-million-ai-chip-shipments-in-2027"
-    }
-   ],
-   "queries": [
-    "Huawei Targets Over 2 Million",
-    "reuters huawei targets million"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dwWy4M2H6l0",
-     "url": "https://www.youtube.com/shorts/dwWy4M2H6l0",
-     "title": "Huawei vs Nvidia: Huawei Wants 2 Million AI Chips in 2027, But There's a Catch #Shorts",
-     "channel": "",
-     "views": 144,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qQtVYMeGDbI",
-     "url": "https://www.youtube.com/shorts/qQtVYMeGDbI",
-     "title": "Huawei Shipped 1 Million AI Chips Under a US Ban",
-     "channel": "",
-     "views": 66,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:JZNwqXu6Hj0",
-     "url": "https://www.youtube.com/shorts/JZNwqXu6Hj0",
-     "title": "Huawei Shipped 1 Million AI Chips. But... | CPA #Shorts",
-     "channel": "",
-     "views": 51,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lXUMZ5e0Ymk",
-     "url": "https://www.youtube.com/shorts/lXUMZ5e0Ymk",
-     "title": "Huawei Wants Two Million AI Chips. Memory Is the Wall.",
-     "channel": "",
-     "views": 27,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rxz_7oNmPW4",
-     "url": "https://www.youtube.com/shorts/rxz_7oNmPW4",
-     "title": "Huawei Targets 2 Million AI Chips in 2027 as Nvidia Halts China Shipments #Shorts",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OhgzQc8Ehkg",
-     "url": "https://www.youtube.com/shorts/OhgzQc8Ehkg",
-     "title": "Huawei Wants 2 Million AI Chips in 2027. Can It Deliver?",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T02:13:09.386Z"
-  },
-  {
    "first_seen": "2026-12-16T17:08:30.051Z",
    "id": "40434773",
    "ids": [
@@ -1423,6 +1154,85 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-17T11:35:57.287Z"
+  },
+  {
+   "first_seen": "2026-12-19T03:11:55.532Z",
+   "id": "40482896",
+   "ids": [
+    "40482896",
+    "40482985"
+   ],
+   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-19 02:24:35",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "A naturalistic study of AI goal drift across real-world goals",
+     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
+    }
+   ],
+   "queries": [
+    "where did time go"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0YCVNc6Vx4k",
+     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
+     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
+     "channel": "Dans Le Gris",
+     "views": 2560,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 171
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:paq2Wk2SCuk",
+     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
+     "title": "Cochran Staats   \"Where did the Time Go \"",
+     "channel": "dcproject2000",
+     "views": 60,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LelVNakTBS8",
+     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
+     "title": "Where Did the Time Go",
+     "channel": "ShiningNote - Topic",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cYfpWqw_fUs",
+     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
+     "title": "Where Did The Time Go?",
+     "channel": "JaySaax - Topic",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T03:11:59.534Z"
   },
   {
    "first_seen": "2026-12-17T20:20:28.356Z",
@@ -1742,36 +1552,6 @@
    "searched_at": "2026-12-17T19:19:56.808Z"
   },
   {
-   "first_seen": "2026-12-18T12:38:39.279Z",
-   "id": "40470096",
-   "ids": [
-    "40470096",
-    "40467523"
-   ],
-   "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
-   "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
-   "source_id": "in-yourstory",
-   "published_ts": "2026-12-18 12:22:19",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Truecaller to acquire AI call assistant maker TaskGenie",
-     "url": "https://www.thehindubusinessline.com/info-tech/truecaller-to-acquire-ai-call-assistant-maker-taskgenie/article71830365.ece"
-    }
-   ],
-   "queries": [
-    "truecaller taskgenie acquire developer"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-19T00:52:46.235Z"
-  },
-  {
    "first_seen": "2026-12-17T19:49:22.152Z",
    "id": "40457762",
    "ids": [
@@ -1873,6 +1653,68 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T02:14:03.741Z"
+  },
+  {
+   "first_seen": "2026-12-19T01:49:31.686Z",
+   "id": "40482412",
+   "ids": [
+    "40482412",
+    "40477364",
+    "40474932"
+   ],
+   "title": "How we built Intelligent UI in ChatGPT",
+   "url": "https://openai.com/index/how-we-built-intelligent-ui",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-18 08:00:00",
+   "story_sources": 2,
+   "score_norm": 56,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI built a compiler for a more intelligent ChatGPT UI",
+     "url": "https://thenewstack.io/chatgpt-intelligent-ui-compiler/"
+    },
+    {
+     "source_id": "hn",
+     "title": "How We Built Intelligent UI in ChatGPT",
+     "url": "https://openai.com/index/how-we-built-intelligent-ui/"
+    }
+   ],
+   "queries": [
+    "Intelligent UI",
+    "intelligent ui chatgpt we"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JP9hCTSAdaM",
+     "url": "https://www.youtube.com/shorts/JP9hCTSAdaM",
+     "title": "ChatGPT Intelligent UI: answers now build their own interface",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Fp0QwbfqX0o",
+     "url": "https://www.youtube.com/shorts/Fp0QwbfqX0o",
+     "title": "OpenAI: How we built Intelligent UI in ChatGPT",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T01:49:39.378Z"
   },
   {
    "first_seen": "2026-12-18T09:49:23.743Z",
@@ -1998,6 +1840,36 @@
    "searched_at": "2026-12-17T14:49:40.254Z"
   },
   {
+   "first_seen": "2026-12-18T18:25:21.375Z",
+   "id": "40476288",
+   "ids": [
+    "40476288",
+    "40472613"
+   ],
+   "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
+   "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-18 16:50:33",
+   "story_sources": 2,
+   "score_norm": 49,
+   "related_news": [
+    {
+     "source_id": "siliconangle-ai",
+     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
+    }
+   ],
+   "queries": [
+    "savitar 45m raises sell"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-19T00:43:35.073Z"
+  },
+  {
    "first_seen": "2026-12-18T10:20:03.249Z",
    "id": "40467805",
    "ids": [
@@ -2100,6 +1972,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T16:21:09.721Z"
+  },
+  {
+   "first_seen": "2026-12-18T13:49:20.734Z",
+   "id": "40471113",
+   "ids": [
+    "40471113",
+    "40467356"
+   ],
+   "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
+   "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-18 12:22:40",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "Huawei targets 2 million AI chip shipments in 2027",
+     "url": "https://www.techinasia.com/news/huawei-targets-2-million-ai-chip-shipments-in-2027"
+    }
+   ],
+   "queries": [
+    "Huawei Targets Over 2 Million",
+    "reuters huawei targets million"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dwWy4M2H6l0",
+     "url": "https://www.youtube.com/shorts/dwWy4M2H6l0",
+     "title": "Huawei vs Nvidia: Huawei Wants 2 Million AI Chips in 2027, But There's a Catch #Shorts",
+     "channel": "",
+     "views": 144,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qQtVYMeGDbI",
+     "url": "https://www.youtube.com/shorts/qQtVYMeGDbI",
+     "title": "Huawei Shipped 1 Million AI Chips Under a US Ban",
+     "channel": "",
+     "views": 66,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JZNwqXu6Hj0",
+     "url": "https://www.youtube.com/shorts/JZNwqXu6Hj0",
+     "title": "Huawei Shipped 1 Million AI Chips. But... | CPA #Shorts",
+     "channel": "",
+     "views": 51,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lXUMZ5e0Ymk",
+     "url": "https://www.youtube.com/shorts/lXUMZ5e0Ymk",
+     "title": "Huawei Wants Two Million AI Chips. Memory Is the Wall.",
+     "channel": "",
+     "views": 27,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rxz_7oNmPW4",
+     "url": "https://www.youtube.com/shorts/rxz_7oNmPW4",
+     "title": "Huawei Targets 2 Million AI Chips in 2027 as Nvidia Halts China Shipments #Shorts",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OhgzQc8Ehkg",
+     "url": "https://www.youtube.com/shorts/OhgzQc8Ehkg",
+     "title": "Huawei Wants 2 Million AI Chips in 2027. Can It Deliver?",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T02:13:09.386Z"
   },
   {
    "first_seen": "2026-12-18T04:49:24.297Z",
@@ -2361,6 +2337,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T10:49:40.130Z"
+  },
+  {
+   "first_seen": "2026-12-18T12:38:39.279Z",
+   "id": "40470096",
+   "ids": [
+    "40470096",
+    "40467523"
+   ],
+   "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+   "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+   "source_id": "in-yourstory",
+   "published_ts": "2026-12-18 12:22:19",
+   "story_sources": 2,
+   "score_norm": 45,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Truecaller to acquire AI call assistant maker TaskGenie",
+     "url": "https://www.thehindubusinessline.com/info-tech/truecaller-to-acquire-ai-call-assistant-maker-taskgenie/article71830365.ece"
+    }
+   ],
+   "queries": [
+    "truecaller taskgenie acquire developer"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-19T00:52:46.235Z"
   },
   {
    "first_seen": "2026-12-17T04:36:14.029Z",
@@ -3143,117 +3149,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T16:36:06.520Z"
-  },
-  {
-   "first_seen": "2026-12-15T06:51:17.064Z",
-   "id": "40403761",
-   "ids": [
-    "40403761",
-    "40403798",
-    "40405665",
-    "40403664",
-    "40410640",
-    "40413079",
-    "40418758",
-    "40424339",
-    "40425011",
-    "40431743"
-   ],
-   "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules, sources say",
-   "url": "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-16 04:42:21",
-   "story_sources": 2,
-   "score_norm": 26,
-   "related_news": [
-    {
-     "source_id": "in-express-tech",
-     "title": "Nvidia halts China shipments of several AI chips that meet US export rules",
-     "url": "https://indianexpress.com/article/technology/tech-news-technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-11007633/"
-    }
-   ],
-   "queries": [
-    "nvidia china u.s halts"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:j0RItBElgXE",
-     "url": "https://www.youtube.com/watch?v=j0RItBElgXE",
-     "title": "Nvidia suspends China deliveries of more AI chips: sources",
-     "channel": "Reuters",
-     "views": 3755,
-     "age_hours": 23,
-     "relevance": 0.71,
-     "velocity": 163
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:__-zlPYQXBg",
-     "url": "https://www.youtube.com/watch?v=__-zlPYQXBg",
-     "title": "Nvidia Stops Legal China Chips. Why?",
-     "channel": "GTV ROCK",
-     "views": 1390,
-     "age_hours": 24,
-     "relevance": 0.6,
-     "velocity": 58
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ES0yVTsbpxs",
-     "url": "https://www.youtube.com/watch?v=ES0yVTsbpxs",
-     "title": "Nvidia Just Stopped Selling Legal AI Chips to China. Why? #Shorts",
-     "channel": "NeoDev",
-     "views": 245,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 14
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:2Qj_ICDLdMk",
-     "url": "https://www.youtube.com/watch?v=2Qj_ICDLdMk",
-     "title": "Nvidia reportedly halts China AI chips that US rules allow",
-     "channel": "Quantized News: AI News & Explainers",
-     "views": 68,
-     "age_hours": 10,
-     "relevance": 0.67,
-     "velocity": 7
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iJhcbCNBdq8",
-     "url": "https://www.youtube.com/watch?v=iJhcbCNBdq8",
-     "title": "Nvidia Just Paused China Chips It's Allowed to Sell",
-     "channel": "Runday AI",
-     "views": 153,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5YueSJ6GKZ8",
-     "url": "https://www.youtube.com/watch?v=5YueSJ6GKZ8",
-     "title": "Nvidia halts China shipments of export-compliant AI chips",
-     "channel": "Two Source News",
-     "views": 53,
-     "age_hours": 18,
-     "relevance": 0.86,
-     "velocity": 3
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T13:49:48.177Z"
   }
  ]
 }
