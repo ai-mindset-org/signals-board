@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:35:20.352Z",
+ "generated_at": "2026-12-19T12:12:31.542Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: openai chatgpt adds live",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai chatgpt adds live",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -245,6 +236,115 @@
    "searched_at": "2026-12-18T13:09:47.317Z"
   },
   {
+   "first_seen": "2026-12-18T17:09:05.540Z",
+   "id": "40474570",
+   "ids": [
+    "40474570",
+    "40473873",
+    "40484039"
+   ],
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-18 16:00:00",
+   "story_sources": 3,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "OpenAI adds live video, screen sharing to ChatGPT voice",
+     "url": "https://www.techinasia.com/news/openai-adds-live-video-screen-sharing-chatgpt-voice"
+    },
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
+     "url": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2"
+    }
+   ],
+   "queries": [
+    "openai chatgpt adds live"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iNx2oJe-6uE",
+     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
+     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
+     "channel": "Forever Desk",
+     "views": 184,
+     "age_hours": 18,
+     "relevance": 0.67,
+     "velocity": 10
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xXbykfLKAhs",
+     "url": "https://www.youtube.com/shorts/xXbykfLKAhs",
+     "title": "OpenAI's GPT-Live-1.2: ChatGPT now watches live video while it talks",
+     "channel": "",
+     "views": 266,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dKHMQn2lC98",
+     "url": "https://www.youtube.com/shorts/dKHMQn2lC98",
+     "title": "OpenAI GPT-Live-1.2 Lets ChatGPT Listen, Speak and See Live Video",
+     "channel": "",
+     "views": 197,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:J8stA44xBx8",
+     "url": "https://www.youtube.com/shorts/J8stA44xBx8",
+     "title": "OpenAI launches GPT-Live-1.2 | Live video and 15 new voices",
+     "channel": "",
+     "views": 196,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zV50hkKgzQI",
+     "url": "https://www.youtube.com/shorts/zV50hkKgzQI",
+     "title": "OpenAI GPT-Live-1.2 Brings Live Video to ChatGPT Voice",
+     "channel": "",
+     "views": 128,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QG8GMqbQxz8",
+     "url": "https://www.youtube.com/shorts/QG8GMqbQxz8",
+     "title": "OpenAI launches GPT-Live-1.2: live video, screen sharing, and 15 new voices #shorts",
+     "channel": "",
+     "views": 95,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T11:35:24.470Z"
+  },
+  {
    "first_seen": "2026-12-17T01:38:05.678Z",
    "id": "40439195",
    "ids": [
@@ -456,115 +556,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T16:21:52.721Z"
-  },
-  {
-   "first_seen": "2026-12-18T17:09:05.540Z",
-   "id": "40474570",
-   "ids": [
-    "40474570",
-    "40473873",
-    "40484039"
-   ],
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-18 16:00:00",
-   "story_sources": 3,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "OpenAI adds live video, screen sharing to ChatGPT voice",
-     "url": "https://www.techinasia.com/news/openai-adds-live-video-screen-sharing-chatgpt-voice"
-    },
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
-     "url": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2"
-    }
-   ],
-   "queries": [
-    "openai chatgpt adds live"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iNx2oJe-6uE",
-     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
-     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
-     "channel": "Forever Desk",
-     "views": 184,
-     "age_hours": 18,
-     "relevance": 0.67,
-     "velocity": 10
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:xXbykfLKAhs",
-     "url": "https://www.youtube.com/shorts/xXbykfLKAhs",
-     "title": "OpenAI's GPT-Live-1.2: ChatGPT now watches live video while it talks",
-     "channel": "",
-     "views": 266,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dKHMQn2lC98",
-     "url": "https://www.youtube.com/shorts/dKHMQn2lC98",
-     "title": "OpenAI GPT-Live-1.2 Lets ChatGPT Listen, Speak and See Live Video",
-     "channel": "",
-     "views": 197,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:J8stA44xBx8",
-     "url": "https://www.youtube.com/shorts/J8stA44xBx8",
-     "title": "OpenAI launches GPT-Live-1.2 | Live video and 15 new voices",
-     "channel": "",
-     "views": 196,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zV50hkKgzQI",
-     "url": "https://www.youtube.com/shorts/zV50hkKgzQI",
-     "title": "OpenAI GPT-Live-1.2 Brings Live Video to ChatGPT Voice",
-     "channel": "",
-     "views": 128,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QG8GMqbQxz8",
-     "url": "https://www.youtube.com/shorts/QG8GMqbQxz8",
-     "title": "OpenAI launches GPT-Live-1.2: live video, screen sharing, and 15 new voices #shorts",
-     "channel": "",
-     "views": 95,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T11:35:24.470Z"
   },
   {
    "first_seen": "2026-12-18T18:13:14.213Z",
@@ -2821,7 +2812,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-19 02:24:35",
    "story_sources": 2,
-   "score_norm": 41,
+   "score_norm": 42,
    "related_news": [
     {
      "source_id": "hn",
@@ -3144,86 +3135,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T08:26:02.764Z"
-  },
-  {
-   "first_seen": "2026-12-16T16:35:55.708Z",
-   "id": "40434267",
-   "ids": [
-    "40434267",
-    "40429626"
-   ],
-   "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-   "url": "https://www.lesswrong.com/posts/ehK3em3HxLe4TGGpi/dario-amodei-downplays-misalignment-and-existential-ai-risks",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-16 12:10:57",
-   "story_sources": 2,
-   "score_norm": 28,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-     "url": "https://thezvi.substack.com/p/dario-amodei-downplays-misalignment"
-    }
-   ],
-   "queries": [
-    "Dario Amodei Downplays Misalignment",
-    "dario amodei downplays misalignment"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_F8hOeeImGU",
-     "url": "https://www.youtube.com/shorts/_F8hOeeImGU",
-     "title": "Dario Amodei Warns About the AI He's Building",
-     "channel": "",
-     "views": 120,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:am1luy48fG8",
-     "url": "https://www.youtube.com/watch?v=am1luy48fG8",
-     "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
-     "channel": "AskwhoCasts AI",
-     "views": 8,
-     "age_hours": 3,
-     "relevance": 1,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qqGex0Jg82M",
-     "url": "https://www.youtube.com/shorts/qqGex0Jg82M",
-     "title": "Dario Amodei on the Risk of Falling Behind in AI",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ffkURNkKAcY",
-     "url": "https://www.youtube.com/shorts/ffkURNkKAcY",
-     "title": "Anthropic CEO Dario Amodei on AI #artificialintelligence",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T16:36:06.520Z"
   }
  ]
 }
