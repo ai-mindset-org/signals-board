@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T11:08:08.765Z",
+ "generated_at": "2026-12-19T11:35:20.352Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai chatgpt adds live",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai chatgpt adds live",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -449,6 +458,115 @@
    "searched_at": "2026-12-17T16:21:52.721Z"
   },
   {
+   "first_seen": "2026-12-18T17:09:05.540Z",
+   "id": "40474570",
+   "ids": [
+    "40474570",
+    "40473873",
+    "40484039"
+   ],
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-18 16:00:00",
+   "story_sources": 3,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "OpenAI adds live video, screen sharing to ChatGPT voice",
+     "url": "https://www.techinasia.com/news/openai-adds-live-video-screen-sharing-chatgpt-voice"
+    },
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
+     "url": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2"
+    }
+   ],
+   "queries": [
+    "openai chatgpt adds live"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:iNx2oJe-6uE",
+     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
+     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
+     "channel": "Forever Desk",
+     "views": 184,
+     "age_hours": 18,
+     "relevance": 0.67,
+     "velocity": 10
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xXbykfLKAhs",
+     "url": "https://www.youtube.com/shorts/xXbykfLKAhs",
+     "title": "OpenAI's GPT-Live-1.2: ChatGPT now watches live video while it talks",
+     "channel": "",
+     "views": 266,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dKHMQn2lC98",
+     "url": "https://www.youtube.com/shorts/dKHMQn2lC98",
+     "title": "OpenAI GPT-Live-1.2 Lets ChatGPT Listen, Speak and See Live Video",
+     "channel": "",
+     "views": 197,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:J8stA44xBx8",
+     "url": "https://www.youtube.com/shorts/J8stA44xBx8",
+     "title": "OpenAI launches GPT-Live-1.2 | Live video and 15 new voices",
+     "channel": "",
+     "views": 196,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zV50hkKgzQI",
+     "url": "https://www.youtube.com/shorts/zV50hkKgzQI",
+     "title": "OpenAI GPT-Live-1.2 Brings Live Video to ChatGPT Voice",
+     "channel": "",
+     "views": 128,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QG8GMqbQxz8",
+     "url": "https://www.youtube.com/shorts/QG8GMqbQxz8",
+     "title": "OpenAI launches GPT-Live-1.2: live video, screen sharing, and 15 new voices #shorts",
+     "channel": "",
+     "views": 95,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T11:35:24.470Z"
+  },
+  {
    "first_seen": "2026-12-18T18:13:14.213Z",
    "id": "40475578",
    "ids": [
@@ -533,115 +651,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-19T06:37:50.792Z"
-  },
-  {
-   "first_seen": "2026-12-18T17:09:05.540Z",
-   "id": "40474570",
-   "ids": [
-    "40474570",
-    "40473873",
-    "40484039"
-   ],
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-18 16:00:00",
-   "story_sources": 3,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "OpenAI adds live video, screen sharing to ChatGPT voice",
-     "url": "https://www.techinasia.com/news/openai-adds-live-video-screen-sharing-chatgpt-voice"
-    },
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
-     "url": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2"
-    }
-   ],
-   "queries": [
-    "openai chatgpt adds live"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iNx2oJe-6uE",
-     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
-     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
-     "channel": "Forever Desk",
-     "views": 162,
-     "age_hours": 11,
-     "relevance": 0.67,
-     "velocity": 15
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ZNgGYcZZ61s",
-     "url": "https://www.youtube.com/watch?v=ZNgGYcZZ61s",
-     "title": "OpenAI adds live video to ChatGPT with GPT-Live-1.2",
-     "channel": "Silicon Machines Radio",
-     "views": 69,
-     "age_hours": 7,
-     "relevance": 0.83,
-     "velocity": 10
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nVf520f54Mg",
-     "url": "https://www.youtube.com/watch?v=nVf520f54Mg",
-     "title": "ChatGPT Live Video Is Here: GPT-Live-1.2",
-     "channel": "AI Varsity",
-     "views": 81,
-     "age_hours": 9,
-     "relevance": 0.6,
-     "velocity": 9
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:b2F977DdfNQ",
-     "url": "https://www.youtube.com/shorts/b2F977DdfNQ",
-     "title": "ChatGPT Live Video (GPT-Live-1.2): Menus Yes, Gym Coach No",
-     "channel": "",
-     "views": 317,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:N6vMes5IXmI",
-     "url": "https://www.youtube.com/watch?v=N6vMes5IXmI",
-     "title": "OpenAI GPT-Live-1.2 Live Video, Screen Share & WebRTC API",
-     "channel": "CryptoTech",
-     "views": 32,
-     "age_hours": 6,
-     "relevance": 0.5,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dKHMQn2lC98",
-     "url": "https://www.youtube.com/shorts/dKHMQn2lC98",
-     "title": "OpenAI GPT-Live-1.2 Lets ChatGPT Listen, Speak and See Live Video",
-     "channel": "",
-     "views": 161,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T05:20:06.217Z"
   },
   {
    "first_seen": "2026-12-17T16:35:36.923Z",
