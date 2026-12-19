@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:49:48.620Z",
+ "generated_at": "2026-12-19T14:08:24.565Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic claude llm block",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic claude llm block",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -565,55 +556,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T16:21:52.721Z"
-  },
-  {
-   "first_seen": "2026-12-18T18:25:21.375Z",
-   "id": "40476288",
-   "ids": [
-    "40476288",
-    "40472613",
-    "40485057"
-   ],
-   "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
-   "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
-   "source_id": "in-yourstory",
-   "published_ts": "2026-12-19 06:12:06",
-   "story_sources": 3,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
-     "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai"
-    },
-    {
-     "source_id": "siliconangle-ai",
-     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
-     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
-    }
-   ],
-   "queries": [
-    "saas savitar 45m firm"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "с борда",
-     "id": "youtube:AxQE_ash8b8",
-     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
-     "title": "AI just BROKE SaaS...",
-     "channel": "@WesRoth",
-     "views": 121000,
-     "age_hours": 654.5910305555556,
-     "relevance": 0.67,
-     "velocity": 185
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-19T13:09:01.703Z"
   },
   {
    "first_seen": "2026-12-18T18:13:14.213Z",
@@ -2060,6 +2002,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T15:50:41.896Z"
+  },
+  {
+   "first_seen": "2026-12-18T18:25:21.375Z",
+   "id": "40476288",
+   "ids": [
+    "40476288",
+    "40472613",
+    "40485057"
+   ],
+   "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+   "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
+   "source_id": "in-yourstory",
+   "published_ts": "2026-12-19 06:12:06",
+   "story_sources": 2,
+   "score_norm": 52,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
+     "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai"
+    }
+   ],
+   "queries": [
+    "saas savitar 45m firm"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:AxQE_ash8b8",
+     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
+     "title": "AI just BROKE SaaS...",
+     "channel": "@WesRoth",
+     "views": 121000,
+     "age_hours": 654.5910305555556,
+     "relevance": 0.67,
+     "velocity": 185
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-19T13:09:01.703Z"
   },
   {
    "first_seen": "2026-12-16T20:35:40.362Z",
