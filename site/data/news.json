@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T09:20:25.314Z",
+ "generated_at": "2026-12-19T10:09:05.660Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,65 +7,117 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: where did time go",
-   "ok": true
-  },
-  {
-   "source": "tiktok: where did time go",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
-   "first_seen": "2026-12-18T18:25:21.375Z",
-   "id": "40476288",
+   "first_seen": "2026-12-19T07:49:26.568Z",
+   "id": "40484991",
    "ids": [
-    "40476288",
-    "40472613",
-    "40485057"
+    "40484991",
+    "40485684",
+    "40487065",
+    "40482942"
    ],
-   "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
-   "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
-   "source_id": "in-yourstory",
-   "published_ts": "2026-12-19 06:12:06",
+   "title": "Anthropic will block Claude from helping with LLM pretraining research",
+   "url": "https://dailyai.com/2026/12/anthropic-blocks-claude-llm-pretraining-research/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-19 09:13:14",
    "story_sources": 3,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "eu-tnw",
-     "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
-     "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai"
+     "source_id": "x-thedefiant-io",
+     "title": "Next Claude Opus to Block LLM Pretraining Research Requests",
+     "url": "https://thedefiant.io/frontier/ai/next-claude-opus-to-block-llm-pretraining-research-requests"
     },
     {
-     "source_id": "siliconangle-ai",
-     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
-     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
+     "source_id": "in-thehindu-tech",
+     "title": "Anthropic expands Claude safeguards, to block pretraining research",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece"
     }
    ],
    "queries": [
-    "saas savitar 45m firm"
+    "anthropic claude expands safeguards"
    ],
    "videos": [
     {
-     "platform": "youtube",
+     "platform": "tiktok",
      "kind": "с борда",
-     "id": "youtube:AxQE_ash8b8",
-     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
-     "title": "AI just BROKE SaaS...",
-     "channel": "@WesRoth",
-     "views": 121000,
-     "age_hours": 648.2687755555555,
+     "id": "tiktok:7720815830648294687",
+     "url": "https://www.tiktok.com/@nate.b.jones/video/7720815830648294687",
+     "title": "Still can’t get over “ring swarms” #ai #anthropic #claude #science #ainews ",
+     "channel": "@nate.b.jones",
+     "views": 47400,
+     "age_hours": 6.681967222222222,
+     "relevance": 0.5,
+     "velocity": 7094
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7l9HJEgv3aM",
+     "url": "https://www.youtube.com/shorts/7l9HJEgv3aM",
+     "title": "Claude now leads 26% of Anthropic's AI research. Says who?",
+     "channel": "",
+     "views": 382,
+     "age_hours": null,
      "relevance": 0.67,
-     "velocity": 187
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:J7OzPcXjgqI",
+     "url": "https://www.youtube.com/shorts/J7OzPcXjgqI",
+     "title": "They Hit Pause on the Next Claude #aisafety #claude #ai #anthropic",
+     "channel": "",
+     "views": 173,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:q-pYGo5PcGM",
+     "url": "https://www.youtube.com/shorts/q-pYGo5PcGM",
+     "title": "AI Security News: Claude Refuses Codebreaking Research + 3 More",
+     "channel": "",
+     "views": 54,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZlDZvDJby3M",
+     "url": "https://www.youtube.com/shorts/ZlDZvDJby3M",
+     "title": "Is Anthropic Claude Safe to Use Now?",
+     "channel": "",
+     "views": 38,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NP18s8ZK260",
+     "url": "https://www.youtube.com/shorts/NP18s8ZK260",
+     "title": "Anthropic Will Block Claude From AI Model-Building Research",
+     "channel": "",
+     "views": 28,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-19T06:49:41.585Z"
+   "searched_at": "2026-12-19T07:49:34.083Z"
   },
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
@@ -80,7 +132,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-18 16:00:00",
    "story_sources": 3,
-   "score_norm": 100,
+   "score_norm": 84,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -287,107 +339,53 @@
    "searched_at": "2026-12-18T13:09:47.317Z"
   },
   {
-   "first_seen": "2026-12-19T07:49:26.568Z",
-   "id": "40485680",
+   "first_seen": "2026-12-18T18:25:21.375Z",
+   "id": "40476288",
    "ids": [
-    "40485680",
-    "40468304"
+    "40476288",
+    "40472613",
+    "40485057"
    ],
-   "title": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-19 06:43:52",
-   "story_sources": 2,
-   "score_norm": 76,
+   "title": "SaaS firm Savitar raises $45M for energy and utilities AI platform",
+   "url": "https://yourstory.com/2026/12/saas-firm-savitar-raises-45-million-for-energy-and-utilities-ai-platform",
+   "source_id": "in-yourstory",
+   "published_ts": "2026-12-19 06:12:06",
+   "story_sources": 3,
+   "score_norm": 83,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "Anthropic offers $100M in grants to help test biology 'conjectures'",
-     "url": "https://techxplore.com/news/2026-12-anthropic-million-grants-hundreds-biology.html"
+     "source_id": "eu-tnw",
+     "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
+     "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai"
+    },
+    {
+     "source_id": "siliconangle-ai",
+     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
     }
    ],
    "queries": [
-    "anthropic 100 offers million"
+    "saas savitar 45m firm"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nWsZllvQZSo",
-     "url": "https://www.youtube.com/shorts/nWsZllvQZSo",
-     "title": "Who Gets Anthropic’s $100 Million for Claude Conjectures?",
-     "channel": "",
-     "views": 1300,
-     "age_hours": null,
+     "kind": "с борда",
+     "id": "youtube:AxQE_ash8b8",
+     "url": "https://www.youtube.com/watch?v=AxQE_ash8b8",
+     "title": "AI just BROKE SaaS...",
+     "channel": "@WesRoth",
+     "views": 121000,
+     "age_hours": 648.2687755555555,
      "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:StF1uTEjKQk",
-     "url": "https://www.youtube.com/shorts/StF1uTEjKQk",
-     "title": "Anthropic Offers $100 Million for Scientists to Test Thousands of Claude Biology Hypothese #Shorts",
-     "channel": "",
-     "views": 402,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tdK5MCu6CNA",
-     "url": "https://www.youtube.com/shorts/tdK5MCu6CNA",
-     "title": "Anthropic Offers $100 Million to Prove Its AI Wrong #Shorts",
-     "channel": "",
-     "views": 29,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GNOCY04VV9A",
-     "url": "https://www.youtube.com/shorts/GNOCY04VV9A",
-     "title": "Anthropic offers 100 million dollars in grants for Claude biology research",
-     "channel": "",
-     "views": 15,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nBtLc5O2FkQ",
-     "url": "https://www.youtube.com/shorts/nBtLc5O2FkQ",
-     "title": "Anthropic offers up to $100 million to test Claude conjectures",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QW65vuhLdr8",
-     "url": "https://www.youtube.com/shorts/QW65vuhLdr8",
-     "title": "Anthropic Is Offering $100 Million to Prove Its AI Right 🤯",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
+     "velocity": 187
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-19T07:49:30.695Z"
+   "searched_at": "2026-12-19T06:49:41.585Z"
   },
   {
    "first_seen": "2026-12-17T01:38:05.678Z",
@@ -821,109 +819,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-17T19:35:45.064Z"
-  },
-  {
-   "first_seen": "2026-12-19T07:49:26.568Z",
-   "id": "40484991",
-   "ids": [
-    "40484991",
-    "40485684"
-   ],
-   "title": "Anthropic expands Claude safeguards, to block pretraining research",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-expands-claude-safeguards-to-block-pretraining-research/article71833973.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-19 04:35:47",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Anthropic expands Claude safeguards on AI research",
-     "url": "https://www.thehindubusinessline.com/info-tech/anthropic-expands-claude-safeguards-on-ai-research/article71834153.ece"
-    }
-   ],
-   "queries": [
-    "anthropic claude expands safeguards"
-   ],
-   "videos": [
-    {
-     "platform": "tiktok",
-     "kind": "с борда",
-     "id": "tiktok:7720815830648294687",
-     "url": "https://www.tiktok.com/@nate.b.jones/video/7720815830648294687",
-     "title": "Still can’t get over “ring swarms” #ai #anthropic #claude #science #ainews ",
-     "channel": "@nate.b.jones",
-     "views": 47400,
-     "age_hours": 6.681967222222222,
-     "relevance": 0.5,
-     "velocity": 7094
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:7l9HJEgv3aM",
-     "url": "https://www.youtube.com/shorts/7l9HJEgv3aM",
-     "title": "Claude now leads 26% of Anthropic's AI research. Says who?",
-     "channel": "",
-     "views": 382,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:J7OzPcXjgqI",
-     "url": "https://www.youtube.com/shorts/J7OzPcXjgqI",
-     "title": "They Hit Pause on the Next Claude #aisafety #claude #ai #anthropic",
-     "channel": "",
-     "views": 173,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:q-pYGo5PcGM",
-     "url": "https://www.youtube.com/shorts/q-pYGo5PcGM",
-     "title": "AI Security News: Claude Refuses Codebreaking Research + 3 More",
-     "channel": "",
-     "views": 54,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZlDZvDJby3M",
-     "url": "https://www.youtube.com/shorts/ZlDZvDJby3M",
-     "title": "Is Anthropic Claude Safe to Use Now?",
-     "channel": "",
-     "views": 38,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NP18s8ZK260",
-     "url": "https://www.youtube.com/shorts/NP18s8ZK260",
-     "title": "Anthropic Will Block Claude From AI Model-Building Research",
-     "channel": "",
-     "views": 28,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-19T07:49:34.083Z"
   },
   {
    "first_seen": "2026-12-17T22:35:28.983Z",
@@ -1396,6 +1291,109 @@
    "searched_at": "2026-12-17T11:35:57.287Z"
   },
   {
+   "first_seen": "2026-12-19T07:49:26.568Z",
+   "id": "40485680",
+   "ids": [
+    "40485680",
+    "40468304"
+   ],
+   "title": "Anthropic offers $100 million in grants to help prove hundreds of biology 'conjectures'",
+   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-offers-100-million-in-grants-to-help-prove-hundreds-of-biology-conjectures/article71834299.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-19 06:43:52",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic offers $100M in grants to help test biology 'conjectures'",
+     "url": "https://techxplore.com/news/2026-12-anthropic-million-grants-hundreds-biology.html"
+    }
+   ],
+   "queries": [
+    "anthropic 100 offers million"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nWsZllvQZSo",
+     "url": "https://www.youtube.com/shorts/nWsZllvQZSo",
+     "title": "Who Gets Anthropic’s $100 Million for Claude Conjectures?",
+     "channel": "",
+     "views": 1300,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:StF1uTEjKQk",
+     "url": "https://www.youtube.com/shorts/StF1uTEjKQk",
+     "title": "Anthropic Offers $100 Million for Scientists to Test Thousands of Claude Biology Hypothese #Shorts",
+     "channel": "",
+     "views": 402,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tdK5MCu6CNA",
+     "url": "https://www.youtube.com/shorts/tdK5MCu6CNA",
+     "title": "Anthropic Offers $100 Million to Prove Its AI Wrong #Shorts",
+     "channel": "",
+     "views": 29,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GNOCY04VV9A",
+     "url": "https://www.youtube.com/shorts/GNOCY04VV9A",
+     "title": "Anthropic offers 100 million dollars in grants for Claude biology research",
+     "channel": "",
+     "views": 15,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nBtLc5O2FkQ",
+     "url": "https://www.youtube.com/shorts/nBtLc5O2FkQ",
+     "title": "Anthropic offers up to $100 million to test Claude conjectures",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QW65vuhLdr8",
+     "url": "https://www.youtube.com/shorts/QW65vuhLdr8",
+     "title": "Anthropic Is Offering $100 Million to Prove Its AI Right 🤯",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T07:49:30.695Z"
+  },
+  {
    "first_seen": "2026-12-17T20:20:28.356Z",
    "id": "40458212",
    "ids": [
@@ -1713,109 +1711,6 @@
    "searched_at": "2026-12-17T19:19:56.808Z"
   },
   {
-   "first_seen": "2026-12-19T03:11:55.532Z",
-   "id": "40482896",
-   "ids": [
-    "40482896",
-    "40482985"
-   ],
-   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
-   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-19 02:24:35",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "A naturalistic study of AI goal drift across real-world goals",
-     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
-    }
-   ],
-   "queries": [
-    "where did time go"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0YCVNc6Vx4k",
-     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
-     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
-     "channel": "Dans Le Gris",
-     "views": 2989,
-     "age_hours": 21,
-     "relevance": 0.5,
-     "velocity": 142
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:paq2Wk2SCuk",
-     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
-     "title": "Cochran Staats   \"Where did the Time Go \"",
-     "channel": "dcproject2000",
-     "views": 64,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Ga1FX16hTc4",
-     "url": "https://www.youtube.com/watch?v=Ga1FX16hTc4",
-     "title": "Where Did All The Time Go",
-     "channel": "Ken Morton - Topic",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LelVNakTBS8",
-     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
-     "title": "Where Did the Time Go",
-     "channel": "ShiningNote - Topic",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:USbZiMxJyuw",
-     "url": "https://www.youtube.com/watch?v=USbZiMxJyuw",
-     "title": "Where In The Hell Did The Time Go",
-     "channel": "Steven M. Orasco - Topic",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cYfpWqw_fUs",
-     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
-     "title": "Where Did The Time Go?",
-     "channel": "JaySaax - Topic",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T09:20:29.487Z"
-  },
-  {
    "first_seen": "2026-12-17T19:49:22.152Z",
    "id": "40457762",
    "ids": [
@@ -2048,36 +1943,6 @@
    "searched_at": "2026-12-18T15:50:41.896Z"
   },
   {
-   "first_seen": "2026-12-19T09:09:43.279Z",
-   "id": "40486317",
-   "ids": [
-    "40486317",
-    "40478153"
-   ],
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-18 11:30:00",
-   "story_sources": 2,
-   "score_norm": 54,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated Al research",
-     "url": "https://openai.com/index/human-oversight-of-ai-research/"
-    }
-   ],
-   "queries": [
-    "staying measuring loop human"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-19T09:09:49.655Z"
-  },
-  {
    "first_seen": "2026-12-16T20:35:40.362Z",
    "id": "40438178",
    "ids": [
@@ -2132,6 +1997,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T14:49:40.254Z"
+  },
+  {
+   "first_seen": "2026-12-19T03:11:55.532Z",
+   "id": "40482896",
+   "ids": [
+    "40482896",
+    "40482985"
+   ],
+   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-19 02:24:35",
+   "story_sources": 2,
+   "score_norm": 50,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "A naturalistic study of AI goal drift across real-world goals",
+     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
+    }
+   ],
+   "queries": [
+    "where did time go"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0YCVNc6Vx4k",
+     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
+     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
+     "channel": "Dans Le Gris",
+     "views": 2989,
+     "age_hours": 21,
+     "relevance": 0.5,
+     "velocity": 142
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:paq2Wk2SCuk",
+     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
+     "title": "Cochran Staats   \"Where did the Time Go \"",
+     "channel": "dcproject2000",
+     "views": 64,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Ga1FX16hTc4",
+     "url": "https://www.youtube.com/watch?v=Ga1FX16hTc4",
+     "title": "Where Did All The Time Go",
+     "channel": "Ken Morton - Topic",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LelVNakTBS8",
+     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
+     "title": "Where Did the Time Go",
+     "channel": "ShiningNote - Topic",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:USbZiMxJyuw",
+     "url": "https://www.youtube.com/watch?v=USbZiMxJyuw",
+     "title": "Where In The Hell Did The Time Go",
+     "channel": "Steven M. Orasco - Topic",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cYfpWqw_fUs",
+     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
+     "title": "Where Did The Time Go?",
+     "channel": "JaySaax - Topic",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T09:20:29.487Z"
   },
   {
    "first_seen": "2026-12-18T10:20:03.249Z",
@@ -2443,6 +2411,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T17:09:13.533Z"
+  },
+  {
+   "first_seen": "2026-12-19T09:09:43.279Z",
+   "id": "40486317",
+   "ids": [
+    "40486317",
+    "40478153"
+   ],
+   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+   "url": "https://openai.com/index/human-oversight-of-ai-research",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-18 11:30:00",
+   "story_sources": 2,
+   "score_norm": 46,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Staying in the loop: Measuring human oversight of agent-mediated Al research",
+     "url": "https://openai.com/index/human-oversight-of-ai-research/"
+    }
+   ],
+   "queries": [
+    "staying measuring loop human"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-19T09:09:49.655Z"
   },
   {
    "first_seen": "2026-12-17T13:49:09.793Z",
@@ -3131,109 +3129,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T08:26:02.764Z"
-  },
-  {
-   "first_seen": "2026-12-16T11:20:08.184Z",
-   "id": "40428670",
-   "ids": [
-    "40428670",
-    "40425422"
-   ],
-   "title": "Meta launches Muse agent in India days after barring rivals from WhatsApp",
-   "url": "https://thenextweb.com/news/meta-muse-ai-agent-india-launch-whatsapp",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-16 10:08:04",
-   "story_sources": 2,
-   "score_norm": 31,
-   "related_news": [
-    {
-     "source_id": "in-inc42",
-     "title": "Meta Brings AI Agent Muse To India After Blocking Rivals On WhatsApp",
-     "url": "https://inc42.com/buzz/meta-brings-ai-agent-muse-to-india-after-blocking-rivals-on-whatsapp/"
-    }
-   ],
-   "queries": [
-    "meta muse india whatsapp"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:YYh4NaZJ96c",
-     "url": "https://www.youtube.com/watch?v=YYh4NaZJ96c",
-     "title": "Meta Muse AI Agent Launched in India: WhatsApp में आया नया AI असिस्टेंट- खाना ऑर्डर तक करेगा!",
-     "channel": "TV9 Bharatvarsh",
-     "views": 419,
-     "age_hours": 3,
-     "relevance": 0.56,
-     "velocity": 140
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Oy1WXcgmuLU",
-     "url": "https://www.youtube.com/shorts/Oy1WXcgmuLU",
-     "title": "Meta's Muse Lands in India | Price, WhatsApp, iPhone",
-     "channel": "",
-     "views": 1100,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:TBAXpnSxONM",
-     "url": "https://www.youtube.com/shorts/TBAXpnSxONM",
-     "title": "Meta Muse Launches in India on iPhone With ₹1,799 and ₹8,999 Plans",
-     "channel": "",
-     "views": 252,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:UGWaJqOcmZs",
-     "url": "https://www.youtube.com/shorts/UGWaJqOcmZs",
-     "title": "Meta launches its AI agent Muse on iOS in India, with an Android rollout to follow; Muse will be…",
-     "channel": "",
-     "views": 164,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zKgMfL4cE7Y",
-     "url": "https://www.youtube.com/shorts/zKgMfL4cE7Y",
-     "title": "Meta Muse India Launch — Rivals Kicked Off WhatsApp, Rs 1,799 Plan?",
-     "channel": "",
-     "views": 82,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:7Fb3zot3Fn0",
-     "url": "https://www.youtube.com/shorts/7Fb3zot3Fn0",
-     "title": "Muse AI Is Now in India — Inside WhatsApp #short",
-     "channel": "",
-     "views": 48,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T17:35:44.189Z"
   },
   {
    "first_seen": "2026-12-16T16:35:55.708Z",
