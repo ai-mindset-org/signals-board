@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T02:13:01.894Z",
+ "generated_at": "2026-12-19T03:11:55.532Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Huawei Targets Over 2 Million",
+   "source": "youtube: where did time go",
    "ok": true
   },
   {
-   "source": "tiktok: Huawei Targets Over 2 Million",
-   "ok": true
-  },
-  {
-   "source": "youtube: reuters huawei targets million",
-   "ok": true
-  },
-  {
-   "source": "tiktok: reuters huawei targets million",
+   "source": "tiktok: where did time go",
    "ok": true
   }
  ],
@@ -142,7 +134,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-18 08:00:00",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "hn",
@@ -238,6 +230,85 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-19T00:24:38.738Z"
+  },
+  {
+   "first_seen": "2026-12-19T03:11:55.532Z",
+   "id": "40482896",
+   "ids": [
+    "40482896",
+    "40482985"
+   ],
+   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-19 02:24:35",
+   "story_sources": 2,
+   "score_norm": 85,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "A naturalistic study of AI goal drift across real-world goals",
+     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
+    }
+   ],
+   "queries": [
+    "where did time go"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0YCVNc6Vx4k",
+     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
+     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
+     "channel": "Dans Le Gris",
+     "views": 2560,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 171
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:paq2Wk2SCuk",
+     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
+     "title": "Cochran Staats   \"Where did the Time Go \"",
+     "channel": "dcproject2000",
+     "views": 60,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LelVNakTBS8",
+     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
+     "title": "Where Did the Time Go",
+     "channel": "ShiningNote - Topic",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cYfpWqw_fUs",
+     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
+     "title": "Where Did The Time Go?",
+     "channel": "JaySaax - Topic",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T03:11:59.534Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -362,7 +433,7 @@
    "source_id": "openai-blog",
    "published_ts": "2026-12-18 08:00:00",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 74,
    "related_news": [
     {
      "source_id": "hn",
@@ -1156,6 +1227,110 @@
    "searched_at": "2026-12-18T23:08:14.047Z"
   },
   {
+   "first_seen": "2026-12-18T13:49:20.734Z",
+   "id": "40471113",
+   "ids": [
+    "40471113",
+    "40467356"
+   ],
+   "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
+   "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-18 12:22:40",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "Huawei targets 2 million AI chip shipments in 2027",
+     "url": "https://www.techinasia.com/news/huawei-targets-2-million-ai-chip-shipments-in-2027"
+    }
+   ],
+   "queries": [
+    "Huawei Targets Over 2 Million",
+    "reuters huawei targets million"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dwWy4M2H6l0",
+     "url": "https://www.youtube.com/shorts/dwWy4M2H6l0",
+     "title": "Huawei vs Nvidia: Huawei Wants 2 Million AI Chips in 2027, But There's a Catch #Shorts",
+     "channel": "",
+     "views": 144,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qQtVYMeGDbI",
+     "url": "https://www.youtube.com/shorts/qQtVYMeGDbI",
+     "title": "Huawei Shipped 1 Million AI Chips Under a US Ban",
+     "channel": "",
+     "views": 66,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JZNwqXu6Hj0",
+     "url": "https://www.youtube.com/shorts/JZNwqXu6Hj0",
+     "title": "Huawei Shipped 1 Million AI Chips. But... | CPA #Shorts",
+     "channel": "",
+     "views": 51,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lXUMZ5e0Ymk",
+     "url": "https://www.youtube.com/shorts/lXUMZ5e0Ymk",
+     "title": "Huawei Wants Two Million AI Chips. Memory Is the Wall.",
+     "channel": "",
+     "views": 27,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rxz_7oNmPW4",
+     "url": "https://www.youtube.com/shorts/rxz_7oNmPW4",
+     "title": "Huawei Targets 2 Million AI Chips in 2027 as Nvidia Halts China Shipments #Shorts",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OhgzQc8Ehkg",
+     "url": "https://www.youtube.com/shorts/OhgzQc8Ehkg",
+     "title": "Huawei Wants 2 Million AI Chips in 2027. Can It Deliver?",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T02:13:09.386Z"
+  },
+  {
    "first_seen": "2026-12-16T17:08:30.051Z",
    "id": "40434773",
    "ids": [
@@ -1257,110 +1432,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-17T11:35:57.287Z"
-  },
-  {
-   "first_seen": "2026-12-18T13:49:20.734Z",
-   "id": "40471113",
-   "ids": [
-    "40471113",
-    "40467356"
-   ],
-   "title": "Reuters: Huawei Targets Over 2 Million AI Chips in 2027",
-   "url": "https://thedefiant.io/frontier/ai/reuters-huawei-targets-over-2-million-ai-chips-in-2027",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-18 12:22:40",
-   "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Huawei targets 2 million AI chip shipments in 2027",
-     "url": "https://www.techinasia.com/news/huawei-targets-2-million-ai-chip-shipments-in-2027"
-    }
-   ],
-   "queries": [
-    "Huawei Targets Over 2 Million",
-    "reuters huawei targets million"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dwWy4M2H6l0",
-     "url": "https://www.youtube.com/shorts/dwWy4M2H6l0",
-     "title": "Huawei vs Nvidia: Huawei Wants 2 Million AI Chips in 2027, But There's a Catch #Shorts",
-     "channel": "",
-     "views": 144,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qQtVYMeGDbI",
-     "url": "https://www.youtube.com/shorts/qQtVYMeGDbI",
-     "title": "Huawei Shipped 1 Million AI Chips Under a US Ban",
-     "channel": "",
-     "views": 66,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:JZNwqXu6Hj0",
-     "url": "https://www.youtube.com/shorts/JZNwqXu6Hj0",
-     "title": "Huawei Shipped 1 Million AI Chips. But... | CPA #Shorts",
-     "channel": "",
-     "views": 51,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lXUMZ5e0Ymk",
-     "url": "https://www.youtube.com/shorts/lXUMZ5e0Ymk",
-     "title": "Huawei Wants Two Million AI Chips. Memory Is the Wall.",
-     "channel": "",
-     "views": 27,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rxz_7oNmPW4",
-     "url": "https://www.youtube.com/shorts/rxz_7oNmPW4",
-     "title": "Huawei Targets 2 Million AI Chips in 2027 as Nvidia Halts China Shipments #Shorts",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OhgzQc8Ehkg",
-     "url": "https://www.youtube.com/shorts/OhgzQc8Ehkg",
-     "title": "Huawei Wants 2 Million AI Chips in 2027. Can It Deliver?",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T02:13:09.386Z"
   },
   {
    "first_seen": "2026-12-17T20:20:28.356Z",
