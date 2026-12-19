@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:11:55.532Z",
+ "generated_at": "2026-12-19T04:35:53.358Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: where did time go",
-   "ok": true
-  },
-  {
-   "source": "tiktok: where did time go",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
@@ -232,85 +223,6 @@
    "searched_at": "2026-12-19T00:24:38.738Z"
   },
   {
-   "first_seen": "2026-12-19T03:11:55.532Z",
-   "id": "40482896",
-   "ids": [
-    "40482896",
-    "40482985"
-   ],
-   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
-   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-19 02:24:35",
-   "story_sources": 2,
-   "score_norm": 85,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "A naturalistic study of AI goal drift across real-world goals",
-     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
-    }
-   ],
-   "queries": [
-    "where did time go"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0YCVNc6Vx4k",
-     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
-     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
-     "channel": "Dans Le Gris",
-     "views": 2560,
-     "age_hours": 15,
-     "relevance": 0.5,
-     "velocity": 171
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:paq2Wk2SCuk",
-     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
-     "title": "Cochran Staats   \"Where did the Time Go \"",
-     "channel": "dcproject2000",
-     "views": 60,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LelVNakTBS8",
-     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
-     "title": "Where Did the Time Go",
-     "channel": "ShiningNote - Topic",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cYfpWqw_fUs",
-     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
-     "title": "Where Did The Time Go?",
-     "channel": "JaySaax - Topic",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T03:11:59.534Z"
-  },
-  {
    "first_seen": "2026-12-17T18:36:16.040Z",
    "id": "40456553",
    "ids": [
@@ -419,6 +331,85 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T13:09:47.317Z"
+  },
+  {
+   "first_seen": "2026-12-19T03:11:55.532Z",
+   "id": "40482896",
+   "ids": [
+    "40482896",
+    "40482985"
+   ],
+   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-19 02:24:35",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "A naturalistic study of AI goal drift across real-world goals",
+     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
+    }
+   ],
+   "queries": [
+    "where did time go"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0YCVNc6Vx4k",
+     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
+     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
+     "channel": "Dans Le Gris",
+     "views": 2560,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 171
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:paq2Wk2SCuk",
+     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
+     "title": "Cochran Staats   \"Where did the Time Go \"",
+     "channel": "dcproject2000",
+     "views": 60,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LelVNakTBS8",
+     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
+     "title": "Where Did the Time Go",
+     "channel": "ShiningNote - Topic",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cYfpWqw_fUs",
+     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
+     "title": "Where Did The Time Go?",
+     "channel": "JaySaax - Topic",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T03:11:59.534Z"
   },
   {
    "first_seen": "2026-12-19T01:49:31.686Z",
@@ -830,36 +821,6 @@
    "searched_at": "2026-12-17T19:35:45.064Z"
   },
   {
-   "first_seen": "2026-12-18T18:25:21.375Z",
-   "id": "40476288",
-   "ids": [
-    "40476288",
-    "40472613"
-   ],
-   "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
-   "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-18 16:50:33",
-   "story_sources": 2,
-   "score_norm": 66,
-   "related_news": [
-    {
-     "source_id": "siliconangle-ai",
-     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
-     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
-    }
-   ],
-   "queries": [
-    "savitar 45m raises sell"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-19T00:43:35.073Z"
-  },
-  {
    "first_seen": "2026-12-17T22:35:28.983Z",
    "id": "40460364",
    "ids": [
@@ -1072,6 +1033,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-16T16:09:40.014Z"
+  },
+  {
+   "first_seen": "2026-12-18T18:25:21.375Z",
+   "id": "40476288",
+   "ids": [
+    "40476288",
+    "40472613"
+   ],
+   "title": "Savitar raises $45M to sell AI and field crews to energy utilities",
+   "url": "https://thenextweb.com/news/savitar-enterprises-45m-rmb-capitalworks-utilities-ai",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-18 16:50:33",
+   "story_sources": 2,
+   "score_norm": 65,
+   "related_news": [
+    {
+     "source_id": "siliconangle-ai",
+     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities/"
+    }
+   ],
+   "queries": [
+    "savitar 45m raises sell"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-19T00:43:35.073Z"
   },
   {
    "first_seen": "2026-12-16T18:49:31.860Z",
@@ -1751,6 +1742,36 @@
    "searched_at": "2026-12-17T19:19:56.808Z"
   },
   {
+   "first_seen": "2026-12-18T12:38:39.279Z",
+   "id": "40470096",
+   "ids": [
+    "40470096",
+    "40467523"
+   ],
+   "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
+   "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
+   "source_id": "in-yourstory",
+   "published_ts": "2026-12-18 12:22:19",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Truecaller to acquire AI call assistant maker TaskGenie",
+     "url": "https://www.thehindubusinessline.com/info-tech/truecaller-to-acquire-ai-call-assistant-maker-taskgenie/article71830365.ece"
+    }
+   ],
+   "queries": [
+    "truecaller taskgenie acquire developer"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-19T00:52:46.235Z"
+  },
+  {
    "first_seen": "2026-12-17T19:49:22.152Z",
    "id": "40457762",
    "ids": [
@@ -1852,36 +1873,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T02:14:03.741Z"
-  },
-  {
-   "first_seen": "2026-12-18T12:38:39.279Z",
-   "id": "40470096",
-   "ids": [
-    "40470096",
-    "40467523"
-   ],
-   "title": "Truecaller to acquire TaskGenie, developer of AI call agent hiRobin",
-   "url": "https://yourstory.com/2026/12/truecaller-acquire-taskgenie-developer-ai-call-agent-hirobin",
-   "source_id": "in-yourstory",
-   "published_ts": "2026-12-18 12:22:19",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Truecaller to acquire AI call assistant maker TaskGenie",
-     "url": "https://www.thehindubusinessline.com/info-tech/truecaller-to-acquire-ai-call-assistant-maker-taskgenie/article71830365.ece"
-    }
-   ],
-   "queries": [
-    "truecaller taskgenie acquire developer"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-19T00:52:46.235Z"
   },
   {
    "first_seen": "2026-12-18T09:49:23.743Z",
@@ -2461,97 +2452,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-17T10:49:50.579Z"
-  },
-  {
-   "first_seen": "2026-12-16T05:36:41.132Z",
-   "id": "40425012",
-   "ids": [
-    "40425012",
-    "40419570"
-   ],
-   "title": "Anthropic, OpenAI, and Meta say Russian firm used AI to lure foreign men to fight in Ukraine",
-   "url": "https://www.thehindu.com/sci-tech/technology/anthropic-openai-and-meta-say-russian-firm-used-ai-to-lure-foreign-men-to-fight-in-ukraine/article71820806.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-16 04:23:01",
-   "story_sources": 2,
-   "score_norm": 45,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say",
-     "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
-    }
-   ],
-   "queries": [
-    "anthropic openai meta russian"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:1ExRFKXT1OI",
-     "url": "https://www.youtube.com/watch?v=1ExRFKXT1OI",
-     "title": "Inside the Anthropic & OpenAI Standoff on Russian AI Scam",
-     "channel": "Global Pulse 24",
-     "views": 11,
-     "age_hours": 22,
-     "relevance": 0.57,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:jgayk3_ml6A",
-     "url": "https://www.youtube.com/watch?v=jgayk3_ml6A",
-     "title": "Anthropic, OpenAI & Meta Shut Down a Russian AI War Trap #openai #ai #anthropic #meta",
-     "channel": "Inference Engine",
-     "views": 19,
-     "age_hours": 15,
-     "relevance": 0.56,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lpD1iaZIj6A",
-     "url": "https://www.youtube.com/watch?v=lpD1iaZIj6A",
-     "title": "Anthropic OpenAI Meta: Russian AI recruitment scam exposed #shorts",
-     "channel": "I4U AI News",
-     "views": 31,
-     "age_hours": 21,
-     "relevance": 0.56,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Y8dm6_URtdg",
-     "url": "https://www.youtube.com/watch?v=Y8dm6_URtdg",
-     "title": "Anthropic, OpenAI and Meta Expose a Fake AI Recruiter Network",
-     "channel": " Synapse Flash",
-     "views": 0,
-     "age_hours": 0.31666666666666665,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:rTqN-al_KKA",
-     "url": "https://www.youtube.com/watch?v=rTqN-al_KKA",
-     "title": "Russian Firm Used AI to Lure Men Into War, AI Giants Say 🚨🤖",
-     "channel": "Neural Daily",
-     "views": 3,
-     "age_hours": 7,
-     "relevance": 0.75,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-16T17:49:50.018Z"
   },
   {
    "first_seen": "2026-12-17T10:35:24.790Z",
