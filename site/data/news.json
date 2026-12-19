@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T19:19:53.185Z",
+ "generated_at": "2026-12-19T20:09:05.170Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic claude llm block",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude llm block",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -49,11 +58,47 @@
     {
      "platform": "youtube",
      "kind": "shorts",
+     "id": "youtube:_jLLmx53aCE",
+     "url": "https://www.youtube.com/shorts/_jLLmx53aCE",
+     "title": "Anthropic will block Claude from helping build AI. Musk and critics hit back",
+     "channel": "",
+     "views": 549,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
      "id": "youtube:jhEbrMi6vA4",
      "url": "https://www.youtube.com/shorts/jhEbrMi6vA4",
      "title": "Anthropic will block its next Claude Opus from AI pretraining research #shorts",
      "channel": "",
-     "views": 292,
+     "views": 393,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xFmTNDwbx_k",
+     "url": "https://www.youtube.com/shorts/xFmTNDwbx_k",
+     "title": "Claude's next Opus to block LLM pretraining. Trust isn't enough #claude #anthropic #ai",
+     "channel": "",
+     "views": 218,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:79WJb7bJwkI",
+     "url": "https://www.youtube.com/shorts/79WJb7bJwkI",
+     "title": "Anthropic will block pretraining research on Claude, but not in-house",
+     "channel": "",
+     "views": 133,
      "age_hours": null,
      "relevance": 0.71,
      "velocity": null
@@ -65,7 +110,7 @@
      "url": "https://www.youtube.com/shorts/NP18s8ZK260",
      "title": "Anthropic Will Block Claude From AI Model-Building Research",
      "channel": "",
-     "views": 59,
+     "views": 109,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -77,45 +122,9 @@
      "url": "https://www.youtube.com/shorts/JTJGtACilaA",
      "title": "Claude Opus will block AI pretraining research #AI #Anthropic",
      "channel": "",
-     "views": 39,
+     "views": 62,
      "age_hours": null,
      "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XfPkvz_S0f0",
-     "url": "https://www.youtube.com/shorts/XfPkvz_S0f0",
-     "title": "Why Anthropic will block Claude from some AI research",
-     "channel": "",
-     "views": 34,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:EHNzO2qlzK0",
-     "url": "https://www.youtube.com/shorts/EHNzO2qlzK0",
-     "title": "Anthropic Will Block Claude From AI Pretraining Research",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GZQy9LX_H4E",
-     "url": "https://www.youtube.com/shorts/GZQy9LX_H4E",
-     "title": "Anthropic to Block Claude Pretraining Research #Shorts",
-     "channel": "",
-     "views": 7,
-     "age_hours": null,
-     "relevance": 0.83,
      "velocity": null
     }
    ],
@@ -123,7 +132,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-19T13:49:52.833Z"
+   "searched_at": "2026-12-19T20:09:09.403Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -1628,62 +1637,6 @@
    "searched_at": "2026-12-19T13:09:01.703Z"
   },
   {
-   "first_seen": "2026-12-16T20:35:40.362Z",
-   "id": "40438178",
-   "ids": [
-    "40438178",
-    "40438316"
-   ],
-   "title": "Anthropic Withholds Full AI Report From UK Lawmakers",
-   "url": "https://thedefiant.io/frontier/ai/anthropic-withholds-full-ai-report-from-uk-lawmakers",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-16 20:04:31",
-   "story_sources": 2,
-   "score_norm": 51,
-   "related_news": [
-    {
-     "source_id": "crypto-decrypt",
-     "title": "Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence",
-     "url": "https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers"
-    }
-   ],
-   "queries": [
-    "Report From UK Lawmakers",
-    "anthropic withholds full report"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:n_29wv9C-og",
-     "url": "https://www.youtube.com/watch?v=n_29wv9C-og",
-     "title": "A Private Room to Read an AI Report? What UK Lawmakers Want to See",
-     "channel": "Pistache Does Life",
-     "views": 49,
-     "age_hours": 24,
-     "relevance": 0.57,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Kb3XsqKJHsI",
-     "url": "https://www.youtube.com/watch?v=Kb3XsqKJHsI",
-     "title": "City AM Says Anthropic Again Withheld the Full METR Report From UK Lawmakers.",
-     "channel": "EODHD Financial APIs ",
-     "views": 17,
-     "age_hours": 48,
-     "relevance": 0.71,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-17T14:49:40.254Z"
-  },
-  {
    "first_seen": "2026-12-18T10:20:03.249Z",
    "id": "40467805",
    "ids": [
@@ -2274,6 +2227,85 @@
    "searched_at": "2026-12-17T10:49:50.579Z"
   },
   {
+   "first_seen": "2026-12-19T03:11:55.532Z",
+   "id": "40482896",
+   "ids": [
+    "40482896",
+    "40482985"
+   ],
+   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
+   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-19 02:24:35",
+   "story_sources": 2,
+   "score_norm": 44,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "A naturalistic study of AI goal drift across real-world goals",
+     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
+    }
+   ],
+   "queries": [
+    "where did time go"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0YCVNc6Vx4k",
+     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
+     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
+     "channel": "Dans Le Gris",
+     "views": 3381,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 141
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:paq2Wk2SCuk",
+     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
+     "title": "Cochran Staats   \"Where did the Time Go \"",
+     "channel": "dcproject2000",
+     "views": 66,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LelVNakTBS8",
+     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
+     "title": "Where Did the Time Go",
+     "channel": "ShiningNote - Topic",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cYfpWqw_fUs",
+     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
+     "title": "Where Did The Time Go?",
+     "channel": "JaySaax - Topic",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-19T15:35:00.873Z"
+  },
+  {
    "first_seen": "2026-12-17T10:35:24.790Z",
    "id": "40443021",
    "ids": [
@@ -2478,85 +2510,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-17T12:49:35.321Z"
-  },
-  {
-   "first_seen": "2026-12-19T03:11:55.532Z",
-   "id": "40482896",
-   "ids": [
-    "40482896",
-    "40482985"
-   ],
-   "title": "Where did the time go? A naturalistic study of AI goal drift across real-world goals",
-   "url": "https://www.lesswrong.com/posts/8wzcgn4BCndczhrHp/where-did-the-time-go-a-naturalistic-study-of-ai-goal-drift",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-19 02:24:35",
-   "story_sources": 2,
-   "score_norm": 43,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "A naturalistic study of AI goal drift across real-world goals",
-     "url": "https://aivillageblog.substack.com/p/where-did-the-time-go-a-naturalistic"
-    }
-   ],
-   "queries": [
-    "where did time go"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0YCVNc6Vx4k",
-     "url": "https://www.youtube.com/watch?v=0YCVNc6Vx4k",
-     "title": "Where Did the Year Go? A Japanese Way of Noticing Time",
-     "channel": "Dans Le Gris",
-     "views": 3381,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 141
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:paq2Wk2SCuk",
-     "url": "https://www.youtube.com/watch?v=paq2Wk2SCuk",
-     "title": "Cochran Staats   \"Where did the Time Go \"",
-     "channel": "dcproject2000",
-     "views": 66,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:LelVNakTBS8",
-     "url": "https://www.youtube.com/watch?v=LelVNakTBS8",
-     "title": "Where Did the Time Go",
-     "channel": "ShiningNote - Topic",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cYfpWqw_fUs",
-     "url": "https://www.youtube.com/watch?v=cYfpWqw_fUs",
-     "title": "Where Did The Time Go?",
-     "channel": "JaySaax - Topic",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T15:35:00.873Z"
   },
   {
    "first_seen": "2026-12-17T06:40:23.824Z",
