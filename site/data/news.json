@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T13:22:23.206Z",
+ "generated_at": "2026-12-20T14:13:36.829Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,109 +9,6 @@
  },
  "search_report": [],
  "stories": [
-  {
-   "first_seen": "2026-12-20T09:10:25.680Z",
-   "id": "40500582",
-   "ids": [
-    "40500582",
-    "40492179"
-   ],
-   "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
-   "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-20 08:28:51",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "thenewstack",
-     "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
-     "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
-    }
-   ],
-   "queries": [
-    "rattle anthropic ai-written programming"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:J89w71FjXow",
-     "url": "https://www.youtube.com/watch?v=J89w71FjXow",
-     "title": "Rattle: The Language Where AI Has to Prove Its Code",
-     "channel": "Beyond Ordinary",
-     "views": 27447,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1144
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SIfPNZMSLWw",
-     "url": "https://www.youtube.com/watch?v=SIfPNZMSLWw",
-     "title": "Anthropic's Rattle: The New Programming Language",
-     "channel": "Code Teardown",
-     "views": 13725,
-     "age_hours": 24,
-     "relevance": 1,
-     "velocity": 572
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tRniGA-6shs",
-     "url": "https://www.youtube.com/watch?v=tRniGA-6shs",
-     "title": "Why Anthropic Built Rattle",
-     "channel": "Sunny Tiwari",
-     "views": 11828,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 493
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bRCusaKE6rU",
-     "url": "https://www.youtube.com/watch?v=bRCusaKE6rU",
-     "title": "Anthropic Just Dropped a New Programming Language",
-     "channel": "PEXT",
-     "views": 11086,
-     "age_hours": 24,
-     "relevance": 0.75,
-     "velocity": 462
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:BavFmmUTqE8",
-     "url": "https://www.youtube.com/shorts/BavFmmUTqE8",
-     "title": "Anthropic Made a New Programming Language for AI! 🤯 | RATTLE",
-     "channel": "",
-     "views": 2600,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cEoHatgmWjo",
-     "url": "https://www.youtube.com/watch?v=cEoHatgmWjo",
-     "title": "The Programming Language Built for AI-Written Code",
-     "channel": "Coding Crash Courses",
-     "views": 1024,
-     "age_hours": 16,
-     "relevance": 0.8,
-     "velocity": 64
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-20T09:10:29.779Z"
-  },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
    "id": "40484991",
@@ -219,6 +116,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-20T08:23:20.814Z"
+  },
+  {
+   "first_seen": "2026-12-20T09:10:25.680Z",
+   "id": "40500582",
+   "ids": [
+    "40500582",
+    "40492179"
+   ],
+   "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-12-20 08:28:51",
+   "story_sources": 2,
+   "score_norm": 90,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+     "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
+    }
+   ],
+   "queries": [
+    "rattle anthropic ai-written programming"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:J89w71FjXow",
+     "url": "https://www.youtube.com/watch?v=J89w71FjXow",
+     "title": "Rattle: The Language Where AI Has to Prove Its Code",
+     "channel": "Beyond Ordinary",
+     "views": 27447,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 1144
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:SIfPNZMSLWw",
+     "url": "https://www.youtube.com/watch?v=SIfPNZMSLWw",
+     "title": "Anthropic's Rattle: The New Programming Language",
+     "channel": "Code Teardown",
+     "views": 13725,
+     "age_hours": 24,
+     "relevance": 1,
+     "velocity": 572
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tRniGA-6shs",
+     "url": "https://www.youtube.com/watch?v=tRniGA-6shs",
+     "title": "Why Anthropic Built Rattle",
+     "channel": "Sunny Tiwari",
+     "views": 11828,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 493
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bRCusaKE6rU",
+     "url": "https://www.youtube.com/watch?v=bRCusaKE6rU",
+     "title": "Anthropic Just Dropped a New Programming Language",
+     "channel": "PEXT",
+     "views": 11086,
+     "age_hours": 24,
+     "relevance": 0.75,
+     "velocity": 462
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:BavFmmUTqE8",
+     "url": "https://www.youtube.com/shorts/BavFmmUTqE8",
+     "title": "Anthropic Made a New Programming Language for AI! 🤯 | RATTLE",
+     "channel": "",
+     "views": 2600,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cEoHatgmWjo",
+     "url": "https://www.youtube.com/watch?v=cEoHatgmWjo",
+     "title": "The Programming Language Built for AI-Written Code",
+     "channel": "Coding Crash Courses",
+     "views": 1024,
+     "age_hours": 16,
+     "relevance": 0.8,
+     "velocity": 64
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-20T09:10:29.779Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -987,109 +987,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T08:36:40.646Z"
-  },
-  {
-   "first_seen": "2026-12-17T19:49:22.152Z",
-   "id": "40457762",
-   "ids": [
-    "40457762",
-    "40452517"
-   ],
-   "title": "AI #199: Lighting a Fire",
-   "url": "https://thezvi.substack.com/p/ai-199-lighting-a-fire",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-17 13:57:00",
-   "story_sources": 2,
-   "score_norm": 60,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "AI #199: Lighting a Fire",
-     "url": "https://www.lesswrong.com/posts/3eXoQDGrpjY8xfkZi/ai-199-lighting-a-fire"
-    }
-   ],
-   "queries": [
-    "199 lighting fire ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:A0son-ry9K4",
-     "url": "https://www.youtube.com/watch?v=A0son-ry9K4",
-     "title": "AI #199: Lighting a Fire – From Capable Assistants to… (+11 topics) | SARC-FM · #56 · 17 Dec 2026",
-     "channel": "Arno Selhorst",
-     "views": 261,
-     "age_hours": 4,
-     "relevance": 1,
-     "velocity": 65
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:iYieBAeRLe4",
-     "url": "https://www.youtube.com/shorts/iYieBAeRLe4",
-     "title": "This AI set itself on fire to win the game",
-     "channel": "",
-     "views": 198,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5MS90P8E4r4",
-     "url": "https://www.youtube.com/watch?v=5MS90P8E4r4",
-     "title": "AI #199: Lighting a Fire",
-     "channel": "AskwhoCasts AI",
-     "views": 46,
-     "age_hours": 11,
-     "relevance": 1,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:u32OB0iduX8",
-     "url": "https://www.youtube.com/watch?v=u32OB0iduX8",
-     "title": "AI #199: Lighting a Fire – Von leistungsfähigen… (+6 Themen) | SARC-FM · #55 · 17.12.2026",
-     "channel": "Arno Selhorst",
-     "views": 15,
-     "age_hours": 4,
-     "relevance": 1,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ubV7Hn9EQEY",
-     "url": "https://www.youtube.com/shorts/ubV7Hn9EQEY",
-     "title": "This AI kept catching fire. And still outscored humans.",
-     "channel": "",
-     "views": 37,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_ZFqSGpnLsk",
-     "url": "https://www.youtube.com/shorts/_ZFqSGpnLsk",
-     "title": "🎆 Create Stunning AI Fire Transition Videos",
-     "channel": "",
-     "views": 28,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-18T02:14:03.741Z"
   },
   {
    "first_seen": "2026-12-19T01:49:31.686Z",
