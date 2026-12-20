@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:49:20.203Z",
+ "generated_at": "2026-12-20T11:08:12.599Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,6 +9,109 @@
  },
  "search_report": [],
  "stories": [
+  {
+   "first_seen": "2026-12-20T09:10:25.680Z",
+   "id": "40500582",
+   "ids": [
+    "40500582",
+    "40492179"
+   ],
+   "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-12-20 08:28:51",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+     "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
+    }
+   ],
+   "queries": [
+    "rattle anthropic ai-written programming"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:J89w71FjXow",
+     "url": "https://www.youtube.com/watch?v=J89w71FjXow",
+     "title": "Rattle: The Language Where AI Has to Prove Its Code",
+     "channel": "Beyond Ordinary",
+     "views": 27447,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 1144
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:SIfPNZMSLWw",
+     "url": "https://www.youtube.com/watch?v=SIfPNZMSLWw",
+     "title": "Anthropic's Rattle: The New Programming Language",
+     "channel": "Code Teardown",
+     "views": 13725,
+     "age_hours": 24,
+     "relevance": 1,
+     "velocity": 572
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tRniGA-6shs",
+     "url": "https://www.youtube.com/watch?v=tRniGA-6shs",
+     "title": "Why Anthropic Built Rattle",
+     "channel": "Sunny Tiwari",
+     "views": 11828,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 493
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bRCusaKE6rU",
+     "url": "https://www.youtube.com/watch?v=bRCusaKE6rU",
+     "title": "Anthropic Just Dropped a New Programming Language",
+     "channel": "PEXT",
+     "views": 11086,
+     "age_hours": 24,
+     "relevance": 0.75,
+     "velocity": 462
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:BavFmmUTqE8",
+     "url": "https://www.youtube.com/shorts/BavFmmUTqE8",
+     "title": "Anthropic Made a New Programming Language for AI! 🤯 | RATTLE",
+     "channel": "",
+     "views": 2600,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cEoHatgmWjo",
+     "url": "https://www.youtube.com/watch?v=cEoHatgmWjo",
+     "title": "The Programming Language Built for AI-Written Code",
+     "channel": "Coding Crash Courses",
+     "views": 1024,
+     "age_hours": 16,
+     "relevance": 0.8,
+     "velocity": 64
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-20T09:10:29.779Z"
+  },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
    "id": "40484991",
@@ -116,109 +219,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-20T08:23:20.814Z"
-  },
-  {
-   "first_seen": "2026-12-20T09:10:25.680Z",
-   "id": "40500582",
-   "ids": [
-    "40500582",
-    "40492179"
-   ],
-   "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
-   "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-20 08:28:51",
-   "story_sources": 2,
-   "score_norm": 96,
-   "related_news": [
-    {
-     "source_id": "thenewstack",
-     "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
-     "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
-    }
-   ],
-   "queries": [
-    "rattle anthropic ai-written programming"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:J89w71FjXow",
-     "url": "https://www.youtube.com/watch?v=J89w71FjXow",
-     "title": "Rattle: The Language Where AI Has to Prove Its Code",
-     "channel": "Beyond Ordinary",
-     "views": 27447,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1144
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SIfPNZMSLWw",
-     "url": "https://www.youtube.com/watch?v=SIfPNZMSLWw",
-     "title": "Anthropic's Rattle: The New Programming Language",
-     "channel": "Code Teardown",
-     "views": 13725,
-     "age_hours": 24,
-     "relevance": 1,
-     "velocity": 572
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tRniGA-6shs",
-     "url": "https://www.youtube.com/watch?v=tRniGA-6shs",
-     "title": "Why Anthropic Built Rattle",
-     "channel": "Sunny Tiwari",
-     "views": 11828,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 493
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bRCusaKE6rU",
-     "url": "https://www.youtube.com/watch?v=bRCusaKE6rU",
-     "title": "Anthropic Just Dropped a New Programming Language",
-     "channel": "PEXT",
-     "views": 11086,
-     "age_hours": 24,
-     "relevance": 0.75,
-     "velocity": 462
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:BavFmmUTqE8",
-     "url": "https://www.youtube.com/shorts/BavFmmUTqE8",
-     "title": "Anthropic Made a New Programming Language for AI! 🤯 | RATTLE",
-     "channel": "",
-     "views": 2600,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cEoHatgmWjo",
-     "url": "https://www.youtube.com/watch?v=cEoHatgmWjo",
-     "title": "The Programming Language Built for AI-Written Code",
-     "channel": "Coding Crash Courses",
-     "views": 1024,
-     "age_hours": 16,
-     "relevance": 0.8,
-     "velocity": 64
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-20T09:10:29.779Z"
   },
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -1816,109 +1816,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T17:09:13.533Z"
-  },
-  {
-   "first_seen": "2026-12-17T13:49:09.793Z",
-   "id": "40450836",
-   "ids": [
-    "40450836",
-    "40444280"
-   ],
-   "title": "US states sue AI developers over \"abnormally dangerous activities\"",
-   "url": "https://www.itpro.com/artificial-intelligence/ai-governance/us-states-sue-ai-developers-over-abnormally-dangerous-activities",
-   "source_id": "eu-itpro",
-   "published_ts": "2026-12-17 10:59:57",
-   "story_sources": 2,
-   "score_norm": 46,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "States Sue AI Developers over 'Increasingly Dangerous' Models",
-     "url": "https://www.wsj.com/tech/ai/states-sue-ai-developers-over-increasingly-dangerous-models-9f2c96c3"
-    }
-   ],
-   "queries": [
-    "us states sue ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OuVY4kSFg90",
-     "url": "https://www.youtube.com/watch?v=OuVY4kSFg90",
-     "title": "Four US states sue AI companies for neglecting public safety | ABC NEWS",
-     "channel": "ABC News (Australia)",
-     "views": 19695,
-     "age_hours": 13,
-     "relevance": 0.5,
-     "velocity": 1515
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:wsFU6KCDgV0",
-     "url": "https://www.youtube.com/watch?v=wsFU6KCDgV0",
-     "title": "War on AI Giants Explodes: 4 US States Sue OpenAI, Google, Meta. Here's Why | Firstpost Live",
-     "channel": "Firstpost",
-     "views": 2100,
-     "age_hours": 5,
-     "relevance": 0.5,
-     "velocity": 420
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9MLgbfPs0J4",
-     "url": "https://www.youtube.com/watch?v=9MLgbfPs0J4",
-     "title": "US states sue AI companies over ‘high-risk’ models",
-     "channel": "SBS News",
-     "views": 1274,
-     "age_hours": 4,
-     "relevance": 0.57,
-     "velocity": 319
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nB0ZTP8bbmc",
-     "url": "https://www.youtube.com/watch?v=nB0ZTP8bbmc",
-     "title": "BREAKING: US States Sue OpenAI, Google And Meta Over AI Safety Risks",
-     "channel": "NewsX World",
-     "views": 156,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 7
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:omLskORE_XI",
-     "url": "https://www.youtube.com/watch?v=omLskORE_XI",
-     "title": "AI like explosives? Four US states sue",
-     "channel": "Otto the IT Guy",
-     "views": 1,
-     "age_hours": 10,
-     "relevance": 0.57,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:h6RDfLhN2GQ",
-     "url": "https://www.youtube.com/watch?v=h6RDfLhN2GQ",
-     "title": "Four US states sue OpenAI, Google and Meta over AI safety",
-     "channel": "Long Reads, Explained",
-     "views": 1,
-     "age_hours": 4,
-     "relevance": 0.5,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-17T13:49:14.397Z"
   },
   {
    "first_seen": "2026-12-18T12:38:39.279Z",
