@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T15:21:33.708Z",
+ "generated_at": "2026-12-20T15:35:22.491Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: rattle anthropic ai-written programming",
+   "source": "youtube: OpenAI Claims Proof",
    "ok": true
   },
   {
-   "source": "tiktok: rattle anthropic ai-written programming",
+   "source": "tiktok: OpenAI Claims Proof",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai claims proof birch",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai claims proof birch",
    "ok": true
   }
  ],
@@ -747,6 +755,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T10:49:50.985Z"
+  },
+  {
+   "first_seen": "2026-12-20T15:35:22.491Z",
+   "id": "40504651",
+   "ids": [
+    "40504651",
+    "40497257"
+   ],
+   "title": "OpenAI Claims Proof of Birch and Swinnerton-Dyer Rank Conjecture",
+   "url": "https://thedefiant.io/frontier/ai/openai-claims-proof-of-birch-and-swinnerton-dyer-rank-conjecture",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-20 01:54:11",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+     "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"
+    }
+   ],
+   "queries": [
+    "OpenAI Claims Proof",
+    "openai claims proof birch"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:CWdTBLsbaQs",
+     "url": "https://www.youtube.com/watch?v=CWdTBLsbaQs",
+     "title": "OpenAI Claims It Just Did The Impossible",
+     "channel": "@TwoMinutePapers",
+     "views": 484000,
+     "age_hours": 1209.0447480555556,
+     "relevance": 0.5,
+     "velocity": 400
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:sfh1ure1blY",
+     "url": "https://www.youtube.com/watch?v=sfh1ure1blY",
+     "title": "Birch and Swinnerton Dyer Conjecture: How OpenAI’s Proof Turns Prime Counts into Rational Points",
+     "channel": "Binary Verse AI",
+     "views": 2597,
+     "age_hours": 11,
+     "relevance": 0.57,
+     "velocity": 236
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qTttSV6M_0g",
+     "url": "https://www.youtube.com/watch?v=qTttSV6M_0g",
+     "title": "The Birch and Swinnerton-Dyer conjecture explained: OpenAI's claim",
+     "channel": "Emergent Mind",
+     "views": 1223,
+     "age_hours": 11,
+     "relevance": 0.67,
+     "velocity": 111
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:avzEEkzbPQY",
+     "url": "https://www.youtube.com/watch?v=avzEEkzbPQY",
+     "title": "OpenAI Claims a Proof of the $1M BSD Conjecture",
+     "channel": "HexaValuation",
+     "views": 183,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 92
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PbJwKSkOeDA",
+     "url": "https://www.youtube.com/watch?v=PbJwKSkOeDA",
+     "title": "Birch and Swinnerton-Dyer LIVE: Checking OpenAI’s Rank Proof in Lean",
+     "channel": "Matter Unsolved",
+     "views": 119,
+     "age_hours": 7,
+     "relevance": 0.71,
+     "velocity": 17
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:N2I0Ivw3eh8",
+     "url": "https://www.youtube.com/shorts/N2I0Ivw3eh8",
+     "title": "OpenAI Claims 896-Page Proof of $1M Birch and Swinnerton-Dyer Math Problem #Shorts",
+     "channel": "",
+     "views": 194,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-20T15:35:30.146Z"
   },
   {
    "first_seen": "2026-12-18T16:49:32.087Z",
