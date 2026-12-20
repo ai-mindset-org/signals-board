@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:37:28.032Z",
+ "generated_at": "2026-12-20T02:13:07.023Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Block Pretraining Research",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Block Pretraining Research",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic block pretraining research",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic block pretraining research",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-17T18:36:16.040Z",
@@ -1150,43 +1167,56 @@
     }
    ],
    "queries": [
-    "anthropic claude llm block"
+    "Block Pretraining Research",
+    "anthropic block pretraining research"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_jLLmx53aCE",
-     "url": "https://www.youtube.com/shorts/_jLLmx53aCE",
-     "title": "Anthropic will block Claude from helping build AI. Musk and critics hit back",
-     "channel": "",
-     "views": 549,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:oKmNc6NU2_4",
+     "url": "https://www.youtube.com/watch?v=oKmNc6NU2_4",
+     "title": "Anthropic Is Wrecking Claude: Pretraining Blocks, Double Standards & Opus 5.5",
+     "channel": "Hardware Busters",
+     "views": 263,
+     "age_hours": 12,
+     "relevance": 0.5,
+     "velocity": 22
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:jhEbrMi6vA4",
-     "url": "https://www.youtube.com/shorts/jhEbrMi6vA4",
-     "title": "Anthropic will block its next Claude Opus from AI pretraining research #shorts",
+     "id": "youtube:Kx3ZGhnoWz0",
+     "url": "https://www.youtube.com/shorts/Kx3ZGhnoWz0",
+     "title": "Anthropic to block AI pretraining research | 6+ week run delay",
      "channel": "",
-     "views": 393,
+     "views": 762,
      "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ArxaqX7r-tY",
+     "url": "https://www.youtube.com/watch?v=ArxaqX7r-tY",
+     "title": "Anthropic To Block LLM Pretraining Research On Next Opus Model - DTH",
+     "channel": "Daily Tech News Show",
+     "views": 110,
+     "age_hours": 8,
+     "relevance": 1,
+     "velocity": 14
+    },
+    {
+     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:xFmTNDwbx_k",
-     "url": "https://www.youtube.com/shorts/xFmTNDwbx_k",
-     "title": "Claude's next Opus to block LLM pretraining. Trust isn't enough #claude #anthropic #ai",
+     "id": "youtube:_M77woRpNTQ",
+     "url": "https://www.youtube.com/shorts/_M77woRpNTQ",
+     "title": "Anthropic Will Block LLM Pretraining Research on Its Next Opus Model #Shorts",
      "channel": "",
-     "views": 218,
+     "views": 494,
      "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 1,
      "velocity": null
     },
     {
@@ -1196,19 +1226,7 @@
      "url": "https://www.youtube.com/shorts/79WJb7bJwkI",
      "title": "Anthropic will block pretraining research on Claude, but not in-house",
      "channel": "",
-     "views": 133,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NP18s8ZK260",
-     "url": "https://www.youtube.com/shorts/NP18s8ZK260",
-     "title": "Anthropic Will Block Claude From AI Model-Building Research",
-     "channel": "",
-     "views": 109,
+     "views": 442,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -1216,13 +1234,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:JTJGtACilaA",
-     "url": "https://www.youtube.com/shorts/JTJGtACilaA",
-     "title": "Claude Opus will block AI pretraining research #AI #Anthropic",
+     "id": "youtube:jhEbrMi6vA4",
+     "url": "https://www.youtube.com/shorts/jhEbrMi6vA4",
+     "title": "Anthropic will block its next Claude Opus from AI pretraining research #shorts",
      "channel": "",
-     "views": 62,
+     "views": 398,
      "age_hours": null,
-     "relevance": 0.71,
+     "relevance": 1,
      "velocity": null
     }
    ],
@@ -1230,7 +1248,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-19T20:09:09.403Z"
+   "searched_at": "2026-12-20T02:13:14.724Z"
   },
   {
    "first_seen": "2026-12-17T19:49:22.152Z",
@@ -1964,7 +1982,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-19 02:24:35",
    "story_sources": 2,
-   "score_norm": 43,
+   "score_norm": 44,
    "related_news": [
     {
      "source_id": "hn",
