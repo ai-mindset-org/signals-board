@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:13:36.829Z",
+ "generated_at": "2026-12-20T15:21:33.708Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: rattle anthropic ai-written programming",
+   "ok": true
+  },
+  {
+   "source": "tiktok: rattle anthropic ai-written programming",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -118,109 +127,6 @@
    "searched_at": "2026-12-20T08:23:20.814Z"
   },
   {
-   "first_seen": "2026-12-20T09:10:25.680Z",
-   "id": "40500582",
-   "ids": [
-    "40500582",
-    "40492179"
-   ],
-   "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
-   "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-20 08:28:51",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "thenewstack",
-     "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
-     "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
-    }
-   ],
-   "queries": [
-    "rattle anthropic ai-written programming"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:J89w71FjXow",
-     "url": "https://www.youtube.com/watch?v=J89w71FjXow",
-     "title": "Rattle: The Language Where AI Has to Prove Its Code",
-     "channel": "Beyond Ordinary",
-     "views": 27447,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1144
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:SIfPNZMSLWw",
-     "url": "https://www.youtube.com/watch?v=SIfPNZMSLWw",
-     "title": "Anthropic's Rattle: The New Programming Language",
-     "channel": "Code Teardown",
-     "views": 13725,
-     "age_hours": 24,
-     "relevance": 1,
-     "velocity": 572
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:tRniGA-6shs",
-     "url": "https://www.youtube.com/watch?v=tRniGA-6shs",
-     "title": "Why Anthropic Built Rattle",
-     "channel": "Sunny Tiwari",
-     "views": 11828,
-     "age_hours": 24,
-     "relevance": 0.67,
-     "velocity": 493
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bRCusaKE6rU",
-     "url": "https://www.youtube.com/watch?v=bRCusaKE6rU",
-     "title": "Anthropic Just Dropped a New Programming Language",
-     "channel": "PEXT",
-     "views": 11086,
-     "age_hours": 24,
-     "relevance": 0.75,
-     "velocity": 462
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:BavFmmUTqE8",
-     "url": "https://www.youtube.com/shorts/BavFmmUTqE8",
-     "title": "Anthropic Made a New Programming Language for AI! 🤯 | RATTLE",
-     "channel": "",
-     "views": 2600,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cEoHatgmWjo",
-     "url": "https://www.youtube.com/watch?v=cEoHatgmWjo",
-     "title": "The Programming Language Built for AI-Written Code",
-     "channel": "Coding Crash Courses",
-     "views": 1024,
-     "age_hours": 16,
-     "relevance": 0.8,
-     "velocity": 64
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-20T09:10:29.779Z"
-  },
-  {
    "first_seen": "2026-12-17T18:36:16.040Z",
    "id": "40456553",
    "ids": [
@@ -329,6 +235,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T13:09:47.317Z"
+  },
+  {
+   "first_seen": "2026-12-20T09:10:25.680Z",
+   "id": "40500582",
+   "ids": [
+    "40500582",
+    "40492179"
+   ],
+   "title": "What is Rattle, Anthropic’s new programming language to verify AI-written code?",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/what-is-rattle-anthropic-new-language-ai-coding-11013653/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-12-20 08:28:51",
+   "story_sources": 2,
+   "score_norm": 80,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+     "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
+    }
+   ],
+   "queries": [
+    "rattle anthropic ai-written programming"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:J89w71FjXow",
+     "url": "https://www.youtube.com/watch?v=J89w71FjXow",
+     "title": "Rattle: The Language Where AI Has to Prove Its Code",
+     "channel": "Beyond Ordinary",
+     "views": 30261,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 1261
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:SIfPNZMSLWw",
+     "url": "https://www.youtube.com/watch?v=SIfPNZMSLWw",
+     "title": "Anthropic's Rattle: The New Programming Language",
+     "channel": "Code Teardown",
+     "views": 15012,
+     "age_hours": 24,
+     "relevance": 1,
+     "velocity": 626
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:tRniGA-6shs",
+     "url": "https://www.youtube.com/watch?v=tRniGA-6shs",
+     "title": "Why Anthropic Built Rattle",
+     "channel": "Sunny Tiwari",
+     "views": 14383,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 599
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:RRbHVK-EKc4",
+     "url": "https://www.youtube.com/shorts/RRbHVK-EKc4",
+     "title": "Rattle: Anthropic's open-source Rust-like language that proves your code correct, down to the bytes",
+     "channel": "",
+     "views": 1900,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cEoHatgmWjo",
+     "url": "https://www.youtube.com/watch?v=cEoHatgmWjo",
+     "title": "The Programming Language Built for AI-Written Code",
+     "channel": "Coding Crash Courses",
+     "views": 1134,
+     "age_hours": 22,
+     "relevance": 0.8,
+     "velocity": 52
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:3G0g7GCx7jY",
+     "url": "https://www.youtube.com/shorts/3G0g7GCx7jY",
+     "title": "What is Rattle? Anthropic's New Programming Language",
+     "channel": "",
+     "views": 1000,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-20T15:21:37.706Z"
   },
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
