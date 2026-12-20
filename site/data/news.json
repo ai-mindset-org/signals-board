@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T18:36:49.208Z",
+ "generated_at": "2026-12-20T20:25:31.047Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,80 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: senate house monday passes",
+   "ok": true
+  },
+  {
+   "source": "tiktok: senate house monday passes",
+   "ok": true
+  },
+  {
+   "source": "youtube: meta muse instagram facebook",
+   "ok": true
+  },
+  {
+   "source": "tiktok: meta muse instagram facebook",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-20T20:25:31.047Z",
+   "id": "40507246",
+   "ids": [
+    "40507246",
+    "40507880"
+   ],
+   "title": "Senate passes AI chip export curbs overnight, House votes Monday",
+   "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-20 18:04:54",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
+     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+   ],
+   "queries": [
+    "senate house monday passes"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HgRTy572JU0",
+     "url": "https://www.youtube.com/watch?v=HgRTy572JU0",
+     "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
+     "channel": "Bloomberg Podcasts",
+     "views": 854,
+     "age_hours": 3,
+     "relevance": 0.63,
+     "velocity": 285
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:plWjHKWv7Ro",
+     "url": "https://www.youtube.com/watch?v=plWjHKWv7Ro",
+     "title": "Senate Bill 3923 passes the Senate, House set to vote on it Monday",
+     "channel": "KVUE",
+     "views": 377,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 21
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-20T20:25:35.194Z"
+  },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
    "id": "40484991",
@@ -26,7 +98,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-20 16:01:44",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -226,6 +298,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-18T13:09:47.317Z"
+  },
+  {
+   "first_seen": "2026-12-20T20:25:31.047Z",
+   "id": "40503570",
+   "ids": [
+    "40503570",
+    "40507872"
+   ],
+   "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+   "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+   "source_id": "eu-the-decoder",
+   "published_ts": "2026-12-20 13:38:00",
+   "story_sources": 2,
+   "score_norm": 80,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Meta's Muse will use AI conversations to inform ads on Facebook and Instagram",
+     "url": "https://adage.com/technology/meta/aa-muse-data-advertising-policy/"
+    }
+   ],
+   "queries": [
+    "meta muse instagram facebook"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:QeLw-YzUYxc",
+     "url": "https://www.youtube.com/watch?v=QeLw-YzUYxc",
+     "title": "Meta Muse Video 2: Amazing Realistic AI UGC Ads!",
+     "channel": "Lets Uncover",
+     "views": 12020,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 501
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UIfoyrSM4uI",
+     "url": "https://www.youtube.com/watch?v=UIfoyrSM4uI",
+     "title": "Muse is insane! 😱 How to Automate Facebook, Instagram & YouTube Using Muse AI",
+     "channel": "ZONETEK DHEER",
+     "views": 15684,
+     "age_hours": 48,
+     "relevance": 0.5,
+     "velocity": 327
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:RpRcVdIXAxY",
+     "url": "https://www.youtube.com/watch?v=RpRcVdIXAxY",
+     "title": "How to Use Muse from Meta App 😍 Facebook Muse 🤑 Instagram Muse 🥰 Muse App Your Personal AI Agent",
+     "channel": "Tech Shubh",
+     "views": 6231,
+     "age_hours": 72,
+     "relevance": 0.56,
+     "velocity": 87
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:afWyfh1B86s",
+     "url": "https://www.youtube.com/shorts/afWyfh1B86s",
+     "title": "Create AI Video Ads From One Photo with Meta Muse 2",
+     "channel": "",
+     "views": 1100,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:K3kaQX5sdXc",
+     "url": "https://www.youtube.com/shorts/K3kaQX5sdXc",
+     "title": "Meta Muse AI is reading your chats for ads",
+     "channel": "",
+     "views": 225,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:--SpyREw8lQ",
+     "url": "https://www.youtube.com/shorts/--SpyREw8lQ",
+     "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
+     "channel": "",
+     "views": 100,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-20T20:25:38.768Z"
   },
   {
    "first_seen": "2026-12-20T09:10:25.680Z",
