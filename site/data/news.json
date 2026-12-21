@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:37:02.793Z",
+ "generated_at": "2026-12-21T02:15:07.911Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: anthropic opus next refuse",
+   "source": "youtube: Observed Active Damage From",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic opus next refuse",
+   "source": "tiktok: Observed Active Damage From",
+   "ok": true
+  },
+  {
+   "source": "youtube: lack observed active damage",
+   "ok": true
+  },
+  {
+   "source": "tiktok: lack observed active damage",
    "ok": true
   }
  ],
@@ -30,7 +38,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-20 18:04:54",
    "story_sources": 2,
-   "score_norm": 98,
+   "score_norm": 99,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -303,7 +311,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-20 13:38:00",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "hn",
@@ -496,6 +504,50 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-20T15:21:37.706Z"
+  },
+  {
+   "first_seen": "2026-12-21T02:15:07.911Z",
+   "id": "40503687",
+   "ids": [
+    "40503687",
+    "40510974"
+   ],
+   "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+   "url": "https://www.lesswrong.com/posts/n8fz4L8vsauQHy6zm/lack-of-observed-active-damage-from-ai-misalignment-is-not",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-20 13:51:02",
+   "story_sources": 2,
+   "score_norm": 75,
+   "related_news": [
+    {
+     "source_id": "x-thezvi-substack",
+     "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from Misalignment",
+     "url": "https://thezvi.substack.com/p/lack-of-observed-active-damage-from"
+    }
+   ],
+   "queries": [
+    "Observed Active Damage From",
+    "lack observed active damage"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:9ZT4iZHSuL0",
+     "url": "https://www.youtube.com/watch?v=9ZT4iZHSuL0",
+     "title": "Lack of Observed Active Damage From AI Misalignment Is Not Evidence of Lower Future Risk from…",
+     "channel": "AskwhoCasts AI",
+     "views": 57,
+     "age_hours": 12,
+     "relevance": 1,
+     "velocity": 5
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T02:15:15.473Z"
   },
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
