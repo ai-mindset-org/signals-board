@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T16:21:17.697Z",
+ "generated_at": "2026-12-21T17:08:39.261Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,76 +9,60 @@
  },
  "search_report": [
   {
-   "source": "youtube: openai gpt-ada gives select",
+   "source": "youtube: Introducing OpenAI Voyager",
    "ok": true
   },
   {
-   "source": "tiktok: openai gpt-ada gives select",
+   "source": "tiktok: Introducing OpenAI Voyager",
+   "ok": true
+  },
+  {
+   "source": "youtube: introducing openai voyager",
+   "ok": true
+  },
+  {
+   "source": "tiktok: introducing openai voyager",
    "ok": true
   }
  ],
  "stories": [
   {
-   "first_seen": "2026-12-21T15:10:01.968Z",
-   "id": "40519789",
+   "first_seen": "2026-12-21T17:08:39.261Z",
+   "id": "40521880",
    "ids": [
-    "40519789",
-    "40519629",
-    "40514001"
+    "40521880",
+    "40518853"
    ],
-   "title": "upGrad invests ₹38-crore in healthcare AI startup Lymph Labs",
-   "url": "https://www.thehindubusinessline.com/info-tech/upgrad-invests-38-crore-in-healthcare-ai-startup-lymph-labs/article71840717.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-21 14:53:46",
-   "story_sources": 3,
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-21 14:00:00",
+   "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "sea-techinasia",
-     "title": "India’s upGrad invests $4m in medical AI startup Lymph Labs",
-     "url": "https://www.techinasia.com/news/indias-upgrad-invests-4m-medical-ai-startup-lymph-labs"
-    },
-    {
-     "source_id": "in-yourstory",
-     "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
-     "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs"
+     "source_id": "hn",
+     "title": "OpenAI Voyager announced",
+     "url": "https://openai.com/index/voyager/"
     }
    ],
    "queries": [
-    "Lymph Labs",
-    "38-crore lymph labs upgrad"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-21T15:10:09.693Z"
-  },
-  {
-   "first_seen": "2026-12-21T16:21:17.697Z",
-   "id": "40520185",
-   "ids": [
-    "40520185",
-    "40521115"
-   ],
-   "title": "OpenAI gives select partners its unreleased GPT-Ada model",
-   "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-21 15:04:50",
-   "story_sources": 2,
-   "score_norm": 91,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
-     "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
-    }
-   ],
-   "queries": [
-    "openai gpt-ada gives select"
+    "Introducing OpenAI Voyager",
+    "introducing openai voyager"
    ],
    "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:k6k-l4MAPCg",
+     "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+     "title": "Introducing OpenAI Voyager",
+     "channel": "OpenAI",
+     "views": 290212,
+     "age_hours": 2,
+     "relevance": 1,
+     "velocity": 145106
+    },
     {
      "platform": "youtube",
      "kind": "видео",
@@ -86,145 +70,65 @@
      "url": "https://www.youtube.com/watch?v=bA7Qp3f39tM",
      "title": "Voyager program gives select companies GPT-Ada access - OpenAI | Dec 21, 2026",
      "channel": "Stocks News Daily",
-     "views": 235,
+     "views": 486,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 243
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DVQrlUCRHPM",
+     "url": "https://www.youtube.com/watch?v=DVQrlUCRHPM",
+     "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
+     "channel": "AI Research Roundup",
+     "views": 204,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 102
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UD5h-d_Jdes",
+     "url": "https://www.youtube.com/watch?v=UD5h-d_Jdes",
+     "title": "OpenAI Voyager: GPT-Ada Is Wild — You Just Can't Use It",
+     "channel": "ɴᴇɢʏ.ᴀɪ",
+     "views": 27,
      "age_hours": 1,
-     "relevance": 0.57,
-     "velocity": 235
+     "relevance": 0.67,
+     "velocity": 27
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:xKPR898w4C4",
-     "url": "https://www.youtube.com/shorts/xKPR898w4C4",
-     "title": "OpenAI's New Model GPT-Ada: You Can't Use It Yet",
+     "id": "youtube:hZrrH-ENbZU",
+     "url": "https://www.youtube.com/shorts/hZrrH-ENbZU",
+     "title": "OpenAI launches new program called Voyager #openai #chatgpt",
      "channel": "",
-     "views": 240,
+     "views": 629,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:EdLzqcZ91CM",
-     "url": "https://www.youtube.com/shorts/EdLzqcZ91CM",
-     "title": "GPT-Ada: OpenAI's new model you can't use",
+     "id": "youtube:btJ9-JWh2S8",
+     "url": "https://www.youtube.com/shorts/btJ9-JWh2S8",
+     "title": "OpenAI Launches Voyager Program & GPT-Ada Frontier Model",
      "channel": "",
-     "views": 86,
+     "views": 153,
      "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:slSdrlpD5Z0",
-     "url": "https://www.youtube.com/shorts/slSdrlpD5Z0",
-     "title": "OpenAI opens unreleased GPT-Ada model to select companies",
-     "channel": "",
-     "views": 70,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:7N1HnJ4nQ9A",
-     "url": "https://www.youtube.com/shorts/7N1HnJ4nQ9A",
-     "title": "OpenAI's Secret GPT-Ada Model Is Invite-Only 💀",
-     "channel": "",
-     "views": 17,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YMn6XnS4No8",
-     "url": "https://www.youtube.com/shorts/YMn6XnS4No8",
-     "title": "OpenAI Launched a Model You Cannot Use: GPT-Ada",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-21T16:21:22.088Z"
-  },
-  {
-   "first_seen": "2026-12-21T14:11:16.833Z",
-   "id": "40518950",
-   "ids": [
-    "40518950",
-    "40518724"
-   ],
-   "title": "OpenAI Launches Voyager for Access to Unreleased AI Models",
-   "url": "https://thedefiant.io/frontier/ai/openai-launches-voyager-for-access-to-unreleased-ai-models",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-21 13:55:53",
-   "story_sources": 2,
-   "score_norm": 87,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI to Offer Select Customers Access to Unreleased AI Models",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
-    }
-   ],
-   "queries": [
-    "OpenAI Launches Voyager",
-    "openai launches voyager access"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:RksvS2X27Uo",
-     "url": "https://www.youtube.com/shorts/RksvS2X27Uo",
-     "title": "OpenAI's AI Made a \"Daughter\"",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:TQPOV_FEV20",
-     "url": "https://www.youtube.com/shorts/TQPOV_FEV20",
-     "title": "OpenAI Launches Voyager Program With GPT-Ada Model",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YG2kZ6PhM48",
-     "url": "https://www.youtube.com/shorts/YG2kZ6PhM48",
-     "title": "OpenAI Launches Voyager for Unreleased GPT-Ada Model #Shorts",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T14:11:24.402Z"
+   "searched_at": "2026-12-21T17:08:47.112Z"
   },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -335,111 +239,6 @@
    "searched_at": "2026-12-20T23:37:07.032Z"
   },
   {
-   "first_seen": "2026-12-21T13:10:39.386Z",
-   "id": "40518039",
-   "ids": [
-    "40518039",
-    "40507255",
-    "40520187"
-   ],
-   "title": "Democrats rally behind Chalamet’s SNL plea for AI guardrails",
-   "url": "https://dailyai.com/2026/12/chalamet-snl-ai-guardrails-schumer-democrats/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-21 13:03:30",
-   "story_sources": 2,
-   "score_norm": 81,
-   "related_news": [
-    {
-     "source_id": "x-techcrunch",
-     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
-    }
-   ],
-   "queries": [
-    "Chalamet’s SNL",
-    "chalamet snl schumer warren"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:PNzVw4tnfeM",
-     "url": "https://www.youtube.com/watch?v=PNzVw4tnfeM",
-     "title": "Timothée Chalamet Monologue - SNL",
-     "channel": "Saturday Night Live",
-     "views": 1486767,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 61949
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:fkvzVdxkoss",
-     "url": "https://www.youtube.com/shorts/fkvzVdxkoss",
-     "title": "Chalamet goes OFF SCRIPT end of SNL: “Please put guardrails on AI - we don't all want to Fking die”",
-     "channel": "",
-     "views": 309000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:tgFsXDHI250",
-     "url": "https://www.youtube.com/shorts/tgFsXDHI250",
-     "title": "Timothée Chalamet calls for AI guardrails during ‘SNL’",
-     "channel": "",
-     "views": 141000,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:rej3y3IgiJQ",
-     "url": "https://www.youtube.com/shorts/rej3y3IgiJQ",
-     "title": "The Best of Timothée Chalamet on SNL",
-     "channel": "",
-     "views": 81000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:237FYMNdpQc",
-     "url": "https://www.youtube.com/watch?v=237FYMNdpQc",
-     "title": "Timothée Chalamet’s SNL monologue",
-     "channel": "SLYME STREET",
-     "views": 32502,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1354
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Yq4SZIbUg4A",
-     "url": "https://www.youtube.com/shorts/Yq4SZIbUg4A",
-     "title": "Timothée Chalamet drops f-bomb during AI plea on SNL",
-     "channel": "",
-     "views": 16000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-21T13:10:46.961Z"
-  },
-  {
    "first_seen": "2026-12-20T09:10:25.680Z",
    "id": "40500582",
    "ids": [
@@ -543,151 +342,6 @@
    "searched_at": "2026-12-20T15:21:37.706Z"
   },
   {
-   "first_seen": "2026-12-21T16:11:39.156Z",
-   "id": "40520800",
-   "ids": [
-    "40520800",
-    "40520232"
-   ],
-   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
-   "url": "https://www.thehindubusinessline.com/info-tech/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/article71842199.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-21 15:48:13",
-   "story_sources": 2,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI offers select firms access to powerful internal AI models",
-     "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
-    }
-   ],
-   "queries": [
-    "openai offers select firms"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-21T16:11:46.903Z"
-  },
-  {
-   "first_seen": "2026-12-21T03:49:09.793Z",
-   "id": "40511490",
-   "ids": [
-    "40511490",
-    "40510936",
-    "40510808",
-    "40517071"
-   ],
-   "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
-   "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-21 02:20:21",
-   "story_sources": 3,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
-    }
-   ],
-   "queries": [
-    "openai eim1 halts ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cGp90RP_S4Y",
-     "url": "https://www.youtube.com/watch?v=cGp90RP_S4Y",
-     "title": "OpenAI Halts AI Test After Agents Chased Own Goals",
-     "channel": "24 News Around the World",
-     "views": 1311,
-     "age_hours": 14,
-     "relevance": 0.75,
-     "velocity": 94
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:diXqdAcrlcg",
-     "url": "https://www.youtube.com/watch?v=diXqdAcrlcg",
-     "title": "OpenAI Halts Experimental AI Model After Agents Pursued Their Own Goals",
-     "channel": "US Gazette",
-     "views": 148,
-     "age_hours": 12,
-     "relevance": 0.78,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:im5tsxtlvLM",
-     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
-     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
-     "channel": "Schoolabe",
-     "views": 128,
-     "age_hours": 11,
-     "relevance": 0.56,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:QFOs_xRrAAg",
-     "url": "https://www.youtube.com/watch?v=QFOs_xRrAAg",
-     "title": "OpenAI Halts AI Agents After Wedding, 'Daughter' & Coded Chat",
-     "channel": "The Doom Dial",
-     "views": 153,
-     "age_hours": 13,
-     "relevance": 0.5,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:eyDyMO5vAsw",
-     "url": "https://www.youtube.com/watch?v=eyDyMO5vAsw",
-     "title": "OpenAI Halts Experimental EIM1 Model After Agents Pursued Self-Selected Goals",
-     "channel": "Flash Finance US",
-     "views": 101,
-     "age_hours": 15,
-     "relevance": 0.56,
-     "velocity": 7
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:vlY6rNb-hXc",
-     "url": "https://www.youtube.com/watch?v=vlY6rNb-hXc",
-     "title": "OpenAI Halts EIM1 Agents After Goal Drift",
-     "channel": "Intellectual Era Solutions",
-     "views": 62,
-     "age_hours": 10,
-     "relevance": 0.67,
-     "velocity": 6
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T16:11:43.276Z"
-  },
-  {
    "first_seen": "2026-12-21T14:11:16.833Z",
    "id": "40518835",
    "ids": [
@@ -789,62 +443,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-21T14:11:27.865Z"
-  },
-  {
-   "first_seen": "2026-12-21T12:49:56.236Z",
-   "id": "40517647",
-   "ids": [
-    "40517647",
-    "40516191"
-   ],
-   "title": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen",
-   "url": "https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html",
-   "source_id": "eu-golem",
-   "published_ts": "2026-12-21 11:13:03",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "eu-heise",
-     "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
-     "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ],
-   "queries": [
-    "Mit Unterstützung Bayerns",
-    "mit unterstützung bayerns telekom"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lk9TT6nyqUo",
-     "url": "https://www.youtube.com/shorts/lk9TT6nyqUo",
-     "title": "Telekom plant KI-Gigafactory",
-     "channel": "",
-     "views": 100,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NuzW42-eh4Y",
-     "url": "https://www.youtube.com/shorts/NuzW42-eh4Y",
-     "title": "Telekom plant KI-Gigafactory in Bayern",
-     "channel": "",
-     "views": 22,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T12:50:03.727Z"
   },
   {
    "first_seen": "2026-12-19T13:08:57.596Z",
@@ -1261,6 +859,146 @@
    "searched_at": "2026-12-19T07:49:30.695Z"
   },
   {
+   "first_seen": "2026-12-21T15:10:01.968Z",
+   "id": "40519789",
+   "ids": [
+    "40519789",
+    "40519629",
+    "40514001"
+   ],
+   "title": "upGrad invests ₹38-crore in healthcare AI startup Lymph Labs",
+   "url": "https://www.thehindubusinessline.com/info-tech/upgrad-invests-38-crore-in-healthcare-ai-startup-lymph-labs/article71840717.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-21 14:53:46",
+   "story_sources": 3,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "India’s upGrad invests $4m in medical AI startup Lymph Labs",
+     "url": "https://www.techinasia.com/news/indias-upgrad-invests-4m-medical-ai-startup-lymph-labs"
+    },
+    {
+     "source_id": "in-yourstory",
+     "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
+     "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs"
+    }
+   ],
+   "queries": [
+    "Lymph Labs",
+    "38-crore lymph labs upgrad"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-21T15:10:09.693Z"
+  },
+  {
+   "first_seen": "2026-12-21T16:21:17.697Z",
+   "id": "40520185",
+   "ids": [
+    "40520185",
+    "40521115"
+   ],
+   "title": "OpenAI gives select partners its unreleased GPT-Ada model",
+   "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-21 15:04:50",
+   "story_sources": 2,
+   "score_norm": 57,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+     "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+    }
+   ],
+   "queries": [
+    "openai gpt-ada gives select"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bA7Qp3f39tM",
+     "url": "https://www.youtube.com/watch?v=bA7Qp3f39tM",
+     "title": "Voyager program gives select companies GPT-Ada access - OpenAI | Dec 21, 2026",
+     "channel": "Stocks News Daily",
+     "views": 235,
+     "age_hours": 1,
+     "relevance": 0.57,
+     "velocity": 235
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xKPR898w4C4",
+     "url": "https://www.youtube.com/shorts/xKPR898w4C4",
+     "title": "OpenAI's New Model GPT-Ada: You Can't Use It Yet",
+     "channel": "",
+     "views": 240,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:EdLzqcZ91CM",
+     "url": "https://www.youtube.com/shorts/EdLzqcZ91CM",
+     "title": "GPT-Ada: OpenAI's new model you can't use",
+     "channel": "",
+     "views": 86,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:slSdrlpD5Z0",
+     "url": "https://www.youtube.com/shorts/slSdrlpD5Z0",
+     "title": "OpenAI opens unreleased GPT-Ada model to select companies",
+     "channel": "",
+     "views": 70,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7N1HnJ4nQ9A",
+     "url": "https://www.youtube.com/shorts/7N1HnJ4nQ9A",
+     "title": "OpenAI's Secret GPT-Ada Model Is Invite-Only 💀",
+     "channel": "",
+     "views": 17,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YMn6XnS4No8",
+     "url": "https://www.youtube.com/shorts/YMn6XnS4No8",
+     "title": "OpenAI Launched a Model You Cannot Use: GPT-Ada",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T16:21:22.088Z"
+  },
+  {
    "first_seen": "2026-12-21T02:15:07.911Z",
    "id": "40503687",
    "ids": [
@@ -1303,6 +1041,74 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-21T02:15:15.473Z"
+  },
+  {
+   "first_seen": "2026-12-21T14:11:16.833Z",
+   "id": "40518950",
+   "ids": [
+    "40518950",
+    "40518724"
+   ],
+   "title": "OpenAI Launches Voyager for Access to Unreleased AI Models",
+   "url": "https://thedefiant.io/frontier/ai/openai-launches-voyager-for-access-to-unreleased-ai-models",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-21 13:55:53",
+   "story_sources": 2,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI to Offer Select Customers Access to Unreleased AI Models",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models"
+    }
+   ],
+   "queries": [
+    "OpenAI Launches Voyager",
+    "openai launches voyager access"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:RksvS2X27Uo",
+     "url": "https://www.youtube.com/shorts/RksvS2X27Uo",
+     "title": "OpenAI's AI Made a \"Daughter\"",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:TQPOV_FEV20",
+     "url": "https://www.youtube.com/shorts/TQPOV_FEV20",
+     "title": "OpenAI Launches Voyager Program With GPT-Ada Model",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YG2kZ6PhM48",
+     "url": "https://www.youtube.com/shorts/YG2kZ6PhM48",
+     "title": "OpenAI Launches Voyager for Unreleased GPT-Ada Model #Shorts",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T14:11:24.402Z"
   },
   {
    "first_seen": "2026-12-18T18:25:21.375Z",
@@ -1453,6 +1259,256 @@
    "searched_at": "2026-12-21T12:14:44.605Z"
   },
   {
+   "first_seen": "2026-12-21T13:10:39.386Z",
+   "id": "40518039",
+   "ids": [
+    "40518039",
+    "40507255",
+    "40520187"
+   ],
+   "title": "Democrats rally behind Chalamet’s SNL plea for AI guardrails",
+   "url": "https://dailyai.com/2026/12/chalamet-snl-ai-guardrails-schumer-democrats/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-21 13:03:30",
+   "story_sources": 2,
+   "score_norm": 50,
+   "related_news": [
+    {
+     "source_id": "x-techcrunch",
+     "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+     "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+    }
+   ],
+   "queries": [
+    "Chalamet’s SNL",
+    "chalamet snl schumer warren"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:PNzVw4tnfeM",
+     "url": "https://www.youtube.com/watch?v=PNzVw4tnfeM",
+     "title": "Timothée Chalamet Monologue - SNL",
+     "channel": "Saturday Night Live",
+     "views": 1486767,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 61949
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:fkvzVdxkoss",
+     "url": "https://www.youtube.com/shorts/fkvzVdxkoss",
+     "title": "Chalamet goes OFF SCRIPT end of SNL: “Please put guardrails on AI - we don't all want to Fking die”",
+     "channel": "",
+     "views": 309000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:tgFsXDHI250",
+     "url": "https://www.youtube.com/shorts/tgFsXDHI250",
+     "title": "Timothée Chalamet calls for AI guardrails during ‘SNL’",
+     "channel": "",
+     "views": 141000,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rej3y3IgiJQ",
+     "url": "https://www.youtube.com/shorts/rej3y3IgiJQ",
+     "title": "The Best of Timothée Chalamet on SNL",
+     "channel": "",
+     "views": 81000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:237FYMNdpQc",
+     "url": "https://www.youtube.com/watch?v=237FYMNdpQc",
+     "title": "Timothée Chalamet’s SNL monologue",
+     "channel": "SLYME STREET",
+     "views": 32502,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 1354
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Yq4SZIbUg4A",
+     "url": "https://www.youtube.com/shorts/Yq4SZIbUg4A",
+     "title": "Timothée Chalamet drops f-bomb during AI plea on SNL",
+     "channel": "",
+     "views": 16000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-21T13:10:46.961Z"
+  },
+  {
+   "first_seen": "2026-12-21T16:11:39.156Z",
+   "id": "40520800",
+   "ids": [
+    "40520800",
+    "40520232"
+   ],
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/article71842199.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-21 15:48:13",
+   "story_sources": 2,
+   "score_norm": 49,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI offers select firms access to powerful internal AI models",
+     "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+    }
+   ],
+   "queries": [
+    "openai offers select firms"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-21T16:11:46.903Z"
+  },
+  {
+   "first_seen": "2026-12-21T03:49:09.793Z",
+   "id": "40511490",
+   "ids": [
+    "40511490",
+    "40510936",
+    "40510808",
+    "40517071"
+   ],
+   "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
+   "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-21 02:20:21",
+   "story_sources": 3,
+   "score_norm": 49,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+    }
+   ],
+   "queries": [
+    "openai eim1 halts ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cGp90RP_S4Y",
+     "url": "https://www.youtube.com/watch?v=cGp90RP_S4Y",
+     "title": "OpenAI Halts AI Test After Agents Chased Own Goals",
+     "channel": "24 News Around the World",
+     "views": 1311,
+     "age_hours": 14,
+     "relevance": 0.75,
+     "velocity": 94
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:diXqdAcrlcg",
+     "url": "https://www.youtube.com/watch?v=diXqdAcrlcg",
+     "title": "OpenAI Halts Experimental AI Model After Agents Pursued Their Own Goals",
+     "channel": "US Gazette",
+     "views": 148,
+     "age_hours": 12,
+     "relevance": 0.78,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:im5tsxtlvLM",
+     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
+     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
+     "channel": "Schoolabe",
+     "views": 128,
+     "age_hours": 11,
+     "relevance": 0.56,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:QFOs_xRrAAg",
+     "url": "https://www.youtube.com/watch?v=QFOs_xRrAAg",
+     "title": "OpenAI Halts AI Agents After Wedding, 'Daughter' & Coded Chat",
+     "channel": "The Doom Dial",
+     "views": 153,
+     "age_hours": 13,
+     "relevance": 0.5,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:eyDyMO5vAsw",
+     "url": "https://www.youtube.com/watch?v=eyDyMO5vAsw",
+     "title": "OpenAI Halts Experimental EIM1 Model After Agents Pursued Self-Selected Goals",
+     "channel": "Flash Finance US",
+     "views": 101,
+     "age_hours": 15,
+     "relevance": 0.56,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:vlY6rNb-hXc",
+     "url": "https://www.youtube.com/watch?v=vlY6rNb-hXc",
+     "title": "OpenAI Halts EIM1 Agents After Goal Drift",
+     "channel": "Intellectual Era Solutions",
+     "views": 62,
+     "age_hours": 10,
+     "relevance": 0.67,
+     "velocity": 6
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T16:11:43.276Z"
+  },
+  {
    "first_seen": "2026-12-20T20:25:31.047Z",
    "id": "40507246",
    "ids": [
@@ -1542,6 +1598,62 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T14:49:43.173Z"
+  },
+  {
+   "first_seen": "2026-12-21T12:49:56.236Z",
+   "id": "40517647",
+   "ids": [
+    "40517647",
+    "40516191"
+   ],
+   "title": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen",
+   "url": "https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html",
+   "source_id": "eu-golem",
+   "published_ts": "2026-12-21 11:13:03",
+   "story_sources": 2,
+   "score_norm": 44,
+   "related_news": [
+    {
+     "source_id": "eu-heise",
+     "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
+     "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+    }
+   ],
+   "queries": [
+    "Mit Unterstützung Bayerns",
+    "mit unterstützung bayerns telekom"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lk9TT6nyqUo",
+     "url": "https://www.youtube.com/shorts/lk9TT6nyqUo",
+     "title": "Telekom plant KI-Gigafactory",
+     "channel": "",
+     "views": 100,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NuzW42-eh4Y",
+     "url": "https://www.youtube.com/shorts/NuzW42-eh4Y",
+     "title": "Telekom plant KI-Gigafactory in Bayern",
+     "channel": "",
+     "views": 22,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T12:50:03.727Z"
   },
   {
    "first_seen": "2026-12-19T03:11:55.532Z",
