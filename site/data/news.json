@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T21:19:49.654Z",
+ "generated_at": "2026-12-21T22:09:27.180Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Lymph Labs",
+   "source": "youtube: OpenAI’s GPT-6.2 Cyber",
    "ok": true
   },
   {
-   "source": "tiktok: Lymph Labs",
+   "source": "tiktok: OpenAI’s GPT-6.2 Cyber",
    "ok": true
   },
   {
-   "source": "youtube: 38-crore lymph labs upgrad",
+   "source": "youtube: openai gpt-6.2 cyber can",
    "ok": true
   },
   {
-   "source": "tiktok: 38-crore lymph labs upgrad",
+   "source": "tiktok: openai gpt-6.2 cyber can",
    "ok": true
   }
  ],
@@ -252,7 +252,7 @@
    "source_id": "x-techcrunch",
    "published_ts": "2026-12-21 18:05:35",
    "story_sources": 3,
-   "score_norm": 81,
+   "score_norm": 80,
    "related_news": [
     {
      "source_id": "x-dailyai",
@@ -555,6 +555,56 @@
    "searched_at": "2026-12-21T14:11:27.865Z"
   },
   {
+   "first_seen": "2026-12-21T21:09:26.371Z",
+   "id": "40524426",
+   "ids": [
+    "40524426",
+    "40526354",
+    "40527271"
+   ],
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "source_id": "latent-space",
+   "published_ts": "2026-12-21 19:58:55",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "latent-space",
+     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+     "url": "https://latent.space/p/yc-ai/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Y Combinator Reinvented Itself for AI",
+     "url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
+    }
+   ],
+   "queries": [
+    "How Y Combinator Reinvented Itself",
+    "combinator reinvented itself jared"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7C769jhcIxM",
+     "url": "https://www.youtube.com/watch?v=7C769jhcIxM",
+     "title": "Latent Space in 3 minutes: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward D...",
+     "channel": "The Daily FM",
+     "views": 0,
+     "age_hours": 5,
+     "relevance": 0.88,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T21:09:33.823Z"
+  },
+  {
    "first_seen": "2026-12-19T13:08:57.596Z",
    "id": "40489267",
    "ids": [
@@ -760,6 +810,50 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T08:37:32.174Z"
+  },
+  {
+   "first_seen": "2026-12-21T22:09:27.180Z",
+   "id": "40527346",
+   "ids": [
+    "40527346",
+    "40526628"
+   ],
+   "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
+   "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-21 21:47:03",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+     "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/"
+    }
+   ],
+   "queries": [
+    "OpenAI’s GPT-6.2 Cyber",
+    "openai gpt-6.2 cyber can"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:FM6yqGKT1jY",
+     "url": "https://www.youtube.com/watch?v=FM6yqGKT1jY",
+     "title": "OpenAI 發表資安專化模型 GPT-6.2 Cyber—自動發現及修補零時差漏洞",
+     "channel": "AI Radio",
+     "views": 0,
+     "age_hours": 0.05,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T22:09:36.502Z"
   },
   {
    "first_seen": "2026-12-20T15:35:22.491Z",
@@ -1085,50 +1179,6 @@
    "searched_at": "2026-12-21T20:10:45.653Z"
   },
   {
-   "first_seen": "2026-12-21T21:09:26.371Z",
-   "id": "40524426",
-   "ids": [
-    "40524426",
-    "40526354"
-   ],
-   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-   "url": "https://latent.space/p/yc-ai/",
-   "source_id": "latent-space",
-   "published_ts": "2026-12-21 16:00:00",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Y Combinator Reinvented Itself for AI",
-     "url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
-    }
-   ],
-   "queries": [
-    "How Y Combinator Reinvented Itself",
-    "combinator reinvented itself jared"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7C769jhcIxM",
-     "url": "https://www.youtube.com/watch?v=7C769jhcIxM",
-     "title": "Latent Space in 3 minutes: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward D...",
-     "channel": "The Daily FM",
-     "views": 0,
-     "age_hours": 5,
-     "relevance": 0.88,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T21:09:33.823Z"
-  },
-  {
    "first_seen": "2026-12-21T02:15:07.911Z",
    "id": "40503687",
    "ids": [
@@ -1277,6 +1327,121 @@
    "searched_at": "2026-12-21T20:21:04.029Z"
   },
   {
+   "first_seen": "2026-12-21T03:49:09.793Z",
+   "id": "40511490",
+   "ids": [
+    "40511490",
+    "40510936",
+    "40510808",
+    "40517071"
+   ],
+   "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
+   "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-21 02:20:21",
+   "story_sources": 3,
+   "score_norm": 52,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+    }
+   ],
+   "queries": [
+    "openai eim1 halts ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cGp90RP_S4Y",
+     "url": "https://www.youtube.com/watch?v=cGp90RP_S4Y",
+     "title": "OpenAI Halts AI Test After Agents Chased Own Goals",
+     "channel": "24 News Around the World",
+     "views": 1311,
+     "age_hours": 14,
+     "relevance": 0.75,
+     "velocity": 94
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:diXqdAcrlcg",
+     "url": "https://www.youtube.com/watch?v=diXqdAcrlcg",
+     "title": "OpenAI Halts Experimental AI Model After Agents Pursued Their Own Goals",
+     "channel": "US Gazette",
+     "views": 148,
+     "age_hours": 12,
+     "relevance": 0.78,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:im5tsxtlvLM",
+     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
+     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
+     "channel": "Schoolabe",
+     "views": 128,
+     "age_hours": 11,
+     "relevance": 0.56,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:QFOs_xRrAAg",
+     "url": "https://www.youtube.com/watch?v=QFOs_xRrAAg",
+     "title": "OpenAI Halts AI Agents After Wedding, 'Daughter' & Coded Chat",
+     "channel": "The Doom Dial",
+     "views": 153,
+     "age_hours": 13,
+     "relevance": 0.5,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:eyDyMO5vAsw",
+     "url": "https://www.youtube.com/watch?v=eyDyMO5vAsw",
+     "title": "OpenAI Halts Experimental EIM1 Model After Agents Pursued Self-Selected Goals",
+     "channel": "Flash Finance US",
+     "views": 101,
+     "age_hours": 15,
+     "relevance": 0.56,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:vlY6rNb-hXc",
+     "url": "https://www.youtube.com/watch?v=vlY6rNb-hXc",
+     "title": "OpenAI Halts EIM1 Agents After Goal Drift",
+     "channel": "Intellectual Era Solutions",
+     "views": 62,
+     "age_hours": 10,
+     "relevance": 0.67,
+     "velocity": 6
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T16:11:43.276Z"
+  },
+  {
    "first_seen": "2026-12-18T18:25:21.375Z",
    "id": "40476288",
    "ids": [
@@ -1423,121 +1588,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-21T12:14:44.605Z"
-  },
-  {
-   "first_seen": "2026-12-21T03:49:09.793Z",
-   "id": "40511490",
-   "ids": [
-    "40511490",
-    "40510936",
-    "40510808",
-    "40517071"
-   ],
-   "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
-   "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-21 02:20:21",
-   "story_sources": 3,
-   "score_norm": 51,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
-    }
-   ],
-   "queries": [
-    "openai eim1 halts ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cGp90RP_S4Y",
-     "url": "https://www.youtube.com/watch?v=cGp90RP_S4Y",
-     "title": "OpenAI Halts AI Test After Agents Chased Own Goals",
-     "channel": "24 News Around the World",
-     "views": 1311,
-     "age_hours": 14,
-     "relevance": 0.75,
-     "velocity": 94
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:diXqdAcrlcg",
-     "url": "https://www.youtube.com/watch?v=diXqdAcrlcg",
-     "title": "OpenAI Halts Experimental AI Model After Agents Pursued Their Own Goals",
-     "channel": "US Gazette",
-     "views": 148,
-     "age_hours": 12,
-     "relevance": 0.78,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:im5tsxtlvLM",
-     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
-     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
-     "channel": "Schoolabe",
-     "views": 128,
-     "age_hours": 11,
-     "relevance": 0.56,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:QFOs_xRrAAg",
-     "url": "https://www.youtube.com/watch?v=QFOs_xRrAAg",
-     "title": "OpenAI Halts AI Agents After Wedding, 'Daughter' & Coded Chat",
-     "channel": "The Doom Dial",
-     "views": 153,
-     "age_hours": 13,
-     "relevance": 0.5,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:eyDyMO5vAsw",
-     "url": "https://www.youtube.com/watch?v=eyDyMO5vAsw",
-     "title": "OpenAI Halts Experimental EIM1 Model After Agents Pursued Self-Selected Goals",
-     "channel": "Flash Finance US",
-     "views": 101,
-     "age_hours": 15,
-     "relevance": 0.56,
-     "velocity": 7
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:vlY6rNb-hXc",
-     "url": "https://www.youtube.com/watch?v=vlY6rNb-hXc",
-     "title": "OpenAI Halts EIM1 Agents After Goal Drift",
-     "channel": "Intellectual Era Solutions",
-     "views": 62,
-     "age_hours": 10,
-     "relevance": 0.67,
-     "velocity": 6
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T16:11:43.276Z"
   },
   {
    "first_seen": "2026-12-21T13:10:39.386Z",
