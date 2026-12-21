@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T11:35:47.203Z",
+ "generated_at": "2026-12-21T12:14:36.879Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Microsoft CEO Satya Nadella",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Microsoft CEO Satya Nadella",
+   "ok": true
+  },
+  {
+   "source": "youtube: microsoft ceo satya nadella",
+   "ok": true
+  },
+  {
+   "source": "tiktok: microsoft ceo satya nadella",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-21T03:49:09.793Z",
@@ -15,15 +32,21 @@
    "ids": [
     "40511490",
     "40510936",
-    "40510808"
+    "40510808",
+    "40517071"
    ],
    "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
    "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-21 02:20:21",
-   "story_sources": 2,
-   "score_norm": 89,
+   "story_sources": 3,
+   "score_norm": 100,
    "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
+    },
     {
      "source_id": "hn",
      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
@@ -549,85 +572,6 @@
    "searched_at": "2026-12-19T11:35:24.470Z"
   },
   {
-   "first_seen": "2026-12-20T20:25:31.047Z",
-   "id": "40507246",
-   "ids": [
-    "40507246",
-    "40507880"
-   ],
-   "title": "Senate passes AI chip export curbs overnight, House votes Monday",
-   "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-20 18:04:54",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
-     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    }
-   ],
-   "queries": [
-    "senate house monday passes"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:HgRTy572JU0",
-     "url": "https://www.youtube.com/watch?v=HgRTy572JU0",
-     "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
-     "channel": "Bloomberg Podcasts",
-     "views": 19047,
-     "age_hours": 16,
-     "relevance": 0.63,
-     "velocity": 1190
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ryVATe2W36o",
-     "url": "https://www.youtube.com/watch?v=ryVATe2W36o",
-     "title": "US Senate Passes Chip Curbs as Nvidia Fallout Widens",
-     "channel": "Bloomberg Television",
-     "views": 1743,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 872
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zYKXHUodv3I",
-     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
-     "title": "US Senate Passes AI Chip Controls Aimed at China",
-     "channel": "Bloomberg Television",
-     "views": 586,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 293
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:plWjHKWv7Ro",
-     "url": "https://www.youtube.com/watch?v=plWjHKWv7Ro",
-     "title": "Senate Bill 3923 passes the Senate, House set to vote on it Monday",
-     "channel": "KVUE",
-     "views": 434,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 18
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-21T08:37:28.579Z"
-  },
-  {
    "first_seen": "2026-12-19T13:08:57.596Z",
    "id": "40489267",
    "ids": [
@@ -833,6 +777,110 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T08:37:32.174Z"
+  },
+  {
+   "first_seen": "2026-12-21T12:14:36.879Z",
+   "id": "40511357",
+   "ids": [
+    "40511357",
+    "40517072"
+   ],
+   "title": "Microsoft CEO Satya Nadella takes aim at AI labs' pricing for cyber defence",
+   "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839934.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-21 02:49:37",
+   "story_sources": 2,
+   "score_norm": 65,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defence",
+     "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defence/article71839980.ece"
+    }
+   ],
+   "queries": [
+    "Microsoft CEO Satya Nadella",
+    "microsoft ceo satya nadella"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:e7SZ3iU3DNA",
+     "url": "https://www.youtube.com/shorts/e7SZ3iU3DNA",
+     "title": "Microsoft's CEO Just Issued a Stark AI Cyber Warning",
+     "channel": "",
+     "views": 1100,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_hguszOueJc",
+     "url": "https://www.youtube.com/shorts/_hguszOueJc",
+     "title": "Satya Nadella says AI agents now reconcile Microsoft's books",
+     "channel": "",
+     "views": 476,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ApMW1B-0LDM",
+     "url": "https://www.youtube.com/shorts/ApMW1B-0LDM",
+     "title": "Satya Nadella: AI Attacks Now Take Minutes ⚠️",
+     "channel": "",
+     "views": 184,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YCeT-A2KvBY",
+     "url": "https://www.youtube.com/shorts/YCeT-A2KvBY",
+     "title": "Microsoft CEO Satya Nadella's Urgent AI Security Warning #shorts",
+     "channel": "",
+     "views": 40,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5bnCzAvhkeQ",
+     "url": "https://www.youtube.com/shorts/5bnCzAvhkeQ",
+     "title": "Satya Nadella Warns of a New AI Cybersecurity Threat",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Vp_D-Bz2vrg",
+     "url": "https://www.youtube.com/watch?v=Vp_D-Bz2vrg",
+     "title": "Nadella AI cyber defense: early access, compute-cost pricing",
+     "channel": "TechPulse Daily",
+     "views": 6,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T12:14:44.605Z"
   },
   {
    "first_seen": "2026-12-20T15:35:22.491Z",
@@ -1083,6 +1131,85 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-19T07:49:30.695Z"
+  },
+  {
+   "first_seen": "2026-12-20T20:25:31.047Z",
+   "id": "40507246",
+   "ids": [
+    "40507246",
+    "40507880"
+   ],
+   "title": "Senate passes AI chip export curbs overnight, House votes Monday",
+   "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-20 18:04:54",
+   "story_sources": 2,
+   "score_norm": 60,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
+     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+   ],
+   "queries": [
+    "senate house monday passes"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HgRTy572JU0",
+     "url": "https://www.youtube.com/watch?v=HgRTy572JU0",
+     "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
+     "channel": "Bloomberg Podcasts",
+     "views": 19047,
+     "age_hours": 16,
+     "relevance": 0.63,
+     "velocity": 1190
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ryVATe2W36o",
+     "url": "https://www.youtube.com/watch?v=ryVATe2W36o",
+     "title": "US Senate Passes Chip Curbs as Nvidia Fallout Widens",
+     "channel": "Bloomberg Television",
+     "views": 1743,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 872
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zYKXHUodv3I",
+     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
+     "title": "US Senate Passes AI Chip Controls Aimed at China",
+     "channel": "Bloomberg Television",
+     "views": 586,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 293
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:plWjHKWv7Ro",
+     "url": "https://www.youtube.com/watch?v=plWjHKWv7Ro",
+     "title": "Senate Bill 3923 passes the Senate, House set to vote on it Monday",
+     "channel": "KVUE",
+     "views": 434,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 18
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-21T08:37:28.579Z"
   },
   {
    "first_seen": "2026-12-21T02:15:07.911Z",
