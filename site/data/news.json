@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:49:19.775Z",
+ "generated_at": "2026-12-21T16:11:39.156Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai eim1 halts ai",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai eim1 halts ai",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai offers select firms",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai offers select firms",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-21T15:10:01.968Z",
@@ -431,6 +448,36 @@
    "searched_at": "2026-12-20T15:21:37.706Z"
   },
   {
+   "first_seen": "2026-12-21T16:11:39.156Z",
+   "id": "40520800",
+   "ids": [
+    "40520800",
+    "40520232"
+   ],
+   "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script",
+   "url": "https://www.thehindubusinessline.com/info-tech/openai-offers-select-firms-access-to-powerful-internal-ai-models-days-after-agents-go-off-script/article71842199.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-21 15:48:13",
+   "story_sources": 2,
+   "score_norm": 78,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI offers select firms access to powerful internal AI models",
+     "url": "https://www.reuters.com/business/retail-consumer/openai-offers-select-firms-access-powerful-internal-ai-models-days-after-agents-2026-12-21/"
+    }
+   ],
+   "queries": [
+    "openai offers select firms"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-21T16:11:46.903Z"
+  },
+  {
    "first_seen": "2026-12-21T03:49:09.793Z",
    "id": "40511490",
    "ids": [
@@ -473,34 +520,10 @@
      "url": "https://www.youtube.com/watch?v=cGp90RP_S4Y",
      "title": "OpenAI Halts AI Test After Agents Chased Own Goals",
      "channel": "24 News Around the World",
-     "views": 1151,
-     "age_hours": 8,
+     "views": 1311,
+     "age_hours": 14,
      "relevance": 0.75,
-     "velocity": 144
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:KlA89gdeRuY",
-     "url": "https://www.youtube.com/watch?v=KlA89gdeRuY",
-     "title": "OpenAI Halts AI After Agents Throw a Wedding",
-     "channel": "AI Daily Brief",
-     "views": 114,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 29
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:im5tsxtlvLM",
-     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
-     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
-     "channel": "Schoolabe",
-     "views": 110,
-     "age_hours": 5,
-     "relevance": 0.56,
-     "velocity": 22
+     "velocity": 94
     },
     {
      "platform": "youtube",
@@ -509,9 +532,33 @@
      "url": "https://www.youtube.com/watch?v=diXqdAcrlcg",
      "title": "OpenAI Halts Experimental AI Model After Agents Pursued Their Own Goals",
      "channel": "US Gazette",
-     "views": 74,
-     "age_hours": 6,
+     "views": 148,
+     "age_hours": 12,
      "relevance": 0.78,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:im5tsxtlvLM",
+     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
+     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
+     "channel": "Schoolabe",
+     "views": 128,
+     "age_hours": 11,
+     "relevance": 0.56,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:QFOs_xRrAAg",
+     "url": "https://www.youtube.com/watch?v=QFOs_xRrAAg",
+     "title": "OpenAI Halts AI Agents After Wedding, 'Daughter' & Coded Chat",
+     "channel": "The Doom Dial",
+     "views": 153,
+     "age_hours": 13,
+     "relevance": 0.5,
      "velocity": 12
     },
     {
@@ -521,10 +568,10 @@
      "url": "https://www.youtube.com/watch?v=eyDyMO5vAsw",
      "title": "OpenAI Halts Experimental EIM1 Model After Agents Pursued Self-Selected Goals",
      "channel": "Flash Finance US",
-     "views": 73,
-     "age_hours": 8,
+     "views": 101,
+     "age_hours": 15,
      "relevance": 0.56,
-     "velocity": 9
+     "velocity": 7
     },
     {
      "platform": "youtube",
@@ -533,17 +580,17 @@
      "url": "https://www.youtube.com/watch?v=vlY6rNb-hXc",
      "title": "OpenAI Halts EIM1 Agents After Goal Drift",
      "channel": "Intellectual Era Solutions",
-     "views": 16,
-     "age_hours": 3,
+     "views": 62,
+     "age_hours": 10,
      "relevance": 0.67,
-     "velocity": 5
+     "velocity": 6
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-21T09:49:34.061Z"
+   "searched_at": "2026-12-21T16:11:43.276Z"
   },
   {
    "first_seen": "2026-12-21T14:11:16.833Z",
@@ -647,115 +694,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-21T14:11:27.865Z"
-  },
-  {
-   "first_seen": "2026-12-18T17:09:05.540Z",
-   "id": "40474570",
-   "ids": [
-    "40474570",
-    "40473873",
-    "40484039"
-   ],
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-   "source_id": "techcrunch",
-   "published_ts": "2026-12-18 16:00:00",
-   "story_sources": 3,
-   "score_norm": 74,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "OpenAI adds live video, screen sharing to ChatGPT voice",
-     "url": "https://www.techinasia.com/news/openai-adds-live-video-screen-sharing-chatgpt-voice"
-    },
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "OpenAI Upgrades ChatGPT’s Live Video With GPT-Live-1.2",
-     "url": "https://thedefiant.io/frontier/ai/openai-upgrades-chatgpt-s-live-video-with-gpt-live-1-2"
-    }
-   ],
-   "queries": [
-    "openai chatgpt adds live"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:iNx2oJe-6uE",
-     "url": "https://www.youtube.com/watch?v=iNx2oJe-6uE",
-     "title": "OpenAI Launches GPT-Live-1.2 with Native Live Video in ChatGPT",
-     "channel": "Forever Desk",
-     "views": 184,
-     "age_hours": 18,
-     "relevance": 0.67,
-     "velocity": 10
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:xXbykfLKAhs",
-     "url": "https://www.youtube.com/shorts/xXbykfLKAhs",
-     "title": "OpenAI's GPT-Live-1.2: ChatGPT now watches live video while it talks",
-     "channel": "",
-     "views": 266,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dKHMQn2lC98",
-     "url": "https://www.youtube.com/shorts/dKHMQn2lC98",
-     "title": "OpenAI GPT-Live-1.2 Lets ChatGPT Listen, Speak and See Live Video",
-     "channel": "",
-     "views": 197,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:J8stA44xBx8",
-     "url": "https://www.youtube.com/shorts/J8stA44xBx8",
-     "title": "OpenAI launches GPT-Live-1.2 | Live video and 15 new voices",
-     "channel": "",
-     "views": 196,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zV50hkKgzQI",
-     "url": "https://www.youtube.com/shorts/zV50hkKgzQI",
-     "title": "OpenAI GPT-Live-1.2 Brings Live Video to ChatGPT Voice",
-     "channel": "",
-     "views": 128,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:QG8GMqbQxz8",
-     "url": "https://www.youtube.com/shorts/QG8GMqbQxz8",
-     "title": "OpenAI launches GPT-Live-1.2: live video, screen sharing, and 15 new voices #shorts",
-     "channel": "",
-     "views": 95,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-19T11:35:24.470Z"
   },
   {
    "first_seen": "2026-12-21T12:49:56.236Z",
@@ -1327,7 +1265,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-21 02:49:37",
    "story_sources": 2,
-   "score_norm": 50,
+   "score_norm": 51,
    "related_news": [
     {
      "source_id": "in-thehindu-tech",
