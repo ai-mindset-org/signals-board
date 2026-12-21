@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T09:49:29.973Z",
+ "generated_at": "2026-12-21T11:35:47.203Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: openai eim1 halts ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai eim1 halts ai",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-21T03:49:09.793Z",
@@ -31,7 +22,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-21 02:20:21",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 89,
    "related_news": [
     {
      "source_id": "hn",
@@ -449,85 +440,6 @@
    "searched_at": "2026-12-20T15:21:37.706Z"
   },
   {
-   "first_seen": "2026-12-20T20:25:31.047Z",
-   "id": "40507246",
-   "ids": [
-    "40507246",
-    "40507880"
-   ],
-   "title": "Senate passes AI chip export curbs overnight, House votes Monday",
-   "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-20 18:04:54",
-   "story_sources": 2,
-   "score_norm": 79,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
-     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
-    }
-   ],
-   "queries": [
-    "senate house monday passes"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:HgRTy572JU0",
-     "url": "https://www.youtube.com/watch?v=HgRTy572JU0",
-     "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
-     "channel": "Bloomberg Podcasts",
-     "views": 19047,
-     "age_hours": 16,
-     "relevance": 0.63,
-     "velocity": 1190
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ryVATe2W36o",
-     "url": "https://www.youtube.com/watch?v=ryVATe2W36o",
-     "title": "US Senate Passes Chip Curbs as Nvidia Fallout Widens",
-     "channel": "Bloomberg Television",
-     "views": 1743,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 872
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zYKXHUodv3I",
-     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
-     "title": "US Senate Passes AI Chip Controls Aimed at China",
-     "channel": "Bloomberg Television",
-     "views": 586,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 293
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:plWjHKWv7Ro",
-     "url": "https://www.youtube.com/watch?v=plWjHKWv7Ro",
-     "title": "Senate Bill 3923 passes the Senate, House set to vote on it Monday",
-     "channel": "KVUE",
-     "views": 434,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 18
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-21T08:37:28.579Z"
-  },
-  {
    "first_seen": "2026-12-18T17:09:05.540Z",
    "id": "40474570",
    "ids": [
@@ -635,6 +547,85 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-19T11:35:24.470Z"
+  },
+  {
+   "first_seen": "2026-12-20T20:25:31.047Z",
+   "id": "40507246",
+   "ids": [
+    "40507246",
+    "40507880"
+   ],
+   "title": "Senate passes AI chip export curbs overnight, House votes Monday",
+   "url": "https://dailyai.com/2026/12/senate-passes-ai-chip-export-controls-overwatch-house-monday/",
+   "source_id": "x-dailyai",
+   "published_ts": "2026-12-20 18:04:54",
+   "story_sources": 2,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
+     "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act"
+    }
+   ],
+   "queries": [
+    "senate house monday passes"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:HgRTy572JU0",
+     "url": "https://www.youtube.com/watch?v=HgRTy572JU0",
+     "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
+     "channel": "Bloomberg Podcasts",
+     "views": 19047,
+     "age_hours": 16,
+     "relevance": 0.63,
+     "velocity": 1190
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ryVATe2W36o",
+     "url": "https://www.youtube.com/watch?v=ryVATe2W36o",
+     "title": "US Senate Passes Chip Curbs as Nvidia Fallout Widens",
+     "channel": "Bloomberg Television",
+     "views": 1743,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 872
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zYKXHUodv3I",
+     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
+     "title": "US Senate Passes AI Chip Controls Aimed at China",
+     "channel": "Bloomberg Television",
+     "views": 586,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 293
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:plWjHKWv7Ro",
+     "url": "https://www.youtube.com/watch?v=plWjHKWv7Ro",
+     "title": "Senate Bill 3923 passes the Senate, House set to vote on it Monday",
+     "channel": "KVUE",
+     "views": 434,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 18
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-21T08:37:28.579Z"
   },
   {
    "first_seen": "2026-12-19T13:08:57.596Z",
@@ -1381,36 +1372,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-19T21:35:17.929Z"
-  },
-  {
-   "first_seen": "2026-12-19T09:09:43.279Z",
-   "id": "40486317",
-   "ids": [
-    "40486317",
-    "40478153"
-   ],
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "url": "https://openai.com/index/human-oversight-of-ai-research",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-18 11:30:00",
-   "story_sources": 2,
-   "score_norm": 38,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Staying in the loop: Measuring human oversight of agent-mediated Al research",
-     "url": "https://openai.com/index/human-oversight-of-ai-research/"
-    }
-   ],
-   "queries": [
-    "staying measuring loop human"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-19T09:09:49.655Z"
   }
  ]
 }
