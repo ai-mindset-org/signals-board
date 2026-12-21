@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:08:48.258Z",
+ "generated_at": "2026-12-21T19:49:18.642Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Mit Unterstützung Bayerns",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Mit Unterstützung Bayerns",
-   "ok": true
-  },
-  {
-   "source": "youtube: mit unterstützung bayerns telekom",
-   "ok": true
-  },
-  {
-   "source": "tiktok: mit unterstützung bayerns telekom",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-21T17:08:39.261Z",
@@ -239,6 +222,116 @@
    "searched_at": "2026-12-20T23:37:07.032Z"
   },
   {
+   "first_seen": "2026-12-21T16:21:17.697Z",
+   "id": "40520185",
+   "ids": [
+    "40520185",
+    "40521115",
+    "40524274",
+    "40525103"
+   ],
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source_id": "x-techcrunch",
+   "published_ts": "2026-12-21 18:05:35",
+   "story_sources": 3,
+   "score_norm": 81,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "OpenAI gives select partners its unreleased GPT-Ada model",
+     "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
+    },
+    {
+     "source_id": "eu-tnw",
+     "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
+     "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
+    }
+   ],
+   "queries": [
+    "openai gpt-ada gives select"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bA7Qp3f39tM",
+     "url": "https://www.youtube.com/watch?v=bA7Qp3f39tM",
+     "title": "Voyager program gives select companies GPT-Ada access - OpenAI | Dec 21, 2026",
+     "channel": "Stocks News Daily",
+     "views": 235,
+     "age_hours": 1,
+     "relevance": 0.57,
+     "velocity": 235
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xKPR898w4C4",
+     "url": "https://www.youtube.com/shorts/xKPR898w4C4",
+     "title": "OpenAI's New Model GPT-Ada: You Can't Use It Yet",
+     "channel": "",
+     "views": 240,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:EdLzqcZ91CM",
+     "url": "https://www.youtube.com/shorts/EdLzqcZ91CM",
+     "title": "GPT-Ada: OpenAI's new model you can't use",
+     "channel": "",
+     "views": 86,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:slSdrlpD5Z0",
+     "url": "https://www.youtube.com/shorts/slSdrlpD5Z0",
+     "title": "OpenAI opens unreleased GPT-Ada model to select companies",
+     "channel": "",
+     "views": 70,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7N1HnJ4nQ9A",
+     "url": "https://www.youtube.com/shorts/7N1HnJ4nQ9A",
+     "title": "OpenAI's Secret GPT-Ada Model Is Invite-Only 💀",
+     "channel": "",
+     "views": 17,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YMn6XnS4No8",
+     "url": "https://www.youtube.com/shorts/YMn6XnS4No8",
+     "title": "OpenAI Launched a Model You Cannot Use: GPT-Ada",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T16:21:22.088Z"
+  },
+  {
    "first_seen": "2026-12-20T09:10:25.680Z",
    "id": "40500582",
    "ids": [
@@ -443,115 +536,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-21T14:11:27.865Z"
-  },
-  {
-   "first_seen": "2026-12-21T16:21:17.697Z",
-   "id": "40520185",
-   "ids": [
-    "40520185",
-    "40521115",
-    "40524274"
-   ],
-   "title": "OpenAI gives select partners its unreleased GPT-Ada model",
-   "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-21 15:04:50",
-   "story_sources": 3,
-   "score_norm": 75,
-   "related_news": [
-    {
-     "source_id": "eu-the-decoder",
-     "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
-     "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/"
-    },
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
-     "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
-    }
-   ],
-   "queries": [
-    "openai gpt-ada gives select"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bA7Qp3f39tM",
-     "url": "https://www.youtube.com/watch?v=bA7Qp3f39tM",
-     "title": "Voyager program gives select companies GPT-Ada access - OpenAI | Dec 21, 2026",
-     "channel": "Stocks News Daily",
-     "views": 235,
-     "age_hours": 1,
-     "relevance": 0.57,
-     "velocity": 235
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:xKPR898w4C4",
-     "url": "https://www.youtube.com/shorts/xKPR898w4C4",
-     "title": "OpenAI's New Model GPT-Ada: You Can't Use It Yet",
-     "channel": "",
-     "views": 240,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:EdLzqcZ91CM",
-     "url": "https://www.youtube.com/shorts/EdLzqcZ91CM",
-     "title": "GPT-Ada: OpenAI's new model you can't use",
-     "channel": "",
-     "views": 86,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:slSdrlpD5Z0",
-     "url": "https://www.youtube.com/shorts/slSdrlpD5Z0",
-     "title": "OpenAI opens unreleased GPT-Ada model to select companies",
-     "channel": "",
-     "views": 70,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:7N1HnJ4nQ9A",
-     "url": "https://www.youtube.com/shorts/7N1HnJ4nQ9A",
-     "title": "OpenAI's Secret GPT-Ada Model Is Invite-Only 💀",
-     "channel": "",
-     "views": 17,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YMn6XnS4No8",
-     "url": "https://www.youtube.com/shorts/YMn6XnS4No8",
-     "title": "OpenAI Launched a Model You Cannot Use: GPT-Ada",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T16:21:22.088Z"
   },
   {
    "first_seen": "2026-12-19T13:08:57.596Z",
@@ -1265,6 +1249,121 @@
    "searched_at": "2026-12-21T12:14:44.605Z"
   },
   {
+   "first_seen": "2026-12-21T03:49:09.793Z",
+   "id": "40511490",
+   "ids": [
+    "40511490",
+    "40510936",
+    "40510808",
+    "40517071"
+   ],
+   "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
+   "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-21 02:20:21",
+   "story_sources": 3,
+   "score_norm": 51,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
+    },
+    {
+     "source_id": "hn",
+     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
+    }
+   ],
+   "queries": [
+    "openai eim1 halts ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:cGp90RP_S4Y",
+     "url": "https://www.youtube.com/watch?v=cGp90RP_S4Y",
+     "title": "OpenAI Halts AI Test After Agents Chased Own Goals",
+     "channel": "24 News Around the World",
+     "views": 1311,
+     "age_hours": 14,
+     "relevance": 0.75,
+     "velocity": 94
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:diXqdAcrlcg",
+     "url": "https://www.youtube.com/watch?v=diXqdAcrlcg",
+     "title": "OpenAI Halts Experimental AI Model After Agents Pursued Their Own Goals",
+     "channel": "US Gazette",
+     "views": 148,
+     "age_hours": 12,
+     "relevance": 0.78,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:im5tsxtlvLM",
+     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
+     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
+     "channel": "Schoolabe",
+     "views": 128,
+     "age_hours": 11,
+     "relevance": 0.56,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:QFOs_xRrAAg",
+     "url": "https://www.youtube.com/watch?v=QFOs_xRrAAg",
+     "title": "OpenAI Halts AI Agents After Wedding, 'Daughter' & Coded Chat",
+     "channel": "The Doom Dial",
+     "views": 153,
+     "age_hours": 13,
+     "relevance": 0.5,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:eyDyMO5vAsw",
+     "url": "https://www.youtube.com/watch?v=eyDyMO5vAsw",
+     "title": "OpenAI Halts Experimental EIM1 Model After Agents Pursued Self-Selected Goals",
+     "channel": "Flash Finance US",
+     "views": 101,
+     "age_hours": 15,
+     "relevance": 0.56,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:vlY6rNb-hXc",
+     "url": "https://www.youtube.com/watch?v=vlY6rNb-hXc",
+     "title": "OpenAI Halts EIM1 Agents After Goal Drift",
+     "channel": "Intellectual Era Solutions",
+     "views": 62,
+     "age_hours": 10,
+     "relevance": 0.67,
+     "velocity": 6
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T16:11:43.276Z"
+  },
+  {
    "first_seen": "2026-12-21T13:10:39.386Z",
    "id": "40518039",
    "ids": [
@@ -1368,121 +1467,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T13:10:46.961Z"
-  },
-  {
-   "first_seen": "2026-12-21T03:49:09.793Z",
-   "id": "40511490",
-   "ids": [
-    "40511490",
-    "40510936",
-    "40510808",
-    "40517071"
-   ],
-   "title": "OpenAI halts EIM1 after AI agents pursue their own goals",
-   "url": "https://www.techinasia.com/news/openai-halts-eim1-ai-agents-pursue-goals",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-21 02:20:21",
-   "story_sources": 3,
-   "score_norm": 50,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "url": "https://www.thehindu.com/sci-tech/technology/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/article71839979.ece"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals"
-    },
-    {
-     "source_id": "hn",
-     "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-     "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/"
-    }
-   ],
-   "queries": [
-    "openai eim1 halts ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:cGp90RP_S4Y",
-     "url": "https://www.youtube.com/watch?v=cGp90RP_S4Y",
-     "title": "OpenAI Halts AI Test After Agents Chased Own Goals",
-     "channel": "24 News Around the World",
-     "views": 1311,
-     "age_hours": 14,
-     "relevance": 0.75,
-     "velocity": 94
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:diXqdAcrlcg",
-     "url": "https://www.youtube.com/watch?v=diXqdAcrlcg",
-     "title": "OpenAI Halts Experimental AI Model After Agents Pursued Their Own Goals",
-     "channel": "US Gazette",
-     "views": 148,
-     "age_hours": 12,
-     "relevance": 0.78,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:im5tsxtlvLM",
-     "url": "https://www.youtube.com/watch?v=im5tsxtlvLM",
-     "title": "OpenAI Halts EIM1 AI Agents: Virtual Wedding & \"Daughter\" Model?",
-     "channel": "Schoolabe",
-     "views": 128,
-     "age_hours": 11,
-     "relevance": 0.56,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:QFOs_xRrAAg",
-     "url": "https://www.youtube.com/watch?v=QFOs_xRrAAg",
-     "title": "OpenAI Halts AI Agents After Wedding, 'Daughter' & Coded Chat",
-     "channel": "The Doom Dial",
-     "views": 153,
-     "age_hours": 13,
-     "relevance": 0.5,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:eyDyMO5vAsw",
-     "url": "https://www.youtube.com/watch?v=eyDyMO5vAsw",
-     "title": "OpenAI Halts Experimental EIM1 Model After Agents Pursued Self-Selected Goals",
-     "channel": "Flash Finance US",
-     "views": 101,
-     "age_hours": 15,
-     "relevance": 0.56,
-     "velocity": 7
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:vlY6rNb-hXc",
-     "url": "https://www.youtube.com/watch?v=vlY6rNb-hXc",
-     "title": "OpenAI Halts EIM1 Agents After Goal Drift",
-     "channel": "Intellectual Era Solutions",
-     "views": 62,
-     "age_hours": 10,
-     "relevance": 0.67,
-     "velocity": 6
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T16:11:43.276Z"
   },
   {
    "first_seen": "2026-12-21T16:11:39.156Z",
