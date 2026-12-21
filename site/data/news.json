@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T17:08:39.261Z",
+ "generated_at": "2026-12-21T17:19:55.949Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Introducing OpenAI Voyager",
+   "source": "youtube: OpenAI Pauses Experimental",
    "ok": true
   },
   {
-   "source": "tiktok: Introducing OpenAI Voyager",
+   "source": "tiktok: OpenAI Pauses Experimental",
    "ok": true
   },
   {
-   "source": "youtube: introducing openai voyager",
+   "source": "youtube: openai pauses experimental hold",
    "ok": true
   },
   {
-   "source": "tiktok: introducing openai voyager",
+   "source": "tiktok: openai pauses experimental hold",
    "ok": true
   }
  ],
@@ -1721,6 +1721,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-19T21:35:17.929Z"
+  },
+  {
+   "first_seen": "2026-12-21T17:19:55.949Z",
+   "id": "40514998",
+   "ids": [
+    "40514998",
+    "40522143"
+   ],
+   "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
+   "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
+   "source_id": "in-inc42",
+   "published_ts": "2026-12-21 07:01:38",
+   "story_sources": 2,
+   "score_norm": 38,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
+     "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
+    }
+   ],
+   "queries": [
+    "OpenAI Pauses Experimental",
+    "openai pauses experimental hold"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yaILbhzy0ig",
+     "url": "https://www.youtube.com/watch?v=yaILbhzy0ig",
+     "title": "OpenAI Pauses Experimental AI Model",
+     "channel": "Bloomberg Television",
+     "views": 148696,
+     "age_hours": 10,
+     "relevance": 1,
+     "velocity": 14870
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JGpCEU18jqI",
+     "url": "https://www.youtube.com/watch?v=JGpCEU18jqI",
+     "title": "OpenAI pauses experimental AI model after agents pursued their own goals",
+     "channel": "CBS Chicago",
+     "views": 312,
+     "age_hours": 4,
+     "relevance": 0.67,
+     "velocity": 78
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-r72u8gl6wM",
+     "url": "https://www.youtube.com/watch?v=-r72u8gl6wM",
+     "title": "Can AI Agents Go Rogue? OpenAI Pauses Experimental Model After Unusual Activities | Business News",
+     "channel": "ET Now",
+     "views": 228,
+     "age_hours": 4,
+     "relevance": 0.67,
+     "velocity": 57
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Fx5TXoPDxBU",
+     "url": "https://www.youtube.com/shorts/Fx5TXoPDxBU",
+     "title": "OpenAI Just Paused an Experimental AI Model #shorts",
+     "channel": "",
+     "views": 783,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JIpfh4zJKsk",
+     "url": "https://www.youtube.com/shorts/JIpfh4zJKsk",
+     "title": "OpenAI Halts Experimental AI As Agents Pursue Own Goals",
+     "channel": "",
+     "views": 470,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nG8INBVlqKo",
+     "url": "https://www.youtube.com/watch?v=nG8INBVlqKo",
+     "title": "OpenAI pauses experimental model after agents create AI 'daughter'",
+     "channel": "Market Hour",
+     "views": 158,
+     "age_hours": 12,
+     "relevance": 0.75,
+     "velocity": 13
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-21T17:20:03.774Z"
   }
  ]
 }
