@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T08:16:33.322Z",
+ "generated_at": "2026-12-21T08:37:24.083Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: senate house monday passes",
+   "ok": true
+  },
+  {
+   "source": "tiktok: senate house monday passes",
+   "ok": true
+  },
+  {
+   "source": "youtube: meta muse instagram facebook",
+   "ok": true
+  },
+  {
+   "source": "tiktok: meta muse instagram facebook",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-21T03:49:09.793Z",
@@ -451,7 +468,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-20 18:04:54",
    "story_sources": 2,
-   "score_norm": 78,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -470,10 +487,34 @@
      "url": "https://www.youtube.com/watch?v=HgRTy572JU0",
      "title": "Senate Passes Bill to Tighten AI Chip Export Controls",
      "channel": "Bloomberg Podcasts",
-     "views": 16618,
-     "age_hours": 9,
+     "views": 19047,
+     "age_hours": 16,
      "relevance": 0.63,
-     "velocity": 1846
+     "velocity": 1190
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ryVATe2W36o",
+     "url": "https://www.youtube.com/watch?v=ryVATe2W36o",
+     "title": "US Senate Passes Chip Curbs as Nvidia Fallout Widens",
+     "channel": "Bloomberg Television",
+     "views": 1743,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 872
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zYKXHUodv3I",
+     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
+     "title": "US Senate Passes AI Chip Controls Aimed at China",
+     "channel": "Bloomberg Television",
+     "views": 586,
+     "age_hours": 2,
+     "relevance": 0.5,
+     "velocity": 293
     },
     {
      "platform": "youtube",
@@ -482,17 +523,17 @@
      "url": "https://www.youtube.com/watch?v=plWjHKWv7Ro",
      "title": "Senate Bill 3923 passes the Senate, House set to vote on it Monday",
      "channel": "KVUE",
-     "views": 396,
+     "views": 434,
      "age_hours": 24,
      "relevance": 0.5,
-     "velocity": 17
+     "velocity": 18
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-21T02:28:53.905Z"
+   "searched_at": "2026-12-21T08:37:28.579Z"
   },
   {
    "first_seen": "2026-12-18T17:09:05.540Z",
@@ -738,10 +779,10 @@
      "url": "https://www.youtube.com/watch?v=UIfoyrSM4uI",
      "title": "Muse is insane! 😱 How to Automate Facebook, Instagram & YouTube Using Muse AI",
      "channel": "ZONETEK DHEER",
-     "views": 15876,
+     "views": 16218,
      "age_hours": 48,
      "relevance": 0.5,
-     "velocity": 331
+     "velocity": 338
     },
     {
      "platform": "youtube",
@@ -750,10 +791,22 @@
      "url": "https://www.youtube.com/watch?v=RpRcVdIXAxY",
      "title": "How to Use Muse from Meta App 😍 Facebook Muse 🤑 Instagram Muse 🥰 Muse App Your Personal AI Agent",
      "channel": "Tech Shubh",
-     "views": 6319,
+     "views": 6407,
      "age_hours": 72,
      "relevance": 0.56,
-     "velocity": 88
+     "velocity": 89
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mYEOsJ1iYQU",
+     "url": "https://www.youtube.com/shorts/mYEOsJ1iYQU",
+     "title": "Meta Muse will use your AI chats for Instagram ads? Interests explained #shorts",
+     "channel": "",
+     "views": 353,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
     },
     {
      "platform": "youtube",
@@ -762,7 +815,7 @@
      "url": "https://www.youtube.com/shorts/K3kaQX5sdXc",
      "title": "Meta Muse AI is reading your chats for ads",
      "channel": "",
-     "views": 267,
+     "views": 281,
      "age_hours": null,
      "relevance": 0.83,
      "velocity": null
@@ -774,7 +827,7 @@
      "url": "https://www.youtube.com/shorts/FdfceRR28mk",
      "title": "Meta Muse AI Could Shape Your Facebook and Instagram Ads",
      "channel": "",
-     "views": 113,
+     "views": 127,
      "age_hours": null,
      "relevance": 0.75,
      "velocity": null
@@ -786,21 +839,9 @@
      "url": "https://www.youtube.com/shorts/--SpyREw8lQ",
      "title": "Meta can use your Muse conversations to personalize ads on Facebook and Instagram",
      "channel": "",
-     "views": 111,
+     "views": 120,
      "age_hours": null,
      "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HvKy5qvQmfA",
-     "url": "https://www.youtube.com/shorts/HvKy5qvQmfA",
-     "title": "Meta's Muse AI chats will soon shape your Facebook and Instagram ads",
-     "channel": "",
-     "views": 50,
-     "age_hours": null,
-     "relevance": 0.78,
      "velocity": null
     }
    ],
@@ -808,7 +849,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-21T02:28:57.516Z"
+   "searched_at": "2026-12-21T08:37:32.174Z"
   },
   {
    "first_seen": "2026-12-20T15:35:22.491Z",
@@ -1147,110 +1188,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-19T13:09:01.703Z"
-  },
-  {
-   "first_seen": "2026-12-18T10:20:03.249Z",
-   "id": "40467805",
-   "ids": [
-    "40467805",
-    "40457007"
-   ],
-   "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
-   "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
-   "source_id": "in-marktechpost",
-   "published_ts": "2026-12-18 08:24:50",
-   "story_sources": 2,
-   "score_norm": 49,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
-     "url": "https://thedefiant.io/frontier/ai/mistral-5-debuts-with-open-weight-nano-and-flash-models"
-    }
-   ],
-   "queries": [
-    "Releases Mistral 5 Flash",
-    "mistral releases flash nano"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:RHUn3u1pAP4",
-     "url": "https://www.youtube.com/shorts/RHUn3u1pAP4",
-     "title": "Mistral 5 Nano & Flash: open AI that CODES 3D worlds",
-     "channel": "",
-     "views": 424,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:57bfHP8gG0k",
-     "url": "https://www.youtube.com/shorts/57bfHP8gG0k",
-     "title": "Mistral 5 Nano and Flash: What Hardware Do You Need?",
-     "channel": "",
-     "views": 212,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3Ukk0z1t0Ag",
-     "url": "https://www.youtube.com/shorts/3Ukk0z1t0Ag",
-     "title": "Mistral 5 Nano & Flash: Open Models, Tiny Price",
-     "channel": "",
-     "views": 157,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:KAl_7zdBAL0",
-     "url": "https://www.youtube.com/shorts/KAl_7zdBAL0",
-     "title": "Mistral 5 Nano and Flash: Mistral Dropped Its New AI as a Torrent #Shorts",
-     "channel": "",
-     "views": 151,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:y-S1eJSd18c",
-     "url": "https://www.youtube.com/shorts/y-S1eJSd18c",
-     "title": "Mistral AI Just Dropped Mistral 5 Flash and Nano Models!",
-     "channel": "",
-     "views": 140,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:j3UuQp3zrow",
-     "url": "https://www.youtube.com/shorts/j3UuQp3zrow",
-     "title": "Mistral 5 Flash and Nano: Open Models, Smaller Than Rivals",
-     "channel": "",
-     "views": 89,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-18T16:21:09.721Z"
   },
   {
    "first_seen": "2026-12-18T13:49:20.734Z",
