@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:49:31.136Z",
+ "generated_at": "2026-12-22T22:20:10.105Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: google admits ai search",
+   "source": "youtube: intel china nvidia reuters",
    "ok": true
   },
   {
-   "source": "tiktok: google admits ai search",
-   "ok": true
-  },
-  {
-   "source": "youtube: sap french pigment 3bn",
-   "ok": true
-  },
-  {
-   "source": "tiktok: sap french pigment 3bn",
+   "source": "tiktok: intel china nvidia reuters",
    "ok": true
   }
  ],
@@ -132,27 +124,87 @@
     }
    ],
    "queries": [
-    "reuters intel nvidia chinese"
+    "intel china nvidia reuters"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:ShfbTRvZOt8",
-     "url": "https://www.youtube.com/watch?v=ShfbTRvZOt8",
-     "title": "INTEL SCORES UP TO $22 BILLION IN CHINA AI CHIP COMMITMENTS AS NVIDIA FALTERS #Shorts",
-     "channel": "Velocity News",
-     "views": 1,
-     "age_hours": 3,
+     "id": "youtube:1nW8-T-6HfQ",
+     "url": "https://www.youtube.com/watch?v=1nW8-T-6HfQ",
+     "title": "Intel wins China AI chip commitments as Nvidia struggles | Reuters World News",
+     "channel": "Reuters",
+     "views": 21716,
+     "age_hours": 10,
+     "relevance": 0.8,
+     "velocity": 2172
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bFne__2Remc",
+     "url": "https://www.youtube.com/watch?v=bFne__2Remc",
+     "title": "WATCH: Intel Lands Major China AI Chip Deals as Nvidia Faces Setback | RD15",
+     "channel": "DWS News",
+     "views": 121,
+     "age_hours": 8,
      "relevance": 0.5,
-     "velocity": 0
+     "velocity": 15
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0YZovsyqtp4",
+     "url": "https://www.youtube.com/watch?v=0YZovsyqtp4",
+     "title": "BREAKING NEWS | Intel gains ground on Nvidia in China: up to $20 billion AI chip deal",
+     "channel": "Intereconomía News",
+     "views": 170,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rfTVzMc6thE",
+     "url": "https://www.youtube.com/watch?v=rfTVzMc6thE",
+     "title": "Intel Gets $22B China AI Chip Bids as Nvidia Stalls #Shorts",
+     "channel": "Dig Deep Tech",
+     "views": 6,
+     "age_hours": 3,
+     "relevance": 0.6,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OrhKtYmX7kk",
+     "url": "https://www.youtube.com/watch?v=OrhKtYmX7kk",
+     "title": "China's tech giants commit up to $22B to Intel AI chips, Reuters reports",
+     "channel": "AI Daily News",
+     "views": 7,
+     "age_hours": 8,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:aXnVfv6uO1c",
+     "url": "https://www.youtube.com/watch?v=aXnVfv6uO1c",
+     "title": "$20B+ of Intel AI chips could go to China as Nvidia stalls #Shorts",
+     "channel": "Chip Signal Daily",
+     "views": 3,
+     "age_hours": 4,
+     "relevance": 0.5,
+     "velocity": 1
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-22T16:11:23.003Z"
+   "searched_at": "2026-12-22T22:20:14.484Z"
   },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -650,7 +702,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-22 07:46:36",
    "story_sources": 3,
-   "score_norm": 65,
+   "score_norm": 66,
    "related_news": [
     {
      "source_id": "sea-techinasia",
