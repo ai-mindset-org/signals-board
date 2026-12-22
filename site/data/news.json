@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:23:50.059Z",
+ "generated_at": "2026-12-22T04:35:55.076Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: openai offers select firms",
+   "source": "youtube: openai gpt-ada wants partners",
    "ok": true
   },
   {
-   "source": "tiktok: openai offers select firms",
+   "source": "tiktok: openai gpt-ada wants partners",
    "ok": true
   }
  ],
@@ -366,12 +366,24 @@
    "videos": [
     {
      "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Mm3wjlbpQ3k",
+     "url": "https://www.youtube.com/watch?v=Mm3wjlbpQ3k",
+     "title": "OpenAI's Secret Model Just Split AI Into Two Tiers (GPT-Ada)",
+     "channel": "Reko Raw",
+     "views": 58,
+     "age_hours": 7,
+     "relevance": 0.5,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
      "kind": "shorts",
      "id": "youtube:slSdrlpD5Z0",
      "url": "https://www.youtube.com/shorts/slSdrlpD5Z0",
      "title": "OpenAI opens unreleased GPT-Ada model to select companies",
      "channel": "",
-     "views": 177,
+     "views": 225,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -383,9 +395,21 @@
      "url": "https://www.youtube.com/shorts/ZDg3Pxb6llg",
      "title": "OpenAI announces GPT-Ada, its first model for Voyager partners",
      "channel": "",
-     "views": 166,
+     "views": 222,
      "age_hours": null,
      "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:uBX5QYFw3-A",
+     "url": "https://www.youtube.com/shorts/uBX5QYFw3-A",
+     "title": "OpenAI Gives Select Partners Early Access to GPT-Ada AI Model",
+     "channel": "",
+     "views": 196,
+     "age_hours": null,
+     "relevance": 0.63,
      "velocity": null
     },
     {
@@ -395,34 +419,10 @@
      "url": "https://www.youtube.com/shorts/G6lAOdlowvE",
      "title": "OpenAI GPT-Ada goes to partners only. Our take: right call #openai #gptada #ai",
      "channel": "",
-     "views": 63,
+     "views": 69,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:GLc1D2tleUY",
-     "url": "https://www.youtube.com/shorts/GLc1D2tleUY",
-     "title": "OpenAI Launches Invite-Only Voyager Program With Unreleased GPT-Ada AI Model #Shorts",
-     "channel": "",
-     "views": 57,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Mm3wjlbpQ3k",
-     "url": "https://www.youtube.com/watch?v=Mm3wjlbpQ3k",
-     "title": "OpenAI's Secret Model Just Split AI Into Two Tiers (GPT-Ada)",
-     "channel": "Reko Raw",
-     "views": 1,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 1
     },
     {
      "platform": "youtube",
@@ -431,7 +431,7 @@
      "url": "https://www.youtube.com/shorts/qn1vYRV5MAQ",
      "title": "You can't have this AI: OpenAI's GPT-Ada is partners only #shorts",
      "channel": "",
-     "views": 8,
+     "views": 45,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -441,7 +441,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-21T22:35:20.513Z"
+   "searched_at": "2026-12-22T04:35:59.433Z"
   },
   {
    "first_seen": "2026-12-21T14:11:16.833Z",
