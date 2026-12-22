@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:49:32.913Z",
+ "generated_at": "2026-12-22T02:14:00.473Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: gpt-ada helps physicists make",
+   "ok": true
+  },
+  {
+   "source": "tiktok: gpt-ada helps physicists make",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-21T17:08:39.261Z",
@@ -899,50 +908,6 @@
    "searched_at": "2026-12-21T08:37:32.174Z"
   },
   {
-   "first_seen": "2026-12-21T22:09:27.180Z",
-   "id": "40527346",
-   "ids": [
-    "40527346",
-    "40526628"
-   ],
-   "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
-   "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-21 21:47:03",
-   "story_sources": 2,
-   "score_norm": 64,
-   "related_news": [
-    {
-     "source_id": "thenewstack",
-     "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
-     "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/"
-    }
-   ],
-   "queries": [
-    "OpenAI’s GPT-6.2 Cyber",
-    "openai gpt-6.2 cyber can"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:FM6yqGKT1jY",
-     "url": "https://www.youtube.com/watch?v=FM6yqGKT1jY",
-     "title": "OpenAI 發表資安專化模型 GPT-6.2 Cyber—自動發現及修補零時差漏洞",
-     "channel": "AI Radio",
-     "views": 0,
-     "age_hours": 0.05,
-     "relevance": 0.6,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T22:09:36.502Z"
-  },
-  {
    "first_seen": "2026-12-20T15:35:22.491Z",
    "id": "40504651",
    "ids": [
@@ -1047,6 +1012,50 @@
    "searched_at": "2026-12-20T15:35:30.146Z"
   },
   {
+   "first_seen": "2026-12-21T22:09:27.180Z",
+   "id": "40527346",
+   "ids": [
+    "40527346",
+    "40526628"
+   ],
+   "title": "OpenAI’s GPT-6.2 Cyber can find and patch flaws without source code",
+   "url": "https://thenextweb.com/news/openai-gpt-6-2-cyber-binary-patching-daybreak",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-21 21:47:03",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "thenewstack",
+     "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+     "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/"
+    }
+   ],
+   "queries": [
+    "OpenAI’s GPT-6.2 Cyber",
+    "openai gpt-6.2 cyber can"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:FM6yqGKT1jY",
+     "url": "https://www.youtube.com/watch?v=FM6yqGKT1jY",
+     "title": "OpenAI 發表資安專化模型 GPT-6.2 Cyber—自動發現及修補零時差漏洞",
+     "channel": "AI Radio",
+     "views": 0,
+     "age_hours": 0.05,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-21T22:09:36.502Z"
+  },
+  {
    "first_seen": "2026-12-21T20:10:41.443Z",
    "id": "40525416",
    "ids": [
@@ -1077,10 +1086,10 @@
      "url": "https://www.youtube.com/watch?v=X4SyCMN4P8Y",
      "title": "How physicists are using GPT-Ada",
      "channel": "OpenAI",
-     "views": 138446,
-     "age_hours": 5,
+     "views": 203414,
+     "age_hours": 12,
      "relevance": 0.67,
-     "velocity": 27689
+     "velocity": 16951
     },
     {
      "platform": "youtube",
@@ -1089,7 +1098,7 @@
      "url": "https://www.youtube.com/shorts/QTILegxfZ0Y",
      "title": "GPT-Ada helps physicists make progress on decades-old problems",
      "channel": "",
-     "views": 26,
+     "views": 46,
      "age_hours": null,
      "relevance": 1,
      "velocity": null
@@ -1101,7 +1110,7 @@
      "url": "https://www.youtube.com/shorts/Fh2SWekaM9U",
      "title": "GPT-Ada Helps Physicists Crack Decades-Old Problems",
      "channel": "",
-     "views": 16,
+     "views": 36,
      "age_hours": null,
      "relevance": 0.83,
      "velocity": null
@@ -1113,9 +1122,21 @@
      "url": "https://www.youtube.com/shorts/u3uPKm0fIJk",
      "title": "OpenAI Says GPT-Ada Helped Physicists Make Progress",
      "channel": "",
-     "views": 0,
+     "views": 22,
      "age_hours": null,
      "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OZMr_OjPfUQ",
+     "url": "https://www.youtube.com/shorts/OZMr_OjPfUQ",
+     "title": "GPT-Ada helps physicists make progress on decades-old problems · hotin.ai daily Dec 21, 2026 #Shorts",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 1,
      "velocity": null
     }
    ],
@@ -1123,7 +1144,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-21T20:10:45.653Z"
+   "searched_at": "2026-12-22T02:14:05.000Z"
   },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
