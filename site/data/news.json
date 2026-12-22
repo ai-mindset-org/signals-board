@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:14:14.964Z",
+ "generated_at": "2026-12-22T14:11:21.473Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Claude Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Claude Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic claude opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude opus 5.6",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
@@ -50,88 +67,88 @@
     }
    ],
    "queries": [
-    "Opus 5.6",
-    "anthropic opus 5.6 sonnet"
+    "Claude Opus 5.6",
+    "anthropic claude opus 5.6"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:9rlQVp_NToM",
-     "url": "https://www.youtube.com/watch?v=9rlQVp_NToM",
-     "title": "Claude Opus & Sonnet 5.6 LIVE Testing",
-     "channel": "Bijan Bowen",
-     "views": 98614,
-     "age_hours": 10,
-     "relevance": 0.5,
-     "velocity": 9861
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:teykFL0_uAw",
-     "url": "https://www.youtube.com/watch?v=teykFL0_uAw",
-     "title": "Anthropic Launches Opus 5.6: Better at EVERYTHING",
-     "channel": "Benjamín Cordero",
-     "views": 81383,
-     "age_hours": 10,
+     "id": "youtube:0RiE31ixq7A",
+     "url": "https://www.youtube.com/watch?v=0RiE31ixq7A",
+     "title": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
+     "channel": "Brock Mesarich | AI for Non Techies",
+     "views": 538477,
+     "age_hours": 17,
      "relevance": 0.67,
-     "velocity": 8138
+     "velocity": 31675
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:87XY6g1I0is",
-     "url": "https://www.youtube.com/watch?v=87XY6g1I0is",
-     "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
-     "channel": "WorldofAI",
-     "views": 76244,
+     "id": "youtube:8uLH3ik23T0",
+     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+     "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+     "channel": "Matthew Berman",
+     "views": 310186,
+     "age_hours": 18,
+     "relevance": 0.5,
+     "velocity": 17233
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:4dgCIiKzS8Q",
+     "url": "https://www.youtube.com/watch?v=4dgCIiKzS8Q",
+     "title": "Claude Just Revealed How They ACTUALLY Use Opus 5.6",
+     "channel": "Nate Herk | AI Automation",
+     "views": 120014,
      "age_hours": 11,
-     "relevance": 0.57,
-     "velocity": 6931
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:uvhlH0SY9K0",
-     "url": "https://www.youtube.com/watch?v=uvhlH0SY9K0",
-     "title": "Claude Opus 5.6 in 7 Minutes",
-     "channel": "Developers Digest",
-     "views": 29726,
-     "age_hours": 8,
      "relevance": 0.5,
-     "velocity": 3716
+     "velocity": 10910
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:TOH3k_-0PXw",
-     "url": "https://www.youtube.com/watch?v=TOH3k_-0PXw",
-     "title": "NEW Opus 5.6 Hates You",
-     "channel": "Mehul Mohan",
-     "views": 27726,
-     "age_hours": 9,
-     "relevance": 0.67,
-     "velocity": 3081
+     "id": "youtube:8JgklFfu6uU",
+     "url": "https://www.youtube.com/watch?v=8JgklFfu6uU",
+     "title": "xQc Tests Out the NEW Claude Opus 5.6 Model",
+     "channel": "xQc Gaming ",
+     "views": 30290,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 10097
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:GSMXF1i7tus",
-     "url": "https://www.youtube.com/watch?v=GSMXF1i7tus",
-     "title": "Claude Opus 5.6 and Sonnet 5.6 are GROUNDBREAKING!",
-     "channel": "Duncan Rogoff | Learn Claude Code",
-     "views": 23696,
-     "age_hours": 9,
-     "relevance": 0.6,
-     "velocity": 2633
+     "id": "youtube:Nf1qpZkxeMs",
+     "url": "https://www.youtube.com/watch?v=Nf1qpZkxeMs",
+     "title": "xQc Puts GPT-6.3 Astra Up Against Claude Opus 5.6 to See Who Can Make the Better Game!",
+     "channel": "xQc",
+     "views": 8660,
+     "age_hours": 1,
+     "relevance": 0.5,
+     "velocity": 8660
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JZEhiOPv0Fs",
+     "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+     "title": "I Asked Claude Opus 5.6 to Impress Me...",
+     "channel": "Matt Wolfe",
+     "views": 49334,
+     "age_hours": 7,
+     "relevance": 0.5,
+     "velocity": 7048
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-22T07:49:34.976Z"
+   "searched_at": "2026-12-22T14:11:29.084Z"
   },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -1324,116 +1341,6 @@
    "searched_at": "2026-12-22T10:10:41.917Z"
   },
   {
-   "first_seen": "2026-12-21T16:21:17.697Z",
-   "id": "40520185",
-   "ids": [
-    "40520185",
-    "40521115",
-    "40524274",
-    "40525103"
-   ],
-   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-   "source_id": "x-techcrunch",
-   "published_ts": "2026-12-21 18:05:35",
-   "story_sources": 3,
-   "score_norm": 49,
-   "related_news": [
-    {
-     "source_id": "x-dailyai",
-     "title": "OpenAI gives select partners its unreleased GPT-Ada model",
-     "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
-    },
-    {
-     "source_id": "eu-tnw",
-     "title": "OpenAI opens its unreleased GPT-Ada model to select partners via Voyager",
-     "url": "https://thenextweb.com/news/openai-voyager-gpt-ada-unreleased-model-partners-axios"
-    }
-   ],
-   "queries": [
-    "openai gpt-ada wants partners"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZDg3Pxb6llg",
-     "url": "https://www.youtube.com/shorts/ZDg3Pxb6llg",
-     "title": "OpenAI announces GPT-Ada, its first model for Voyager partners",
-     "channel": "",
-     "views": 302,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:uBX5QYFw3-A",
-     "url": "https://www.youtube.com/shorts/uBX5QYFw3-A",
-     "title": "OpenAI Gives Select Partners Early Access to GPT-Ada AI Model",
-     "channel": "",
-     "views": 250,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Mm3wjlbpQ3k",
-     "url": "https://www.youtube.com/watch?v=Mm3wjlbpQ3k",
-     "title": "OpenAI's Secret Model Just Split AI Into Two Tiers (GPT-Ada)",
-     "channel": "Reko Raw",
-     "views": 83,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:G6lAOdlowvE",
-     "url": "https://www.youtube.com/shorts/G6lAOdlowvE",
-     "title": "OpenAI GPT-Ada goes to partners only. Our take: right call #openai #gptada #ai",
-     "channel": "",
-     "views": 70,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qn1vYRV5MAQ",
-     "url": "https://www.youtube.com/shorts/qn1vYRV5MAQ",
-     "title": "You can't have this AI: OpenAI's GPT-Ada is partners only #shorts",
-     "channel": "",
-     "views": 50,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:2gYM3HLnmJs",
-     "url": "https://www.youtube.com/shorts/2gYM3HLnmJs",
-     "title": "OpenAI's new GPT-Ada is only for select partners, and here is why",
-     "channel": "",
-     "views": 46,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T10:49:03.760Z"
-  },
-  {
    "first_seen": "2026-12-21T16:11:39.156Z",
    "id": "40520800",
    "ids": [
@@ -1647,7 +1554,7 @@
    "source_id": "siliconangle-ai",
    "published_ts": "2026-12-22 01:44:02",
    "story_sources": 2,
-   "score_norm": 41,
+   "score_norm": 42,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1716,7 +1623,7 @@
    "source_id": "latent-space",
    "published_ts": "2026-12-21 19:58:55",
    "story_sources": 2,
-   "score_norm": 41,
+   "score_norm": 42,
    "related_news": [
     {
      "source_id": "latent-space",
@@ -1972,6 +1879,111 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T17:20:03.774Z"
+  },
+  {
+   "first_seen": "2026-12-21T16:21:17.697Z",
+   "id": "40520185",
+   "ids": [
+    "40520185",
+    "40521115",
+    "40524274",
+    "40525103"
+   ],
+   "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+   "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+   "source_id": "x-techcrunch",
+   "published_ts": "2026-12-21 18:05:35",
+   "story_sources": 2,
+   "score_norm": 37,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "OpenAI gives select partners its unreleased GPT-Ada model",
+     "url": "https://dailyai.com/2026/12/openai-voyager-gpt-ada-unreleased-model-partners/"
+    }
+   ],
+   "queries": [
+    "openai gpt-ada wants partners"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZDg3Pxb6llg",
+     "url": "https://www.youtube.com/shorts/ZDg3Pxb6llg",
+     "title": "OpenAI announces GPT-Ada, its first model for Voyager partners",
+     "channel": "",
+     "views": 302,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:uBX5QYFw3-A",
+     "url": "https://www.youtube.com/shorts/uBX5QYFw3-A",
+     "title": "OpenAI Gives Select Partners Early Access to GPT-Ada AI Model",
+     "channel": "",
+     "views": 250,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Mm3wjlbpQ3k",
+     "url": "https://www.youtube.com/watch?v=Mm3wjlbpQ3k",
+     "title": "OpenAI's Secret Model Just Split AI Into Two Tiers (GPT-Ada)",
+     "channel": "Reko Raw",
+     "views": 83,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:G6lAOdlowvE",
+     "url": "https://www.youtube.com/shorts/G6lAOdlowvE",
+     "title": "OpenAI GPT-Ada goes to partners only. Our take: right call #openai #gptada #ai",
+     "channel": "",
+     "views": 70,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qn1vYRV5MAQ",
+     "url": "https://www.youtube.com/shorts/qn1vYRV5MAQ",
+     "title": "You can't have this AI: OpenAI's GPT-Ada is partners only #shorts",
+     "channel": "",
+     "views": 50,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2gYM3HLnmJs",
+     "url": "https://www.youtube.com/shorts/2gYM3HLnmJs",
+     "title": "OpenAI's new GPT-Ada is only for select partners, and here is why",
+     "channel": "",
+     "views": 46,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-22T10:49:03.760Z"
   },
   {
    "first_seen": "2026-12-21T14:11:16.833Z",
