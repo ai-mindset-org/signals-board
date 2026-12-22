@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T21:35:31.699Z",
+ "generated_at": "2026-12-22T21:49:31.136Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: google admits ai search",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google admits ai search",
+   "ok": true
+  },
+  {
+   "source": "youtube: sap french pigment 3bn",
+   "ok": true
+  },
+  {
+   "source": "tiktok: sap french pigment 3bn",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-22T15:49:21.186Z",
@@ -32,12 +49,61 @@
    "queries": [
     "google admits ai search"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GzlYe2WgdHk",
+     "url": "https://www.youtube.com/watch?v=GzlYe2WgdHk",
+     "title": "Who Gets Google Search Without AI Answers?",
+     "channel": "Bootable USBs",
+     "views": 857,
+     "age_hours": 48,
+     "relevance": 0.6,
+     "velocity": 18
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0wFYwC8v13I",
+     "url": "https://www.youtube.com/watch?v=0wFYwC8v13I",
+     "title": "Did Google Just Admit AI Search Sends Fewer People to Websites?",
+     "channel": "avatar leo chun",
+     "views": 13,
+     "age_hours": 2,
+     "relevance": 0.67,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:O4J0WZhzdqk",
+     "url": "https://www.youtube.com/watch?v=O4J0WZhzdqk",
+     "title": "Google Admits AI Search Means Far Fewer Clicks to Websites #Shorts",
+     "channel": "Daily Byte Brief",
+     "views": 0,
+     "age_hours": 4,
+     "relevance": 0.7,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:_Yiu2GIYbrA",
+     "url": "https://www.youtube.com/watch?v=_Yiu2GIYbrA",
+     "title": "Google Admits AI Search Reduces Website Traffic",
+     "channel": "Weekly-Diff Podcast",
+     "views": 0,
+     "age_hours": 5,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-22T15:49:25.560Z"
+   "searched_at": "2026-12-22T21:49:35.526Z"
   },
   {
    "first_seen": "2026-12-22T10:10:37.736Z",
@@ -1053,12 +1119,25 @@
    "queries": [
     "sap french pigment 3bn"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NlgK1GWXXXA",
+     "url": "https://www.youtube.com/shorts/NlgK1GWXXXA",
+     "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-22T15:49:28.909Z"
+   "searched_at": "2026-12-22T21:49:38.892Z"
   },
   {
    "first_seen": "2026-12-22T18:12:15.528Z",
@@ -1072,7 +1151,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-22 07:55:17",
    "story_sources": 2,
-   "score_norm": 59,
+   "score_norm": 60,
    "related_news": [
     {
      "source_id": "hn",
