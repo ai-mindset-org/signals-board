@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:20:10.105Z",
+ "generated_at": "2026-12-22T23:49:29.531Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: intel china nvidia reuters",
+   "source": "youtube: Western Balkan",
    "ok": true
   },
   {
-   "source": "tiktok: intel china nvidia reuters",
+   "source": "tiktok: Western Balkan",
+   "ok": true
+  },
+  {
+   "source": "youtube: petrichor 2.6 western balkan",
+   "ok": true
+  },
+  {
+   "source": "tiktok: petrichor 2.6 western balkan",
    "ok": true
   }
  ],
@@ -30,7 +38,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-22 13:27:18",
    "story_sources": 2,
-   "score_norm": 97,
+   "score_norm": 98,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -683,7 +691,7 @@
     "code": "gap",
     "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-22T17:49:21.144Z"
+   "searched_at": "2026-12-22T23:49:36.962Z"
   },
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
@@ -1099,6 +1107,49 @@
    "searched_at": "2026-12-22T11:20:35.761Z"
   },
   {
+   "first_seen": "2026-12-22T15:49:21.186Z",
+   "id": "40541403",
+   "ids": [
+    "40541403",
+    "40537989"
+   ],
+   "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+   "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-22 13:21:00",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "eu-sifted",
+     "title": "SAP to buy agentic AI platform Pigment in reported $3bn deal",
+     "url": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/"
+    }
+   ],
+   "queries": [
+    "sap french pigment 3bn"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:NlgK1GWXXXA",
+     "url": "https://www.youtube.com/shorts/NlgK1GWXXXA",
+     "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-22T21:49:38.892Z"
+  },
+  {
    "first_seen": "2026-12-21T15:10:01.968Z",
    "id": "40519789",
    "ids": [
@@ -1149,49 +1200,6 @@
    "searched_at": "2026-12-22T03:23:59.946Z"
   },
   {
-   "first_seen": "2026-12-22T15:49:21.186Z",
-   "id": "40541403",
-   "ids": [
-    "40541403",
-    "40537989"
-   ],
-   "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
-   "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-22 13:21:00",
-   "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "eu-sifted",
-     "title": "SAP to buy agentic AI platform Pigment in reported $3bn deal",
-     "url": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/"
-    }
-   ],
-   "queries": [
-    "sap french pigment 3bn"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NlgK1GWXXXA",
-     "url": "https://www.youtube.com/shorts/NlgK1GWXXXA",
-     "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T21:49:38.892Z"
-  },
-  {
    "first_seen": "2026-12-22T18:12:15.528Z",
    "id": "40533965",
    "ids": [
@@ -1203,7 +1211,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-22 07:55:17",
    "story_sources": 2,
-   "score_norm": 60,
+   "score_norm": 61,
    "related_news": [
     {
      "source_id": "hn",
