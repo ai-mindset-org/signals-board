@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:11:18.338Z",
+ "generated_at": "2026-12-22T17:49:13.697Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: reuters intel nvidia chinese",
+   "source": "youtube: Western Balkan",
    "ok": true
   },
   {
-   "source": "tiktok: reuters intel nvidia chinese",
+   "source": "tiktok: Western Balkan",
+   "ok": true
+  },
+  {
+   "source": "youtube: petrichor 2.6 western balkan",
+   "ok": true
+  },
+  {
+   "source": "tiktok: petrichor 2.6 western balkan",
    "ok": true
   }
  ],
@@ -154,7 +162,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-22 13:27:18",
    "story_sources": 2,
-   "score_norm": 94,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -621,6 +629,37 @@
    "searched_at": "2026-12-21T08:37:32.174Z"
   },
   {
+   "first_seen": "2026-12-22T17:49:13.697Z",
+   "id": "40543720",
+   "ids": [
+    "40543720",
+    "40542816"
+   ],
+   "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+   "source_id": "eu-eu-startups",
+   "published_ts": "2026-12-22 15:39:21",
+   "story_sources": 2,
+   "score_norm": 64,
+   "related_news": [
+    {
+     "source_id": "eu-therecursive",
+     "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
+     "url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
+    }
+   ],
+   "queries": [
+    "Western Balkan",
+    "petrichor 2.6 western balkan"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-22T17:49:21.144Z"
+  },
+  {
    "first_seen": "2026-12-21T20:10:41.443Z",
    "id": "40525416",
    "ids": [
@@ -981,7 +1020,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-22 13:21:00",
    "story_sources": 2,
-   "score_norm": 59,
+   "score_norm": 58,
    "related_news": [
     {
      "source_id": "eu-sifted",
@@ -1608,6 +1647,73 @@
    "searched_at": "2026-12-21T19:08:56.695Z"
   },
   {
+   "first_seen": "2026-12-22T15:35:47.331Z",
+   "id": "40532197",
+   "ids": [
+    "40532197",
+    "40541210"
+   ],
+   "title": "How a new US bill aims to limit chip access for China's AI giants",
+   "url": "https://www.thehindubusinessline.com/news/world/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants/article71843821.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-22 04:39:01",
+   "story_sources": 2,
+   "score_norm": 43,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "A new US bill aims to limit chip access for China's AI giants",
+     "url": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/"
+    }
+   ],
+   "queries": [
+    "us china bill aims"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zYKXHUodv3I",
+     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
+     "title": "US Senate Passes AI Chip Controls Aimed at China",
+     "channel": "Bloomberg Television",
+     "views": 5294,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 221
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:oMA1fg5ZtTM",
+     "url": "https://www.youtube.com/watch?v=oMA1fg5ZtTM",
+     "title": "US House Approves Chip Export Bill to Restrict China's Access to American Technology | RB1W",
+     "channel": "News Central",
+     "views": 37,
+     "age_hours": 9,
+     "relevance": 0.56,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:3-phTCbk100",
+     "url": "https://www.youtube.com/watch?v=3-phTCbk100",
+     "title": "US Senate Passes Sweeping AI Chip Export Bill Aimed at China",
+     "channel": "Atlas Minute",
+     "views": 19,
+     "age_hours": 24,
+     "relevance": 0.56,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-22T15:35:58.288Z"
+  },
+  {
    "first_seen": "2026-12-21T21:09:26.371Z",
    "id": "40524426",
    "ids": [
@@ -1663,73 +1769,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-22T15:35:54.762Z"
-  },
-  {
-   "first_seen": "2026-12-22T15:35:47.331Z",
-   "id": "40532197",
-   "ids": [
-    "40532197",
-    "40541210"
-   ],
-   "title": "How a new US bill aims to limit chip access for China's AI giants",
-   "url": "https://www.thehindubusinessline.com/news/world/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants/article71843821.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-22 04:39:01",
-   "story_sources": 2,
-   "score_norm": 42,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "A new US bill aims to limit chip access for China's AI giants",
-     "url": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/"
-    }
-   ],
-   "queries": [
-    "us china bill aims"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zYKXHUodv3I",
-     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
-     "title": "US Senate Passes AI Chip Controls Aimed at China",
-     "channel": "Bloomberg Television",
-     "views": 5294,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 221
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:oMA1fg5ZtTM",
-     "url": "https://www.youtube.com/watch?v=oMA1fg5ZtTM",
-     "title": "US House Approves Chip Export Bill to Restrict China's Access to American Technology | RB1W",
-     "channel": "News Central",
-     "views": 37,
-     "age_hours": 9,
-     "relevance": 0.56,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3-phTCbk100",
-     "url": "https://www.youtube.com/watch?v=3-phTCbk100",
-     "title": "US Senate Passes Sweeping AI Chip Export Bill Aimed at China",
-     "channel": "Atlas Minute",
-     "views": 19,
-     "age_hours": 24,
-     "relevance": 0.56,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T15:35:58.288Z"
   },
   {
    "first_seen": "2026-12-22T03:12:05.457Z",
