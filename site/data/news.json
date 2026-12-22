@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T19:49:33.991Z",
+ "generated_at": "2026-12-22T20:20:25.523Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Claude Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Claude Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic claude opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic claude opus 5.6",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-22T15:49:21.186Z",
@@ -56,7 +73,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-22 07:46:36",
    "story_sources": 5,
-   "score_norm": 91,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -91,34 +108,10 @@
      "url": "https://www.youtube.com/watch?v=0RiE31ixq7A",
      "title": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
      "channel": "Brock Mesarich | AI for Non Techies",
-     "views": 538477,
-     "age_hours": 17,
+     "views": 615242,
+     "age_hours": 23,
      "relevance": 0.67,
-     "velocity": 31675
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8uLH3ik23T0",
-     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-     "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-     "channel": "Matthew Berman",
-     "views": 310186,
-     "age_hours": 18,
-     "relevance": 0.5,
-     "velocity": 17233
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:4dgCIiKzS8Q",
-     "url": "https://www.youtube.com/watch?v=4dgCIiKzS8Q",
-     "title": "Claude Just Revealed How They ACTUALLY Use Opus 5.6",
-     "channel": "Nate Herk | AI Automation",
-     "views": 120014,
-     "age_hours": 11,
-     "relevance": 0.5,
-     "velocity": 10910
+     "velocity": 26750
     },
     {
      "platform": "youtube",
@@ -127,41 +120,65 @@
      "url": "https://www.youtube.com/watch?v=8JgklFfu6uU",
      "title": "xQc Tests Out the NEW Claude Opus 5.6 Model",
      "channel": "xQc Gaming ",
-     "views": 30290,
+     "views": 144047,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 16005
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:8uLH3ik23T0",
+     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
+     "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
+     "channel": "Matthew Berman",
+     "views": 330294,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 13762
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:lSPiaRaM8wI",
+     "url": "https://www.youtube.com/watch?v=lSPiaRaM8wI",
+     "title": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)",
+     "channel": "Vaibhav Sisinty",
+     "views": 59914,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 11983
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nQc3uZ7E3eI",
+     "url": "https://www.youtube.com/watch?v=nQc3uZ7E3eI",
+     "title": "Claude Opus 5.6 Is INSANE – The BEST Results I've Ever Seen!",
+     "channel": "Bijan Bowen",
+     "views": 30729,
      "age_hours": 3,
      "relevance": 0.5,
-     "velocity": 10097
+     "velocity": 10243
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:Nf1qpZkxeMs",
-     "url": "https://www.youtube.com/watch?v=Nf1qpZkxeMs",
-     "title": "xQc Puts GPT-6.3 Astra Up Against Claude Opus 5.6 to See Who Can Make the Better Game!",
-     "channel": "xQc",
-     "views": 8660,
-     "age_hours": 1,
+     "id": "youtube:4dgCIiKzS8Q",
+     "url": "https://www.youtube.com/watch?v=4dgCIiKzS8Q",
+     "title": "Claude Just Revealed How They ACTUALLY Use Opus 5.6",
+     "channel": "Nate Herk | AI Automation",
+     "views": 152052,
+     "age_hours": 17,
      "relevance": 0.5,
-     "velocity": 8660
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JZEhiOPv0Fs",
-     "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
-     "title": "I Asked Claude Opus 5.6 to Impress Me...",
-     "channel": "Matt Wolfe",
-     "views": 49334,
-     "age_hours": 7,
-     "relevance": 0.5,
-     "velocity": 7048
+     "velocity": 8944
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-22T14:11:29.084Z"
+   "searched_at": "2026-12-22T20:20:33.222Z"
   },
   {
    "first_seen": "2026-12-22T10:10:37.736Z",
@@ -176,7 +193,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-22 16:46:31",
    "story_sources": 3,
-   "score_norm": 90,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
@@ -672,7 +689,7 @@
    "source_id": "eu-eu-startups",
    "published_ts": "2026-12-22 15:39:21",
    "story_sources": 2,
-   "score_norm": 65,
+   "score_norm": 66,
    "related_news": [
     {
      "source_id": "eu-therecursive",
@@ -1082,7 +1099,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-22 07:55:17",
    "story_sources": 2,
-   "score_norm": 58,
+   "score_norm": 59,
    "related_news": [
     {
      "source_id": "hn",
