@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T18:12:15.528Z",
+ "generated_at": "2026-12-22T18:49:37.158Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic expects self-improving ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic expects self-improving ai",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
@@ -171,6 +162,55 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-22T15:49:25.560Z"
+  },
+  {
+   "first_seen": "2026-12-22T10:10:37.736Z",
+   "id": "40535513",
+   "ids": [
+    "40535513",
+    "40535381",
+    "40544790"
+   ],
+   "title": "Intel wins China AI chip commitments as Nvidia stalls, Reuters reports",
+   "url": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-22 16:46:31",
+   "story_sources": 3,
+   "score_norm": 88,
+   "related_news": [
+    {
+     "source_id": "eu-siliconrepublic",
+     "title": "Reuters: Intel to rival Nvidia as it wins major Chinese AI chip commitments",
+     "url": "https://www.siliconrepublic.com/business/reuters-intel-rival-nvidia-major-china-ai-chip-commitments"
+    },
+    {
+     "source_id": "hn",
+     "title": "Intel wins major China AI chip commitments as Nvidia falters",
+     "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+    }
+   ],
+   "queries": [
+    "reuters intel nvidia chinese"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ShfbTRvZOt8",
+     "url": "https://www.youtube.com/watch?v=ShfbTRvZOt8",
+     "title": "INTEL SCORES UP TO $22 BILLION IN CHINA AI CHIP COMMITMENTS AS NVIDIA FALTERS #Shorts",
+     "channel": "Velocity News",
+     "views": 1,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-22T16:11:23.003Z"
   },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -1497,49 +1537,6 @@
    "searched_at": "2026-12-21T13:10:46.961Z"
   },
   {
-   "first_seen": "2026-12-22T10:10:37.736Z",
-   "id": "40535513",
-   "ids": [
-    "40535513",
-    "40535381"
-   ],
-   "title": "Reuters: Intel to rival Nvidia as it wins major Chinese AI chip commitments",
-   "url": "https://www.siliconrepublic.com/business/reuters-intel-rival-nvidia-major-china-ai-chip-commitments",
-   "source_id": "eu-siliconrepublic",
-   "published_ts": "2026-12-22 09:24:36",
-   "story_sources": 2,
-   "score_norm": 49,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Intel wins major China AI chip commitments as Nvidia falters",
-     "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
-    }
-   ],
-   "queries": [
-    "reuters intel nvidia chinese"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ShfbTRvZOt8",
-     "url": "https://www.youtube.com/watch?v=ShfbTRvZOt8",
-     "title": "INTEL SCORES UP TO $22 BILLION IN CHINA AI CHIP COMMITMENTS AS NVIDIA FALTERS #Shorts",
-     "channel": "Velocity News",
-     "views": 1,
-     "age_hours": 3,
-     "relevance": 0.5,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T16:11:23.003Z"
-  },
-  {
    "first_seen": "2026-12-21T16:11:39.156Z",
    "id": "40520800",
    "ids": [
@@ -1742,6 +1739,63 @@
    "searched_at": "2026-12-21T19:08:56.695Z"
   },
   {
+   "first_seen": "2026-12-21T21:09:26.371Z",
+   "id": "40524426",
+   "ids": [
+    "40524426",
+    "40526354",
+    "40527271"
+   ],
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "source_id": "latent-space",
+   "published_ts": "2026-12-21 19:58:55",
+   "story_sources": 2,
+   "score_norm": 44,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Y Combinator Reinvented Itself for AI",
+     "url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
+    }
+   ],
+   "queries": [
+    "How Y Combinator Reinvented Itself",
+    "combinator reinvented itself jared"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Jb9useQG_TE",
+     "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+     "channel": "Latent Space and Basil Chatha",
+     "views": 6010,
+     "age_hours": 23,
+     "relevance": 1,
+     "velocity": 261
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7C769jhcIxM",
+     "url": "https://www.youtube.com/watch?v=7C769jhcIxM",
+     "title": "Latent Space in 3 minutes: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward D...",
+     "channel": "The Daily FM",
+     "views": 3,
+     "age_hours": 23,
+     "relevance": 1,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-22T15:35:54.762Z"
+  },
+  {
    "first_seen": "2026-12-22T15:35:47.331Z",
    "id": "40532197",
    "ids": [
@@ -1911,63 +1965,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-22T15:36:05.522Z"
-  },
-  {
-   "first_seen": "2026-12-21T21:09:26.371Z",
-   "id": "40524426",
-   "ids": [
-    "40524426",
-    "40526354",
-    "40527271"
-   ],
-   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-   "source_id": "latent-space",
-   "published_ts": "2026-12-21 19:58:55",
-   "story_sources": 2,
-   "score_norm": 43,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Y Combinator Reinvented Itself for AI",
-     "url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
-    }
-   ],
-   "queries": [
-    "How Y Combinator Reinvented Itself",
-    "combinator reinvented itself jared"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Jb9useQG_TE",
-     "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
-     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-     "channel": "Latent Space and Basil Chatha",
-     "views": 6010,
-     "age_hours": 23,
-     "relevance": 1,
-     "velocity": 261
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7C769jhcIxM",
-     "url": "https://www.youtube.com/watch?v=7C769jhcIxM",
-     "title": "Latent Space in 3 minutes: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward D...",
-     "channel": "The Daily FM",
-     "views": 3,
-     "age_hours": 23,
-     "relevance": 1,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T15:35:54.762Z"
   },
   {
    "first_seen": "2026-12-21T22:09:27.180Z",
