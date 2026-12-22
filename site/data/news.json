@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T15:49:21.186Z",
+ "generated_at": "2026-12-22T16:11:18.338Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: google admits ai search",
+   "source": "youtube: reuters intel nvidia chinese",
    "ok": true
   },
   {
-   "source": "tiktok: google admits ai search",
-   "ok": true
-  },
-  {
-   "source": "youtube: sap french pigment 3bn",
-   "ok": true
-  },
-  {
-   "source": "tiktok: sap french pigment 3bn",
+   "source": "tiktok: reuters intel nvidia chinese",
    "ok": true
   }
  ],
@@ -1393,12 +1385,25 @@
    "queries": [
     "reuters intel nvidia chinese"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ShfbTRvZOt8",
+     "url": "https://www.youtube.com/watch?v=ShfbTRvZOt8",
+     "title": "INTEL SCORES UP TO $22 BILLION IN CHINA AI CHIP COMMITMENTS AS NVIDIA FALTERS #Shorts",
+     "channel": "Velocity News",
+     "views": 1,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 0
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-22T10:10:41.917Z"
+   "searched_at": "2026-12-22T16:11:23.003Z"
   },
   {
    "first_seen": "2026-12-21T16:11:39.156Z",
@@ -1617,11 +1622,6 @@
    "story_sources": 2,
    "score_norm": 43,
    "related_news": [
-    {
-     "source_id": "latent-space",
-     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-     "url": "https://latent.space/p/yc-ai/"
-    },
     {
      "source_id": "hn",
      "title": "Y Combinator Reinvented Itself for AI",
