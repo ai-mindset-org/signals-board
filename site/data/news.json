@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T06:51:30.694Z",
+ "generated_at": "2026-12-22T07:49:27.330Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic opus 5.6 sonnet",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic opus 5.6 sonnet",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-21T17:08:39.261Z",
@@ -569,10 +586,22 @@
      "url": "https://www.youtube.com/watch?v=9rlQVp_NToM",
      "title": "Claude Opus & Sonnet 5.6 LIVE Testing",
      "channel": "Bijan Bowen",
-     "views": 83665,
-     "age_hours": 4,
+     "views": 98614,
+     "age_hours": 10,
      "relevance": 0.5,
-     "velocity": 20916
+     "velocity": 9861
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:teykFL0_uAw",
+     "url": "https://www.youtube.com/watch?v=teykFL0_uAw",
+     "title": "Anthropic Launches Opus 5.6: Better at EVERYTHING",
+     "channel": "Benjamín Cordero",
+     "views": 81383,
+     "age_hours": 10,
+     "relevance": 0.67,
+     "velocity": 8138
     },
     {
      "platform": "youtube",
@@ -581,10 +610,10 @@
      "url": "https://www.youtube.com/watch?v=87XY6g1I0is",
      "title": "Claude Opus 5.6 & Sonnet 5.6 are INSANE! Anthropic Just Took the #1 Spot! (Fully Tested)",
      "channel": "WorldofAI",
-     "views": 50815,
-     "age_hours": 4,
+     "views": 76244,
+     "age_hours": 11,
      "relevance": 0.57,
-     "velocity": 12704
+     "velocity": 6931
     },
     {
      "platform": "youtube",
@@ -593,53 +622,41 @@
      "url": "https://www.youtube.com/watch?v=uvhlH0SY9K0",
      "title": "Claude Opus 5.6 in 7 Minutes",
      "channel": "Developers Digest",
-     "views": 3713,
-     "age_hours": 2,
+     "views": 29726,
+     "age_hours": 8,
      "relevance": 0.5,
-     "velocity": 1857
+     "velocity": 3716
     },
     {
      "platform": "youtube",
      "kind": "видео",
      "id": "youtube:TOH3k_-0PXw",
      "url": "https://www.youtube.com/watch?v=TOH3k_-0PXw",
-     "title": "NEW Opus 5.6 Is REALLY GOOD",
+     "title": "NEW Opus 5.6 Hates You",
      "channel": "Mehul Mohan",
-     "views": 2965,
-     "age_hours": 3,
-     "relevance": 0.5,
-     "velocity": 988
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hSEQpCT99fA",
-     "url": "https://www.youtube.com/shorts/hSEQpCT99fA",
-     "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-     "channel": "",
-     "views": 26000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
+     "views": 27726,
+     "age_hours": 9,
+     "relevance": 0.67,
+     "velocity": 3081
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:EirMuQ2IK9Y",
-     "url": "https://www.youtube.com/watch?v=EirMuQ2IK9Y",
-     "title": "OPUS 5.6 + ROBLOX IS AMAZING",
-     "channel": "A u r a 🎮",
-     "views": 669,
-     "age_hours": 2,
-     "relevance": 0.5,
-     "velocity": 335
+     "id": "youtube:GSMXF1i7tus",
+     "url": "https://www.youtube.com/watch?v=GSMXF1i7tus",
+     "title": "Claude Opus 5.6 and Sonnet 5.6 are GROUNDBREAKING!",
+     "channel": "Duncan Rogoff | Learn Claude Code",
+     "views": 23696,
+     "age_hours": 9,
+     "relevance": 0.6,
+     "velocity": 2633
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-22T01:38:27.089Z"
+   "searched_at": "2026-12-22T07:49:34.976Z"
   },
   {
    "first_seen": "2026-12-22T02:37:30.146Z",
@@ -845,68 +862,6 @@
    "searched_at": "2026-12-19T13:09:08.890Z"
   },
   {
-   "first_seen": "2026-12-21T21:09:26.371Z",
-   "id": "40524426",
-   "ids": [
-    "40524426",
-    "40526354",
-    "40527271"
-   ],
-   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-   "source_id": "latent-space",
-   "published_ts": "2026-12-21 19:58:55",
-   "story_sources": 2,
-   "score_norm": 67,
-   "related_news": [
-    {
-     "source_id": "latent-space",
-     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-     "url": "https://latent.space/p/yc-ai/"
-    },
-    {
-     "source_id": "hn",
-     "title": "Y Combinator Reinvented Itself for AI",
-     "url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
-    }
-   ],
-   "queries": [
-    "How Y Combinator Reinvented Itself",
-    "combinator reinvented itself jared"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Jb9useQG_TE",
-     "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
-     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
-     "channel": "Latent Space and Basil Chatha",
-     "views": 3850,
-     "age_hours": 11,
-     "relevance": 1,
-     "velocity": 350
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7C769jhcIxM",
-     "url": "https://www.youtube.com/watch?v=7C769jhcIxM",
-     "title": "Latent Space in 3 minutes: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward D...",
-     "channel": "The Daily FM",
-     "views": 0,
-     "age_hours": 11,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T03:12:20.326Z"
-  },
-  {
    "first_seen": "2026-12-20T20:25:31.047Z",
    "id": "40503570",
    "ids": [
@@ -1008,6 +963,68 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T08:37:32.174Z"
+  },
+  {
+   "first_seen": "2026-12-21T21:09:26.371Z",
+   "id": "40524426",
+   "ids": [
+    "40524426",
+    "40526354",
+    "40527271"
+   ],
+   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
+   "url": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
+   "source_id": "latent-space",
+   "published_ts": "2026-12-21 19:58:55",
+   "story_sources": 2,
+   "score_norm": 66,
+   "related_news": [
+    {
+     "source_id": "latent-space",
+     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+     "url": "https://latent.space/p/yc-ai/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Y Combinator Reinvented Itself for AI",
+     "url": "https://lspace.beehiiv.com/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator"
+    }
+   ],
+   "queries": [
+    "How Y Combinator Reinvented Itself",
+    "combinator reinvented itself jared"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Jb9useQG_TE",
+     "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+     "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+     "channel": "Latent Space and Basil Chatha",
+     "views": 3850,
+     "age_hours": 11,
+     "relevance": 1,
+     "velocity": 350
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7C769jhcIxM",
+     "url": "https://www.youtube.com/watch?v=7C769jhcIxM",
+     "title": "Latent Space in 3 minutes: How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward D...",
+     "channel": "The Daily FM",
+     "views": 0,
+     "age_hours": 11,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-22T03:12:20.326Z"
   },
   {
    "first_seen": "2026-12-21T20:10:41.443Z",
