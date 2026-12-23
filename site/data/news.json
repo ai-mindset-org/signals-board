@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T05:21:14.181Z",
+ "generated_at": "2026-12-23T06:17:29.632Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Western Balkan",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Western Balkan",
+   "ok": true
+  },
+  {
+   "source": "youtube: petrichor 2.6 western balkan",
+   "ok": true
+  },
+  {
+   "source": "tiktok: petrichor 2.6 western balkan",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-23T03:24:33.728Z",
@@ -444,7 +461,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-22 13:27:18",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 74,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -579,7 +596,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-22 16:46:31",
    "story_sources": 3,
-   "score_norm": 67,
+   "score_norm": 68,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
@@ -1235,7 +1252,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-22 23:39:44",
    "story_sources": 2,
-   "score_norm": 58,
+   "score_norm": 59,
    "related_news": [
     {
      "source_id": "hn",
@@ -1513,6 +1530,37 @@
    "searched_at": "2026-12-21T12:14:44.605Z"
   },
   {
+   "first_seen": "2026-12-22T17:49:13.697Z",
+   "id": "40543720",
+   "ids": [
+    "40543720",
+    "40542816"
+   ],
+   "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+   "source_id": "eu-eu-startups",
+   "published_ts": "2026-12-22 15:39:21",
+   "story_sources": 2,
+   "score_norm": 50,
+   "related_news": [
+    {
+     "source_id": "eu-therecursive",
+     "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
+     "url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
+    }
+   ],
+   "queries": [
+    "Western Balkan",
+    "petrichor 2.6 western balkan"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-23T06:17:37.063Z"
+  },
+  {
    "first_seen": "2026-12-21T13:10:39.386Z",
    "id": "40518039",
    "ids": [
@@ -1616,37 +1664,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T13:10:46.961Z"
-  },
-  {
-   "first_seen": "2026-12-22T17:49:13.697Z",
-   "id": "40543720",
-   "ids": [
-    "40543720",
-    "40542816"
-   ],
-   "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
-   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-   "source_id": "eu-eu-startups",
-   "published_ts": "2026-12-22 15:39:21",
-   "story_sources": 2,
-   "score_norm": 49,
-   "related_news": [
-    {
-     "source_id": "eu-therecursive",
-     "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
-     "url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
-    }
-   ],
-   "queries": [
-    "Western Balkan",
-    "petrichor 2.6 western balkan"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-22T23:49:36.962Z"
   },
   {
    "first_seen": "2026-12-21T16:11:39.156Z",
@@ -1806,7 +1823,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-22 07:55:17",
    "story_sources": 2,
-   "score_norm": 46,
+   "score_norm": 47,
    "related_news": [
     {
      "source_id": "hn",
