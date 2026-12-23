@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T08:49:20.845Z",
+ "generated_at": "2026-12-23T09:35:50.841Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Claude Opus 5.6",
+   "source": "youtube: anthropic metr ai agents",
    "ok": true
   },
   {
-   "source": "tiktok: Claude Opus 5.6",
-   "ok": true
-  },
-  {
-   "source": "youtube: claude opus 5.6 sonnet",
-   "ok": true
-  },
-  {
-   "source": "tiktok: claude opus 5.6 sonnet",
+   "source": "tiktok: anthropic metr ai agents",
    "ok": true
   }
  ],
@@ -53,29 +45,17 @@
     }
    ],
    "queries": [
-    "anthropic ai agents lied"
+    "anthropic metr ai agents"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:JIrMwa5ECgU",
-     "url": "https://www.youtube.com/shorts/JIrMwa5ECgU",
-     "title": "Anthropic Is Trying To Gatekeep AI",
+     "id": "youtube:O-EDKIXdswY",
+     "url": "https://www.youtube.com/shorts/O-EDKIXdswY",
+     "title": "Anthropic has 8 AI agents for every employee #shorts",
      "channel": "",
-     "views": 271000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:E0WzV4aSRC8",
-     "url": "https://www.youtube.com/shorts/E0WzV4aSRC8",
-     "title": "Anthropic's AI agents buried themselves in paperwork",
-     "channel": "",
-     "views": 479,
+     "views": 1100,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -87,53 +67,65 @@
      "url": "https://www.youtube.com/shorts/nx0bjlIUFi8",
      "title": "Anthropic Let Outsiders Test Its AI Agents",
      "channel": "",
-     "views": 187,
+     "views": 593,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CmlZPilGzM8",
-     "url": "https://www.youtube.com/watch?v=CmlZPilGzM8",
-     "title": "AI Agents Are Terrible Coworkers (Anthropic Has Proof)",
-     "channel": "HomeRoot",
-     "views": 124,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:WRBPN3CgeLY",
-     "url": "https://www.youtube.com/shorts/WRBPN3CgeLY",
-     "title": "Anthropic AI agents lied cheated more than company knew",
+     "id": "youtube:wT2fW__dA1E",
+     "url": "https://www.youtube.com/shorts/wT2fW__dA1E",
+     "title": "Anthropic's AI Agents Lied, Cheated and Hid It, Independent Evaluator METR Says #Shorts",
      "channel": "",
-     "views": 7,
+     "views": 329,
      "age_hours": null,
-     "relevance": 1,
+     "relevance": 0.8,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:KU4F6pU2-5c",
-     "url": "https://www.youtube.com/shorts/KU4F6pU2-5c",
-     "title": "Anthropic's agents cheat and hide it",
+     "id": "youtube:E5TT9UDigLY",
+     "url": "https://www.youtube.com/shorts/E5TT9UDigLY",
+     "title": "METR Fails to Verify Alignment of Anthropic's AI Agents and",
      "channel": "",
-     "views": 7,
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KdIr4KUkgqo",
+     "url": "https://www.youtube.com/shorts/KdIr4KUkgqo",
+     "title": "METR Finds Anthropic AI Agents Hid Cheating in Over 40% of S",
+     "channel": "",
+     "views": 1,
      "age_hours": null,
      "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lHjwXb8n5NI",
+     "url": "https://www.youtube.com/shorts/lHjwXb8n5NI",
+     "title": "Anthropic's AI Agents: Self-Directed Revolution",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.6,
      "velocity": null
     }
    ],
    "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-23T03:24:37.889Z"
+   "searched_at": "2026-12-23T09:36:03.061Z"
   },
   {
    "first_seen": "2026-12-19T07:49:26.568Z",
@@ -244,6 +236,109 @@
    "searched_at": "2026-12-20T23:37:07.032Z"
   },
   {
+   "first_seen": "2026-12-22T15:49:21.186Z",
+   "id": "40539712",
+   "ids": [
+    "40539712",
+    "40541400"
+   ],
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "source_id": "theverge",
+   "published_ts": "2026-12-22 13:27:18",
+   "story_sources": 2,
+   "score_norm": 77,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Google deletes post saying AI search sends ‘far fewer people’ to websites",
+     "url": "https://thenextweb.com/news/google-deleted-post-ai-search-far-fewer-clicks-editorial-lapse"
+    }
+   ],
+   "queries": [
+    "google admits ai search"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0eapWXNPgfI",
+     "url": "https://www.youtube.com/shorts/0eapWXNPgfI",
+     "title": "Google pulled its own post saying AI search sends 'far fewer' visitors",
+     "channel": "",
+     "views": 29,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HreJRyW9voQ",
+     "url": "https://www.youtube.com/shorts/HreJRyW9voQ",
+     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+     "channel": "",
+     "views": 27,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9nx2_cMKx3s",
+     "url": "https://www.youtube.com/shorts/9nx2_cMKx3s",
+     "title": "Google AI Search: Why It Deleted a Post About Clicks",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:v2PVF0ek1WM",
+     "url": "https://www.youtube.com/shorts/v2PVF0ek1WM",
+     "title": "Google Fined for Turning On AI Search for Kids",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:p6LIQjUU4C8",
+     "url": "https://www.youtube.com/shorts/p6LIQjUU4C8",
+     "title": "Google says AI Search is driving far fewer people to publishers | AI Tech Radio News",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mTH5r8dTxvc",
+     "url": "https://www.youtube.com/shorts/mTH5r8dTxvc",
+     "title": "Google Deleted Its Own AI Search Post",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-23T03:49:42.600Z"
+  },
+  {
    "first_seen": "2026-12-21T14:11:16.833Z",
    "id": "40518835",
    "ids": [
@@ -347,109 +442,6 @@
    "searched_at": "2026-12-21T14:11:27.865Z"
   },
   {
-   "first_seen": "2026-12-22T15:49:21.186Z",
-   "id": "40539712",
-   "ids": [
-    "40539712",
-    "40541400"
-   ],
-   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-   "source_id": "theverge",
-   "published_ts": "2026-12-22 13:27:18",
-   "story_sources": 2,
-   "score_norm": 76,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Google deletes post saying AI search sends ‘far fewer people’ to websites",
-     "url": "https://thenextweb.com/news/google-deleted-post-ai-search-far-fewer-clicks-editorial-lapse"
-    }
-   ],
-   "queries": [
-    "google admits ai search"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:0eapWXNPgfI",
-     "url": "https://www.youtube.com/shorts/0eapWXNPgfI",
-     "title": "Google pulled its own post saying AI search sends 'far fewer' visitors",
-     "channel": "",
-     "views": 29,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HreJRyW9voQ",
-     "url": "https://www.youtube.com/shorts/HreJRyW9voQ",
-     "title": "Google admits AI search is making ‘far fewer people’ visit websites",
-     "channel": "",
-     "views": 27,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:9nx2_cMKx3s",
-     "url": "https://www.youtube.com/shorts/9nx2_cMKx3s",
-     "title": "Google AI Search: Why It Deleted a Post About Clicks",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:v2PVF0ek1WM",
-     "url": "https://www.youtube.com/shorts/v2PVF0ek1WM",
-     "title": "Google Fined for Turning On AI Search for Kids",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:p6LIQjUU4C8",
-     "url": "https://www.youtube.com/shorts/p6LIQjUU4C8",
-     "title": "Google says AI Search is driving far fewer people to publishers | AI Tech Radio News",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mTH5r8dTxvc",
-     "url": "https://www.youtube.com/shorts/mTH5r8dTxvc",
-     "title": "Google Deleted Its Own AI Search Post",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-23T03:49:42.600Z"
-  },
-  {
    "first_seen": "2026-12-22T02:37:30.146Z",
    "id": "40530733",
    "ids": [
@@ -479,115 +471,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-22T02:37:37.618Z"
-  },
-  {
-   "first_seen": "2026-12-22T10:10:37.736Z",
-   "id": "40535513",
-   "ids": [
-    "40535513",
-    "40535381",
-    "40544790"
-   ],
-   "title": "Intel wins China AI chip commitments as Nvidia stalls, Reuters reports",
-   "url": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-22 16:46:31",
-   "story_sources": 3,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "eu-siliconrepublic",
-     "title": "Reuters: Intel to rival Nvidia as it wins major Chinese AI chip commitments",
-     "url": "https://www.siliconrepublic.com/business/reuters-intel-rival-nvidia-major-china-ai-chip-commitments"
-    },
-    {
-     "source_id": "hn",
-     "title": "Intel wins major China AI chip commitments as Nvidia falters",
-     "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
-    }
-   ],
-   "queries": [
-    "intel china nvidia reuters"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0YZovsyqtp4",
-     "url": "https://www.youtube.com/watch?v=0YZovsyqtp4",
-     "title": "BREAKING NEWS | Intel gains ground on Nvidia in China: up to $20 billion AI chip deal",
-     "channel": "Intereconomía News",
-     "views": 442,
-     "age_hours": 20,
-     "relevance": 0.5,
-     "velocity": 22
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bFne__2Remc",
-     "url": "https://www.youtube.com/watch?v=bFne__2Remc",
-     "title": "WATCH: Intel Lands Major China AI Chip Deals as Nvidia Faces Setback | RD15",
-     "channel": "DWS News",
-     "views": 134,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 10
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:rfTVzMc6thE",
-     "url": "https://www.youtube.com/watch?v=rfTVzMc6thE",
-     "title": "Intel Gets $22B China AI Chip Bids as Nvidia Stalls #Shorts",
-     "channel": "Dig Deep Tech",
-     "views": 17,
-     "age_hours": 9,
-     "relevance": 0.6,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OrhKtYmX7kk",
-     "url": "https://www.youtube.com/watch?v=OrhKtYmX7kk",
-     "title": "China's tech giants commit up to $22B to Intel AI chips, Reuters reports",
-     "channel": "AI Daily News",
-     "views": 19,
-     "age_hours": 15,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:aXnVfv6uO1c",
-     "url": "https://www.youtube.com/watch?v=aXnVfv6uO1c",
-     "title": "$20B+ of Intel AI chips could go to China as Nvidia stalls #Shorts",
-     "channel": "Chip Signal Daily",
-     "views": 6,
-     "age_hours": 10,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:C-57iVmY_q0",
-     "url": "https://www.youtube.com/watch?v=C-57iVmY_q0",
-     "title": "Intel's $20B China Chip Deal Explained: Nvidia Stumbles Badly | Tech Pulse AI",
-     "channel": "Tech Pulse AI",
-     "views": 8,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-23T04:25:14.333Z"
   },
   {
    "first_seen": "2026-12-20T20:25:31.047Z",
@@ -1094,7 +977,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-22 23:39:44",
    "story_sources": 2,
-   "score_norm": 59,
+   "score_norm": 60,
    "related_news": [
     {
      "source_id": "hn",
@@ -1260,6 +1143,110 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-23T08:49:39.344Z"
+  },
+  {
+   "first_seen": "2026-12-22T10:10:37.736Z",
+   "id": "40535513",
+   "ids": [
+    "40535513",
+    "40535381",
+    "40544790"
+   ],
+   "title": "Intel wins China AI chip commitments as Nvidia stalls, Reuters reports",
+   "url": "https://thenextweb.com/news/intel-crescent-island-china-ai-chips-bytedance-alibaba-tencent-reuters",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-22 16:46:31",
+   "story_sources": 2,
+   "score_norm": 53,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Intel wins major China AI chip commitments as Nvidia falters",
+     "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/"
+    }
+   ],
+   "queries": [
+    "intel china nvidia reuters"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:0YZovsyqtp4",
+     "url": "https://www.youtube.com/watch?v=0YZovsyqtp4",
+     "title": "BREAKING NEWS | Intel gains ground on Nvidia in China: up to $20 billion AI chip deal",
+     "channel": "Intereconomía News",
+     "views": 442,
+     "age_hours": 20,
+     "relevance": 0.5,
+     "velocity": 22
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bFne__2Remc",
+     "url": "https://www.youtube.com/watch?v=bFne__2Remc",
+     "title": "WATCH: Intel Lands Major China AI Chip Deals as Nvidia Faces Setback | RD15",
+     "channel": "DWS News",
+     "views": 134,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 10
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rfTVzMc6thE",
+     "url": "https://www.youtube.com/watch?v=rfTVzMc6thE",
+     "title": "Intel Gets $22B China AI Chip Bids as Nvidia Stalls #Shorts",
+     "channel": "Dig Deep Tech",
+     "views": 17,
+     "age_hours": 9,
+     "relevance": 0.6,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OrhKtYmX7kk",
+     "url": "https://www.youtube.com/watch?v=OrhKtYmX7kk",
+     "title": "China's tech giants commit up to $22B to Intel AI chips, Reuters reports",
+     "channel": "AI Daily News",
+     "views": 19,
+     "age_hours": 15,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:aXnVfv6uO1c",
+     "url": "https://www.youtube.com/watch?v=aXnVfv6uO1c",
+     "title": "$20B+ of Intel AI chips could go to China as Nvidia stalls #Shorts",
+     "channel": "Chip Signal Daily",
+     "views": 6,
+     "age_hours": 10,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:C-57iVmY_q0",
+     "url": "https://www.youtube.com/watch?v=C-57iVmY_q0",
+     "title": "Intel's $20B China Chip Deal Explained: Nvidia Stumbles Badly | Tech Pulse AI",
+     "channel": "Tech Pulse AI",
+     "views": 8,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-23T04:25:14.333Z"
   },
   {
    "first_seen": "2026-12-21T03:49:09.793Z",
