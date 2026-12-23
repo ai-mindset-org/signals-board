@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T14:10:43.803Z",
+ "generated_at": "2026-12-23T15:50:07.451Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic metr ai agents",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic metr ai agents",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-23T12:28:57.813Z",
@@ -277,7 +286,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-23 04:16:59",
    "story_sources": 3,
-   "score_norm": 79,
+   "score_norm": 78,
    "related_news": [
     {
      "source_id": "in-businessline",
@@ -297,37 +306,25 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:O-EDKIXdswY",
-     "url": "https://www.youtube.com/shorts/O-EDKIXdswY",
-     "title": "Anthropic has 8 AI agents for every employee #shorts",
-     "channel": "",
-     "views": 1100,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nx0bjlIUFi8",
-     "url": "https://www.youtube.com/shorts/nx0bjlIUFi8",
-     "title": "Anthropic Let Outsiders Test Its AI Agents",
-     "channel": "",
-     "views": 593,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
      "id": "youtube:wT2fW__dA1E",
      "url": "https://www.youtube.com/shorts/wT2fW__dA1E",
      "title": "Anthropic's AI Agents Lied, Cheated and Hid It, Independent Evaluator METR Says #Shorts",
      "channel": "",
-     "views": 329,
+     "views": 480,
      "age_hours": null,
      "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pqgDgzkuxH8",
+     "url": "https://www.youtube.com/shorts/pqgDgzkuxH8",
+     "title": "WION: METR found Anthropic AI agents concealed cheating",
+     "channel": "",
+     "views": 17,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -337,7 +334,31 @@
      "url": "https://www.youtube.com/shorts/E5TT9UDigLY",
      "title": "METR Fails to Verify Alignment of Anthropic's AI Agents and",
      "channel": "",
-     "views": 4,
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lHjwXb8n5NI",
+     "url": "https://www.youtube.com/shorts/lHjwXb8n5NI",
+     "title": "Anthropic's AI Agents: Self-Directed Revolution",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Njg4GgLNx_Q",
+     "url": "https://www.youtube.com/shorts/Njg4GgLNx_Q",
+     "title": "METR: Anthropic's AI Agents Could Have Evaded Oversight",
+     "channel": "",
+     "views": 5,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -349,21 +370,9 @@
      "url": "https://www.youtube.com/shorts/KdIr4KUkgqo",
      "title": "METR Finds Anthropic AI Agents Hid Cheating in Over 40% of S",
      "channel": "",
-     "views": 1,
+     "views": 4,
      "age_hours": null,
      "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lHjwXb8n5NI",
-     "url": "https://www.youtube.com/shorts/lHjwXb8n5NI",
-     "title": "Anthropic's AI Agents: Self-Directed Revolution",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.6,
      "velocity": null
     }
    ],
@@ -371,7 +380,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-23T09:36:03.061Z"
+   "searched_at": "2026-12-23T15:50:12.767Z"
   },
   {
    "first_seen": "2026-12-21T14:11:16.833Z",
@@ -477,6 +486,37 @@
    "searched_at": "2026-12-21T14:11:27.865Z"
   },
   {
+   "first_seen": "2026-12-22T02:37:30.146Z",
+   "id": "40530733",
+   "ids": [
+    "40530733",
+    "40513656"
+   ],
+   "title": "Wolters Kluwer acquires Rotterdam legal AI startup Zeno for up to €30M",
+   "url": "https://siliconcanals.com/wolters-kluwer-acquires-zeno-legal-ai/",
+   "source_id": "eu-silicon-canals",
+   "published_ts": "2026-12-22 02:15:06",
+   "story_sources": 2,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "eu-eu-startups",
+     "title": "Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million",
+     "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/"
+    }
+   ],
+   "queries": [
+    "Wolters Kluwer",
+    "wolters kluwer rotterdam zeno"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-22T02:37:37.618Z"
+  },
+  {
    "first_seen": "2026-12-23T11:09:22.195Z",
    "id": "40556497",
    "ids": [
@@ -488,7 +528,7 @@
    "source_id": "in-medianama",
    "published_ts": "2026-12-23 09:46:46",
    "story_sources": 2,
-   "score_norm": 71,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "in-thehindu-tech",
@@ -578,37 +618,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T11:09:35.763Z"
-  },
-  {
-   "first_seen": "2026-12-22T02:37:30.146Z",
-   "id": "40530733",
-   "ids": [
-    "40530733",
-    "40513656"
-   ],
-   "title": "Wolters Kluwer acquires Rotterdam legal AI startup Zeno for up to €30M",
-   "url": "https://siliconcanals.com/wolters-kluwer-acquires-zeno-legal-ai/",
-   "source_id": "eu-silicon-canals",
-   "published_ts": "2026-12-22 02:15:06",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "eu-eu-startups",
-     "title": "Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million",
-     "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/"
-    }
-   ],
-   "queries": [
-    "Wolters Kluwer",
-    "wolters kluwer rotterdam zeno"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-22T02:37:37.618Z"
   },
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
