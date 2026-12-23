@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T03:49:38.489Z",
+ "generated_at": "2026-12-23T04:12:30.359Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: google admits ai search",
+   "source": "youtube: sap french pigment 3bn",
    "ok": true
   },
   {
-   "source": "tiktok: google admits ai search",
+   "source": "tiktok: sap french pigment 3bn",
    "ok": true
   }
  ],
@@ -345,7 +345,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-23 00:45:09",
    "story_sources": 2,
-   "score_norm": 85,
+   "score_norm": 84,
    "related_news": [
     {
      "source_id": "hn",
@@ -1208,22 +1208,34 @@
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
+     "kind": "видео",
      "id": "youtube:NlgK1GWXXXA",
-     "url": "https://www.youtube.com/shorts/NlgK1GWXXXA",
+     "url": "https://www.youtube.com/watch?v=NlgK1GWXXXA",
      "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
+     "channel": "FrontierTechWire",
+     "views": 6,
+     "age_hours": 10,
      "relevance": 1,
-     "velocity": null
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:v-qpRi7LimQ",
+     "url": "https://www.youtube.com/watch?v=v-qpRi7LimQ",
+     "title": "SAP Pursues $3B Pigment Deal for Autonomous AI Planning",
+     "channel": "Quantum Synergy",
+     "views": 1,
+     "age_hours": 5,
+     "relevance": 0.63,
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-22T21:49:38.892Z"
+   "searched_at": "2026-12-23T04:12:34.312Z"
   },
   {
    "first_seen": "2026-12-21T17:08:39.261Z",
