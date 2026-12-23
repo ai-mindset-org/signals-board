@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:49:40.575Z",
+ "generated_at": "2026-12-23T13:21:13.797Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Plausible Worst-Case Misalignment",
+   "source": "youtube: Monitoring Systems METR Mid-Oct",
    "ok": true
   },
   {
-   "source": "tiktok: Plausible Worst-Case Misalignment",
+   "source": "tiktok: Monitoring Systems METR Mid-Oct",
    "ok": true
   },
   {
-   "source": "youtube: independent assessment plausible worst-case",
+   "source": "youtube: independent assessment anthropic control",
    "ok": true
   },
   {
-   "source": "tiktok: independent assessment plausible worst-case",
+   "source": "tiktok: independent assessment anthropic control",
    "ok": true
   }
  ],
@@ -294,7 +294,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-23 04:16:59",
    "story_sources": 3,
-   "score_norm": 80,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "in-businessline",
@@ -505,7 +505,7 @@
    "source_id": "in-medianama",
    "published_ts": "2026-12-23 09:46:46",
    "story_sources": 2,
-   "score_norm": 72,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "in-thehindu-tech",
@@ -1713,12 +1713,37 @@
     "Monitoring Systems METR Mid-Oct",
     "independent assessment anthropic control"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:28Qi527gHNI",
+     "url": "https://www.youtube.com/watch?v=28Qi527gHNI",
+     "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - By METR",
+     "channel": "AskwhoCasts AI",
+     "views": 42,
+     "age_hours": 6,
+     "relevance": 0.5,
+     "velocity": 7
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:Y6NGEo2yoec",
+     "url": "https://www.youtube.com/watch?v=Y6NGEo2yoec",
+     "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems - By METR",
+     "channel": "AskwhoCasts AI",
+     "views": 1,
+     "age_hours": 0.8333333333333334,
+     "relevance": 1,
+     "velocity": 1
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-23T07:12:14.406Z"
+   "searched_at": "2026-12-23T13:21:21.806Z"
   },
   {
    "first_seen": "2026-12-21T13:10:39.386Z",
