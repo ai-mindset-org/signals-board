@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T12:28:57.813Z",
+ "generated_at": "2026-12-23T12:49:40.575Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Financial Services",
+   "source": "youtube: Plausible Worst-Case Misalignment",
    "ok": true
   },
   {
-   "source": "tiktok: Financial Services",
+   "source": "tiktok: Plausible Worst-Case Misalignment",
    "ok": true
   },
   {
-   "source": "youtube: chatgpt financial services gpt-6.3",
+   "source": "youtube: independent assessment plausible worst-case",
    "ok": true
   },
   {
-   "source": "tiktok: chatgpt financial services gpt-6.3",
+   "source": "tiktok: independent assessment plausible worst-case",
    "ok": true
   }
  ],
@@ -130,7 +130,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-23 12:03:56",
    "story_sources": 2,
-   "score_norm": 88,
+   "score_norm": 87,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -1849,12 +1849,49 @@
     "Plausible Worst-Case Misalignment",
     "independent assessment plausible worst-case"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:28Qi527gHNI",
+     "url": "https://www.youtube.com/watch?v=28Qi527gHNI",
+     "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - By METR",
+     "channel": "AskwhoCasts AI",
+     "views": 24,
+     "age_hours": 5,
+     "relevance": 1,
+     "velocity": 5
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:vW5Aqvlcumg",
+     "url": "https://www.youtube.com/watch?v=vW5Aqvlcumg",
+     "title": "METR's Misalignment Audit of Anthropic Models",
+     "channel": "AI Research Roundup",
+     "views": 7,
+     "age_hours": 2,
+     "relevance": 0.8,
+     "velocity": 4
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nTvZdP80cjo",
+     "url": "https://www.youtube.com/watch?v=nTvZdP80cjo",
+     "title": "“Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models” by Ryan Greenbl...",
+     "channel": "METR Narrations",
+     "views": 0,
+     "age_hours": 3,
+     "relevance": 0.78,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-23T06:42:18.338Z"
+   "searched_at": "2026-12-23T12:49:48.609Z"
   },
   {
    "first_seen": "2026-12-22T18:12:15.528Z",
