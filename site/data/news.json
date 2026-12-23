@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:25:54.518Z",
+ "generated_at": "2026-12-23T01:10:45.824Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,27 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Plausible Worst-Case Misalignment",
+   "source": "youtube: Monitoring Systems METR Mid-Oct",
    "ok": true
   },
   {
-   "source": "tiktok: Plausible Worst-Case Misalignment",
+   "source": "tiktok: Monitoring Systems METR Mid-Oct",
    "ok": true
   },
   {
-   "source": "youtube: independent assessment plausible worst-case",
+   "source": "youtube: independent assessment anthropic control",
    "ok": true
   },
   {
-   "source": "tiktok: independent assessment plausible worst-case",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic expects self-improving ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic expects self-improving ai",
+   "source": "tiktok: independent assessment anthropic control",
    "ok": true
   }
  ],
@@ -46,7 +38,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-22 13:27:18",
    "story_sources": 2,
-   "score_norm": 98,
+   "score_norm": 99,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -223,6 +215,37 @@
    "searched_at": "2026-12-22T22:20:14.484Z"
   },
   {
+   "first_seen": "2026-12-23T01:10:45.824Z",
+   "id": "40550079",
+   "ids": [
+    "40550079",
+    "40545446"
+   ],
+   "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems [METR Mid-Oct to Early Dec]",
+   "url": "https://www.lesswrong.com/posts/N3LHaPaHHyny4oGNd/independent-assessment-of-anthropic-s-agent-control-and",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-23 00:45:09",
+   "story_sources": 2,
+   "score_norm": 86,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Independent Assessment of Anthropic's Agent Control and Monitoring Systems",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    }
+   ],
+   "queries": [
+    "Monitoring Systems METR Mid-Oct",
+    "independent assessment anthropic control"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-23T01:10:53.411Z"
+  },
+  {
    "first_seen": "2026-12-19T07:49:26.568Z",
    "id": "40484991",
    "ids": [
@@ -342,7 +365,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-22 23:39:44",
    "story_sources": 2,
-   "score_norm": 83,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "hn",
@@ -1146,6 +1169,109 @@
    "searched_at": "2026-12-22T11:20:35.761Z"
   },
   {
+   "first_seen": "2026-12-22T18:12:15.528Z",
+   "id": "40533965",
+   "ids": [
+    "40533965",
+    "40544231"
+   ],
+   "title": "Anthropic expects self-improving AI by next summer",
+   "url": "https://www.techinasia.com/news/anthropic-expects-selfimproving-ai-summer",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-22 07:55:17",
+   "story_sources": 2,
+   "score_norm": 62,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic expects self-improving AI to arrive by next summer",
+     "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7"
+    }
+   ],
+   "queries": [
+    "anthropic expects self-improving ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Znb3u_jBPcQ",
+     "url": "https://www.youtube.com/shorts/Znb3u_jBPcQ",
+     "title": "Anthropic's next AI won't help build rival AI",
+     "channel": "",
+     "views": 396,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_54QeTqbR2s",
+     "url": "https://www.youtube.com/shorts/_54QeTqbR2s",
+     "title": "Anthropic Reportedly Expects Self-Improving AI by 2027 #Tech #Shorts",
+     "channel": "",
+     "views": 72,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8vNKyO_5SMo",
+     "url": "https://www.youtube.com/shorts/8vNKyO_5SMo",
+     "title": "Anthropic expects self-improving AI without humans as early as next summer, the Financial Times repo",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:i8ixpft4D_c",
+     "url": "https://www.youtube.com/shorts/i8ixpft4D_c",
+     "title": "Breaking news: Anthropic expects AI that can improve itself",
+     "channel": "",
+     "views": 19,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1KI_hOepl_c",
+     "url": "https://www.youtube.com/shorts/1KI_hOepl_c",
+     "title": "PYMNTS | Anthropic Projects Self-Improving AI Will Arrive Next Summer",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XuO3nkRw_is",
+     "url": "https://www.youtube.com/shorts/XuO3nkRw_is",
+     "title": "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-23T00:26:06.071Z"
+  },
+  {
    "first_seen": "2026-12-22T15:49:21.186Z",
    "id": "40541403",
    "ids": [
@@ -1237,109 +1363,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-22T03:23:59.946Z"
-  },
-  {
-   "first_seen": "2026-12-22T18:12:15.528Z",
-   "id": "40533965",
-   "ids": [
-    "40533965",
-    "40544231"
-   ],
-   "title": "Anthropic expects self-improving AI by next summer",
-   "url": "https://www.techinasia.com/news/anthropic-expects-selfimproving-ai-summer",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-22 07:55:17",
-   "story_sources": 2,
-   "score_norm": 61,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic expects self-improving AI to arrive by next summer",
-     "url": "https://www.ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7"
-    }
-   ],
-   "queries": [
-    "anthropic expects self-improving ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Znb3u_jBPcQ",
-     "url": "https://www.youtube.com/shorts/Znb3u_jBPcQ",
-     "title": "Anthropic's next AI won't help build rival AI",
-     "channel": "",
-     "views": 396,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_54QeTqbR2s",
-     "url": "https://www.youtube.com/shorts/_54QeTqbR2s",
-     "title": "Anthropic Reportedly Expects Self-Improving AI by 2027 #Tech #Shorts",
-     "channel": "",
-     "views": 72,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:8vNKyO_5SMo",
-     "url": "https://www.youtube.com/shorts/8vNKyO_5SMo",
-     "title": "Anthropic expects self-improving AI without humans as early as next summer, the Financial Times repo",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:i8ixpft4D_c",
-     "url": "https://www.youtube.com/shorts/i8ixpft4D_c",
-     "title": "Breaking news: Anthropic expects AI that can improve itself",
-     "channel": "",
-     "views": 19,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:1KI_hOepl_c",
-     "url": "https://www.youtube.com/shorts/1KI_hOepl_c",
-     "title": "PYMNTS | Anthropic Projects Self-Improving AI Will Arrive Next Summer",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XuO3nkRw_is",
-     "url": "https://www.youtube.com/shorts/XuO3nkRw_is",
-     "title": "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-23T00:26:06.071Z"
   },
   {
    "first_seen": "2026-12-21T02:15:07.911Z",
