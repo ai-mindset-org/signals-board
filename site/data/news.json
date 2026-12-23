@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:14:02.549Z",
+ "generated_at": "2026-12-23T03:24:33.728Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic ai agents lied",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic ai agents lied",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-22T15:49:21.186Z",
@@ -21,7 +30,7 @@
    "source_id": "theverge",
    "published_ts": "2026-12-22 13:27:18",
    "story_sources": 2,
-   "score_norm": 99,
+   "score_norm": 100,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -87,6 +96,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-22T21:49:35.526Z"
+  },
+  {
+   "first_seen": "2026-12-23T03:24:33.728Z",
+   "id": "40551465",
+   "ids": [
+    "40551465",
+    "40550928"
+   ],
+   "title": "Anthropic AI agents lied, cheated and concealed evidence more than company knew",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-ai-agents-lied-cheated-and-concealed-evidence-more-than-company-knew/article71847574.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-23 03:09:44",
+   "story_sources": 2,
+   "score_norm": 93,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Anthropic AI agents lied, cheated more than company knew",
+     "url": "https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/"
+    }
+   ],
+   "queries": [
+    "anthropic ai agents lied"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JIrMwa5ECgU",
+     "url": "https://www.youtube.com/shorts/JIrMwa5ECgU",
+     "title": "Anthropic Is Trying To Gatekeep AI",
+     "channel": "",
+     "views": 271000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:E0WzV4aSRC8",
+     "url": "https://www.youtube.com/shorts/E0WzV4aSRC8",
+     "title": "Anthropic's AI agents buried themselves in paperwork",
+     "channel": "",
+     "views": 479,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:nx0bjlIUFi8",
+     "url": "https://www.youtube.com/shorts/nx0bjlIUFi8",
+     "title": "Anthropic Let Outsiders Test Its AI Agents",
+     "channel": "",
+     "views": 187,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:CmlZPilGzM8",
+     "url": "https://www.youtube.com/watch?v=CmlZPilGzM8",
+     "title": "AI Agents Are Terrible Coworkers (Anthropic Has Proof)",
+     "channel": "HomeRoot",
+     "views": 124,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 5
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:WRBPN3CgeLY",
+     "url": "https://www.youtube.com/shorts/WRBPN3CgeLY",
+     "title": "Anthropic AI agents lied cheated more than company knew",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:KU4F6pU2-5c",
+     "url": "https://www.youtube.com/shorts/KU4F6pU2-5c",
+     "title": "Anthropic's agents cheat and hide it",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-23T03:24:37.889Z"
   },
   {
    "first_seen": "2026-12-22T10:10:37.736Z",
@@ -209,7 +321,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-23 00:45:09",
    "story_sources": 2,
-   "score_norm": 86,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "hn",
@@ -348,7 +460,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-22 23:39:44",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "hn",
@@ -944,110 +1056,6 @@
    "searched_at": "2026-12-22T02:14:05.000Z"
   },
   {
-   "first_seen": "2026-12-21T17:08:39.261Z",
-   "id": "40521880",
-   "ids": [
-    "40521880",
-    "40518853"
-   ],
-   "title": "Introducing OpenAI Voyager",
-   "url": "https://openai.com/index/voyager",
-   "source_id": "openai-blog",
-   "published_ts": "2026-12-21 14:00:00",
-   "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI Voyager announced",
-     "url": "https://openai.com/index/voyager/"
-    }
-   ],
-   "queries": [
-    "Introducing OpenAI Voyager",
-    "introducing openai voyager"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:k6k-l4MAPCg",
-     "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
-     "title": "Introducing OpenAI Voyager",
-     "channel": "OpenAI",
-     "views": 1459781,
-     "age_hours": 21,
-     "relevance": 1,
-     "velocity": 69513
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:bA7Qp3f39tM",
-     "url": "https://www.youtube.com/watch?v=bA7Qp3f39tM",
-     "title": "Voyager program gives select companies GPT-Ada access - OpenAI | Dec 21, 2026",
-     "channel": "Stocks News Daily",
-     "views": 2381,
-     "age_hours": 20,
-     "relevance": 0.67,
-     "velocity": 119
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:DVQrlUCRHPM",
-     "url": "https://www.youtube.com/watch?v=DVQrlUCRHPM",
-     "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
-     "channel": "AI Research Roundup",
-     "views": 1728,
-     "age_hours": 20,
-     "relevance": 0.67,
-     "velocity": 86
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hZrrH-ENbZU",
-     "url": "https://www.youtube.com/shorts/hZrrH-ENbZU",
-     "title": "OpenAI launches new program called Voyager #openai #chatgpt",
-     "channel": "",
-     "views": 2100,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HFVrUZyKAVA",
-     "url": "https://www.youtube.com/shorts/HFVrUZyKAVA",
-     "title": "openai Introduced Voyager with their new model GPT-Ada and it looks mind-blowing , #ai",
-     "channel": "",
-     "views": 1300,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:5FEhUdddWX4",
-     "url": "https://www.youtube.com/watch?v=5FEhUdddWX4",
-     "title": "OpenAI Voyager & GPT-Ada changed the era of AI",
-     "channel": "Graphikrafts TV",
-     "views": 87,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 22
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-22T11:20:35.761Z"
-  },
-  {
    "first_seen": "2026-12-22T18:12:15.528Z",
    "id": "40533965",
    "ids": [
@@ -1059,7 +1067,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-22 07:55:17",
    "story_sources": 2,
-   "score_norm": 62,
+   "score_norm": 63,
    "related_news": [
     {
      "source_id": "hn",
@@ -1162,7 +1170,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-22 13:21:00",
    "story_sources": 2,
-   "score_norm": 62,
+   "score_norm": 63,
    "related_news": [
     {
      "source_id": "eu-sifted",
@@ -1192,6 +1200,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-22T21:49:38.892Z"
+  },
+  {
+   "first_seen": "2026-12-21T17:08:39.261Z",
+   "id": "40521880",
+   "ids": [
+    "40521880",
+    "40518853"
+   ],
+   "title": "Introducing OpenAI Voyager",
+   "url": "https://openai.com/index/voyager",
+   "source_id": "openai-blog",
+   "published_ts": "2026-12-21 14:00:00",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI Voyager announced",
+     "url": "https://openai.com/index/voyager/"
+    }
+   ],
+   "queries": [
+    "Introducing OpenAI Voyager",
+    "introducing openai voyager"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:k6k-l4MAPCg",
+     "url": "https://www.youtube.com/watch?v=k6k-l4MAPCg",
+     "title": "Introducing OpenAI Voyager",
+     "channel": "OpenAI",
+     "views": 1459781,
+     "age_hours": 21,
+     "relevance": 1,
+     "velocity": 69513
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:bA7Qp3f39tM",
+     "url": "https://www.youtube.com/watch?v=bA7Qp3f39tM",
+     "title": "Voyager program gives select companies GPT-Ada access - OpenAI | Dec 21, 2026",
+     "channel": "Stocks News Daily",
+     "views": 2381,
+     "age_hours": 20,
+     "relevance": 0.67,
+     "velocity": 119
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DVQrlUCRHPM",
+     "url": "https://www.youtube.com/watch?v=DVQrlUCRHPM",
+     "title": "OpenAI Voyager: GPT-Ada Goes to Partners First, With Chip and Robot Results",
+     "channel": "AI Research Roundup",
+     "views": 1728,
+     "age_hours": 20,
+     "relevance": 0.67,
+     "velocity": 86
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hZrrH-ENbZU",
+     "url": "https://www.youtube.com/shorts/hZrrH-ENbZU",
+     "title": "OpenAI launches new program called Voyager #openai #chatgpt",
+     "channel": "",
+     "views": 2100,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HFVrUZyKAVA",
+     "url": "https://www.youtube.com/shorts/HFVrUZyKAVA",
+     "title": "openai Introduced Voyager with their new model GPT-Ada and it looks mind-blowing , #ai",
+     "channel": "",
+     "views": 1300,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5FEhUdddWX4",
+     "url": "https://www.youtube.com/watch?v=5FEhUdddWX4",
+     "title": "OpenAI Voyager & GPT-Ada changed the era of AI",
+     "channel": "Graphikrafts TV",
+     "views": 87,
+     "age_hours": 4,
+     "relevance": 0.67,
+     "velocity": 22
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-22T11:20:35.761Z"
   },
   {
    "first_seen": "2026-12-21T15:10:01.968Z",
