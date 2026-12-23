@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T06:17:29.632Z",
+ "generated_at": "2026-12-23T06:41:58.821Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: Western Balkan",
+   "source": "youtube: Plausible Worst-Case Misalignment",
    "ok": true
   },
   {
-   "source": "tiktok: Western Balkan",
+   "source": "tiktok: Plausible Worst-Case Misalignment",
    "ok": true
   },
   {
-   "source": "youtube: petrichor 2.6 western balkan",
+   "source": "youtube: independent assessment plausible worst-case",
    "ok": true
   },
   {
-   "source": "tiktok: petrichor 2.6 western balkan",
+   "source": "tiktok: independent assessment plausible worst-case",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic expects self-improving ai",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic expects self-improving ai",
    "ok": true
   }
  ],
@@ -1001,61 +1009,6 @@
    "searched_at": "2026-12-22T02:14:05.000Z"
   },
   {
-   "first_seen": "2026-12-22T15:49:21.186Z",
-   "id": "40541403",
-   "ids": [
-    "40541403",
-    "40537989"
-   ],
-   "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
-   "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-22 13:21:00",
-   "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "eu-sifted",
-     "title": "SAP to buy agentic AI platform Pigment in reported $3bn deal",
-     "url": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/"
-    }
-   ],
-   "queries": [
-    "sap french pigment 3bn"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:NlgK1GWXXXA",
-     "url": "https://www.youtube.com/watch?v=NlgK1GWXXXA",
-     "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
-     "channel": "FrontierTechWire",
-     "views": 6,
-     "age_hours": 10,
-     "relevance": 1,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:v-qpRi7LimQ",
-     "url": "https://www.youtube.com/watch?v=v-qpRi7LimQ",
-     "title": "SAP Pursues $3B Pigment Deal for Autonomous AI Planning",
-     "channel": "Quantum Synergy",
-     "views": 1,
-     "age_hours": 5,
-     "relevance": 0.63,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-23T04:12:34.312Z"
-  },
-  {
    "first_seen": "2026-12-21T17:08:39.261Z",
    "id": "40521880",
    "ids": [
@@ -1269,7 +1222,7 @@
     "code": "gap",
     "text": "никто ещё не снял – окно снять первыми"
    },
-   "searched_at": "2026-12-23T00:26:02.524Z"
+   "searched_at": "2026-12-23T06:42:18.338Z"
   },
   {
    "first_seen": "2026-12-21T02:15:07.911Z",
@@ -1838,25 +1791,25 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:Znb3u_jBPcQ",
-     "url": "https://www.youtube.com/shorts/Znb3u_jBPcQ",
-     "title": "Anthropic's next AI won't help build rival AI",
+     "id": "youtube:KP6SGQMkDWE",
+     "url": "https://www.youtube.com/shorts/KP6SGQMkDWE",
+     "title": "Anthropic believes self-learning AI could debut by next summer",
      "channel": "",
-     "views": 396,
+     "views": 1200,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:_54QeTqbR2s",
-     "url": "https://www.youtube.com/shorts/_54QeTqbR2s",
-     "title": "Anthropic Reportedly Expects Self-Improving AI by 2027 #Tech #Shorts",
+     "id": "youtube:Znb3u_jBPcQ",
+     "url": "https://www.youtube.com/shorts/Znb3u_jBPcQ",
+     "title": "Anthropic's next AI won't help build rival AI",
      "channel": "",
-     "views": 72,
+     "views": 414,
      "age_hours": null,
-     "relevance": 0.67,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -1866,9 +1819,21 @@
      "url": "https://www.youtube.com/shorts/8vNKyO_5SMo",
      "title": "Anthropic expects self-improving AI without humans as early as next summer, the Financial Times repo",
      "channel": "",
-     "views": 21,
+     "views": 392,
      "age_hours": null,
      "relevance": 1,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_54QeTqbR2s",
+     "url": "https://www.youtube.com/shorts/_54QeTqbR2s",
+     "title": "Anthropic Reportedly Expects Self-Improving AI by 2027 #Tech #Shorts",
+     "channel": "",
+     "views": 90,
+     "age_hours": null,
+     "relevance": 0.67,
      "velocity": null
     },
     {
@@ -1890,21 +1855,9 @@
      "url": "https://www.youtube.com/shorts/1KI_hOepl_c",
      "title": "PYMNTS | Anthropic Projects Self-Improving AI Will Arrive Next Summer",
      "channel": "",
-     "views": 3,
+     "views": 4,
      "age_hours": null,
      "relevance": 0.83,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:XuO3nkRw_is",
-     "url": "https://www.youtube.com/shorts/XuO3nkRw_is",
-     "title": "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -1912,7 +1865,62 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-23T00:26:06.071Z"
+   "searched_at": "2026-12-23T06:42:21.839Z"
+  },
+  {
+   "first_seen": "2026-12-22T15:49:21.186Z",
+   "id": "40541403",
+   "ids": [
+    "40541403",
+    "40537989"
+   ],
+   "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+   "url": "https://thenextweb.com/news/sap-pigment-acquisition-exclusive-talks-3bn",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-22 13:21:00",
+   "story_sources": 2,
+   "score_norm": 47,
+   "related_news": [
+    {
+     "source_id": "eu-sifted",
+     "title": "SAP to buy agentic AI platform Pigment in reported $3bn deal",
+     "url": "https://sifted.eu/articles/sap-to-buy-agentic-ai-platform-pigment-in-reported-3bn-deal/"
+    }
+   ],
+   "queries": [
+    "sap french pigment 3bn"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:NlgK1GWXXXA",
+     "url": "https://www.youtube.com/watch?v=NlgK1GWXXXA",
+     "title": "SAP moves to buy French AI planning startup Pigment in a reported €3bn deal",
+     "channel": "FrontierTechWire",
+     "views": 6,
+     "age_hours": 10,
+     "relevance": 1,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:v-qpRi7LimQ",
+     "url": "https://www.youtube.com/watch?v=v-qpRi7LimQ",
+     "title": "SAP Pursues $3B Pigment Deal for Autonomous AI Planning",
+     "channel": "Quantum Synergy",
+     "views": 1,
+     "age_hours": 5,
+     "relevance": 0.63,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-23T04:12:34.312Z"
   },
   {
    "first_seen": "2026-12-21T12:49:56.236Z",
