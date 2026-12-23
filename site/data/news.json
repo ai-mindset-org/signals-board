@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T23:49:29.531Z",
+ "generated_at": "2026-12-23T00:25:54.518Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: Western Balkan",
+   "source": "youtube: Plausible Worst-Case Misalignment",
    "ok": true
   },
   {
-   "source": "tiktok: Western Balkan",
+   "source": "tiktok: Plausible Worst-Case Misalignment",
    "ok": true
   },
   {
-   "source": "youtube: petrichor 2.6 western balkan",
+   "source": "youtube: independent assessment plausible worst-case",
    "ok": true
   },
   {
-   "source": "tiktok: petrichor 2.6 western balkan",
+   "source": "tiktok: independent assessment plausible worst-case",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic expects self-improving ai",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic expects self-improving ai",
    "ok": true
   }
  ],
@@ -118,7 +126,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-22 16:46:31",
    "story_sources": 3,
-   "score_norm": 91,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "eu-siliconrepublic",
@@ -321,6 +329,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-20T23:37:07.032Z"
+  },
+  {
+   "first_seen": "2026-12-23T00:25:54.518Z",
+   "id": "40549513",
+   "ids": [
+    "40549513",
+    "40547837"
+   ],
+   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
+   "url": "https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-22 23:39:44",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+    }
+   ],
+   "queries": [
+    "Plausible Worst-Case Misalignment",
+    "independent assessment plausible worst-case"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-23T00:26:02.524Z"
   },
   {
    "first_seen": "2026-12-20T09:10:25.680Z",
@@ -560,6 +599,37 @@
    "searched_at": "2026-12-22T02:37:37.618Z"
   },
   {
+   "first_seen": "2026-12-22T17:49:13.697Z",
+   "id": "40543720",
+   "ids": [
+    "40543720",
+    "40542816"
+   ],
+   "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+   "source_id": "eu-eu-startups",
+   "published_ts": "2026-12-22 15:39:21",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "eu-therecursive",
+     "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
+     "url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
+    }
+   ],
+   "queries": [
+    "Western Balkan",
+    "petrichor 2.6 western balkan"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-22T23:49:36.962Z"
+  },
+  {
    "first_seen": "2026-12-20T20:25:31.047Z",
    "id": "40503570",
    "ids": [
@@ -661,37 +731,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-21T08:37:32.174Z"
-  },
-  {
-   "first_seen": "2026-12-22T17:49:13.697Z",
-   "id": "40543720",
-   "ids": [
-    "40543720",
-    "40542816"
-   ],
-   "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
-   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-   "source_id": "eu-eu-startups",
-   "published_ts": "2026-12-22 15:39:21",
-   "story_sources": 2,
-   "score_norm": 66,
-   "related_news": [
-    {
-     "source_id": "eu-therecursive",
-     "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
-     "url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
-    }
-   ],
-   "queries": [
-    "Western Balkan",
-    "petrichor 2.6 western balkan"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-22T23:49:36.962Z"
   },
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
@@ -1226,35 +1265,11 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:KP6SGQMkDWE",
-     "url": "https://www.youtube.com/shorts/KP6SGQMkDWE",
-     "title": "Anthropic believes self-learning AI could debut by next summer",
-     "channel": "",
-     "views": 671,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
      "id": "youtube:Znb3u_jBPcQ",
      "url": "https://www.youtube.com/shorts/Znb3u_jBPcQ",
      "title": "Anthropic's next AI won't help build rival AI",
      "channel": "",
-     "views": 378,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OW3GMNku0ew",
-     "url": "https://www.youtube.com/shorts/OW3GMNku0ew",
-     "title": "Anthropic just told its next AI: don't help anyone build AI #shorts",
-     "channel": "",
-     "views": 123,
+     "views": 396,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1266,31 +1281,55 @@
      "url": "https://www.youtube.com/shorts/_54QeTqbR2s",
      "title": "Anthropic Reportedly Expects Self-Improving AI by 2027 #Tech #Shorts",
      "channel": "",
-     "views": 42,
+     "views": 72,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:WQvpMG-Xn-0",
-     "url": "https://www.youtube.com/watch?v=WQvpMG-Xn-0",
-     "title": "Anthropic Predicts AI's Next Big Terrifying Leap For 2027 | Details",
-     "channel": "The Reform Room",
-     "views": 3,
-     "age_hours": 3,
-     "relevance": 0.5,
-     "velocity": 1
+     "kind": "shorts",
+     "id": "youtube:8vNKyO_5SMo",
+     "url": "https://www.youtube.com/shorts/8vNKyO_5SMo",
+     "title": "Anthropic expects self-improving AI without humans as early as next summer, the Financial Times repo",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:rR5OBNXpNXM",
-     "url": "https://www.youtube.com/shorts/rR5OBNXpNXM",
-     "title": "Anthropic's next Claude Opus will block pretraining research | AI News Dec 21",
+     "id": "youtube:i8ixpft4D_c",
+     "url": "https://www.youtube.com/shorts/i8ixpft4D_c",
+     "title": "Breaking news: Anthropic expects AI that can improve itself",
      "channel": "",
-     "views": 34,
+     "views": 19,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1KI_hOepl_c",
+     "url": "https://www.youtube.com/shorts/1KI_hOepl_c",
+     "title": "PYMNTS | Anthropic Projects Self-Improving AI Will Arrive Next Summer",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.83,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XuO3nkRw_is",
+     "url": "https://www.youtube.com/shorts/XuO3nkRw_is",
+     "title": "Anthropic expects AI self-improvement to arrive by mid-2027, raising safety concerns",
+     "channel": "",
+     "views": 1,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -1300,7 +1339,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-22T18:12:19.886Z"
+   "searched_at": "2026-12-23T00:26:06.071Z"
   },
   {
    "first_seen": "2026-12-21T02:15:07.911Z",
