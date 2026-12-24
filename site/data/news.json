@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:20:51.211Z",
+ "generated_at": "2026-12-24T15:10:34.904Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: sec anthropic ipo asked",
-   "ok": true
-  },
-  {
-   "source": "tiktok: sec anthropic ipo asked",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-24T14:20:51.211Z",
@@ -427,37 +418,6 @@
    "searched_at": "2026-12-23T23:20:06.531Z"
   },
   {
-   "first_seen": "2026-12-22T02:37:30.146Z",
-   "id": "40530733",
-   "ids": [
-    "40530733",
-    "40513656"
-   ],
-   "title": "Wolters Kluwer acquires Rotterdam legal AI startup Zeno for up to €30M",
-   "url": "https://siliconcanals.com/wolters-kluwer-acquires-zeno-legal-ai/",
-   "source_id": "eu-silicon-canals",
-   "published_ts": "2026-12-22 02:15:06",
-   "story_sources": 2,
-   "score_norm": 71,
-   "related_news": [
-    {
-     "source_id": "eu-eu-startups",
-     "title": "Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million",
-     "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/"
-    }
-   ],
-   "queries": [
-    "Wolters Kluwer",
-    "wolters kluwer rotterdam zeno"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-22T02:37:37.618Z"
-  },
-  {
    "first_seen": "2026-12-24T07:11:13.366Z",
    "id": "40571699",
    "ids": [
@@ -469,7 +429,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-24 04:18:53",
    "story_sources": 2,
-   "score_norm": 70,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "hn",
@@ -547,6 +507,37 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-24T13:20:14.410Z"
+  },
+  {
+   "first_seen": "2026-12-22T02:37:30.146Z",
+   "id": "40530733",
+   "ids": [
+    "40530733",
+    "40513656"
+   ],
+   "title": "Wolters Kluwer acquires Rotterdam legal AI startup Zeno for up to €30M",
+   "url": "https://siliconcanals.com/wolters-kluwer-acquires-zeno-legal-ai/",
+   "source_id": "eu-silicon-canals",
+   "published_ts": "2026-12-22 02:15:06",
+   "story_sources": 2,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "eu-eu-startups",
+     "title": "Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million",
+     "url": "https://www.eu-startups.com/2026/12/rotterdam-based-legal-ai-startup-zeno-acquired-by-wolters-kluwer-for-up-to-e30-million/"
+    }
+   ],
+   "queries": [
+    "Wolters Kluwer",
+    "wolters kluwer rotterdam zeno"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-22T02:37:37.618Z"
   },
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
@@ -844,56 +835,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T22:09:26.437Z"
-  },
-  {
-   "first_seen": "2026-12-21T15:10:01.968Z",
-   "id": "40519789",
-   "ids": [
-    "40519789",
-    "40519629",
-    "40514001"
-   ],
-   "title": "upGrad invests ₹38-crore in healthcare AI startup Lymph Labs",
-   "url": "https://www.thehindubusinessline.com/info-tech/upgrad-invests-38-crore-in-healthcare-ai-startup-lymph-labs/article71840717.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-21 14:53:46",
-   "story_sources": 3,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "India’s upGrad invests $4m in medical AI startup Lymph Labs",
-     "url": "https://www.techinasia.com/news/indias-upgrad-invests-4m-medical-ai-startup-lymph-labs"
-    },
-    {
-     "source_id": "in-yourstory",
-     "title": "upGrad invests Rs 38 Cr in medical AI startup Lymph Labs",
-     "url": "https://yourstory.com/2026/12/upgrad-invests-rs-38-cr-in-medical-ai-startup-lymph-labs"
-    }
-   ],
-   "queries": [
-    "Lymph Labs",
-    "38-crore lymph labs upgrad"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:t2ySuyWFrCc",
-     "url": "https://www.youtube.com/watch?v=t2ySuyWFrCc",
-     "title": "Lymph Labs Rs 38 crore | upGrad",
-     "channel": "TrendInOne",
-     "views": 0,
-     "age_hours": 16,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T03:23:59.946Z"
   },
   {
    "first_seen": "2026-12-23T16:22:40.892Z",
