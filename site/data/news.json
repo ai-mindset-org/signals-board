@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T21:49:25.222Z",
+ "generated_at": "2026-12-24T23:19:52.336Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: OODA Loop",
+   "ok": true
+  },
+  {
+   "source": "tiktok: OODA Loop",
+   "ok": true
+  },
+  {
+   "source": "youtube: 200 inside ooda loop",
+   "ok": true
+  },
+  {
+   "source": "tiktok: 200 inside ooda loop",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -192,6 +209,50 @@
    "searched_at": "2026-12-24T20:36:13.266Z"
   },
   {
+   "first_seen": "2026-12-24T23:19:52.336Z",
+   "id": "40577065",
+   "ids": [
+    "40577065",
+    "40583732"
+   ],
+   "title": "AI #200: Inside the OODA Loop",
+   "url": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-24 14:00:57",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "AI #200: Inside the OODA Loop",
+     "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop"
+    }
+   ],
+   "queries": [
+    "OODA Loop",
+    "200 inside ooda loop"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:v4-kWukM42c",
+     "url": "https://www.youtube.com/watch?v=v4-kWukM42c",
+     "title": "AI #200: Inside the OODA Loop",
+     "channel": "AskwhoCasts AI",
+     "views": 82,
+     "age_hours": 8,
+     "relevance": 1,
+     "velocity": 10
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-24T23:20:00.064Z"
+  },
+  {
    "first_seen": "2026-12-23T12:14:33.045Z",
    "id": "40557527",
    "ids": [
@@ -362,7 +423,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-24 04:18:53",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "hn",
