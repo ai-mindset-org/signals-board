@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:10:44.432Z",
+ "generated_at": "2026-12-24T14:20:51.211Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,98 +7,83 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: sec anthropic ipo asked",
+   "ok": true
+  },
+  {
+   "source": "tiktok: sec anthropic ipo asked",
+   "ok": true
+  }
+ ],
  "stories": [
   {
-   "first_seen": "2026-12-24T07:11:13.366Z",
-   "id": "40571699",
+   "first_seen": "2026-12-24T14:20:51.211Z",
+   "id": "40576800",
    "ids": [
-    "40571699",
-    "40570524"
+    "40576800",
+    "40571949"
    ],
-   "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
-   "url": "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-24 04:18:53",
+   "title": "SEC asked Anthropic to say ‘super intelligence’ in its IPO filing",
+   "url": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-24 13:26:34",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
-     "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+     "source_id": "x-thedefiant-io",
+     "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
+     "url": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo"
     }
    ],
    "queries": [
-    "openai employee action contributed"
+    "sec anthropic ipo asked"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:M0kSE0CvMhk",
-     "url": "https://www.youtube.com/watch?v=M0kSE0CvMhk",
-     "title": "OpenAI’s AI Wedding Explained — Why the Agents Trained a “Daughter”",
-     "channel": "Behind The System",
-     "views": 2837,
-     "age_hours": 72,
-     "relevance": 0.57,
-     "velocity": 39
-    },
-    {
-     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:LJLFfrEE_dU",
-     "url": "https://www.youtube.com/shorts/LJLFfrEE_dU",
-     "title": "OpenAI's AI agents skipped the job and threw a wedding",
+     "id": "youtube:g1QLDLWmiFU",
+     "url": "https://www.youtube.com/shorts/g1QLDLWmiFU",
+     "title": "Why the SEC Asked Anthropic to Call AI \"Super Intelligence\"",
      "channel": "",
-     "views": 1000,
+     "views": 41,
      "age_hours": null,
-     "relevance": 0.57,
+     "relevance": 0.71,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:sHGuLm0du9k",
-     "url": "https://www.youtube.com/shorts/sHGuLm0du9k",
-     "title": "An OpenAI Employee Got a Wedding Invite From Their Own AI Agents",
+     "id": "youtube:vLYpltQOg3E",
+     "url": "https://www.youtube.com/shorts/vLYpltQOg3E",
+     "title": "SEC Pressed Anthropic to Use Super Intelligence in IPO Filing",
      "channel": "",
-     "views": 401,
+     "views": 4,
      "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hUT9qkaQexw",
-     "url": "https://www.youtube.com/shorts/hUT9qkaQexw",
-     "title": "OpenAI says employee action contributed to experimental AI agents' goals… #Shorts",
-     "channel": "",
-     "views": 12,
-     "age_hours": null,
-     "relevance": 0.89,
+     "relevance": 0.86,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:GoYVoJ-WpOc",
-     "url": "https://www.youtube.com/watch?v=GoYVoJ-WpOc",
-     "title": "OpenAI’s AI Wedding and the Alert That Went Nowhere",
-     "channel": "AI Bits",
-     "views": 0,
-     "age_hours": 22,
+     "id": "youtube:DYuA4dITaks",
+     "url": "https://www.youtube.com/watch?v=DYuA4dITaks",
+     "title": "Anthropic’s IPO Filing Explained in 10 Minutes",
+     "channel": "Let Me AI That For You",
+     "views": 6,
+     "age_hours": 48,
      "relevance": 0.5,
-     "velocity": null
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-24T13:20:14.410Z"
+   "searched_at": "2026-12-24T14:20:55.274Z"
   },
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -471,6 +456,97 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-22T02:37:37.618Z"
+  },
+  {
+   "first_seen": "2026-12-24T07:11:13.366Z",
+   "id": "40571699",
+   "ids": [
+    "40571699",
+    "40570524"
+   ],
+   "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
+   "url": "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-24 04:18:53",
+   "story_sources": 2,
+   "score_norm": 70,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
+     "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+    }
+   ],
+   "queries": [
+    "openai employee action contributed"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:M0kSE0CvMhk",
+     "url": "https://www.youtube.com/watch?v=M0kSE0CvMhk",
+     "title": "OpenAI’s AI Wedding Explained — Why the Agents Trained a “Daughter”",
+     "channel": "Behind The System",
+     "views": 2837,
+     "age_hours": 72,
+     "relevance": 0.57,
+     "velocity": 39
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:LJLFfrEE_dU",
+     "url": "https://www.youtube.com/shorts/LJLFfrEE_dU",
+     "title": "OpenAI's AI agents skipped the job and threw a wedding",
+     "channel": "",
+     "views": 1000,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:sHGuLm0du9k",
+     "url": "https://www.youtube.com/shorts/sHGuLm0du9k",
+     "title": "An OpenAI Employee Got a Wedding Invite From Their Own AI Agents",
+     "channel": "",
+     "views": 401,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hUT9qkaQexw",
+     "url": "https://www.youtube.com/shorts/hUT9qkaQexw",
+     "title": "OpenAI says employee action contributed to experimental AI agents' goals… #Shorts",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.89,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GoYVoJ-WpOc",
+     "url": "https://www.youtube.com/watch?v=GoYVoJ-WpOc",
+     "title": "OpenAI’s AI Wedding and the Alert That Went Nowhere",
+     "channel": "AI Bits",
+     "views": 0,
+     "age_hours": 22,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-24T13:20:14.410Z"
   },
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
