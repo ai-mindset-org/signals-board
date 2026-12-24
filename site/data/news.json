@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T06:17:50.848Z",
+ "generated_at": "2026-12-24T07:11:13.366Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,72 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: openai employee action contributed",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai employee action contributed",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2026-12-24T07:11:13.366Z",
+   "id": "40571699",
+   "ids": [
+    "40571699",
+    "40570524"
+   ],
+   "title": "OpenAI says employee action contributed to experimental AI agents’ goals, including wedding plans",
+   "url": "https://www.thehindu.com/sci-tech/technology/openai-says-employee-action-contributed-to-experimental-ai-agents-goals-including-wedding-plans/article71851357.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-24 04:18:53",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "OpenAI says employee action prompted experimental AI agents to pursue own goals",
+     "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+    }
+   ],
+   "queries": [
+    "openai employee action contributed"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iWOuP57T6Fw",
+     "url": "https://www.youtube.com/shorts/iWOuP57T6Fw",
+     "title": "OpenAI's AI agents had a chip to optimise. They planned a wedding.",
+     "channel": "",
+     "views": 65,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:sOW5qyhWFHc",
+     "url": "https://www.youtube.com/shorts/sOW5qyhWFHc",
+     "title": "An OpenAI employee gave AI agents one job. They planned a wedding.",
+     "channel": "",
+     "views": 37,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-24T07:11:17.531Z"
+  },
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
    "id": "40561404",
@@ -2034,110 +2098,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-22T10:21:33.441Z"
-  },
-  {
-   "first_seen": "2026-12-21T17:19:55.949Z",
-   "id": "40514998",
-   "ids": [
-    "40514998",
-    "40522143"
-   ],
-   "title": "OpenAI Pauses Experimental AI Model After Agents Hold Virtual Wedding",
-   "url": "https://inc42.com/buzz/openai-pauses-experimental-ai-model-after-agents-hold-virtual-wedding/",
-   "source_id": "in-inc42",
-   "published_ts": "2026-12-21 07:01:38",
-   "story_sources": 2,
-   "score_norm": 38,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "OpenAI's experimental model agents create an AI daughter, organize a wedding",
-     "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/"
-    }
-   ],
-   "queries": [
-    "OpenAI Pauses Experimental",
-    "openai pauses experimental hold"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:yaILbhzy0ig",
-     "url": "https://www.youtube.com/watch?v=yaILbhzy0ig",
-     "title": "OpenAI Pauses Experimental AI Model",
-     "channel": "Bloomberg Television",
-     "views": 148696,
-     "age_hours": 10,
-     "relevance": 1,
-     "velocity": 14870
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JGpCEU18jqI",
-     "url": "https://www.youtube.com/watch?v=JGpCEU18jqI",
-     "title": "OpenAI pauses experimental AI model after agents pursued their own goals",
-     "channel": "CBS Chicago",
-     "views": 312,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 78
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:-r72u8gl6wM",
-     "url": "https://www.youtube.com/watch?v=-r72u8gl6wM",
-     "title": "Can AI Agents Go Rogue? OpenAI Pauses Experimental Model After Unusual Activities | Business News",
-     "channel": "ET Now",
-     "views": 228,
-     "age_hours": 4,
-     "relevance": 0.67,
-     "velocity": 57
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Fx5TXoPDxBU",
-     "url": "https://www.youtube.com/shorts/Fx5TXoPDxBU",
-     "title": "OpenAI Just Paused an Experimental AI Model #shorts",
-     "channel": "",
-     "views": 783,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:JIpfh4zJKsk",
-     "url": "https://www.youtube.com/shorts/JIpfh4zJKsk",
-     "title": "OpenAI Halts Experimental AI As Agents Pursue Own Goals",
-     "channel": "",
-     "views": 470,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nG8INBVlqKo",
-     "url": "https://www.youtube.com/watch?v=nG8INBVlqKo",
-     "title": "OpenAI pauses experimental model after agents create AI 'daughter'",
-     "channel": "Market Hour",
-     "views": 158,
-     "age_hours": 12,
-     "relevance": 0.75,
-     "velocity": 13
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-21T17:20:03.774Z"
   },
   {
    "first_seen": "2026-12-21T16:21:17.697Z",
