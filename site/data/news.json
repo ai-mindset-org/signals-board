@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:11:13.366Z",
+ "generated_at": "2026-12-24T11:19:59.102Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: openai employee action contributed",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai employee action contributed",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-24T07:11:13.366Z",
@@ -1710,62 +1701,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T04:12:34.312Z"
-  },
-  {
-   "first_seen": "2026-12-21T12:49:56.236Z",
-   "id": "40517647",
-   "ids": [
-    "40517647",
-    "40516191"
-   ],
-   "title": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen",
-   "url": "https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html",
-   "source_id": "eu-golem",
-   "published_ts": "2026-12-21 11:13:03",
-   "story_sources": 2,
-   "score_norm": 45,
-   "related_news": [
-    {
-     "source_id": "eu-heise",
-     "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
-     "url": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-    }
-   ],
-   "queries": [
-    "Mit Unterstützung Bayerns",
-    "mit unterstützung bayerns telekom"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lk9TT6nyqUo",
-     "url": "https://www.youtube.com/shorts/lk9TT6nyqUo",
-     "title": "Telekom plant KI-Gigafactory",
-     "channel": "",
-     "views": 186,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NuzW42-eh4Y",
-     "url": "https://www.youtube.com/shorts/NuzW42-eh4Y",
-     "title": "Telekom plant KI-Gigafactory in Bayern",
-     "channel": "",
-     "views": 49,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-21T19:08:56.695Z"
   },
   {
    "first_seen": "2026-12-21T21:09:26.371Z",
