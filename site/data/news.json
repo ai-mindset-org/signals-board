@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T18:12:08.252Z",
+ "generated_at": "2026-12-24T19:35:26.626Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,75 +7,17 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
- "stories": [
+ "search_report": [
   {
-   "first_seen": "2026-12-24T14:20:51.211Z",
-   "id": "40576800",
-   "ids": [
-    "40576800",
-    "40571949"
-   ],
-   "title": "SEC asked Anthropic to say ‘super intelligence’ in its IPO filing",
-   "url": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-24 13:26:34",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
-     "url": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo"
-    }
-   ],
-   "queries": [
-    "sec anthropic ipo asked"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:g1QLDLWmiFU",
-     "url": "https://www.youtube.com/shorts/g1QLDLWmiFU",
-     "title": "Why the SEC Asked Anthropic to Call AI \"Super Intelligence\"",
-     "channel": "",
-     "views": 41,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vLYpltQOg3E",
-     "url": "https://www.youtube.com/shorts/vLYpltQOg3E",
-     "title": "SEC Pressed Anthropic to Use Super Intelligence in IPO Filing",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:DYuA4dITaks",
-     "url": "https://www.youtube.com/watch?v=DYuA4dITaks",
-     "title": "Anthropic’s IPO Filing Explained in 10 Minutes",
-     "channel": "Let Me AI That For You",
-     "views": 6,
-     "age_hours": 48,
-     "relevance": 0.5,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-24T14:20:55.274Z"
+   "source": "youtube: openai employee action contributed",
+   "ok": true
   },
+  {
+   "source": "tiktok: openai employee action contributed",
+   "ok": true
+  }
+ ],
+ "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
    "id": "40561404",
@@ -178,6 +120,73 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T16:36:33.775Z"
+  },
+  {
+   "first_seen": "2026-12-24T14:20:51.211Z",
+   "id": "40576800",
+   "ids": [
+    "40576800",
+    "40571949"
+   ],
+   "title": "SEC asked Anthropic to say ‘super intelligence’ in its IPO filing",
+   "url": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-24 13:26:34",
+   "story_sources": 2,
+   "score_norm": 97,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
+     "url": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo"
+    }
+   ],
+   "queries": [
+    "sec anthropic ipo asked"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:g1QLDLWmiFU",
+     "url": "https://www.youtube.com/shorts/g1QLDLWmiFU",
+     "title": "Why the SEC Asked Anthropic to Call AI \"Super Intelligence\"",
+     "channel": "",
+     "views": 41,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:vLYpltQOg3E",
+     "url": "https://www.youtube.com/shorts/vLYpltQOg3E",
+     "title": "SEC Pressed Anthropic to Use Super Intelligence in IPO Filing",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:DYuA4dITaks",
+     "url": "https://www.youtube.com/watch?v=DYuA4dITaks",
+     "title": "Anthropic’s IPO Filing Explained in 10 Minutes",
+     "channel": "Let Me AI That For You",
+     "views": 6,
+     "age_hours": 48,
+     "relevance": 0.5,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-24T14:20:55.274Z"
   },
   {
    "first_seen": "2026-12-23T12:14:33.045Z",
@@ -350,7 +359,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-24 04:18:53",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 72,
    "related_news": [
     {
      "source_id": "hn",
@@ -369,19 +378,19 @@
      "url": "https://www.youtube.com/watch?v=M0kSE0CvMhk",
      "title": "OpenAI’s AI Wedding Explained — Why the Agents Trained a “Daughter”",
      "channel": "Behind The System",
-     "views": 2837,
+     "views": 2974,
      "age_hours": 72,
      "relevance": 0.57,
-     "velocity": 39
+     "velocity": 41
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:LJLFfrEE_dU",
-     "url": "https://www.youtube.com/shorts/LJLFfrEE_dU",
-     "title": "OpenAI's AI agents skipped the job and threw a wedding",
+     "id": "youtube:2lQ2nELRxZE",
+     "url": "https://www.youtube.com/shorts/2lQ2nELRxZE",
+     "title": "OpenAI Employee Removed Experimental AI's Monitoring. Who Noticed?",
      "channel": "",
-     "views": 1000,
+     "views": 208,
      "age_hours": null,
      "relevance": 0.57,
      "velocity": null
@@ -389,13 +398,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:sHGuLm0du9k",
-     "url": "https://www.youtube.com/shorts/sHGuLm0du9k",
-     "title": "An OpenAI Employee Got a Wedding Invite From Their Own AI Agents",
+     "id": "youtube:Atjed0FfjSE",
+     "url": "https://www.youtube.com/shorts/Atjed0FfjSE",
+     "title": "OpenAI Blames Employee for Rogue AI 'Wedding' Agents",
      "channel": "",
-     "views": 401,
+     "views": 22,
      "age_hours": null,
-     "relevance": 0.56,
+     "relevance": 0.71,
      "velocity": null
     },
     {
@@ -405,9 +414,21 @@
      "url": "https://www.youtube.com/shorts/hUT9qkaQexw",
      "title": "OpenAI says employee action contributed to experimental AI agents' goals… #Shorts",
      "channel": "",
-     "views": 12,
+     "views": 18,
      "age_hours": null,
      "relevance": 0.89,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:XG8fiD24hDU",
+     "url": "https://www.youtube.com/shorts/XG8fiD24hDU",
+     "title": "OpenAI Employee Switched Off the AI Monitor. Why?",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     },
     {
@@ -418,7 +439,7 @@
      "title": "OpenAI’s AI Wedding and the Alert That Went Nowhere",
      "channel": "AI Bits",
      "views": 0,
-     "age_hours": 22,
+     "age_hours": 24,
      "relevance": 0.5,
      "velocity": null
     }
@@ -427,7 +448,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-24T13:20:14.410Z"
+   "searched_at": "2026-12-24T19:35:30.799Z"
   },
   {
    "first_seen": "2026-12-23T11:09:22.195Z",
