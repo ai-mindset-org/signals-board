@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T21:36:15.623Z",
+ "generated_at": "2026-12-25T22:09:08.657Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: retail 10 2027 sector",
+   "ok": true
+  },
+  {
+   "source": "tiktok: retail 10 2027 sector",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -155,6 +164,36 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-25T12:49:45.160Z"
+  },
+  {
+   "first_seen": "2026-12-25T22:09:08.657Z",
+   "id": "40587372",
+   "ids": [
+    "40587372",
+    "40596475"
+   ],
+   "title": "Retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+   "url": "https://www.thehindubusinessline.com/economy/retail-sector-eyes-10-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion/article71855630.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-25 05:24:40",
+   "story_sources": 2,
+   "score_norm": 90,
+   "related_news": [
+    {
+     "source_id": "in-yourstory",
+     "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+     "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion"
+    }
+   ],
+   "queries": [
+    "retail 10 2027 sector"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-25T22:09:12.906Z"
   },
   {
    "first_seen": "2026-12-23T12:14:33.045Z",
