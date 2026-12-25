@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:42:38.461Z",
+ "generated_at": "2026-12-25T07:49:16.466Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: OpenAI's Altman",
-   "ok": true
-  },
-  {
-   "source": "tiktok: OpenAI's Altman",
-   "ok": true
-  },
-  {
-   "source": "youtube: openai altman warns ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai altman warns ai",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-25T06:42:38.461Z",
@@ -466,7 +449,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-24 14:00:57",
    "story_sources": 2,
-   "score_norm": 68,
+   "score_norm": 69,
    "related_news": [
     {
      "source_id": "hn",
@@ -497,120 +480,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-25T05:22:16.925Z"
-  },
-  {
-   "first_seen": "2026-12-22T01:38:18.975Z",
-   "id": "40529947",
-   "ids": [
-    "40529947",
-    "40526184",
-    "40534080",
-    "40525821",
-    "40526942",
-    "40527886",
-    "40531723"
-   ],
-   "title": "Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6",
-   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-launches-claude-opus-56-and-claude-sonnet-56/article71844224.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-22 07:46:36",
-   "story_sources": 3,
-   "score_norm": 66,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Anthropic launches Opus 5.6, Sonnet 5.6 AI models",
-     "url": "https://www.techinasia.com/news/anthropic-launches-opus-56-sonnet-56-ai-models"
-    },
-    {
-     "source_id": "in-express-tech",
-     "title": "Claude Opus 5.6 and Sonnet 5.6 arrive with new safeguards: What has Anthropic changed?",
-     "url": "https://indianexpress.com/article/technology/artificial-intelligence/claude-opus-5-6-and-sonnet-5-6-arrive-with-new-safeguards-what-has-anthropic-changed-11015715/"
-    }
-   ],
-   "queries": [
-    "Claude Opus 5.6",
-    "anthropic claude opus 5.6"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0RiE31ixq7A",
-     "url": "https://www.youtube.com/watch?v=0RiE31ixq7A",
-     "title": "Anthropic Just Dropped Claude Opus 5.6 (Full Breakdown)",
-     "channel": "Brock Mesarich | AI for Non Techies",
-     "views": 615242,
-     "age_hours": 23,
-     "relevance": 0.67,
-     "velocity": 26750
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8JgklFfu6uU",
-     "url": "https://www.youtube.com/watch?v=8JgklFfu6uU",
-     "title": "xQc Tests Out the NEW Claude Opus 5.6 Model",
-     "channel": "xQc Gaming ",
-     "views": 144047,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 16005
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8uLH3ik23T0",
-     "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
-     "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-     "channel": "Matthew Berman",
-     "views": 330294,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 13762
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lSPiaRaM8wI",
-     "url": "https://www.youtube.com/watch?v=lSPiaRaM8wI",
-     "title": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)",
-     "channel": "Vaibhav Sisinty",
-     "views": 59914,
-     "age_hours": 5,
-     "relevance": 0.5,
-     "velocity": 11983
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nQc3uZ7E3eI",
-     "url": "https://www.youtube.com/watch?v=nQc3uZ7E3eI",
-     "title": "Claude Opus 5.6 Is INSANE – The BEST Results I've Ever Seen!",
-     "channel": "Bijan Bowen",
-     "views": 30729,
-     "age_hours": 3,
-     "relevance": 0.5,
-     "velocity": 10243
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:4dgCIiKzS8Q",
-     "url": "https://www.youtube.com/watch?v=4dgCIiKzS8Q",
-     "title": "Claude Just Revealed How They ACTUALLY Use Opus 5.6",
-     "channel": "Nate Herk | AI Automation",
-     "views": 152052,
-     "age_hours": 17,
-     "relevance": 0.5,
-     "velocity": 8944
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-22T20:20:33.222Z"
   },
   {
    "first_seen": "2026-12-22T15:49:21.186Z",
