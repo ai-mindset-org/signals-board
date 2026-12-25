@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T22:09:08.657Z",
+ "generated_at": "2026-12-25T23:49:30.448Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: retail 10 2027 sector",
-   "ok": true
-  },
-  {
-   "source": "tiktok: retail 10 2027 sector",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -685,74 +676,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T13:21:21.806Z"
-  },
-  {
-   "first_seen": "2026-12-23T00:25:54.518Z",
-   "id": "40549513",
-   "ids": [
-    "40549513",
-    "40547837"
-   ],
-   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models [METR; Oct-early Nov]",
-   "url": "https://www.lesswrong.com/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-22 23:39:44",
-   "story_sources": 2,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
-     "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
-    }
-   ],
-   "queries": [
-    "Plausible Worst-Case Misalignment",
-    "independent assessment plausible worst-case"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:28Qi527gHNI",
-     "url": "https://www.youtube.com/watch?v=28Qi527gHNI",
-     "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models - By METR",
-     "channel": "AskwhoCasts AI",
-     "views": 24,
-     "age_hours": 5,
-     "relevance": 1,
-     "velocity": 5
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:vW5Aqvlcumg",
-     "url": "https://www.youtube.com/watch?v=vW5Aqvlcumg",
-     "title": "METR's Misalignment Audit of Anthropic Models",
-     "channel": "AI Research Roundup",
-     "views": 7,
-     "age_hours": 2,
-     "relevance": 0.8,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:nTvZdP80cjo",
-     "url": "https://www.youtube.com/watch?v=nTvZdP80cjo",
-     "title": "“Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models” by Ryan Greenbl...",
-     "channel": "METR Narrations",
-     "views": 0,
-     "age_hours": 3,
-     "relevance": 0.78,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-23T12:49:48.609Z"
   }
  ]
 }
