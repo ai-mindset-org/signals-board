@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:27:29.475Z",
+ "generated_at": "2026-12-25T02:37:34.796Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: sec anthropic ipo asked",
+   "ok": true
+  },
+  {
+   "source": "tiktok: sec anthropic ipo asked",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -297,58 +306,22 @@
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:g1QLDLWmiFU",
-     "url": "https://www.youtube.com/shorts/g1QLDLWmiFU",
-     "title": "Why the SEC Asked Anthropic to Call AI \"Super Intelligence\"",
-     "channel": "",
-     "views": 53,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vLYpltQOg3E",
-     "url": "https://www.youtube.com/shorts/vLYpltQOg3E",
-     "title": "SEC Pressed Anthropic to Use Super Intelligence in IPO Filing",
-     "channel": "",
-     "views": 5,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:wH8zBNrQMCc",
-     "url": "https://www.youtube.com/shorts/wH8zBNrQMCc",
-     "title": "SEC Pressed Anthropic to Rename AI 'Super Intelligence'",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:DYuA4dITaks",
-     "url": "https://www.youtube.com/watch?v=DYuA4dITaks",
-     "title": "Anthropic’s IPO Filing Explained in 10 Minutes",
-     "channel": "Let Me AI That For You",
-     "views": 6,
-     "age_hours": 72,
-     "relevance": 0.5,
-     "velocity": 0
+     "id": "youtube:FVn7NrK_tZM",
+     "url": "https://www.youtube.com/watch?v=FVn7NrK_tZM",
+     "title": "Why the SEC Asked Anthropic to Call AI “Super Intelligence”",
+     "channel": "US Gazette",
+     "views": 5,
+     "age_hours": 5,
+     "relevance": 0.71,
+     "velocity": 1
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-24T20:36:13.266Z"
+   "searched_at": "2026-12-25T02:37:38.848Z"
   },
   {
    "first_seen": "2026-12-24T23:19:52.336Z",
@@ -782,7 +755,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-24 04:18:53",
    "story_sources": 2,
-   "score_norm": 61,
+   "score_norm": 62,
    "related_news": [
     {
      "source_id": "hn",
