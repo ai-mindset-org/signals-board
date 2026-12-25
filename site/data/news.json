@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T13:35:37.175Z",
+ "generated_at": "2026-12-25T15:49:15.545Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,50 +9,6 @@
  },
  "search_report": [],
  "stories": [
-  {
-   "first_seen": "2026-12-25T06:42:38.461Z",
-   "id": "40587379",
-   "ids": [
-    "40587379",
-    "40580053"
-   ],
-   "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
-   "url": "https://www.thehindubusinessline.com/info-tech/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855493.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-25 04:07:16",
-   "story_sources": 2,
-   "score_norm": 100,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Altman warns AI has reached a turning point, urges stronger federal oversight",
-     "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f"
-    }
-   ],
-   "queries": [
-    "OpenAI's Altman",
-    "openai altman warns ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:yqs1IUWHf_8",
-     "url": "https://www.youtube.com/watch?v=yqs1IUWHf_8",
-     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
-     "channel": "ABC7 News Bay Area",
-     "views": 636,
-     "age_hours": 15,
-     "relevance": 1,
-     "velocity": 42
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-25T12:49:45.160Z"
-  },
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
    "id": "40561404",
@@ -155,6 +111,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T16:36:33.775Z"
+  },
+  {
+   "first_seen": "2026-12-25T06:42:38.461Z",
+   "id": "40587379",
+   "ids": [
+    "40587379",
+    "40580053"
+   ],
+   "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+   "url": "https://www.thehindubusinessline.com/info-tech/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855493.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-25 04:07:16",
+   "story_sources": 2,
+   "score_norm": 96,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f"
+    }
+   ],
+   "queries": [
+    "OpenAI's Altman",
+    "openai altman warns ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yqs1IUWHf_8",
+     "url": "https://www.youtube.com/watch?v=yqs1IUWHf_8",
+     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "channel": "ABC7 News Bay Area",
+     "views": 636,
+     "age_hours": 15,
+     "relevance": 1,
+     "velocity": 42
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-25T12:49:45.160Z"
   },
   {
    "first_seen": "2026-12-23T12:14:33.045Z",
@@ -902,37 +902,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T04:25:14.333Z"
-  },
-  {
-   "first_seen": "2026-12-22T17:49:13.697Z",
-   "id": "40543720",
-   "ids": [
-    "40543720",
-    "40542816"
-   ],
-   "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
-   "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-   "source_id": "eu-eu-startups",
-   "published_ts": "2026-12-22 15:39:21",
-   "story_sources": 2,
-   "score_norm": 51,
-   "related_news": [
-    {
-     "source_id": "eu-therecursive",
-     "title": "Serbian Petrichor AI Raises Record Pre-Seed For Western Balkans",
-     "url": "https://www.therecursive.com/serbian-petrichor-raises-record-pre-seed-for-western-balkans/"
-    }
-   ],
-   "queries": [
-    "Western Balkan",
-    "petrichor 2.6 western balkan"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-23T06:17:37.063Z"
   },
   {
    "first_seen": "2026-12-23T01:10:45.824Z",
