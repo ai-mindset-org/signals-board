@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:37:34.796Z",
+ "generated_at": "2026-12-25T04:49:33.312Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: sec anthropic ipo asked",
-   "ok": true
-  },
-  {
-   "source": "tiktok: sec anthropic ipo asked",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -292,7 +283,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-24 13:26:34",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -335,7 +326,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-24 14:00:57",
    "story_sources": 2,
-   "score_norm": 74,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "hn",
@@ -1397,73 +1388,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T04:12:34.312Z"
-  },
-  {
-   "first_seen": "2026-12-22T15:35:47.331Z",
-   "id": "40532197",
-   "ids": [
-    "40532197",
-    "40541210"
-   ],
-   "title": "How a new US bill aims to limit chip access for China's AI giants",
-   "url": "https://www.thehindubusinessline.com/news/world/how-a-new-us-bill-aims-to-limit-chip-access-for-chinas-ai-giants/article71843821.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-22 04:39:01",
-   "story_sources": 2,
-   "score_norm": 43,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "A new US bill aims to limit chip access for China's AI giants",
-     "url": "https://www.reuters.com/business/retail-consumer/how-new-us-bill-aims-limit-chip-access-chinas-ai-giants-2026-12-21/"
-    }
-   ],
-   "queries": [
-    "us china bill aims"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zYKXHUodv3I",
-     "url": "https://www.youtube.com/watch?v=zYKXHUodv3I",
-     "title": "US Senate Passes AI Chip Controls Aimed at China",
-     "channel": "Bloomberg Television",
-     "views": 5294,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 221
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:oMA1fg5ZtTM",
-     "url": "https://www.youtube.com/watch?v=oMA1fg5ZtTM",
-     "title": "US House Approves Chip Export Bill to Restrict China's Access to American Technology | RB1W",
-     "channel": "News Central",
-     "views": 37,
-     "age_hours": 9,
-     "relevance": 0.56,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:3-phTCbk100",
-     "url": "https://www.youtube.com/watch?v=3-phTCbk100",
-     "title": "US Senate Passes Sweeping AI Chip Export Bill Aimed at China",
-     "channel": "Atlas Minute",
-     "views": 19,
-     "age_hours": 24,
-     "relevance": 0.56,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-22T15:35:58.288Z"
   }
  ]
 }
