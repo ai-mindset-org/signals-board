@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T08:13:27.941Z",
+ "generated_at": "2026-12-25T12:49:37.618Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: OpenAI's Altman",
+   "ok": true
+  },
+  {
+   "source": "tiktok: OpenAI's Altman",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai altman warns ai",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai altman warns ai",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-25T06:42:38.461Z",
@@ -41,17 +58,17 @@
      "url": "https://www.youtube.com/watch?v=yqs1IUWHf_8",
      "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
      "channel": "ABC7 News Bay Area",
-     "views": 483,
-     "age_hours": 9,
+     "views": 636,
+     "age_hours": 15,
      "relevance": 1,
-     "velocity": 54
+     "velocity": 42
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-25T06:42:46.028Z"
+   "searched_at": "2026-12-25T12:49:45.160Z"
   },
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
