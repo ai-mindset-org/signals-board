@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T05:22:09.541Z",
+ "generated_at": "2026-12-25T06:42:38.461Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,23 +9,67 @@
  },
  "search_report": [
   {
-   "source": "youtube: OODA Loop",
+   "source": "youtube: OpenAI's Altman",
    "ok": true
   },
   {
-   "source": "tiktok: OODA Loop",
+   "source": "tiktok: OpenAI's Altman",
    "ok": true
   },
   {
-   "source": "youtube: 200 inside ooda loop",
+   "source": "youtube: openai altman warns ai",
    "ok": true
   },
   {
-   "source": "tiktok: 200 inside ooda loop",
+   "source": "tiktok: openai altman warns ai",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-25T06:42:38.461Z",
+   "id": "40587379",
+   "ids": [
+    "40587379",
+    "40580053"
+   ],
+   "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+   "url": "https://www.thehindubusinessline.com/info-tech/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855493.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-25 04:07:16",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f"
+    }
+   ],
+   "queries": [
+    "OpenAI's Altman",
+    "openai altman warns ai"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yqs1IUWHf_8",
+     "url": "https://www.youtube.com/watch?v=yqs1IUWHf_8",
+     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
+     "channel": "ABC7 News Bay Area",
+     "views": 483,
+     "age_hours": 9,
+     "relevance": 1,
+     "velocity": 54
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-25T06:42:46.028Z"
+  },
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
    "id": "40561404",
@@ -300,7 +344,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-24 13:26:34",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -330,50 +374,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-25T02:37:38.848Z"
-  },
-  {
-   "first_seen": "2026-12-24T23:19:52.336Z",
-   "id": "40577065",
-   "ids": [
-    "40577065",
-    "40583732"
-   ],
-   "title": "AI #200: Inside the OODA Loop",
-   "url": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-24 14:00:57",
-   "story_sources": 2,
-   "score_norm": 76,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "AI #200: Inside the OODA Loop",
-     "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop"
-    }
-   ],
-   "queries": [
-    "OODA Loop",
-    "200 inside ooda loop"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:v4-kWukM42c",
-     "url": "https://www.youtube.com/watch?v=v4-kWukM42c",
-     "title": "AI #200: Inside the OODA Loop",
-     "channel": "AskwhoCasts AI",
-     "views": 152,
-     "age_hours": 14,
-     "relevance": 1,
-     "velocity": 11
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-25T05:22:16.925Z"
   },
   {
    "first_seen": "2026-12-23T11:09:22.195Z",
@@ -453,6 +453,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T23:20:06.531Z"
+  },
+  {
+   "first_seen": "2026-12-24T23:19:52.336Z",
+   "id": "40577065",
+   "ids": [
+    "40577065",
+    "40583732"
+   ],
+   "title": "AI #200: Inside the OODA Loop",
+   "url": "https://www.lesswrong.com/posts/EksMGJ3ZLpwNMpz95/ai-200-inside-the-ooda-loop",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-24 14:00:57",
+   "story_sources": 2,
+   "score_norm": 68,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "AI #200: Inside the OODA Loop",
+     "url": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop"
+    }
+   ],
+   "queries": [
+    "OODA Loop",
+    "200 inside ooda loop"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:v4-kWukM42c",
+     "url": "https://www.youtube.com/watch?v=v4-kWukM42c",
+     "title": "AI #200: Inside the OODA Loop",
+     "channel": "AskwhoCasts AI",
+     "views": 152,
+     "age_hours": 14,
+     "relevance": 1,
+     "velocity": 11
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-25T05:22:16.925Z"
   },
   {
    "first_seen": "2026-12-22T01:38:18.975Z",
