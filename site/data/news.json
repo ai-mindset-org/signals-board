@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:38:52.629Z",
+ "generated_at": "2026-12-25T01:49:15.653Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: openai employee action contributed",
-   "ok": true
-  },
-  {
-   "source": "tiktok: openai employee action contributed",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -371,7 +362,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-24 14:00:57",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 74,
    "related_news": [
     {
      "source_id": "hn",
@@ -1531,110 +1522,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-22T15:35:58.288Z"
-  },
-  {
-   "first_seen": "2026-12-22T03:12:05.457Z",
-   "id": "40530974",
-   "ids": [
-    "40530974",
-    "40526719"
-   ],
-   "title": "Meta’s Muse agents can now talk to other Muse Agents and collaborate on shared goals",
-   "url": "https://siliconangle.com/2026/12/21/metas-muse-agents-can-now-talk-to-other-muse-agents-and-collaborate-on-shared-goals/",
-   "source_id": "siliconangle-ai",
-   "published_ts": "2026-12-22 01:44:02",
-   "story_sources": 2,
-   "score_norm": 43,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Meta’s Muse AI agents can now talk to each other to plan for you",
-     "url": "https://thenextweb.com/news/meta-muse-network-agents-coordinate-plans"
-    }
-   ],
-   "queries": [
-    "Meta’s Muse",
-    "meta muse agents can"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5um211saCjk",
-     "url": "https://www.youtube.com/shorts/5um211saCjk",
-     "title": "How much can Meta Muse do?",
-     "channel": "",
-     "views": 1300000,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mRtuRziO-6o",
-     "url": "https://www.youtube.com/watch?v=mRtuRziO-6o",
-     "title": "Meta’s Muse agents can trade dinner times without showing each other users’ calendars",
-     "channel": "RuntimeWire",
-     "views": 61,
-     "age_hours": 14,
-     "relevance": 0.56,
-     "velocity": 4
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:k53tCJiaH9g",
-     "url": "https://www.youtube.com/shorts/k53tCJiaH9g",
-     "title": "Meta Muse AI Agents Can Now Message Each Other",
-     "channel": "",
-     "views": 13,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nm08M29bI30",
-     "url": "https://www.youtube.com/shorts/nm08M29bI30",
-     "title": "2 Meta Muse Agents Talk Together? | AI in Plain Words",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3coga7eb2Yw",
-     "url": "https://www.youtube.com/shorts/3coga7eb2Yw",
-     "title": "Meta's Muse agents can now talk to each other",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:nCGuRVBKFg8",
-     "url": "https://www.youtube.com/shorts/nCGuRVBKFg8",
-     "title": "Meta's Muse Network: AI Agents Collaborate",
-     "channel": "",
-     "views": 1,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-22T15:36:05.522Z"
   }
  ]
 }
