@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T04:49:33.312Z",
+ "generated_at": "2026-12-25T05:22:09.541Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: OODA Loop",
+   "ok": true
+  },
+  {
+   "source": "tiktok: OODA Loop",
+   "ok": true
+  },
+  {
+   "source": "youtube: 200 inside ooda loop",
+   "ok": true
+  },
+  {
+   "source": "tiktok: 200 inside ooda loop",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -283,7 +300,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-24 13:26:34",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -326,7 +343,7 @@
    "source_id": "lesswrong-feed",
    "published_ts": "2026-12-24 14:00:57",
    "story_sources": 2,
-   "score_norm": 75,
+   "score_norm": 76,
    "related_news": [
     {
      "source_id": "hn",
@@ -346,17 +363,17 @@
      "url": "https://www.youtube.com/watch?v=v4-kWukM42c",
      "title": "AI #200: Inside the OODA Loop",
      "channel": "AskwhoCasts AI",
-     "views": 82,
-     "age_hours": 8,
+     "views": 152,
+     "age_hours": 14,
      "relevance": 1,
-     "velocity": 10
+     "velocity": 11
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-24T23:20:00.064Z"
+   "searched_at": "2026-12-25T05:22:16.925Z"
   },
   {
    "first_seen": "2026-12-23T11:09:22.195Z",
