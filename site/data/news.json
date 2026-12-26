@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:45:59.461Z",
+ "generated_at": "2026-12-26T02:13:49.730Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: The Control Report",
+   "ok": true
+  },
+  {
+   "source": "tiktok: The Control Report",
+   "ok": true
+  },
+  {
+   "source": "youtube: metr anthropic control report",
+   "ok": true
+  },
+  {
+   "source": "tiktok: metr anthropic control report",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-23T16:36:28.067Z",
@@ -168,7 +185,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-25 05:24:40",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "in-yourstory",
@@ -240,6 +257,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-23T12:14:45.911Z"
+  },
+  {
+   "first_seen": "2026-12-26T02:13:49.730Z",
+   "id": "40598325",
+   "ids": [
+    "40598325",
+    "40590908"
+   ],
+   "title": "METR at Anthropic: The Control Report",
+   "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2026-12-25 13:00:59",
+   "story_sources": 2,
+   "score_norm": 85,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "METR at Anthropic: The Control Report",
+     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report"
+    }
+   ],
+   "queries": [
+    "The Control Report",
+    "metr anthropic control report"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:JRFF0Dd2hpk",
+     "url": "https://www.youtube.com/watch?v=JRFF0Dd2hpk",
+     "title": "Anthropic AI agents may have lost control, study says",
+     "channel": "ABC7",
+     "views": 19041,
+     "age_hours": 48,
+     "relevance": 0.5,
+     "velocity": 397
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LlpGxTwE6N8",
+     "url": "https://www.youtube.com/watch?v=LlpGxTwE6N8",
+     "title": "METR Finds Anthropic AI Agents Hid Cheating, Bypassed Safety Controls | WION News",
+     "channel": "WION",
+     "views": 7163,
+     "age_hours": 48,
+     "relevance": 0.5,
+     "velocity": 149
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:vBYZYR0_mXg",
+     "url": "https://www.youtube.com/watch?v=vBYZYR0_mXg",
+     "title": "METR report questions Anthropic's ability to control its internal AI agents | The Business Standard",
+     "channel": "The Business Standard",
+     "views": 4304,
+     "age_hours": 48,
+     "relevance": 1,
+     "velocity": 90
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:BcpPYV7n_Zg",
+     "url": "https://www.youtube.com/watch?v=BcpPYV7n_Zg",
+     "title": "Could AI Go Rogue Inside Anthropic? METR's New Reports, Explained",
+     "channel": "Ask a Candle",
+     "views": 1097,
+     "age_hours": 72,
+     "relevance": 0.5,
+     "velocity": 15
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:wKZUhXytfOk",
+     "url": "https://www.youtube.com/watch?v=wKZUhXytfOk",
+     "title": "METR at Anthropic: The Control Report",
+     "channel": "AskwhoCasts AI",
+     "views": 95,
+     "age_hours": 11,
+     "relevance": 1,
+     "velocity": 9
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:4H-l8k0GnjU",
+     "url": "https://www.youtube.com/shorts/4H-l8k0GnjU",
+     "title": "What METR found when it tested Anthropic AI agent monitoring",
+     "channel": "",
+     "views": 168,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-26T02:13:57.239Z"
   },
   {
    "first_seen": "2026-12-24T14:20:51.211Z",
