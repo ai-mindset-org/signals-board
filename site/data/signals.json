@@ -1,14 +1,13 @@
 {
- "generated_at": "2026-12-25T06:38:00.635Z",
+ "generated_at": "2026-12-26T06:32:14.344Z",
  "window_days": 7,
  "theme": "обучение AI",
  "digest": [
-  "youtube:7GZkLqD6qJg",
   "youtube:8uLH3ik23T0",
   "youtube:K2axD5iV1TA",
-  "tiktok:7720815830648294687",
-  "tiktok:7721913474951171359",
-  "youtube:VH14v0Qa9zM"
+  "youtube:shv234jzvXY",
+  "tiktok:7722297097067744542",
+  "tiktok:7721913474951171359"
  ],
  "formats": {
   "shapes": [
@@ -17,7 +16,7 @@
     "count": 2
    }
   ],
-  "of": 6
+  "of": 5
  },
  "source_report": [
   {
@@ -30,7 +29,7 @@
    "source": "tiktok/nate.b.jones",
    "ok": true,
    "scanned": 13,
-   "fresh": 6
+   "fresh": 5
   },
   {
    "source": "youtube/deeplearningai",
@@ -48,7 +47,7 @@
    "source": "youtube/aiexplained-official",
    "ok": true,
    "scanned": 30,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "youtube/mreflow",
@@ -60,7 +59,7 @@
    "source": "youtube/matthew_berman",
    "ok": true,
    "scanned": 30,
-   "fresh": 4
+   "fresh": 3
   },
   {
    "source": "youtube/NateBJones",
@@ -72,7 +71,7 @@
    "source": "youtube/futurepedia_io",
    "ok": true,
    "scanned": 30,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "youtube/mattvidpro",
@@ -84,7 +83,7 @@
    "source": "youtube/WesRoth",
    "ok": true,
    "scanned": 30,
-   "fresh": 4
+   "fresh": 3
   },
   {
    "source": "youtube/AllAboutAI",
@@ -96,37 +95,14 @@
  "summary": "За 7 дней на YouTube в теме AI лидируют форматы тревожных заголовков и дайджестов новостей: видео про проблемы контроля моделей OpenAI набрало ≈260000 просмотров, обзор новых моделей (GPT-6.1, Sonnet 5.5, Gemini 4) – ≈153000, а тема исчезающего преимущества крупных игроков в AI – ≈146000. Узкая тема про данные и покупку старых писем Google собрала значительно меньше – ≈12000, что заметно ниже остальных в этой подборке.",
  "signals": [
   {
-   "id": "youtube:7GZkLqD6qJg",
-   "platform": "youtube",
-   "source": "@aiexplained-official",
-   "person": "aiexplained-official",
-   "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
-   "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
-   "posted_at": "2026-12-18T06:33:49.816Z",
-   "popularity": 365000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-933ec8f7b2e9.jpg",
-   "first_seen": "2026-12-18T06:32:11.072Z",
-   "picked": true
-  },
-  {
    "id": "youtube:8uLH3ik23T0",
    "platform": "youtube",
    "source": "@matthew_berman",
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=8uLH3ik23T0",
    "title": "Claude Opus 5.6 Is the Most Confusing AI I’ve Ever Used",
-   "posted_at": "2026-12-22T06:34:47.203Z",
-   "popularity": 361000,
+   "posted_at": "2026-12-22T06:31:26.194Z",
+   "popularity": 365000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -148,7 +124,7 @@
    "person": "wesroth",
    "url": "https://www.youtube.com/watch?v=K2axD5iV1TA",
    "title": "Model 7 is out of control...",
-   "posted_at": "2026-12-20T06:37:23.214Z",
+   "posted_at": "2026-12-20T06:32:02.025Z",
    "popularity": 191000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -162,6 +138,638 @@
    },
    "media": "data/media/youtube-d27c69ef7c97.jpg",
    "first_seen": "2026-12-20T06:31:09.130Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:shv234jzvXY",
+   "platform": "youtube",
+   "source": "@mreflow",
+   "person": "mreflow",
+   "url": "https://www.youtube.com/watch?v=shv234jzvXY",
+   "title": "AI News: We Got A Flood of New AI This Week!",
+   "posted_at": "2026-12-19T06:31:18.658Z",
+   "popularity": 163000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-61b1795e3e2c.jpg",
+   "first_seen": "2026-12-19T06:30:08.654Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7722297097067744542",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7722297097067744542",
+   "title": "Do this now. Do not wait. #apple #iphone #security #ios #cybersecurity ",
+   "posted_at": "2026-12-23T00:56:43.000Z",
+   "popularity": 136200,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 513400
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-585bbcc57f69.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7721913474951171359",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721913474951171359",
+   "title": "Anthropic just released Cladue Opus 5.6 and it's arguably the best in the world.",
+   "posted_at": "2026-12-22T00:08:04.000Z",
+   "popularity": 46700,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 646300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-3a68c5a14669.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": true
+  },
+  {
+   "id": "tiktok:7721167098348703006",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167098348703006",
+   "title": "I make my AI show its work My agent cut a 36-minute recording into eight clips. It also made me a one-page report so I could see what it kept and what it cut. One note calls out the green in a screens",
+   "posted_at": "2026-12-19T23:51:45.000Z",
+   "popularity": 2023,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 646300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-c85218e029d9.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7721167132771290398",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167132771290398",
+   "title": "AI games, 12 months apart My girlfriend Emily built Bird Racer in three prompts. She has zero coding experience. The video of us playing it got over 444,000 plays. Imagine if you could tap a link unde",
+   "posted_at": "2026-12-19T23:51:53.000Z",
+   "popularity": 1471,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 646300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-9ba8811cf085.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7721167108834479391",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167108834479391",
+   "title": "Editors will direct AI agents I used to leave comments for my video editor and get a new cut a day or two later. Now I leave those same comments in V2, give Claude Code the link and get a new cut in a",
+   "posted_at": "2026-12-19T23:51:47.000Z",
+   "popularity": 2307,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 646300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-6282cb87344e.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7721167111220972830",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167111220972830",
+   "title": "By the end of 2027, one person will make a feature film inside Claude Code or Codex. That’s my fifth AI prediction for 2027. And I think it’ll be Pixar-level. I made The Fable of Clawd in about four h",
+   "posted_at": "2026-12-19T23:51:48.000Z",
+   "popularity": 19700,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 646300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-4196ab579248.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7721167130305039646",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167130305039646",
+   "title": "In 2027, you will hire AI employees. Imagine giving your AI marketing lead $20,000 a month to grow your app. Your AI CFO approves the plan. The marketing agent finds creators, edits the videos and run",
+   "posted_at": "2026-12-19T23:51:52.000Z",
+   "popularity": 2146,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 646300
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-3b45e2334dd1.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7722669653532757279",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
+   "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
+   "posted_at": "2026-12-24T01:02:26.000Z",
+   "popularity": 81400,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 513400
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-7de8b53403aa.jpg",
+   "first_seen": "2026-12-24T06:34:30.036Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7721927135929109791",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7721927135929109791",
+   "title": "This is actually a good sign for alignment. You tell me what you think. #ai #chatgpt #openai #alignment #ainews",
+   "posted_at": "2026-12-22T01:01:05.000Z",
+   "popularity": 85400,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 513400
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-ee0e79457314.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7721558357366066445",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7721558357366066445",
+   "title": "Right now this is an advantage only Astra has. #ai #chatgpt #multimodal #astra #ainews ",
+   "posted_at": "2026-12-21T01:10:02.000Z",
+   "popularity": 43100,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 513400
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-3688d664b634.jpg",
+   "first_seen": "2026-12-21T06:42:27.047Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7721183335099157774",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7721183335099157774",
+   "title": "Be passionate with your AI. It gets better results. #ai #prompting #codex #aitips #voiceai ",
+   "posted_at": "2026-12-20T00:54:45.000Z",
+   "popularity": 36500,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 513400
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-38cfb095fcb6.jpg",
+   "first_seen": "2026-12-20T06:31:09.130Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:DUvM458rSL4",
+   "platform": "youtube",
+   "source": "@TwoMinutePapers",
+   "person": "twominutepapers",
+   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+   "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+   "posted_at": "2026-12-23T06:31:05.606Z",
+   "popularity": 119000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-8e9ebe5ae89d.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:JZEhiOPv0Fs",
+   "platform": "youtube",
+   "source": "@mreflow",
+   "person": "mreflow",
+   "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
+   "title": "I Asked Claude Opus 5.6 to Impress Me...",
+   "posted_at": "2026-12-22T06:31:16.789Z",
+   "popularity": 151000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-3f253e76c5ff.jpg",
+   "first_seen": "2026-12-22T06:34:08.095Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:eDYEtCdAZlA",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
+   "title": "What the Hell Is Anthropic Doing?",
+   "posted_at": "2026-12-23T06:31:24.362Z",
+   "popularity": 294000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-709bfb7e04e4.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:b4uvP8CrK6o",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
+   "title": "The Internet Is Changing Its Mind About AI",
+   "posted_at": "2026-12-19T06:31:27.930Z",
+   "popularity": 131000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-c5214aa7886b.jpg",
+   "first_seen": "2026-12-19T06:30:08.654Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:we5kyHc751I",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=we5kyHc751I",
+   "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
+   "posted_at": "2026-12-24T06:31:35.191Z",
+   "popularity": 46000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-de2411a31fd4.jpg",
+   "first_seen": "2026-12-24T06:34:30.036Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:70YpX7Tc2Hk",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
+   "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
+   "posted_at": "2026-12-23T06:31:36.983Z",
+   "popularity": 53000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-4f2fc709f5ed.jpg",
+   "first_seen": "2026-12-24T06:34:30.036Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:yRsUZweHg8c",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=yRsUZweHg8c",
+   "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
+   "posted_at": "2026-12-21T06:31:38.542Z",
+   "popularity": 38000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-2dec8b2ff385.jpg",
+   "first_seen": "2026-12-21T06:42:27.047Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:twty0G3RHGc",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=twty0G3RHGc",
+   "title": "You Spent Years Learning To Prompt AI In Words. GPT-6.3 Astra Lets You Show It.",
+   "posted_at": "2026-12-19T06:31:40.300Z",
+   "popularity": 72000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-14e8d2c89037.jpg",
+   "first_seen": "2026-12-19T06:30:08.654Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:QaIkIWzN0Pg",
+   "platform": "youtube",
+   "source": "@mattvidpro",
+   "person": "mattvidpro",
+   "url": "https://www.youtube.com/watch?v=QaIkIWzN0Pg",
+   "title": "Claude Opus 5.6 Is a 3D Game Dev Genius",
+   "posted_at": "2026-12-23T06:31:51.240Z",
+   "popularity": 28000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-63de5aa9ce12.jpg",
+   "first_seen": "2026-12-23T06:34:11.814Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:T6gMLSDLb9c",
+   "platform": "youtube",
+   "source": "@mattvidpro",
+   "person": "mattvidpro",
+   "url": "https://www.youtube.com/watch?v=T6gMLSDLb9c",
+   "title": "OpenAI Just Showed Off Its Internal AI Supermodel",
+   "posted_at": "2026-12-22T06:31:53.051Z",
+   "popularity": 38000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-8226a06596b2.jpg",
+   "first_seen": "2026-12-22T06:34:08.095Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:uBql_pSw8q8",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
+   "title": "here's how to remove ALL guardrails...",
+   "posted_at": "2026-12-22T06:31:58.675Z",
+   "popularity": 55000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-20816afa2fe3.jpg",
+   "first_seen": "2026-12-22T06:34:08.095Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:tAy2cxNjCdQ",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=tAy2cxNjCdQ",
+   "title": "OpenAI's agents didn't want to DIE...",
+   "posted_at": "2026-12-22T06:32:00.309Z",
+   "popularity": 92000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-767d498e5e3a.jpg",
+   "first_seen": "2026-12-22T06:34:08.095Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:VH14v0Qa9zM",
+   "platform": "youtube",
+   "source": "@AllAboutAI",
+   "person": "allaboutai",
+   "url": "https://www.youtube.com/watch?v=VH14v0Qa9zM",
+   "title": "30 AI Predictions for 2027: The Point of No Return",
+   "posted_at": "2026-12-25T06:32:09.229Z",
+   "popularity": 2800,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-125621d5073b.jpg",
+   "first_seen": "2026-12-25T06:38:00.635Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:5bQP44z1Mk0",
+   "platform": "youtube",
+   "source": "@AllAboutAI",
+   "person": "allaboutai",
+   "url": "https://www.youtube.com/watch?v=5bQP44z1Mk0",
+   "title": "The Two Things Every AI-Native Startup Will Need in 2027",
+   "posted_at": "2026-12-19T06:32:11.017Z",
+   "popularity": 2800,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-8490092ea9d0.jpg",
+   "first_seen": "2026-12-19T06:30:08.654Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:7GZkLqD6qJg",
+   "platform": "youtube",
+   "source": "@aiexplained-official",
+   "person": "aiexplained-official",
+   "url": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+   "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+   "posted_at": "2026-12-18T06:33:49.816Z",
+   "popularity": 365000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-933ec8f7b2e9.jpg",
+   "first_seen": "2026-12-18T06:32:11.072Z",
    "picked": true
   },
   {
@@ -187,684 +795,6 @@
    "media": "data/media/tiktok-c22f6c363aa3.jpg",
    "first_seen": "2026-12-19T06:30:08.654Z",
    "picked": true
-  },
-  {
-   "id": "tiktok:7721913474951171359",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721913474951171359",
-   "title": "Anthropic just released Cladue Opus 5.6 and it's arguably the best in the world.",
-   "posted_at": "2026-12-22T00:08:04.000Z",
-   "popularity": 45900,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 646100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-3a68c5a14669.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:VH14v0Qa9zM",
-   "platform": "youtube",
-   "source": "@AllAboutAI",
-   "person": "allaboutai",
-   "url": "https://www.youtube.com/watch?v=VH14v0Qa9zM",
-   "title": "30 AI Predictions for 2027: The Point of No Return",
-   "posted_at": "2026-12-24T12:37:47.189Z",
-   "popularity": 1900,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-125621d5073b.jpg",
-   "first_seen": "2026-12-25T06:38:00.635Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7721167098348703006",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167098348703006",
-   "title": "I make my AI show its work My agent cut a 36-minute recording into eight clips. It also made me a one-page report so I could see what it kept and what it cut. One note calls out the green in a screens",
-   "posted_at": "2026-12-19T23:51:45.000Z",
-   "popularity": 1681,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 646100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-c85218e029d9.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7721167132771290398",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167132771290398",
-   "title": "AI games, 12 months apart My girlfriend Emily built Bird Racer in three prompts. She has zero coding experience. The video of us playing it got over 444,000 plays. Imagine if you could tap a link unde",
-   "posted_at": "2026-12-19T23:51:53.000Z",
-   "popularity": 1313,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 646100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-9ba8811cf085.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7721167108834479391",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167108834479391",
-   "title": "Editors will direct AI agents I used to leave comments for my video editor and get a new cut a day or two later. Now I leave those same comments in V2, give Claude Code the link and get a new cut in a",
-   "posted_at": "2026-12-19T23:51:47.000Z",
-   "popularity": 2184,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 646100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-6282cb87344e.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7721167111220972830",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167111220972830",
-   "title": "By the end of 2027, one person will make a feature film inside Claude Code or Codex. That’s my fifth AI prediction for 2027. And I think it’ll be Pixar-level. I made The Fable of Clawd in about four h",
-   "posted_at": "2026-12-19T23:51:48.000Z",
-   "popularity": 18600,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 646100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-4196ab579248.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7721167130305039646",
-   "platform": "tiktok",
-   "source": "@rileybrown.ai",
-   "person": "riley brown",
-   "url": "https://www.tiktok.com/@rileybrown.ai/video/7721167130305039646",
-   "title": "In 2027, you will hire AI employees. Imagine giving your AI marketing lead $20,000 a month to grow your app. Your AI CFO approves the plan. The marketing agent finds creators, edits the videos and run",
-   "posted_at": "2026-12-19T23:51:52.000Z",
-   "popularity": 2095,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 646100
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-3b45e2334dd1.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7722669653532757279",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
-   "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
-   "posted_at": "2026-12-24T01:02:26.000Z",
-   "popularity": 72100,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 513400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-7de8b53403aa.jpg",
-   "first_seen": "2026-12-24T06:34:30.036Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7722297097067744542",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7722297097067744542",
-   "title": "Do this now. Do not wait. #apple #iphone #security #ios #cybersecurity ",
-   "posted_at": "2026-12-23T00:56:43.000Z",
-   "popularity": 127600,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 513400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-585bbcc57f69.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7721927135929109791",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7721927135929109791",
-   "title": "This is actually a good sign for alignment. You tell me what you think. #ai #chatgpt #openai #alignment #ainews",
-   "posted_at": "2026-12-22T01:01:05.000Z",
-   "popularity": 83000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 513400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-ee0e79457314.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7721558357366066445",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7721558357366066445",
-   "title": "Right now this is an advantage only Astra has. #ai #chatgpt #multimodal #astra #ainews ",
-   "posted_at": "2026-12-21T01:10:02.000Z",
-   "popularity": 41300,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 513400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-3688d664b634.jpg",
-   "first_seen": "2026-12-21T06:42:27.047Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7721183335099157774",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7721183335099157774",
-   "title": "Be passionate with your AI. It gets better results. #ai #prompting #codex #aitips #voiceai ",
-   "posted_at": "2026-12-20T00:54:45.000Z",
-   "popularity": 35300,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 513400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-38cfb095fcb6.jpg",
-   "first_seen": "2026-12-20T06:31:09.130Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:DUvM458rSL4",
-   "platform": "youtube",
-   "source": "@TwoMinutePapers",
-   "person": "twominutepapers",
-   "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-   "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
-   "posted_at": "2026-12-23T06:33:26.209Z",
-   "popularity": 113000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-8e9ebe5ae89d.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:JZEhiOPv0Fs",
-   "platform": "youtube",
-   "source": "@mreflow",
-   "person": "mreflow",
-   "url": "https://www.youtube.com/watch?v=JZEhiOPv0Fs",
-   "title": "I Asked Claude Opus 5.6 to Impress Me...",
-   "posted_at": "2026-12-22T06:34:03.564Z",
-   "popularity": 145000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-3f253e76c5ff.jpg",
-   "first_seen": "2026-12-22T06:34:08.095Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:shv234jzvXY",
-   "platform": "youtube",
-   "source": "@mreflow",
-   "person": "mreflow",
-   "url": "https://www.youtube.com/watch?v=shv234jzvXY",
-   "title": "AI News: We Got A Flood of New AI This Week!",
-   "posted_at": "2026-12-19T06:34:13.630Z",
-   "popularity": 161000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-61b1795e3e2c.jpg",
-   "first_seen": "2026-12-19T06:30:08.654Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:eDYEtCdAZlA",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=eDYEtCdAZlA",
-   "title": "What the Hell Is Anthropic Doing?",
-   "posted_at": "2026-12-23T06:34:37.202Z",
-   "popularity": 286000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-709bfb7e04e4.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:b4uvP8CrK6o",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=b4uvP8CrK6o",
-   "title": "The Internet Is Changing Its Mind About AI",
-   "posted_at": "2026-12-19T06:34:57.115Z",
-   "popularity": 131000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-c5214aa7886b.jpg",
-   "first_seen": "2026-12-19T06:30:08.654Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:1ROyK5e45Zw",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=1ROyK5e45Zw",
-   "title": "I Don’t Think We’re Done With AI Releases Yet…",
-   "posted_at": "2026-12-18T06:35:07.158Z",
-   "popularity": 0,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-aceecc584e29.jpg",
-   "first_seen": "2026-12-18T06:32:11.072Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:we5kyHc751I",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=we5kyHc751I",
-   "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
-   "posted_at": "2026-12-24T06:35:30.877Z",
-   "popularity": 42000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-de2411a31fd4.jpg",
-   "first_seen": "2026-12-24T06:34:30.036Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:70YpX7Tc2Hk",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
-   "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
-   "posted_at": "2026-12-23T06:35:40.892Z",
-   "popularity": 50000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-4f2fc709f5ed.jpg",
-   "first_seen": "2026-12-24T06:34:30.036Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:yRsUZweHg8c",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=yRsUZweHg8c",
-   "title": "Your AI Agents Should Keep What They Learn When You Swap The Model",
-   "posted_at": "2026-12-21T06:35:51.443Z",
-   "popularity": 37000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-2dec8b2ff385.jpg",
-   "first_seen": "2026-12-21T06:42:27.047Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:twty0G3RHGc",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=twty0G3RHGc",
-   "title": "You Spent Years Learning To Prompt AI In Words. GPT-6.3 Astra Lets You Show It.",
-   "posted_at": "2026-12-19T06:36:01.560Z",
-   "popularity": 71000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-14e8d2c89037.jpg",
-   "first_seen": "2026-12-19T06:30:08.654Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:G3bYKnQhsHY",
-   "platform": "youtube",
-   "source": "@futurepedia_io",
-   "person": "futurepedia_io",
-   "url": "https://www.youtube.com/watch?v=G3bYKnQhsHY",
-   "title": "GPT-6.3 Astra + Blender is Insane (Full Tutorial)",
-   "posted_at": "2026-12-18T06:36:25.471Z",
-   "popularity": 87000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-93d31de9f2aa.jpg",
-   "first_seen": "2026-12-18T06:32:11.072Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:QaIkIWzN0Pg",
-   "platform": "youtube",
-   "source": "@mattvidpro",
-   "person": "mattvidpro",
-   "url": "https://www.youtube.com/watch?v=QaIkIWzN0Pg",
-   "title": "Claude Opus 5.6 Is a 3D Game Dev Genius",
-   "posted_at": "2026-12-23T06:36:39.464Z",
-   "popularity": 27000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-63de5aa9ce12.jpg",
-   "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:T6gMLSDLb9c",
-   "platform": "youtube",
-   "source": "@mattvidpro",
-   "person": "mattvidpro",
-   "url": "https://www.youtube.com/watch?v=T6gMLSDLb9c",
-   "title": "OpenAI Just Showed Off Its Internal AI Supermodel",
-   "posted_at": "2026-12-22T06:36:49.394Z",
-   "popularity": 38000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-8226a06596b2.jpg",
-   "first_seen": "2026-12-22T06:34:08.095Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:uBql_pSw8q8",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=uBql_pSw8q8",
-   "title": "here's how to remove ALL guardrails...",
-   "posted_at": "2026-12-22T06:37:03.199Z",
-   "popularity": 52000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-20816afa2fe3.jpg",
-   "first_seen": "2026-12-22T06:34:08.095Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:tAy2cxNjCdQ",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=tAy2cxNjCdQ",
-   "title": "OpenAI's agents didn't want to DIE...",
-   "posted_at": "2026-12-22T06:37:12.980Z",
-   "popularity": 90000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-767d498e5e3a.jpg",
-   "first_seen": "2026-12-22T06:34:08.095Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:gZdKl3qxFuo",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=gZdKl3qxFuo",
-   "title": "Google's Gemini Titanium is WILD...",
-   "posted_at": "2026-12-18T06:37:33.126Z",
-   "popularity": 116000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e5e21a4efa3a.jpg",
-   "first_seen": "2026-12-18T06:32:11.072Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:5bQP44z1Mk0",
-   "platform": "youtube",
-   "source": "@AllAboutAI",
-   "person": "allaboutai",
-   "url": "https://www.youtube.com/watch?v=5bQP44z1Mk0",
-   "title": "The Two Things Every AI-Native Startup Will Need in 2027",
-   "posted_at": "2026-12-19T06:37:57.286Z",
-   "popularity": 2700,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-8490092ea9d0.jpg",
-   "first_seen": "2026-12-19T06:30:08.654Z",
-   "picked": false
   },
   {
    "id": "youtube:WsdgTvE8N4A",
