@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T14:08:44.751Z",
+ "generated_at": "2026-12-27T15:08:29.435Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Begins Mass Production",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Begins Mass Production",
+   "ok": true
+  },
+  {
+   "source": "youtube: sk begins mass production",
+   "ok": true
+  },
+  {
+   "source": "tiktok: sk begins mass production",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-27T08:49:25.157Z",
@@ -41,46 +58,58 @@
      "url": "https://www.youtube.com/watch?v=8W5r64hC3Nw",
      "title": "SK Hynix Begins Mass Production of 'HBM4E 8-Layer'... Industry First / JTBC Newsroom at This Time",
      "channel": "JTBC News",
-     "views": 196255,
-     "age_hours": 5,
+     "views": 257168,
+     "age_hours": 11,
      "relevance": 0.75,
-     "velocity": 39251
+     "velocity": 23379
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:LwiwD0pyEt8",
-     "url": "https://www.youtube.com/watch?v=LwiwD0pyEt8",
-     "title": "Racing for Market Share! SK Hynix Accelerates Mass Production of 7th Gen HBM | 52 CTS Internation...",
-     "channel": "52華視國際特區",
-     "views": 1,
-     "age_hours": 1,
+     "id": "youtube:LkMONb_GxMM",
+     "url": "https://www.youtube.com/watch?v=LkMONb_GxMM",
+     "title": "Vying for Market Share! SK Hynix Accelerates Mass Production of 7th Gen HBM | CTS News 12/27/2026...",
+     "channel": "華視新聞 CH52",
+     "views": 1429,
+     "age_hours": 8,
      "relevance": 0.5,
+     "velocity": 179
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_ZwHFgnl8KM",
+     "url": "https://www.youtube.com/shorts/_ZwHFgnl8KM",
+     "title": "SK hynix Starts HBM4E Mass Production: 32GB Stacks for AI Chips",
+     "channel": "",
+     "views": 45,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:vEvrWRFehYg",
+     "url": "https://www.youtube.com/watch?v=vEvrWRFehYg",
+     "title": "SK hynix Starts Mass Production of HBM4E AI Memory — Can It Hold Off Samsung?",
+     "channel": "TAZ News",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 0.88,
      "velocity": 1
     },
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:NgSoeVAaLzI",
-     "url": "https://www.youtube.com/shorts/NgSoeVAaLzI",
-     "title": "South Korea's AI Chip Race Heats Up: SK Hynix Starts HBM4E #Shorts",
-     "channel": "",
-     "views": 22,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:-7uuPGyz1jA",
-     "url": "https://www.youtube.com/shorts/-7uuPGyz1jA",
-     "title": "SK Hynix Begins Mass Production Of Next-Generation HBM4E Chips #Shorts",
-     "channel": "",
-     "views": 15,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:hk5AzgA09S0",
+     "url": "https://www.youtube.com/watch?v=hk5AzgA09S0",
+     "title": "SK hynix HBM4E mass production—too early to be true?",
+     "channel": "Chuck Goetschel",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.63,
+     "velocity": 1
     },
     {
      "platform": "youtube",
@@ -89,21 +118,9 @@
      "url": "https://www.youtube.com/shorts/kAKVl9_s3co",
      "title": "SK hynix Starts Mass Production of Next-Gen AI Memory",
      "channel": "",
-     "views": 7,
+     "views": 22,
      "age_hours": null,
      "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:AHz2GtDsv98",
-     "url": "https://www.youtube.com/shorts/AHz2GtDsv98",
-     "title": "SK hynix starts mass producing HBM4E: over 16 Gbps per pin, 32 GB a stack",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -111,7 +128,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-27T08:49:33.094Z"
+   "searched_at": "2026-12-27T15:08:37.047Z"
   },
   {
    "first_seen": "2026-12-25T06:42:38.461Z",
