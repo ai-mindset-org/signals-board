@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T08:49:25.157Z",
+ "generated_at": "2026-12-27T13:35:33.254Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Begins Mass Production",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Begins Mass Production",
-   "ok": true
-  },
-  {
-   "source": "youtube: sk begins mass production",
-   "ok": true
-  },
-  {
-   "source": "tiktok: sk begins mass production",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-27T08:49:25.157Z",
@@ -203,49 +186,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-26T04:11:47.971Z"
-  },
-  {
-   "first_seen": "2026-12-24T14:20:51.211Z",
-   "id": "40576800",
-   "ids": [
-    "40576800",
-    "40571949"
-   ],
-   "title": "SEC asked Anthropic to say ‘super intelligence’ in its IPO filing",
-   "url": "https://thenextweb.com/news/sec-letter-anthropic-super-intelligence-ipo-prospectus",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-24 13:26:34",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "SEC Staff Suggested ‘Super Intelligence’ for Anthropic IPO",
-     "url": "https://thedefiant.io/frontier/regulation/sec-staff-suggested-super-intelligence-for-anthropic-ipo"
-    }
-   ],
-   "queries": [
-    "sec anthropic ipo asked"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:FVn7NrK_tZM",
-     "url": "https://www.youtube.com/watch?v=FVn7NrK_tZM",
-     "title": "Why the SEC Asked Anthropic to Call AI “Super Intelligence”",
-     "channel": "US Gazette",
-     "views": 5,
-     "age_hours": 5,
-     "relevance": 0.71,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-25T02:37:38.848Z"
   },
   {
    "first_seen": "2026-12-24T23:19:52.336Z",
