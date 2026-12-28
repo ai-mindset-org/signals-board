@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T13:49:26.569Z",
+ "generated_at": "2026-12-28T14:11:12.895Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: Claude Desktop",
+   "source": "youtube: Anthropic Says It Turned Off Claude Desktop Device Check",
    "ok": true
   },
   {
-   "source": "tiktok: Claude Desktop",
+   "source": "tiktok: Anthropic Says It Turned Off Claude Desktop Device Check",
    "ok": true
   },
   {
-   "source": "youtube: anthropic claude desktop pcs",
+   "source": "youtube: anthropic turned off claude",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic claude desktop pcs",
+   "source": "tiktok: anthropic turned off claude",
    "ok": true
   }
  ],
@@ -129,6 +129,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-28T13:49:34.102Z"
+  },
+  {
+   "first_seen": "2026-12-28T14:11:12.895Z",
+   "id": "40632220",
+   "ids": [
+    "40632220",
+    "40625960"
+   ],
+   "title": "Anthropic Says It Turned Off Claude Desktop Device Check",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-turned-off-claude-desktop-device-check",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-28 11:09:47",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Encrypted device-check module found in Claude Desktop (now turned off)",
+     "url": "https://raw.githubusercontent.com/LiteLoaderCC/claude-risk-control-report/main/README.en.md"
+    }
+   ],
+   "queries": [
+    "Anthropic Says It Turned Off Claude Desktop Device Check",
+    "anthropic turned off claude"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:1a9qJevMyyI",
+     "url": "https://www.youtube.com/watch?v=1a9qJevMyyI",
+     "title": "Claude Desktop’s Device Check: What Left Your PC?",
+     "channel": "Friendsincode",
+     "views": 34,
+     "age_hours": 6,
+     "relevance": 0.67,
+     "velocity": 6
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:upvcsbSbsJw",
+     "url": "https://www.youtube.com/shorts/upvcsbSbsJw",
+     "title": "Umber Finch: Claude Desktop Device Check, 153 Queries",
+     "channel": "",
+     "views": 174,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:rhAILmhl44s",
+     "url": "https://www.youtube.com/shorts/rhAILmhl44s",
+     "title": "Anthropic Confirms Hidden Device Check in Claude Desktop",
+     "channel": "",
+     "views": 135,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kZuErMJprJw",
+     "url": "https://www.youtube.com/shorts/kZuErMJprJw",
+     "title": "Claude Desktop’s Device Check: What Left Your PC? #Shorts",
+     "channel": "",
+     "views": 117,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ARcXtV1Adrs",
+     "url": "https://www.youtube.com/shorts/ARcXtV1Adrs",
+     "title": "Claude's desktop app could inspect your PC. Anthropic engineer: test is off",
+     "channel": "",
+     "views": 79,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:SimrFkiNz7Y",
+     "url": "https://www.youtube.com/shorts/SimrFkiNz7Y",
+     "title": "Why Anthropic is censoring Claude models",
+     "channel": "",
+     "views": 76,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-28T14:11:20.906Z"
   },
   {
    "first_seen": "2026-12-28T09:14:35.980Z",
