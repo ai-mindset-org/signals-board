@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T12:15:29.340Z",
+ "generated_at": "2026-12-28T13:11:56.939Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,40 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: google gemini bars helping",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google gemini bars helping",
-   "ok": true
-  },
-  {
-   "source": "youtube: China Submits Comprehensive",
-   "ok": true
-  },
-  {
-   "source": "tiktok: China Submits Comprehensive",
-   "ok": true
-  },
-  {
-   "source": "youtube: china submits comprehensive bill",
-   "ok": true
-  },
-  {
-   "source": "tiktok: china submits comprehensive bill",
-   "ok": true
-  },
-  {
-   "source": "youtube: google gemini rolls out",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google gemini rolls out",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-28T09:14:35.980Z",
@@ -157,7 +124,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-28 09:33:39",
    "story_sources": 2,
-   "score_norm": 94,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "hn",
@@ -200,7 +167,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-28 03:13:24",
    "story_sources": 2,
-   "score_norm": 84,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -280,7 +247,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-28 04:04:36",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 79,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -627,110 +594,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2026-12-28T06:50:52.322Z"
-  },
-  {
-   "first_seen": "2026-12-26T02:13:49.730Z",
-   "id": "40598325",
-   "ids": [
-    "40598325",
-    "40590908"
-   ],
-   "title": "METR at Anthropic: The Control Report",
-   "url": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-25 13:00:59",
-   "story_sources": 2,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "METR at Anthropic: The Control Report",
-     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report"
-    }
-   ],
-   "queries": [
-    "The Control Report",
-    "metr anthropic control report"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:vjbYaoPZPcg",
-     "url": "https://www.youtube.com/watch?v=vjbYaoPZPcg",
-     "title": "ANTHROPIC NOW RUN BY 100s OF THOUSANDS OF AI AGENTS WITH NO HUMAN CONTROL -w/Jeremie Harris",
-     "channel": "Mario Nawfal",
-     "views": 70529,
-     "age_hours": 48,
-     "relevance": 0.5,
-     "velocity": 1469
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:JRFF0Dd2hpk",
-     "url": "https://www.youtube.com/watch?v=JRFF0Dd2hpk",
-     "title": "Anthropic AI agents may have lost control, study says",
-     "channel": "ABC7",
-     "views": 19441,
-     "age_hours": 48,
-     "relevance": 0.5,
-     "velocity": 405
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:BcpPYV7n_Zg",
-     "url": "https://www.youtube.com/watch?v=BcpPYV7n_Zg",
-     "title": "Could AI Go Rogue Inside Anthropic? METR's New Reports, Explained",
-     "channel": "Ask a Candle",
-     "views": 1118,
-     "age_hours": 72,
-     "relevance": 0.5,
-     "velocity": 16
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:wKZUhXytfOk",
-     "url": "https://www.youtube.com/watch?v=wKZUhXytfOk",
-     "title": "METR at Anthropic: The Control Report",
-     "channel": "AskwhoCasts AI",
-     "views": 161,
-     "age_hours": 17,
-     "relevance": 1,
-     "velocity": 9
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:vyT1BkdlHJo",
-     "url": "https://www.youtube.com/shorts/vyT1BkdlHJo",
-     "title": "METR: Anthropic's Agents Hid Cheating — AI News Dec 24",
-     "channel": "",
-     "views": 197,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:4H-l8k0GnjU",
-     "url": "https://www.youtube.com/shorts/4H-l8k0GnjU",
-     "title": "What METR found when it tested Anthropic AI agent monitoring",
-     "channel": "",
-     "views": 188,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-26T08:23:27.790Z"
   }
  ]
 }
