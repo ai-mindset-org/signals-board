@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:21:04.735Z",
+ "generated_at": "2026-12-28T18:24:46.795Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,35 @@
  },
  "search_report": [
   {
-   "source": "youtube: google gemini adding guardrails",
+   "source": "youtube: google gemini bars helping",
    "ok": true
   },
   {
-   "source": "tiktok: google gemini adding guardrails",
+   "source": "tiktok: google gemini bars helping",
+   "ok": true
+  },
+  {
+   "source": "youtube: China Submits Comprehensive",
+   "ok": true
+  },
+  {
+   "source": "tiktok: China Submits Comprehensive",
+   "ok": true
+  },
+  {
+   "source": "youtube: china submits comprehensive bill",
+   "ok": true
+  },
+  {
+   "source": "tiktok: china submits comprehensive bill",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini rolls out",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini rolls out",
    "ok": true
   }
  ],
@@ -30,7 +54,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-28 12:41:08",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 83,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -134,7 +158,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-28 11:09:47",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "hn",
@@ -238,7 +262,7 @@
    "source_id": "techcrunch",
    "published_ts": "2026-12-27 19:32:22",
    "story_sources": 2,
-   "score_norm": 88,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "hn",
@@ -341,7 +365,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-28 09:33:39",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "hn",
@@ -360,130 +384,7 @@
      "url": "https://www.youtube.com/shorts/e165ViEncwc",
      "title": "How to use the new Google Gemini Skills",
      "channel": "",
-     "views": 199,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-28T12:15:33.590Z"
-  },
-  {
-   "first_seen": "2026-12-28T05:49:34.360Z",
-   "id": "40626260",
-   "ids": [
-    "40626260",
-    "40626543"
-   ],
-   "title": "China Submits Comprehensive AI Bill for First Review",
-   "url": "https://thedefiant.io/frontier/regulation/china-submits-comprehensive-ai-bill-for-first-review",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-28 03:13:24",
-   "story_sources": 2,
-   "score_norm": 72,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "China submits draft AI law for first legislative review",
-     "url": "https://www.techinasia.com/news/china-submits-draft-ai-law-legislative-review"
-    }
-   ],
-   "queries": [
-    "China Submits Comprehensive",
-    "china submits comprehensive bill"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:BVqyWsAD8Xc",
-     "url": "https://www.youtube.com/watch?v=BVqyWsAD8Xc",
-     "title": "China submits draft AI law for first review, Xinhua reports",
-     "channel": "AGIwatch",
-     "views": 0,
-     "age_hours": 6,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:DcdCaGzSHvI",
-     "url": "https://www.youtube.com/shorts/DcdCaGzSHvI",
-     "title": "China Opens Review of Its First Comprehensive AI Bill",
-     "channel": "",
-     "views": 0,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:lhskVybbj7w",
-     "url": "https://www.youtube.com/watch?v=lhskVybbj7w",
-     "title": "China Begins Reviewing Its First AI Law, and Trump Won't Sign the Chip Export Bill",
-     "channel": "Alex Watts AI News",
-     "views": 0,
-     "age_hours": 0.6166666666666667,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ITLXqTUAaNA",
-     "url": "https://www.youtube.com/watch?v=ITLXqTUAaNA",
-     "title": "China’s AI Bill Enters First Review — What Changes Today?",
-     "channel": "AI NEWS 24",
-     "views": 0,
-     "age_hours": 8,
-     "relevance": 0.71,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-28T12:15:40.539Z"
-  },
-  {
-   "first_seen": "2026-12-28T05:49:34.360Z",
-   "id": "40626490",
-   "ids": [
-    "40626490",
-    "40626549"
-   ],
-   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-28 04:04:36",
-   "story_sources": 2,
-   "score_norm": 69,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Google adds Gemini safeguards against cryptography risks",
-     "url": "https://www.techinasia.com/news/google-adds-gemini-safeguards-cryptography-risks"
-    }
-   ],
-   "queries": [
-    "google gemini rolls out"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Qfr0LidmrMk",
-     "url": "https://www.youtube.com/shorts/Qfr0LidmrMk",
-     "title": "Google's Gemini Now Messages You First",
-     "channel": "",
-     "views": 39,
+     "views": 311,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -491,37 +392,25 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:0vPyds2_VYg",
-     "url": "https://www.youtube.com/shorts/0vPyds2_VYg",
-     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
+     "id": "youtube:n5RW31vJx0s",
+     "url": "https://www.youtube.com/shorts/n5RW31vJx0s",
+     "title": "Google Gemini Helium: what to expect",
      "channel": "",
-     "views": 15,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hg2LzXYjTpg",
-     "url": "https://www.youtube.com/shorts/hg2LzXYjTpg",
-     "title": "Google adds Gemini cryptography safeguards: What changed? #Shorts",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:frOG7FRq6Ck",
-     "url": "https://www.youtube.com/shorts/frOG7FRq6Ck",
-     "title": "Google Locks Down Gemini 🔒",
-     "channel": "",
-     "views": 4,
+     "views": 8,
      "age_hours": null,
      "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:SmoM4t3ABg4",
+     "url": "https://www.youtube.com/shorts/SmoM4t3ABg4",
+     "title": "Google bars Gemini from code-breaking work",
+     "channel": "",
+     "views": 0,
+     "age_hours": null,
+     "relevance": 0.6,
      "velocity": null
     }
    ],
@@ -529,7 +418,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-28T12:15:44.162Z"
+   "searched_at": "2026-12-28T18:24:52.010Z"
   },
   {
    "first_seen": "2026-12-27T15:35:09.703Z",
@@ -634,6 +523,201 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-27T15:35:17.117Z"
+  },
+  {
+   "first_seen": "2026-12-28T05:49:34.360Z",
+   "id": "40626260",
+   "ids": [
+    "40626260",
+    "40626543"
+   ],
+   "title": "China Submits Comprehensive AI Bill for First Review",
+   "url": "https://thedefiant.io/frontier/regulation/china-submits-comprehensive-ai-bill-for-first-review",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-28 03:13:24",
+   "story_sources": 2,
+   "score_norm": 61,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "China submits draft AI law for first legislative review",
+     "url": "https://www.techinasia.com/news/china-submits-draft-ai-law-legislative-review"
+    }
+   ],
+   "queries": [
+    "China Submits Comprehensive",
+    "china submits comprehensive bill"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lEvRN9-r2_0",
+     "url": "https://www.youtube.com/shorts/lEvRN9-r2_0",
+     "title": "China Submits Its Draft AI Law for First Reading — 81 Articles, Not Law Yet #Shorts",
+     "channel": "",
+     "views": 16,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:DcdCaGzSHvI",
+     "url": "https://www.youtube.com/shorts/DcdCaGzSHvI",
+     "title": "China Opens Review of Its First Comprehensive AI Bill",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:k6xpPDVX1ak",
+     "url": "https://www.youtube.com/shorts/k6xpPDVX1ak",
+     "title": "China Begins Reviewing Its First Comprehensive AI Law: 81 Articles, First Reading",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:N9Yxtkotido",
+     "url": "https://www.youtube.com/shorts/N9Yxtkotido",
+     "title": "What China's First Broad AI Bill Would Change",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:zkMVexypeXQ",
+     "url": "https://www.youtube.com/shorts/zkMVexypeXQ",
+     "title": "China AI Law: First Comprehensive Draft Reaches Top Legislature",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:BVqyWsAD8Xc",
+     "url": "https://www.youtube.com/watch?v=BVqyWsAD8Xc",
+     "title": "China submits draft AI law for first review, Xinhua reports",
+     "channel": "AGIwatch",
+     "views": 4,
+     "age_hours": 12,
+     "relevance": 0.71,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-28T18:24:59.221Z"
+  },
+  {
+   "first_seen": "2026-12-28T05:49:34.360Z",
+   "id": "40626490",
+   "ids": [
+    "40626490",
+    "40626549"
+   ],
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-28 04:04:36",
+   "story_sources": 2,
+   "score_norm": 58,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "Google adds Gemini safeguards against cryptography risks",
+     "url": "https://www.techinasia.com/news/google-adds-gemini-safeguards-cryptography-risks"
+    }
+   ],
+   "queries": [
+    "google gemini rolls out"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0vPyds2_VYg",
+     "url": "https://www.youtube.com/shorts/0vPyds2_VYg",
+     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
+     "channel": "",
+     "views": 14,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:n5RW31vJx0s",
+     "url": "https://www.youtube.com/shorts/n5RW31vJx0s",
+     "title": "Google Gemini Helium: what to expect",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:IvpRNwEUtz4",
+     "url": "https://www.youtube.com/shorts/IvpRNwEUtz4",
+     "title": "Google Adds New Security Safeguards to Gemini AI",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5LcZf4i6zxU",
+     "url": "https://www.youtube.com/shorts/5LcZf4i6zxU",
+     "title": "Google Just Fenced Off Gemini",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:DVO6RZUgp64",
+     "url": "https://www.youtube.com/shorts/DVO6RZUgp64",
+     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-28T18:25:02.847Z"
   },
   {
    "first_seen": "2026-12-27T08:49:25.157Z",
