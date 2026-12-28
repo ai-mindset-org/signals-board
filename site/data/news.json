@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:50:43.901Z",
+ "generated_at": "2026-12-28T09:14:35.980Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,15 +9,118 @@
  },
  "search_report": [
   {
-   "source": "youtube: ai-driven india 2026 cyberattacks",
+   "source": "youtube: google gemini adding guardrails",
    "ok": true
   },
   {
-   "source": "tiktok: ai-driven india 2026 cyberattacks",
+   "source": "tiktok: google gemini adding guardrails",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-28T09:14:35.980Z",
+   "id": "40621137",
+   "ids": [
+    "40621137",
+    "40628275"
+   ],
+   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+   "source_id": "techcrunch",
+   "published_ts": "2026-12-27 19:32:22",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Google says it's adding guardrails to prevent Gemini from weakening cryptography",
+     "url": "https://news.ycombinator.com/item?id=51083576"
+    }
+   ],
+   "queries": [
+    "google gemini adding guardrails"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:04m5z5pwrQw",
+     "url": "https://www.youtube.com/shorts/04m5z5pwrQw",
+     "title": "Google Adds Gemini Codebreaking Guardrails",
+     "channel": "",
+     "views": 80,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:UJHbc3htH38",
+     "url": "https://www.youtube.com/watch?v=UJHbc3htH38",
+     "title": "Google adds Gemini guardrails against weakening cryptography",
+     "channel": "Silicon Machines Radio",
+     "views": 4,
+     "age_hours": 3,
+     "relevance": 0.71,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:wa5WbYPsaxg",
+     "url": "https://www.youtube.com/shorts/wa5WbYPsaxg",
+     "title": "Gemini cryptography guardrails: Google blocks Carbon and Neon from breaking encryption",
+     "channel": "",
+     "views": 17,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GK4eJ_rHybo",
+     "url": "https://www.youtube.com/shorts/GK4eJ_rHybo",
+     "title": "Google says it’s adding guardrails to prevent Gemini #AI #Shorts",
+     "channel": "",
+     "views": 9,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:-JNUsviyamU",
+     "url": "https://www.youtube.com/shorts/-JNUsviyamU",
+     "title": "Google DeepMind's New Safeguards for Gemini",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:JfsQOKO1j-U",
+     "url": "https://www.youtube.com/shorts/JfsQOKO1j-U",
+     "title": "AI news: Google's new guardrails on Gemini (why it matters)",
+     "channel": "",
+     "views": 5,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-28T09:14:40.227Z"
+  },
   {
    "first_seen": "2026-12-28T05:49:34.360Z",
    "id": "40626260",
@@ -30,7 +133,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-28 03:13:24",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "sea-techinasia",
@@ -86,7 +189,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-28 04:04:36",
    "story_sources": 2,
-   "score_norm": 96,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "sea-techinasia",
