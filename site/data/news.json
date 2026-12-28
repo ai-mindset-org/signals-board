@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T03:29:17.896Z",
+ "generated_at": "2026-12-28T04:14:08.419Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,69 +7,8 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Begins Mass Production",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Begins Mass Production",
-   "ok": true
-  },
-  {
-   "source": "youtube: sk begins mass production",
-   "ok": true
-  },
-  {
-   "source": "tiktok: sk begins mass production",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
-  {
-   "first_seen": "2026-12-25T06:42:38.461Z",
-   "id": "40587379",
-   "ids": [
-    "40587379",
-    "40580053"
-   ],
-   "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
-   "url": "https://www.thehindubusinessline.com/info-tech/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855493.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-25 04:07:16",
-   "story_sources": 2,
-   "score_norm": 94,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Altman warns AI has reached a turning point, urges stronger federal oversight",
-     "url": "https://apnews.com/article/sam-altman-openai-safety-legislation-3d10f19c663c16ac63dac554bcf4830f"
-    }
-   ],
-   "queries": [
-    "OpenAI's Altman",
-    "openai altman warns ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:yqs1IUWHf_8",
-     "url": "https://www.youtube.com/watch?v=yqs1IUWHf_8",
-     "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
-     "channel": "ABC7 News Bay Area",
-     "views": 636,
-     "age_hours": 15,
-     "relevance": 1,
-     "velocity": 42
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-25T12:49:45.160Z"
-  },
   {
    "first_seen": "2026-12-25T22:09:08.657Z",
    "id": "40587372",
@@ -112,7 +51,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-27 06:06:29",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 78,
    "related_news": [
     {
      "source_id": "x-dailyai",
