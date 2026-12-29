@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:12:15.978Z",
+ "generated_at": "2026-12-29T18:26:35.919Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: OpenAI's Codex Cloud",
+   "ok": true
+  },
+  {
+   "source": "tiktok: OpenAI's Codex Cloud",
+   "ok": true
+  },
+  {
+   "source": "youtube: openai codex cloud brings",
+   "ok": true
+  },
+  {
+   "source": "tiktok: openai codex cloud brings",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-29T15:49:21.175Z",
@@ -504,37 +521,13 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:7V5Hj-fXtNI",
-     "url": "https://www.youtube.com/shorts/7V5Hj-fXtNI",
-     "title": "OpenAI Lets You Build and Preview iPhone Apps From Your iPhone #ainews #openai #codex",
-     "channel": "",
-     "views": 430,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
      "id": "youtube:l3lVPfDnbsI",
      "url": "https://www.youtube.com/shorts/l3lVPfDnbsI",
      "title": "OpenAI Codex Cloud: build and preview iPhone apps from your iPhone #shorts",
      "channel": "",
-     "views": 132,
+     "views": 214,
      "age_hours": null,
      "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hGY7wIsLqb4",
-     "url": "https://www.youtube.com/shorts/hGY7wIsLqb4",
-     "title": "Build an iPhone App in Your Browser, No Xcode (OpenAI Codex Cloud)",
-     "channel": "",
-     "views": 75,
-     "age_hours": null,
-     "relevance": 0.56,
      "velocity": null
     },
     {
@@ -544,10 +537,46 @@
      "url": "https://www.youtube.com/watch?v=p4PExXd1Z80",
      "title": "Codex Cloud: How OpenAI Lets You Test iPhone Apps Before Buying a Mac",
      "channel": "The Machine Economy",
-     "views": 14,
-     "age_hours": 9,
+     "views": 39,
+     "age_hours": 15,
      "relevance": 0.56,
-     "velocity": 2
+     "velocity": 3
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hGY7wIsLqb4",
+     "url": "https://www.youtube.com/shorts/hGY7wIsLqb4",
+     "title": "Build an iPhone App in Your Browser, No Xcode (OpenAI Codex Cloud)",
+     "channel": "",
+     "views": 79,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:R2UsKAD4E5E",
+     "url": "https://www.youtube.com/shorts/R2UsKAD4E5E",
+     "title": "ChatGPT Codex Cloud Lets You Build iPhone Apps on Your iPhone",
+     "channel": "",
+     "views": 44,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:qPk9Ppy7yuU",
+     "url": "https://www.youtube.com/watch?v=qPk9Ppy7yuU",
+     "title": "We Made a Launch Film for OpenAI's Codex Cloud iPhone Apps (Unofficial Concept)",
+     "channel": "Zlide",
+     "views": 11,
+     "age_hours": 10,
+     "relevance": 0.5,
+     "velocity": 1
     },
     {
      "platform": "youtube",
@@ -556,20 +585,8 @@
      "url": "https://www.youtube.com/watch?v=dWzM7SeS8xo",
      "title": "Codex Cloud: Preview iPhone Apps Without a Mac, What's the Catch?",
      "channel": "TechDelta",
-     "views": 2,
-     "age_hours": 4,
-     "relevance": 0.57,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:di052008mf8",
-     "url": "https://www.youtube.com/watch?v=di052008mf8",
-     "title": "Build and Preview iPhone Apps From Your iPhone With Codex Cloud (Step by Step)",
-     "channel": "Dev Caliber",
-     "views": 2,
-     "age_hours": 4,
+     "views": 11,
+     "age_hours": 10,
      "relevance": 0.57,
      "velocity": 1
     }
@@ -578,7 +595,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-29T12:14:50.036Z"
+   "searched_at": "2026-12-29T18:26:43.462Z"
   },
   {
    "first_seen": "2026-12-29T06:17:54.506Z",
@@ -593,7 +610,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-29 04:26:41",
    "story_sources": 3,
-   "score_norm": 70,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "in-express-tech",
