@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:10:12.348Z",
+ "generated_at": "2026-12-29T13:35:39.790Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: KI-Agent Muse",
-   "ok": true
-  },
-  {
-   "source": "tiktok: KI-Agent Muse",
-   "ok": true
-  },
-  {
-   "source": "youtube: mängel datenschutz transparenz verbraucherzentrale",
-   "ok": true
-  },
-  {
-   "source": "tiktok: mängel datenschutz transparenz verbraucherzentrale",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-29T10:49:22.794Z",
@@ -338,6 +321,68 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T12:14:50.036Z"
+  },
+  {
+   "first_seen": "2026-12-29T06:17:54.506Z",
+   "id": "40643715",
+   "ids": [
+    "40643715",
+    "40642373",
+    "40648970"
+   ],
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "url": "https://www.thehindu.com/sci-tech/technology/formeropenai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show/article71867349.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-29 04:26:41",
+   "story_sources": 3,
+   "score_norm": 89,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-11025016/"
+    },
+    {
+     "source_id": "hn",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards",
+     "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
+    }
+   ],
+   "queries": [
+    "Former OpenAI",
+    "former openai anthropic researchers"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:d6s2vfXJ9MY",
+     "url": "https://www.youtube.com/shorts/d6s2vfXJ9MY",
+     "title": "OpenAI and Anthropic face safety claims from former researchers",
+     "channel": "",
+     "views": 356,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-0zXnMEPN1M",
+     "url": "https://www.youtube.com/watch?v=-0zXnMEPN1M",
+     "title": "Former OpenAI and Anthropic Researchers Raise Alarm Over AI Safety",
+     "channel": "US Gazette",
+     "views": 7,
+     "age_hours": 16,
+     "relevance": 0.63,
+     "velocity": 0
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-29T12:28:57.130Z"
   },
   {
    "first_seen": "2026-12-29T13:10:12.348Z",
@@ -816,62 +861,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T02:23:11.479Z"
-  },
-  {
-   "first_seen": "2026-12-29T06:17:54.506Z",
-   "id": "40643715",
-   "ids": [
-    "40643715",
-    "40642373"
-   ],
-   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
-   "url": "https://indianexpress.com/article/technology/tech-news-technology/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-11025016/",
-   "source_id": "in-express-tech",
-   "published_ts": "2026-12-29 04:07:28",
-   "story_sources": 2,
-   "score_norm": 64,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards",
-     "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
-    }
-   ],
-   "queries": [
-    "Former OpenAI",
-    "former openai anthropic researchers"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:d6s2vfXJ9MY",
-     "url": "https://www.youtube.com/shorts/d6s2vfXJ9MY",
-     "title": "OpenAI and Anthropic face safety claims from former researchers",
-     "channel": "",
-     "views": 356,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:-0zXnMEPN1M",
-     "url": "https://www.youtube.com/watch?v=-0zXnMEPN1M",
-     "title": "Former OpenAI and Anthropic Researchers Raise Alarm Over AI Safety",
-     "channel": "US Gazette",
-     "views": 7,
-     "age_hours": 16,
-     "relevance": 0.63,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-29T12:28:57.130Z"
   },
   {
    "first_seen": "2026-12-28T05:49:34.360Z",
