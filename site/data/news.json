@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T18:26:35.919Z",
+ "generated_at": "2026-12-29T18:38:27.533Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: OpenAI's Codex Cloud",
+   "source": "youtube: Former OpenAI",
    "ok": true
   },
   {
-   "source": "tiktok: OpenAI's Codex Cloud",
+   "source": "tiktok: Former OpenAI",
    "ok": true
   },
   {
-   "source": "youtube: openai codex cloud brings",
+   "source": "youtube: former openai anthropic researchers",
    "ok": true
   },
   {
-   "source": "tiktok: openai codex cloud brings",
+   "source": "tiktok: former openai anthropic researchers",
    "ok": true
   }
  ],
@@ -232,61 +232,6 @@
    "searched_at": "2026-12-29T13:10:19.857Z"
   },
   {
-   "first_seen": "2026-12-29T03:47:46.754Z",
-   "id": "40642411",
-   "ids": [
-    "40642411",
-    "40632367"
-   ],
-   "title": "Tencent buys $322m in AI chips, services from Enflame",
-   "url": "https://www.techinasia.com/news/tencent-buys-322m-ai-chips-services-enflame",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-29 01:17:42",
-   "story_sources": 2,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
-     "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
-    }
-   ],
-   "queries": [
-    "tencent 322m enflame buys"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hBNTvg5UTkM",
-     "url": "https://www.youtube.com/shorts/hBNTvg5UTkM",
-     "title": "TENCENT JUST BOUGHT $322 MILLION OF ENFLAME AI CHIPS, AND ONE CUSTOMER IS 86% OF ITS SALES #Shorts",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qc4zWqmWbdw",
-     "url": "https://www.youtube.com/shorts/qc4zWqmWbdw",
-     "title": "Tencent Just Open-Sourced a 220-Billion-Parameter AI",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-29T09:49:22.599Z"
-  },
-  {
    "first_seen": "2026-12-29T10:49:22.794Z",
    "id": "40646715",
    "ids": [
@@ -298,7 +243,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-29 08:58:34",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 78,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -389,6 +334,61 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T17:09:21.615Z"
+  },
+  {
+   "first_seen": "2026-12-29T03:47:46.754Z",
+   "id": "40642411",
+   "ids": [
+    "40642411",
+    "40632367"
+   ],
+   "title": "Tencent buys $322m in AI chips, services from Enflame",
+   "url": "https://www.techinasia.com/news/tencent-buys-322m-ai-chips-services-enflame",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-29 01:17:42",
+   "story_sources": 2,
+   "score_norm": 78,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
+     "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
+    }
+   ],
+   "queries": [
+    "tencent 322m enflame buys"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hBNTvg5UTkM",
+     "url": "https://www.youtube.com/shorts/hBNTvg5UTkM",
+     "title": "TENCENT JUST BOUGHT $322 MILLION OF ENFLAME AI CHIPS, AND ONE CUSTOMER IS 86% OF ITS SALES #Shorts",
+     "channel": "",
+     "views": 21,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qc4zWqmWbdw",
+     "url": "https://www.youtube.com/shorts/qc4zWqmWbdw",
+     "title": "Tencent Just Open-Sourced a 220-Billion-Parameter AI",
+     "channel": "",
+     "views": 20,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-29T09:49:22.599Z"
   },
   {
    "first_seen": "2026-12-28T09:14:35.980Z",
@@ -635,7 +635,7 @@
      "url": "https://www.youtube.com/shorts/d6s2vfXJ9MY",
      "title": "OpenAI and Anthropic face safety claims from former researchers",
      "channel": "",
-     "views": 356,
+     "views": 351,
      "age_hours": null,
      "relevance": 0.71,
      "velocity": null
@@ -647,17 +647,17 @@
      "url": "https://www.youtube.com/watch?v=-0zXnMEPN1M",
      "title": "Former OpenAI and Anthropic Researchers Raise Alarm Over AI Safety",
      "channel": "US Gazette",
-     "views": 7,
-     "age_hours": 16,
+     "views": 14,
+     "age_hours": 23,
      "relevance": 0.63,
-     "velocity": 0
+     "velocity": 1
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-29T12:28:57.130Z"
+   "searched_at": "2026-12-29T18:38:35.213Z"
   },
   {
    "first_seen": "2026-12-28T13:49:26.569Z",
