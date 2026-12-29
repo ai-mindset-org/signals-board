@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T08:27:13.269Z",
+ "generated_at": "2026-12-29T08:49:22.640Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,77 +9,90 @@
  },
  "search_report": [
   {
-   "source": "youtube: Claude Desktop",
+   "source": "youtube: Ant Group-founded",
    "ok": true
   },
   {
-   "source": "tiktok: Claude Desktop",
+   "source": "tiktok: Ant Group-founded",
    "ok": true
   },
   {
-   "source": "youtube: anthropic claude desktop pcs",
+   "source": "youtube: ant group-founded robbyant 840",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic claude desktop pcs",
+   "source": "tiktok: ant group-founded robbyant 840",
    "ok": true
   }
  ],
  "stories": [
   {
-   "first_seen": "2026-12-29T03:47:46.754Z",
-   "id": "40642411",
+   "first_seen": "2026-12-29T08:49:22.640Z",
+   "id": "40644826",
    "ids": [
-    "40642411",
-    "40632367"
+    "40644826",
+    "40645374"
    ],
-   "title": "Tencent buys $322m in AI chips, services from Enflame",
-   "url": "https://www.techinasia.com/news/tencent-buys-322m-ai-chips-services-enflame",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-29 01:17:42",
+   "title": "Ant Group-founded AI firm Robbyant raises $840 million in funding round",
+   "url": "https://www.thehindubusinessline.com/info-tech/ant-group-founded-ai-firm-robbyantraises-840-million-in-funding-round/article71867858.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-29 07:35:44",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "eu-tnw",
-     "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
-     "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
+     "source_id": "hn",
+     "title": "Ant Group-founded AI firm Robbyant raises $840M in funding round",
+     "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
     }
    ],
    "queries": [
-    "tencent 322m enflame buys"
+    "Ant Group-founded",
+    "ant group-founded robbyant 840"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qc4zWqmWbdw",
-     "url": "https://www.youtube.com/shorts/qc4zWqmWbdw",
-     "title": "Tencent Just Open-Sourced a 220-Billion-Parameter AI",
-     "channel": "",
+     "kind": "видео",
+     "id": "youtube:VsbguYm1i8o",
+     "url": "https://www.youtube.com/watch?v=VsbguYm1i8o",
+     "title": "RobbyAnt Raises $840M for Robot AI",
+     "channel": "AIXplain",
      "views": 18,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
+     "age_hours": 5,
+     "relevance": 0.6,
+     "velocity": 4
     },
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hBNTvg5UTkM",
-     "url": "https://www.youtube.com/shorts/hBNTvg5UTkM",
-     "title": "TENCENT JUST BOUGHT $322 MILLION OF ENFLAME AI CHIPS, AND ONE CUSTOMER IS 86% OF ITS SALES #Shorts",
-     "channel": "",
-     "views": 16,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:KFF_zIguv80",
+     "url": "https://www.youtube.com/watch?v=KFF_zIguv80",
+     "title": "RobbyAnt raises $840 million for robot AI foundation models",
+     "channel": "Vikas Kumar",
+     "views": 3,
+     "age_hours": 3,
+     "relevance": 0.63,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rXunFf1vQ8I",
+     "url": "https://www.youtube.com/watch?v=rXunFf1vQ8I",
+     "title": "RobbyAnt Raises $840 Million: Ant Group Robot AI Firm Lands Series A",
+     "channel": "Breaking News by Jul",
+     "views": 1,
+     "age_hours": 3,
+     "relevance": 0.7,
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-29T03:47:50.750Z"
+   "searched_at": "2026-12-29T08:49:30.108Z"
   },
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
@@ -187,6 +200,61 @@
    "searched_at": "2026-12-29T00:30:22.467Z"
   },
   {
+   "first_seen": "2026-12-29T03:47:46.754Z",
+   "id": "40642411",
+   "ids": [
+    "40642411",
+    "40632367"
+   ],
+   "title": "Tencent buys $322m in AI chips, services from Enflame",
+   "url": "https://www.techinasia.com/news/tencent-buys-322m-ai-chips-services-enflame",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-29 01:17:42",
+   "story_sources": 2,
+   "score_norm": 92,
+   "related_news": [
+    {
+     "source_id": "eu-tnw",
+     "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
+     "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
+    }
+   ],
+   "queries": [
+    "tencent 322m enflame buys"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qc4zWqmWbdw",
+     "url": "https://www.youtube.com/shorts/qc4zWqmWbdw",
+     "title": "Tencent Just Open-Sourced a 220-Billion-Parameter AI",
+     "channel": "",
+     "views": 18,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:hBNTvg5UTkM",
+     "url": "https://www.youtube.com/shorts/hBNTvg5UTkM",
+     "title": "TENCENT JUST BOUGHT $322 MILLION OF ENFLAME AI CHIPS, AND ONE CUSTOMER IS 86% OF ITS SALES #Shorts",
+     "channel": "",
+     "views": 16,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-29T03:47:50.750Z"
+  },
+  {
    "first_seen": "2026-12-29T06:17:54.506Z",
    "id": "40643715",
    "ids": [
@@ -198,7 +266,7 @@
    "source_id": "in-express-tech",
    "published_ts": "2026-12-29 04:07:28",
    "story_sources": 2,
-   "score_norm": 84,
+   "score_norm": 77,
    "related_news": [
     {
      "source_id": "hn",
@@ -345,7 +413,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-28 12:41:08",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 68,
    "related_news": [
     {
      "source_id": "eu-tnw",
