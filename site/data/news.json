@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:50:57.127Z",
+ "generated_at": "2026-12-29T00:30:14.620Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,32 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Stop Gemini From Helping Users Break Encryption",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Stop Gemini From Helping Users Break Encryption",
+   "ok": true
+  },
+  {
+   "source": "youtube: google moves stop gemini",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google moves stop gemini",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini rolls out",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini rolls out",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
@@ -31,41 +56,78 @@
     }
    ],
    "queries": [
-    "google gemini bars helping"
+    "Stop Gemini From Helping Users Break Encryption",
+    "google moves stop gemini"
    ],
    "videos": [
     {
      "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OcUSPvmXgDk",
+     "url": "https://www.youtube.com/watch?v=OcUSPvmXgDk",
+     "title": "Google just stopped Gemini from helping crack encryption",
+     "channel": "AIStomp",
+     "views": 266,
+     "age_hours": 24,
+     "relevance": 0.67,
+     "velocity": 11
+    },
+    {
+     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:e165ViEncwc",
-     "url": "https://www.youtube.com/shorts/e165ViEncwc",
-     "title": "How to use the new Google Gemini Skills",
+     "id": "youtube:UOdJVoTIDqk",
+     "url": "https://www.youtube.com/shorts/UOdJVoTIDqk",
+     "title": "Google just banned Gemini from breaking encryption",
      "channel": "",
-     "views": 311,
+     "views": 76,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:KrMqurXN34Q",
+     "url": "https://www.youtube.com/watch?v=KrMqurXN34Q",
+     "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
+     "channel": "Law Commentary",
+     "views": 5,
+     "age_hours": 5,
+     "relevance": 1,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:i1d6yIxR_Uk",
+     "url": "https://www.youtube.com/shorts/i1d6yIxR_Uk",
+     "title": "Google blocks Gemini from helping break encryption",
+     "channel": "",
+     "views": 35,
+     "age_hours": null,
+     "relevance": 0.83,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:n5RW31vJx0s",
-     "url": "https://www.youtube.com/shorts/n5RW31vJx0s",
-     "title": "Google Gemini Helium: what to expect",
+     "id": "youtube:RwBfO8Ok2ig",
+     "url": "https://www.youtube.com/shorts/RwBfO8Ok2ig",
+     "title": "Google Blocks Gemini Breaking Encryption?!",
      "channel": "",
-     "views": 8,
+     "views": 5,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.6,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:SmoM4t3ABg4",
-     "url": "https://www.youtube.com/shorts/SmoM4t3ABg4",
-     "title": "Google bars Gemini from code-breaking work",
+     "id": "youtube:x9rf9EIUSiE",
+     "url": "https://www.youtube.com/shorts/x9rf9EIUSiE",
+     "title": "Google Banned Gemini From Breaking Encryption",
      "channel": "",
-     "views": 0,
+     "views": 4,
      "age_hours": null,
      "relevance": 0.6,
      "velocity": null
@@ -75,7 +137,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-28T18:24:52.010Z"
+   "searched_at": "2026-12-29T00:30:22.467Z"
   },
   {
    "first_seen": "2026-12-28T09:14:35.980Z",
@@ -192,7 +254,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-28 12:41:08",
    "story_sources": 2,
-   "score_norm": 72,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "eu-tnw",
@@ -296,7 +358,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2026-12-28 11:09:47",
    "story_sources": 2,
-   "score_norm": 66,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "hn",
@@ -597,97 +659,6 @@
    "searched_at": "2026-12-27T15:35:17.117Z"
   },
   {
-   "first_seen": "2026-12-28T05:49:34.360Z",
-   "id": "40626490",
-   "ids": [
-    "40626490",
-    "40626549"
-   ],
-   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
-   "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-28 04:04:36",
-   "story_sources": 2,
-   "score_norm": 59,
-   "related_news": [
-    {
-     "source_id": "sea-techinasia",
-     "title": "Google adds Gemini safeguards against cryptography risks",
-     "url": "https://www.techinasia.com/news/google-adds-gemini-safeguards-cryptography-risks"
-    }
-   ],
-   "queries": [
-    "google gemini rolls out"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:0vPyds2_VYg",
-     "url": "https://www.youtube.com/shorts/0vPyds2_VYg",
-     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
-     "channel": "",
-     "views": 14,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:n5RW31vJx0s",
-     "url": "https://www.youtube.com/shorts/n5RW31vJx0s",
-     "title": "Google Gemini Helium: what to expect",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:IvpRNwEUtz4",
-     "url": "https://www.youtube.com/shorts/IvpRNwEUtz4",
-     "title": "Google Adds New Security Safeguards to Gemini AI",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5LcZf4i6zxU",
-     "url": "https://www.youtube.com/shorts/5LcZf4i6zxU",
-     "title": "Google Just Fenced Off Gemini",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:DVO6RZUgp64",
-     "url": "https://www.youtube.com/shorts/DVO6RZUgp64",
-     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-28T18:25:02.847Z"
-  },
-  {
    "first_seen": "2026-12-27T08:49:25.157Z",
    "id": "40614236",
    "ids": [
@@ -790,6 +761,97 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-28T03:29:25.378Z"
+  },
+  {
+   "first_seen": "2026-12-28T05:49:34.360Z",
+   "id": "40626490",
+   "ids": [
+    "40626490",
+    "40626549"
+   ],
+   "title": "Google rolls out Gemini safeguards to curb cryptography risks",
+   "url": "https://www.thehindu.com/sci-tech/technology/google-rolls-out-gemini-safeguards-to-curb-cryptography-risks/article71863863.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-28 04:04:36",
+   "story_sources": 2,
+   "score_norm": 53,
+   "related_news": [
+    {
+     "source_id": "sea-techinasia",
+     "title": "Google adds Gemini safeguards against cryptography risks",
+     "url": "https://www.techinasia.com/news/google-adds-gemini-safeguards-cryptography-risks"
+    }
+   ],
+   "queries": [
+    "google gemini rolls out"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:0vPyds2_VYg",
+     "url": "https://www.youtube.com/shorts/0vPyds2_VYg",
+     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
+     "channel": "",
+     "views": 15,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:IvpRNwEUtz4",
+     "url": "https://www.youtube.com/shorts/IvpRNwEUtz4",
+     "title": "Google Adds New Security Safeguards to Gemini AI",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5LcZf4i6zxU",
+     "url": "https://www.youtube.com/shorts/5LcZf4i6zxU",
+     "title": "Google Just Fenced Off Gemini",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:DVO6RZUgp64",
+     "url": "https://www.youtube.com/shorts/DVO6RZUgp64",
+     "title": "Google rolls out new Gemini safeguards to prevent AI from breaking encryption",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:9QHkBDkcZhs",
+     "url": "https://www.youtube.com/shorts/9QHkBDkcZhs",
+     "title": "Google starts rolling out Gemini encryption-breaking safeguards | Dec 28",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-29T00:30:25.962Z"
   },
   {
    "first_seen": "2026-12-28T10:10:29.653Z",
