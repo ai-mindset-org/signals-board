@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T17:09:13.979Z",
+ "generated_at": "2026-12-29T18:12:15.978Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Amazon’s Health",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Amazon’s Health",
-   "ok": true
-  },
-  {
-   "source": "youtube: amazon health ai talked",
-   "ok": true
-  },
-  {
-   "source": "tiktok: amazon health ai talked",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-29T15:49:21.175Z",
@@ -505,7 +488,7 @@
    "source_id": "eu-the-decoder",
    "published_ts": "2026-12-29 09:35:14",
    "story_sources": 2,
-   "score_norm": 70,
+   "score_norm": 71,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -879,7 +862,7 @@
    "source_id": "in-businessline",
    "published_ts": "2026-12-29 07:35:44",
    "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "hn",
@@ -1062,110 +1045,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-28T18:24:59.221Z"
-  },
-  {
-   "first_seen": "2026-12-27T15:35:09.703Z",
-   "id": "40607253",
-   "ids": [
-    "40607253",
-    "40618322"
-   ],
-   "title": "METR at Anthropic: The Misalignment Report",
-   "url": "https://www.lesswrong.com/posts/LmTb6FHxAvzF6Sc9t/metr-at-anthropic-the-misalignment-report",
-   "source_id": "lesswrong-feed",
-   "published_ts": "2026-12-26 17:50:57",
-   "story_sources": 2,
-   "score_norm": 63,
-   "related_news": [
-    {
-     "source_id": "x-thezvi-substack",
-     "title": "METR at Anthropic: The Misalignment Report",
-     "url": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment"
-    }
-   ],
-   "queries": [
-    "The Misalignment Report",
-    "metr anthropic misalignment report"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:0tEvmTflaMs",
-     "url": "https://www.youtube.com/watch?v=0tEvmTflaMs",
-     "title": "Anthropic’s AI Doomsday Report Exposed How F*cked Up This Is",
-     "channel": "House of El: AI",
-     "views": 315713,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 13155
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ZYEZHXGF6tk",
-     "url": "https://www.youtube.com/watch?v=ZYEZHXGF6tk",
-     "title": "METR's Anthropic Report, AI Weddings, GPT-Ada, Ilya Sutskever & More | This Week in AI LIVE",
-     "channel": "AI Copium",
-     "views": 13097,
-     "age_hours": 16,
-     "relevance": 0.75,
-     "velocity": 819
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:e2D8vAXfeJE",
-     "url": "https://www.youtube.com/shorts/e2D8vAXfeJE",
-     "title": "Scary NEW Anthropic Report",
-     "channel": "",
-     "views": 16000,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ZA7QeIahgyY",
-     "url": "https://www.youtube.com/watch?v=ZA7QeIahgyY",
-     "title": "METR at Anthropic: The Misalignment Report",
-     "channel": "AskwhoCasts AI",
-     "views": 129,
-     "age_hours": 21,
-     "relevance": 1,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:wKZUhXytfOk",
-     "url": "https://www.youtube.com/watch?v=wKZUhXytfOk",
-     "title": "METR at Anthropic: The Control Report",
-     "channel": "AskwhoCasts AI",
-     "views": 282,
-     "age_hours": 48,
-     "relevance": 0.75,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:OHkGdVEM5fM",
-     "url": "https://www.youtube.com/watch?v=OHkGdVEM5fM",
-     "title": "Anthropic Shadow Company: What the METR Report Actually Found",
-     "channel": "Refreshing AI Latest",
-     "views": 264,
-     "age_hours": 48,
-     "relevance": 0.75,
-     "velocity": 6
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-27T15:35:17.117Z"
   },
   {
    "first_seen": "2026-12-27T08:49:25.157Z",
