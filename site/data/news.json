@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:47:46.754Z",
+ "generated_at": "2026-12-29T06:17:54.506Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: tencent 322m enflame buys",
+   "source": "youtube: Former OpenAI",
    "ok": true
   },
   {
-   "source": "tiktok: tencent 322m enflame buys",
+   "source": "tiktok: Former OpenAI",
+   "ok": true
+  },
+  {
+   "source": "youtube: former openai anthropic researchers",
+   "ok": true
+  },
+  {
+   "source": "tiktok: former openai anthropic researchers",
    "ok": true
   }
  ],
@@ -86,7 +94,7 @@
    "source_id": "crypto-decrypt",
    "published_ts": "2026-12-28 22:12:01",
    "story_sources": 2,
-   "score_norm": 93,
+   "score_norm": 94,
    "related_news": [
     {
      "source_id": "hn",
@@ -177,6 +185,50 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T00:30:22.467Z"
+  },
+  {
+   "first_seen": "2026-12-29T06:17:54.506Z",
+   "id": "40643715",
+   "ids": [
+    "40643715",
+    "40642373"
+   ],
+   "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards, court documents show",
+   "url": "https://indianexpress.com/article/technology/tech-news-technology/former-openai-anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show-11025016/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-12-29 04:07:28",
+   "story_sources": 2,
+   "score_norm": 84,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards",
+     "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/"
+    }
+   ],
+   "queries": [
+    "Former OpenAI",
+    "former openai anthropic researchers"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:-0zXnMEPN1M",
+     "url": "https://www.youtube.com/watch?v=-0zXnMEPN1M",
+     "title": "Former OpenAI and Anthropic Researchers Raise Alarm Over AI Safety",
+     "channel": "US Gazette",
+     "views": 6,
+     "age_hours": 10,
+     "relevance": 0.63,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-29T06:18:02.050Z"
   },
   {
    "first_seen": "2026-12-28T09:14:35.980Z",
@@ -293,7 +345,7 @@
    "source_id": "x-dailyai",
    "published_ts": "2026-12-28 12:41:08",
    "story_sources": 2,
-   "score_norm": 70,
+   "score_norm": 72,
    "related_news": [
     {
      "source_id": "eu-tnw",
