@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T13:35:39.790Z",
+ "generated_at": "2026-12-29T14:49:34.103Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Ant Group-founded",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Ant Group-founded",
+   "ok": true
+  },
+  {
+   "source": "youtube: ant group-founded robbyant 840",
+   "ok": true
+  },
+  {
+   "source": "tiktok: ant group-founded robbyant 840",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-29T10:49:22.794Z",
@@ -335,7 +352,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-29 04:26:41",
    "story_sources": 3,
-   "score_norm": 89,
+   "score_norm": 90,
    "related_news": [
     {
      "source_id": "in-express-tech",
@@ -460,10 +477,10 @@
      "url": "https://www.youtube.com/watch?v=VsbguYm1i8o",
      "title": "RobbyAnt Raises $840M for Robot AI",
      "channel": "AIXplain",
-     "views": 18,
-     "age_hours": 5,
+     "views": 24,
+     "age_hours": 11,
      "relevance": 0.6,
-     "velocity": 4
+     "velocity": 2
     },
     {
      "platform": "youtube",
@@ -472,10 +489,34 @@
      "url": "https://www.youtube.com/watch?v=KFF_zIguv80",
      "title": "RobbyAnt raises $840 million for robot AI foundation models",
      "channel": "Vikas Kumar",
-     "views": 3,
-     "age_hours": 3,
+     "views": 4,
+     "age_hours": 9,
      "relevance": 0.63,
-     "velocity": 1
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TUCj5K0QdqQ",
+     "url": "https://www.youtube.com/watch?v=TUCj5K0QdqQ",
+     "title": "Ant's Robbyant raises about $900 million for robot AI models",
+     "channel": "Silicon Machines Radio",
+     "views": 0,
+     "age_hours": 1,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:OEBdqw65GH8",
+     "url": "https://www.youtube.com/watch?v=OEBdqw65GH8",
+     "title": "Robot AI Startup Robbyant Raises $840 Million #Shorts",
+     "channel": "Purposive Trends",
+     "views": 0,
+     "age_hours": 1,
+     "relevance": 0.63,
+     "velocity": null
     },
     {
      "platform": "youtube",
@@ -485,7 +526,7 @@
      "title": "RobbyAnt Raises $840 Million: Ant Group Robot AI Firm Lands Series A",
      "channel": "Breaking News by Jul",
      "views": 1,
-     "age_hours": 3,
+     "age_hours": 9,
      "relevance": 0.7,
      "velocity": 0
     }
@@ -494,7 +535,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-29T08:49:30.108Z"
+   "searched_at": "2026-12-29T14:49:42.104Z"
   },
   {
    "first_seen": "2026-12-29T03:47:46.754Z",
