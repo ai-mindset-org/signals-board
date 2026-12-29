@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:14:42.557Z",
+ "generated_at": "2026-12-29T12:28:49.410Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: OpenAI's Codex Cloud",
+   "source": "youtube: Former OpenAI",
    "ok": true
   },
   {
-   "source": "tiktok: OpenAI's Codex Cloud",
+   "source": "tiktok: Former OpenAI",
    "ok": true
   },
   {
-   "source": "youtube: openai codex cloud brings",
+   "source": "youtube: former openai anthropic researchers",
    "ok": true
   },
   {
-   "source": "tiktok: openai codex cloud brings",
+   "source": "tiktok: former openai anthropic researchers",
    "ok": true
   }
  ],
@@ -800,22 +800,34 @@
    "videos": [
     {
      "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:d6s2vfXJ9MY",
+     "url": "https://www.youtube.com/shorts/d6s2vfXJ9MY",
+     "title": "OpenAI and Anthropic face safety claims from former researchers",
+     "channel": "",
+     "views": 356,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
      "kind": "видео",
      "id": "youtube:-0zXnMEPN1M",
      "url": "https://www.youtube.com/watch?v=-0zXnMEPN1M",
      "title": "Former OpenAI and Anthropic Researchers Raise Alarm Over AI Safety",
      "channel": "US Gazette",
-     "views": 6,
-     "age_hours": 10,
+     "views": 7,
+     "age_hours": 16,
      "relevance": 0.63,
-     "velocity": 1
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-29T06:18:02.050Z"
+   "searched_at": "2026-12-29T12:28:57.130Z"
   },
   {
    "first_seen": "2026-12-28T05:49:34.360Z",
