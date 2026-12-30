@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T18:12:12.157Z",
+ "generated_at": "2026-12-30T18:49:32.693Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Opus 5.6",
+   "source": "youtube: 2026 ai raced ahead",
    "ok": true
   },
   {
-   "source": "tiktok: Opus 5.6",
-   "ok": true
-  },
-  {
-   "source": "youtube: anthropic opus 5.6 limits",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic opus 5.6 limits",
+   "source": "tiktok: 2026 ai raced ahead",
    "ok": true
   }
  ],
@@ -147,7 +139,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 17:31:19",
    "story_sources": 2,
-   "score_norm": 96,
+   "score_norm": 95,
    "related_news": [
     {
      "source_id": "hn",
@@ -655,7 +647,8 @@
    "id": "40668362",
    "ids": [
     "40668362",
-    "40654922"
+    "40654922",
+    "40670420"
    ],
    "title": "AI predictions for 2027: experts weigh in",
    "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
@@ -664,6 +657,11 @@
    "story_sources": 2,
    "score_norm": 73,
    "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Predictions for AI in 2027",
+     "url": "https://x.com/mustafasuleyman/article/2137942334503370810"
+    },
     {
      "source_id": "hn",
      "title": "Predictions for AI in 2027",
@@ -1191,12 +1189,25 @@
    "queries": [
     "2026 ai raced ahead"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iOjEVZh-H2I",
+     "url": "https://www.youtube.com/shorts/iOjEVZh-H2I",
+     "title": "2026 AI Wrapped",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-30T12:49:26.602Z"
+   "searched_at": "2026-12-30T18:49:37.202Z"
   },
   {
    "first_seen": "2026-12-28T05:49:34.360Z",
