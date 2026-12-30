@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:49:52.953Z",
+ "generated_at": "2026-12-30T06:17:52.887Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: nvidia huang grip ai",
-   "ok": true
-  },
-  {
-   "source": "tiktok: nvidia huang grip ai",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-30T00:46:50.179Z",
@@ -1044,108 +1035,114 @@
    "searched_at": "2026-12-30T00:47:01.292Z"
   },
   {
-   "first_seen": "2026-12-27T08:49:25.157Z",
-   "id": "40614236",
+   "first_seen": "2026-12-29T19:08:32.049Z",
+   "id": "40653419",
    "ids": [
-    "40614236",
-    "40614477"
+    "40653419",
+    "40653268",
+    "40653125"
    ],
-   "title": "SK hynix Begins Mass Production of HBM4E AI Memory",
-   "url": "https://thedefiant.io/frontier/ai/sk-hynix-begins-mass-production-of-hbm4e-ai-memory",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-27 06:06:29",
+   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "source_id": "engadget",
+   "published_ts": "2026-12-29 18:23:59",
    "story_sources": 2,
-   "score_norm": 56,
+   "score_norm": 53,
    "related_news": [
     {
-     "source_id": "x-dailyai",
-     "title": "SK Hynix starts mass-producing HBM4E AI memory, ahead of Samsung",
-     "url": "https://dailyai.com/2026/12/sk-hynix-starts-mass-producing-hbm4e/"
+     "source_id": "hn",
+     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+    },
+    {
+     "source_id": "hn",
+     "title": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
+     "url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html"
     }
    ],
    "queries": [
-    "Begins Mass Production",
-    "sk begins mass production"
+    "Elon Musk",
+    "elon musk mark zuckerberg"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:8W5r64hC3Nw",
-     "url": "https://www.youtube.com/watch?v=8W5r64hC3Nw",
-     "title": "SK Hynix Begins Mass Production of 'HBM4E 8-Layer'... Industry First / JTBC Newsroom at This Time",
-     "channel": "JTBC News",
-     "views": 267319,
-     "age_hours": 24,
-     "relevance": 0.75,
-     "velocity": 11138
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:s5ffcqiixEw",
-     "url": "https://www.youtube.com/watch?v=s5ffcqiixEw",
-     "title": "SK Hynix to Mass Produce 8-Layer HBM4E: The Fierce Race for Dominance (12/28/2026/News Today/MBC)",
-     "channel": "MBCNEWS",
-     "views": 5097,
-     "age_hours": 5,
+     "kind": "shorts",
+     "id": "youtube:m1TktKh9_l8",
+     "url": "https://www.youtube.com/shorts/m1TktKh9_l8",
+     "title": "Zuckerberg vs Elon Musk: Joe Rogan’s",
+     "channel": "",
+     "views": 28000,
+     "age_hours": null,
      "relevance": 0.5,
-     "velocity": 1019
+     "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:B1ZJBcTSe8o",
-     "url": "https://www.youtube.com/watch?v=B1ZJBcTSe8o",
-     "title": "SK hynix Starts Mass Production of HBM4E, Its Next-Gen AI Memory #shorts",
-     "channel": "Market Wire: AI Buildout",
-     "views": 22,
-     "age_hours": 7,
-     "relevance": 0.88,
-     "velocity": 3
+     "kind": "shorts",
+     "id": "youtube:5s2t-kqkp-o",
+     "url": "https://www.youtube.com/shorts/5s2t-kqkp-o",
+     "title": "Melting a giant Mark Zuckerberg",
+     "channel": "",
+     "views": 4800,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ttJbvVH350g",
-     "url": "https://www.youtube.com/watch?v=ttJbvVH350g",
-     "title": "SK Hynix starts AI memory chip mass production | SK Hynix (SKHY) futures reaction",
-     "channel": "Market News by Phantom",
-     "views": 23,
-     "age_hours": 13,
-     "relevance": 0.75,
-     "velocity": 2
+     "kind": "shorts",
+     "id": "youtube:ZyYNzzMrD_M",
+     "url": "https://www.youtube.com/shorts/ZyYNzzMrD_M",
+     "title": "Elon Musk vs Zuckerberg vs Sam Altman — Who Wins?",
+     "channel": "",
+     "views": 3900,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:hk5AzgA09S0",
-     "url": "https://www.youtube.com/watch?v=hk5AzgA09S0",
-     "title": "SK hynix HBM4E mass production—too early to be true?",
-     "channel": "Chuck Goetschel",
+     "kind": "shorts",
+     "id": "youtube:qATVxqddWEc",
+     "url": "https://www.youtube.com/shorts/qATVxqddWEc",
+     "title": "Musk, Altman, Zuckerberg head to Congress over AI safety",
+     "channel": "",
+     "views": 121,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:i0aEeZSwTwk",
+     "url": "https://www.youtube.com/shorts/i0aEeZSwTwk",
+     "title": "What Elon Musk Says About Companies",
+     "channel": "",
+     "views": 37,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:94Hv77e-lyQ",
+     "url": "https://www.youtube.com/shorts/94Hv77e-lyQ",
+     "title": "Musk, Altman and Zuckerberg agree to face Congress together on February 9",
+     "channel": "",
      "views": 8,
-     "age_hours": 13,
-     "relevance": 0.63,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:vEvrWRFehYg",
-     "url": "https://www.youtube.com/watch?v=vEvrWRFehYg",
-     "title": "SK hynix Starts Mass Production of HBM4E AI Memory — Can It Hold Off Samsung?",
-     "channel": "TAZ News",
-     "views": 8,
-     "age_hours": 14,
-     "relevance": 0.88,
-     "velocity": 1
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-28T03:29:25.378Z"
+   "searched_at": "2026-12-30T01:11:11.016Z"
   },
   {
    "first_seen": "2026-12-29T08:49:22.640Z",
@@ -1341,116 +1338,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T00:30:25.962Z"
-  },
-  {
-   "first_seen": "2026-12-29T19:08:32.049Z",
-   "id": "40653419",
-   "ids": [
-    "40653419",
-    "40653268",
-    "40653125"
-   ],
-   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-29 18:23:59",
-   "story_sources": 2,
-   "score_norm": 52,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
-    },
-    {
-     "source_id": "hn",
-     "title": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
-     "url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html"
-    }
-   ],
-   "queries": [
-    "Elon Musk",
-    "elon musk mark zuckerberg"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:m1TktKh9_l8",
-     "url": "https://www.youtube.com/shorts/m1TktKh9_l8",
-     "title": "Zuckerberg vs Elon Musk: Joe Rogan’s",
-     "channel": "",
-     "views": 28000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5s2t-kqkp-o",
-     "url": "https://www.youtube.com/shorts/5s2t-kqkp-o",
-     "title": "Melting a giant Mark Zuckerberg",
-     "channel": "",
-     "views": 4800,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZyYNzzMrD_M",
-     "url": "https://www.youtube.com/shorts/ZyYNzzMrD_M",
-     "title": "Elon Musk vs Zuckerberg vs Sam Altman — Who Wins?",
-     "channel": "",
-     "views": 3900,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qATVxqddWEc",
-     "url": "https://www.youtube.com/shorts/qATVxqddWEc",
-     "title": "Musk, Altman, Zuckerberg head to Congress over AI safety",
-     "channel": "",
-     "views": 121,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:i0aEeZSwTwk",
-     "url": "https://www.youtube.com/shorts/i0aEeZSwTwk",
-     "title": "What Elon Musk Says About Companies",
-     "channel": "",
-     "views": 37,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:94Hv77e-lyQ",
-     "url": "https://www.youtube.com/shorts/94Hv77e-lyQ",
-     "title": "Musk, Altman and Zuckerberg agree to face Congress together on February 9",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-30T01:11:11.016Z"
   },
   {
    "first_seen": "2026-12-28T10:10:29.653Z",
