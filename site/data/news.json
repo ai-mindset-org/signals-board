@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:49:22.521Z",
+ "generated_at": "2026-12-30T13:10:09.512Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,27 @@
  },
  "search_report": [
   {
-   "source": "youtube: 2026 ai raced ahead",
+   "source": "youtube: 2 Gemini",
    "ok": true
   },
   {
-   "source": "tiktok: 2026 ai raced ahead",
+   "source": "tiktok: 2 Gemini",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini reports theft",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini reports theft",
+   "ok": true
+  },
+  {
+   "source": "youtube: oracle 16b openai lines",
+   "ok": true
+  },
+  {
+   "source": "tiktok: oracle 16b openai lines",
    "ok": true
   }
  ],
@@ -57,10 +73,10 @@
      "url": "https://www.youtube.com/watch?v=MysksTXEXAs",
      "title": "Hacker Steals Google Gemini AI Code",
      "channel": "Bloomberg Television",
-     "views": 156908,
-     "age_hours": 9,
+     "views": 230272,
+     "age_hours": 15,
      "relevance": 0.67,
-     "velocity": 17434
+     "velocity": 15351
     },
     {
      "platform": "youtube",
@@ -69,10 +85,10 @@
      "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
      "title": "Google Gemini JUST got hacked...",
      "channel": "Wes Roth",
-     "views": 28082,
-     "age_hours": 4,
+     "views": 53038,
+     "age_hours": 11,
      "relevance": 0.5,
-     "velocity": 7021
+     "velocity": 4822
     },
     {
      "platform": "youtube",
@@ -81,10 +97,10 @@
      "url": "https://www.youtube.com/watch?v=U251-N_GdOI",
      "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
      "channel": "CNBC Television",
-     "views": 74110,
-     "age_hours": 15,
+     "views": 89594,
+     "age_hours": 21,
      "relevance": 0.71,
-     "velocity": 4941
+     "velocity": 4266
     },
     {
      "platform": "youtube",
@@ -93,10 +109,10 @@
      "url": "https://www.youtube.com/watch?v=ppBk1ALwQg8",
      "title": "Google Gemini 4 Carbon and Hydrogen Code Stolen",
      "channel": "Superintelligence, Explored",
-     "views": 6426,
-     "age_hours": 11,
+     "views": 7682,
+     "age_hours": 17,
      "relevance": 0.5,
-     "velocity": 584
+     "velocity": 452
     },
     {
      "platform": "youtube",
@@ -105,29 +121,29 @@
      "url": "https://www.youtube.com/watch?v=g-6dagIB25c",
      "title": "Tuesday's Final Takeaways: Google Gemini Code Theft, U.S. Dollar Soars",
      "channel": "Schwab Network",
-     "views": 4209,
-     "age_hours": 9,
+     "views": 4727,
+     "age_hours": 15,
      "relevance": 0.57,
-     "velocity": 468
+     "velocity": 315
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:oNc7xaDsBuU",
-     "url": "https://www.youtube.com/watch?v=oNc7xaDsBuU",
-     "title": "Hacker Steals Code of Two Google Gemini AI Models",
-     "channel": "NTD News",
-     "views": 371,
-     "age_hours": 10,
-     "relevance": 0.71,
-     "velocity": 37
+     "id": "youtube:M4xqNFAT2QQ",
+     "url": "https://www.youtube.com/watch?v=M4xqNFAT2QQ",
+     "title": "Google says it blocked hack aiming to exploit two Gemini AI models",
+     "channel": "The Washington Examiner",
+     "views": 1291,
+     "age_hours": 14,
+     "relevance": 0.57,
+     "velocity": 92
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-30T06:52:50.497Z"
+   "searched_at": "2026-12-30T13:10:17.225Z"
   },
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
@@ -277,6 +293,109 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T13:10:19.857Z"
+  },
+  {
+   "first_seen": "2026-12-30T13:10:09.512Z",
+   "id": "40659622",
+   "ids": [
+    "40659622",
+    "40665499"
+   ],
+   "title": "Oracle lines up $16b financing for OpenAI chips: sources",
+   "url": "https://www.techinasia.com/news/oracle-lines-16b-financing-openai-chips-sources",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-30 03:26:19",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Oracle lines up $15B from Broadcom for OpenAI chips",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    }
+   ],
+   "queries": [
+    "oracle 16b openai lines"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:u5m-vvg4KBw",
+     "url": "https://www.youtube.com/shorts/u5m-vvg4KBw",
+     "title": "OpenAI's $13.5bn problem is now Oracle's problem",
+     "channel": "",
+     "views": 98,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mGm6QFRiOAY",
+     "url": "https://www.youtube.com/shorts/mGm6QFRiOAY",
+     "title": "Oracle Borrows $16B for OpenAI Chips? #Shorts",
+     "channel": "",
+     "views": 24,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1nKmqkAIT_w",
+     "url": "https://www.youtube.com/shorts/1nKmqkAIT_w",
+     "title": "Oracle Borrows $15.7B From Broadcom for OpenAI Chips",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:G6v-qwXyDFE",
+     "url": "https://www.youtube.com/shorts/G6v-qwXyDFE",
+     "title": "Oracle Reportedly Lines Up $16 Billion for OpenAI Chips! #OpenAI #Oracle #Jalapeno",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lNcT45z8bFs",
+     "url": "https://www.youtube.com/shorts/lNcT45z8bFs",
+     "title": "Oracle borrows $15.7B for OpenAI chips #shorts #OpenAI #Oracle",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_INIsvRUH1w",
+     "url": "https://www.youtube.com/shorts/_INIsvRUH1w",
+     "title": "Oracle's $15.7B Deal for OpenAI Chips #shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-30T13:10:20.745Z"
   },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
