@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T04:12:31.166Z",
+ "generated_at": "2026-12-30T04:25:36.978Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,36 +7,20 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Italy Drops Bid",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Italy Drops Bid",
-   "ok": true
-  },
-  {
-   "source": "youtube: italy drops bid eu-backed",
-   "ok": true
-  },
-  {
-   "source": "tiktok: italy drops bid eu-backed",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-30T00:46:50.179Z",
    "id": "40657505",
    "ids": [
     "40657505",
-    "40652106"
+    "40652106",
+    "40659627"
    ],
-   "title": "Google cries thief as attacker steals code from two AI models",
-   "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-   "source_id": "theregister",
-   "published_ts": "2026-12-29 23:24:30",
+   "title": "Google reports theft of code from 2 Gemini AI models",
+   "url": "https://www.techinasia.com/news/google-reports-theft-code-2-gemini-ai-models",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-30 01:27:21",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
@@ -206,62 +190,6 @@
    "searched_at": "2026-12-29T13:10:19.857Z"
   },
   {
-   "first_seen": "2026-12-29T15:49:21.175Z",
-   "id": "40650604",
-   "ids": [
-    "40650604",
-    "40650704"
-   ],
-   "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
-   "url": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-29 15:33:47",
-   "story_sources": 2,
-   "score_norm": 80,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
-    }
-   ],
-   "queries": [
-    "Italy Drops Bid",
-    "italy drops bid eu-backed"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:TZMWeEErqzU",
-     "url": "https://www.youtube.com/watch?v=TZMWeEErqzU",
-     "title": "TIM drops board review of Italy's AI gigafactory bid, sources say",
-     "channel": "GlobeNowEurope",
-     "views": 31,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:B1WtO-n6Bcg",
-     "url": "https://www.youtube.com/watch?v=B1WtO-n6Bcg",
-     "title": "Italy's AI Center Bid Faces a Deadline #Shorts",
-     "channel": "Simav Media",
-     "views": 0,
-     "age_hours": 17,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T04:12:39.066Z"
-  },
-  {
    "first_seen": "2026-12-29T10:49:22.794Z",
    "id": "40646715",
    "ids": [
@@ -421,6 +349,62 @@
    "searched_at": "2026-12-29T09:49:22.599Z"
   },
   {
+   "first_seen": "2026-12-29T15:49:21.175Z",
+   "id": "40650604",
+   "ids": [
+    "40650604",
+    "40650704"
+   ],
+   "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
+   "url": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-29 15:33:47",
+   "story_sources": 2,
+   "score_norm": 77,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
+    }
+   ],
+   "queries": [
+    "Italy Drops Bid",
+    "italy drops bid eu-backed"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TZMWeEErqzU",
+     "url": "https://www.youtube.com/watch?v=TZMWeEErqzU",
+     "title": "TIM drops board review of Italy's AI gigafactory bid, sources say",
+     "channel": "GlobeNowEurope",
+     "views": 31,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:B1WtO-n6Bcg",
+     "url": "https://www.youtube.com/watch?v=B1WtO-n6Bcg",
+     "title": "Italy's AI Center Bid Faces a Deadline #Shorts",
+     "channel": "Simav Media",
+     "views": 0,
+     "age_hours": 17,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-30T04:12:39.066Z"
+  },
+  {
    "first_seen": "2026-12-28T09:14:35.980Z",
    "id": "40621137",
    "ids": [
@@ -522,116 +506,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-28T15:21:08.775Z"
-  },
-  {
-   "first_seen": "2026-12-29T19:08:32.049Z",
-   "id": "40653419",
-   "ids": [
-    "40653419",
-    "40653268",
-    "40653125"
-   ],
-   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-29 18:23:59",
-   "story_sources": 2,
-   "score_norm": 72,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
-    },
-    {
-     "source_id": "hn",
-     "title": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
-     "url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html"
-    }
-   ],
-   "queries": [
-    "Elon Musk",
-    "elon musk mark zuckerberg"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:m1TktKh9_l8",
-     "url": "https://www.youtube.com/shorts/m1TktKh9_l8",
-     "title": "Zuckerberg vs Elon Musk: Joe Rogan’s",
-     "channel": "",
-     "views": 28000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5s2t-kqkp-o",
-     "url": "https://www.youtube.com/shorts/5s2t-kqkp-o",
-     "title": "Melting a giant Mark Zuckerberg",
-     "channel": "",
-     "views": 4800,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZyYNzzMrD_M",
-     "url": "https://www.youtube.com/shorts/ZyYNzzMrD_M",
-     "title": "Elon Musk vs Zuckerberg vs Sam Altman — Who Wins?",
-     "channel": "",
-     "views": 3900,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qATVxqddWEc",
-     "url": "https://www.youtube.com/shorts/qATVxqddWEc",
-     "title": "Musk, Altman, Zuckerberg head to Congress over AI safety",
-     "channel": "",
-     "views": 121,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:i0aEeZSwTwk",
-     "url": "https://www.youtube.com/shorts/i0aEeZSwTwk",
-     "title": "What Elon Musk Says About Companies",
-     "channel": "",
-     "views": 37,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:94Hv77e-lyQ",
-     "url": "https://www.youtube.com/shorts/94Hv77e-lyQ",
-     "title": "Musk, Altman and Zuckerberg agree to face Congress together on February 9",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-30T01:11:11.016Z"
   },
   {
    "first_seen": "2026-12-29T12:14:42.557Z",
@@ -736,6 +610,116 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T18:26:43.462Z"
+  },
+  {
+   "first_seen": "2026-12-29T19:08:32.049Z",
+   "id": "40653419",
+   "ids": [
+    "40653419",
+    "40653268",
+    "40653125"
+   ],
+   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "source_id": "engadget",
+   "published_ts": "2026-12-29 18:23:59",
+   "story_sources": 2,
+   "score_norm": 69,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
+    },
+    {
+     "source_id": "hn",
+     "title": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
+     "url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html"
+    }
+   ],
+   "queries": [
+    "Elon Musk",
+    "elon musk mark zuckerberg"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:m1TktKh9_l8",
+     "url": "https://www.youtube.com/shorts/m1TktKh9_l8",
+     "title": "Zuckerberg vs Elon Musk: Joe Rogan’s",
+     "channel": "",
+     "views": 28000,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:5s2t-kqkp-o",
+     "url": "https://www.youtube.com/shorts/5s2t-kqkp-o",
+     "title": "Melting a giant Mark Zuckerberg",
+     "channel": "",
+     "views": 4800,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ZyYNzzMrD_M",
+     "url": "https://www.youtube.com/shorts/ZyYNzzMrD_M",
+     "title": "Elon Musk vs Zuckerberg vs Sam Altman — Who Wins?",
+     "channel": "",
+     "views": 3900,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:qATVxqddWEc",
+     "url": "https://www.youtube.com/shorts/qATVxqddWEc",
+     "title": "Musk, Altman, Zuckerberg head to Congress over AI safety",
+     "channel": "",
+     "views": 121,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:i0aEeZSwTwk",
+     "url": "https://www.youtube.com/shorts/i0aEeZSwTwk",
+     "title": "What Elon Musk Says About Companies",
+     "channel": "",
+     "views": 37,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:94Hv77e-lyQ",
+     "url": "https://www.youtube.com/shorts/94Hv77e-lyQ",
+     "title": "Musk, Altman and Zuckerberg agree to face Congress together on February 9",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-30T01:11:11.016Z"
   },
   {
    "first_seen": "2026-12-28T13:49:26.569Z",
