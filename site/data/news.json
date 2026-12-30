@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T13:10:09.512Z",
+ "generated_at": "2026-12-30T13:20:54.558Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,143 +7,116 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: 2 Gemini",
-   "ok": true
-  },
-  {
-   "source": "tiktok: 2 Gemini",
-   "ok": true
-  },
-  {
-   "source": "youtube: google gemini reports theft",
-   "ok": true
-  },
-  {
-   "source": "tiktok: google gemini reports theft",
-   "ok": true
-  },
-  {
-   "source": "youtube: oracle 16b openai lines",
-   "ok": true
-  },
-  {
-   "source": "tiktok: oracle 16b openai lines",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
-   "first_seen": "2026-12-30T00:46:50.179Z",
-   "id": "40657505",
+   "first_seen": "2026-12-30T11:08:58.273Z",
+   "id": "40664158",
    "ids": [
-    "40657505",
-    "40652106",
-    "40659627",
-    "40659887"
+    "40664158",
+    "40657275",
+    "40665790"
    ],
-   "title": "Google reports theft of code from 2 Gemini AI models",
-   "url": "https://www.techinasia.com/news/google-reports-theft-code-2-gemini-ai-models",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-30 01:27:21",
+   "title": "‘Humans are so stupid’, Meta’s AI chief says in audio leaked to NYT",
+   "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-30 11:39:22",
    "story_sources": 3,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "in-thehindu-tech",
-     "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
-     "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+     "source_id": "x-dailyai",
+     "title": "Meta’s AI chief apologises after calling humans ‘so stupid’",
+     "url": "https://dailyai.com/2026/12/meta-ai-chief-alexandr-wang-apologises-humans-stupid/"
     },
     {
-     "source_id": "eu-tnw",
-     "title": "Google says an attacker stole code from two Gemini AI models",
-     "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+     "source_id": "engadget",
+     "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+     "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
     }
    ],
    "queries": [
-    "2 Gemini",
-    "google gemini reports theft"
+    "meta ai chief apologises"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:MysksTXEXAs",
-     "url": "https://www.youtube.com/watch?v=MysksTXEXAs",
-     "title": "Hacker Steals Google Gemini AI Code",
-     "channel": "Bloomberg Television",
-     "views": 230272,
-     "age_hours": 15,
-     "relevance": 0.67,
-     "velocity": 15351
+     "id": "youtube:Jq0jEZcl01k",
+     "url": "https://www.youtube.com/watch?v=Jq0jEZcl01k",
+     "title": "‘Humans Are Stupid’: Meta AI Chief Warns of AI Takeover; Apologises After Backlash | Firstpost Live",
+     "channel": "Firstpost",
+     "views": 20481,
+     "age_hours": 4,
+     "relevance": 0.75,
+     "velocity": 5120
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:nawYK1_mJ4g",
-     "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-     "title": "Google Gemini JUST got hacked...",
-     "channel": "Wes Roth",
-     "views": 53038,
-     "age_hours": 11,
-     "relevance": 0.5,
-     "velocity": 4822
+     "id": "youtube:XgNBNftnhNg",
+     "url": "https://www.youtube.com/watch?v=XgNBNftnhNg",
+     "title": "Meta AI Chief Apologises After Calling Humans 'Stupid' | N18G | CNBC TV18",
+     "channel": "CNBC-TV18",
+     "views": 44,
+     "age_hours": 1,
+     "relevance": 0.88,
+     "velocity": 44
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:U251-N_GdOI",
-     "url": "https://www.youtube.com/watch?v=U251-N_GdOI",
-     "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
-     "channel": "CNBC Television",
-     "views": 89594,
-     "age_hours": 21,
-     "relevance": 0.71,
-     "velocity": 4266
+     "id": "youtube:p8M6jZCqEno",
+     "url": "https://www.youtube.com/watch?v=p8M6jZCqEno",
+     "title": "Meta's AI Chief on a Leaked Tape: \"Humans Are So Stupid\"",
+     "channel": "AI Code",
+     "views": 128,
+     "age_hours": 3,
+     "relevance": 0.75,
+     "velocity": 43
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ppBk1ALwQg8",
-     "url": "https://www.youtube.com/watch?v=ppBk1ALwQg8",
-     "title": "Google Gemini 4 Carbon and Hydrogen Code Stolen",
-     "channel": "Superintelligence, Explored",
-     "views": 7682,
-     "age_hours": 17,
-     "relevance": 0.5,
-     "velocity": 452
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:g-6dagIB25c",
-     "url": "https://www.youtube.com/watch?v=g-6dagIB25c",
-     "title": "Tuesday's Final Takeaways: Google Gemini Code Theft, U.S. Dollar Soars",
-     "channel": "Schwab Network",
-     "views": 4727,
-     "age_hours": 15,
+     "kind": "shorts",
+     "id": "youtube:3FyOBZRTvgo",
+     "url": "https://www.youtube.com/shorts/3FyOBZRTvgo",
+     "title": "Meta’s AI chief used the R-slur to describe humans.",
+     "channel": "",
+     "views": 1500,
+     "age_hours": null,
      "relevance": 0.57,
-     "velocity": 315
+     "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:M4xqNFAT2QQ",
-     "url": "https://www.youtube.com/watch?v=M4xqNFAT2QQ",
-     "title": "Google says it blocked hack aiming to exploit two Gemini AI models",
-     "channel": "The Washington Examiner",
-     "views": 1291,
-     "age_hours": 14,
-     "relevance": 0.57,
-     "velocity": 92
+     "kind": "shorts",
+     "id": "youtube:qBWLBawUP6s",
+     "url": "https://www.youtube.com/shorts/qBWLBawUP6s",
+     "title": "Meta's AI chief called humans 'retards' at a private retreat, and I'm sorry, but that's just tone de",
+     "channel": "",
+     "views": 1300,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pO6SS7wEPfE",
+     "url": "https://www.youtube.com/shorts/pO6SS7wEPfE",
+     "title": "Meta AI Chief Alexandr Wang Recorded Calling Humans Stupid, Then Apologizes",
+     "channel": "",
+     "views": 683,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-30T13:10:17.225Z"
+   "searched_at": "2026-12-30T11:09:02.134Z"
   },
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
@@ -293,297 +266,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T13:10:19.857Z"
-  },
-  {
-   "first_seen": "2026-12-30T13:10:09.512Z",
-   "id": "40659622",
-   "ids": [
-    "40659622",
-    "40665499"
-   ],
-   "title": "Oracle lines up $16b financing for OpenAI chips: sources",
-   "url": "https://www.techinasia.com/news/oracle-lines-16b-financing-openai-chips-sources",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-30 03:26:19",
-   "story_sources": 2,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Oracle lines up $15B from Broadcom for OpenAI chips",
-     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
-    }
-   ],
-   "queries": [
-    "oracle 16b openai lines"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:u5m-vvg4KBw",
-     "url": "https://www.youtube.com/shorts/u5m-vvg4KBw",
-     "title": "OpenAI's $13.5bn problem is now Oracle's problem",
-     "channel": "",
-     "views": 98,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mGm6QFRiOAY",
-     "url": "https://www.youtube.com/shorts/mGm6QFRiOAY",
-     "title": "Oracle Borrows $16B for OpenAI Chips? #Shorts",
-     "channel": "",
-     "views": 24,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:1nKmqkAIT_w",
-     "url": "https://www.youtube.com/shorts/1nKmqkAIT_w",
-     "title": "Oracle Borrows $15.7B From Broadcom for OpenAI Chips",
-     "channel": "",
-     "views": 10,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:G6v-qwXyDFE",
-     "url": "https://www.youtube.com/shorts/G6v-qwXyDFE",
-     "title": "Oracle Reportedly Lines Up $16 Billion for OpenAI Chips! #OpenAI #Oracle #Jalapeno",
-     "channel": "",
-     "views": 6,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lNcT45z8bFs",
-     "url": "https://www.youtube.com/shorts/lNcT45z8bFs",
-     "title": "Oracle borrows $15.7B for OpenAI chips #shorts #OpenAI #Oracle",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:_INIsvRUH1w",
-     "url": "https://www.youtube.com/shorts/_INIsvRUH1w",
-     "title": "Oracle's $15.7B Deal for OpenAI Chips #shorts",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T13:10:20.745Z"
-  },
-  {
-   "first_seen": "2026-12-30T11:08:58.273Z",
-   "id": "40664158",
-   "ids": [
-    "40664158",
-    "40657275"
-   ],
-   "title": "Meta’s AI chief apologises after calling humans ‘so stupid’",
-   "url": "https://dailyai.com/2026/12/meta-ai-chief-alexandr-wang-apologises-humans-stupid/",
-   "source_id": "x-dailyai",
-   "published_ts": "2026-12-30 06:06:43",
-   "story_sources": 2,
-   "score_norm": 83,
-   "related_news": [
-    {
-     "source_id": "engadget",
-     "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-     "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
-    }
-   ],
-   "queries": [
-    "meta ai chief apologises"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Jq0jEZcl01k",
-     "url": "https://www.youtube.com/watch?v=Jq0jEZcl01k",
-     "title": "‘Humans Are Stupid’: Meta AI Chief Warns of AI Takeover; Apologises After Backlash | Firstpost Live",
-     "channel": "Firstpost",
-     "views": 20481,
-     "age_hours": 4,
-     "relevance": 0.75,
-     "velocity": 5120
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:XgNBNftnhNg",
-     "url": "https://www.youtube.com/watch?v=XgNBNftnhNg",
-     "title": "Meta AI Chief Apologises After Calling Humans 'Stupid' | N18G | CNBC TV18",
-     "channel": "CNBC-TV18",
-     "views": 44,
-     "age_hours": 1,
-     "relevance": 0.88,
-     "velocity": 44
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:p8M6jZCqEno",
-     "url": "https://www.youtube.com/watch?v=p8M6jZCqEno",
-     "title": "Meta's AI Chief on a Leaked Tape: \"Humans Are So Stupid\"",
-     "channel": "AI Code",
-     "views": 128,
-     "age_hours": 3,
-     "relevance": 0.75,
-     "velocity": 43
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:3FyOBZRTvgo",
-     "url": "https://www.youtube.com/shorts/3FyOBZRTvgo",
-     "title": "Meta’s AI chief used the R-slur to describe humans.",
-     "channel": "",
-     "views": 1500,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qBWLBawUP6s",
-     "url": "https://www.youtube.com/shorts/qBWLBawUP6s",
-     "title": "Meta's AI chief called humans 'retards' at a private retreat, and I'm sorry, but that's just tone de",
-     "channel": "",
-     "views": 1300,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:pO6SS7wEPfE",
-     "url": "https://www.youtube.com/shorts/pO6SS7wEPfE",
-     "title": "Meta AI Chief Alexandr Wang Recorded Calling Humans Stupid, Then Apologizes",
-     "channel": "",
-     "views": 683,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-30T11:09:02.134Z"
-  },
-  {
-   "first_seen": "2026-12-30T06:43:24.981Z",
-   "id": "40659884",
-   "ids": [
-    "40659884",
-    "40661175"
-   ],
-   "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
-   "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-30 04:30:32",
-   "story_sources": 2,
-   "score_norm": 80,
-   "related_news": [
-    {
-     "source_id": "in-express-tech",
-     "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
-     "url": "https://indianexpress.com/article/technology/tech-news-technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-11026444/"
-    }
-   ],
-   "queries": [
-    "2026 ai raced ahead"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-30T12:49:26.602Z"
-  },
-  {
-   "first_seen": "2026-12-30T04:49:52.953Z",
-   "id": "40659885",
-   "ids": [
-    "40659885",
-    "40653643"
-   ],
-   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-   "url": "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-30 04:05:41",
-   "story_sources": 2,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
-     "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
-    }
-   ],
-   "queries": [
-    "nvidia huang grip ai"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:GEKf96fcpu8",
-     "url": "https://www.youtube.com/watch?v=GEKf96fcpu8",
-     "title": "Nvidia's Grip on AI Chips Is Slipping #shorts",
-     "channel": "Stocks on the Move",
-     "views": 12,
-     "age_hours": 14,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:aINAvpXYC7M",
-     "url": "https://www.youtube.com/watch?v=aINAvpXYC7M",
-     "title": "Nvidia's Grip on AI Market Loosens as Huang's Troubles Persist",
-     "channel": "MVVNewNews",
-     "views": 1,
-     "age_hours": 12,
-     "relevance": 1,
-     "velocity": 0
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T11:09:05.566Z"
   },
   {
    "first_seen": "2026-12-29T10:49:22.794Z",
@@ -745,6 +427,117 @@
    "searched_at": "2026-12-29T09:49:22.599Z"
   },
   {
+   "first_seen": "2026-12-30T00:46:50.179Z",
+   "id": "40657505",
+   "ids": [
+    "40657505",
+    "40652106",
+    "40659627",
+    "40659887"
+   ],
+   "title": "Google reports theft of code from 2 Gemini AI models",
+   "url": "https://www.techinasia.com/news/google-reports-theft-code-2-gemini-ai-models",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-30 01:27:21",
+   "story_sources": 3,
+   "score_norm": 76,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+     "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+    },
+    {
+     "source_id": "eu-tnw",
+     "title": "Google says an attacker stole code from two Gemini AI models",
+     "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+    }
+   ],
+   "queries": [
+    "2 Gemini",
+    "google gemini reports theft"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MysksTXEXAs",
+     "url": "https://www.youtube.com/watch?v=MysksTXEXAs",
+     "title": "Hacker Steals Google Gemini AI Code",
+     "channel": "Bloomberg Television",
+     "views": 230272,
+     "age_hours": 15,
+     "relevance": 0.67,
+     "velocity": 15351
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nawYK1_mJ4g",
+     "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
+     "title": "Google Gemini JUST got hacked...",
+     "channel": "Wes Roth",
+     "views": 53038,
+     "age_hours": 11,
+     "relevance": 0.5,
+     "velocity": 4822
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:U251-N_GdOI",
+     "url": "https://www.youtube.com/watch?v=U251-N_GdOI",
+     "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
+     "channel": "CNBC Television",
+     "views": 89594,
+     "age_hours": 21,
+     "relevance": 0.71,
+     "velocity": 4266
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ppBk1ALwQg8",
+     "url": "https://www.youtube.com/watch?v=ppBk1ALwQg8",
+     "title": "Google Gemini 4 Carbon and Hydrogen Code Stolen",
+     "channel": "Superintelligence, Explored",
+     "views": 7682,
+     "age_hours": 17,
+     "relevance": 0.5,
+     "velocity": 452
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:g-6dagIB25c",
+     "url": "https://www.youtube.com/watch?v=g-6dagIB25c",
+     "title": "Tuesday's Final Takeaways: Google Gemini Code Theft, U.S. Dollar Soars",
+     "channel": "Schwab Network",
+     "views": 4727,
+     "age_hours": 15,
+     "relevance": 0.57,
+     "velocity": 315
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:M4xqNFAT2QQ",
+     "url": "https://www.youtube.com/watch?v=M4xqNFAT2QQ",
+     "title": "Google says it blocked hack aiming to exploit two Gemini AI models",
+     "channel": "The Washington Examiner",
+     "views": 1291,
+     "age_hours": 14,
+     "relevance": 0.57,
+     "velocity": 92
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-30T13:10:17.225Z"
+  },
+  {
    "first_seen": "2026-12-28T09:14:35.980Z",
    "id": "40621137",
    "ids": [
@@ -846,110 +639,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-28T15:21:08.775Z"
-  },
-  {
-   "first_seen": "2026-12-30T10:49:02.654Z",
-   "id": "40659556",
-   "ids": [
-    "40659556",
-    "40663957"
-   ],
-   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips",
-   "url": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-30 04:05:43",
-   "story_sources": 2,
-   "score_norm": 72,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Oracle borrowing up to $16B to buy OpenAI's Jalapeño chips",
-     "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
-    }
-   ],
-   "queries": [
-    "OpenAI's Jalapeño",
-    "oracle 16 openai jalapeño"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:geS6QSb2sqA",
-     "url": "https://www.youtube.com/shorts/geS6QSb2sqA",
-     "title": "Oracle May Borrow $16 Billion to Buy OpenAI's Chips?! #shorts",
-     "channel": "",
-     "views": 136,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:u5m-vvg4KBw",
-     "url": "https://www.youtube.com/shorts/u5m-vvg4KBw",
-     "title": "OpenAI's $13.5bn problem is now Oracle's problem",
-     "channel": "",
-     "views": 65,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:D71X7SS8lGo",
-     "url": "https://www.youtube.com/watch?v=D71X7SS8lGo",
-     "title": "Why Is Oracle Borrowing $16 Billion?",
-     "channel": "Learn Unfiltered ",
-     "views": 3,
-     "age_hours": 5,
-     "relevance": 1,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:mGm6QFRiOAY",
-     "url": "https://www.youtube.com/shorts/mGm6QFRiOAY",
-     "title": "Oracle Borrows $16B for OpenAI Chips? #Shorts",
-     "channel": "",
-     "views": 17,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:G6v-qwXyDFE",
-     "url": "https://www.youtube.com/shorts/G6v-qwXyDFE",
-     "title": "Oracle Reportedly Lines Up $16 Billion for OpenAI Chips! #OpenAI #Oracle #Jalapeno",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kjTk79_xtKM",
-     "url": "https://www.youtube.com/shorts/kjTk79_xtKM",
-     "title": "Broadcom Is Lending Oracle $15.7 Billion to Buy OpenAI's Jalapeno Chips #Shorts",
-     "channel": "",
-     "views": 2,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T10:49:10.421Z"
   },
   {
    "first_seen": "2026-12-29T12:14:42.557Z",
@@ -1264,6 +953,109 @@
    "searched_at": "2026-12-29T02:23:11.479Z"
   },
   {
+   "first_seen": "2026-12-30T13:10:09.512Z",
+   "id": "40659622",
+   "ids": [
+    "40659622",
+    "40665499"
+   ],
+   "title": "Oracle lines up $16b financing for OpenAI chips: sources",
+   "url": "https://www.techinasia.com/news/oracle-lines-16b-financing-openai-chips-sources",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-30 03:26:19",
+   "story_sources": 2,
+   "score_norm": 63,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Oracle lines up $15B from Broadcom for OpenAI chips",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+    }
+   ],
+   "queries": [
+    "oracle 16b openai lines"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:u5m-vvg4KBw",
+     "url": "https://www.youtube.com/shorts/u5m-vvg4KBw",
+     "title": "OpenAI's $13.5bn problem is now Oracle's problem",
+     "channel": "",
+     "views": 98,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mGm6QFRiOAY",
+     "url": "https://www.youtube.com/shorts/mGm6QFRiOAY",
+     "title": "Oracle Borrows $16B for OpenAI Chips? #Shorts",
+     "channel": "",
+     "views": 24,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:1nKmqkAIT_w",
+     "url": "https://www.youtube.com/shorts/1nKmqkAIT_w",
+     "title": "Oracle Borrows $15.7B From Broadcom for OpenAI Chips",
+     "channel": "",
+     "views": 10,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:G6v-qwXyDFE",
+     "url": "https://www.youtube.com/shorts/G6v-qwXyDFE",
+     "title": "Oracle Reportedly Lines Up $16 Billion for OpenAI Chips! #OpenAI #Oracle #Jalapeno",
+     "channel": "",
+     "views": 6,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lNcT45z8bFs",
+     "url": "https://www.youtube.com/shorts/lNcT45z8bFs",
+     "title": "Oracle borrows $15.7B for OpenAI chips #shorts #OpenAI #Oracle",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:_INIsvRUH1w",
+     "url": "https://www.youtube.com/shorts/_INIsvRUH1w",
+     "title": "Oracle's $15.7B Deal for OpenAI Chips #shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-30T13:10:20.745Z"
+  },
+  {
    "first_seen": "2026-12-28T05:49:34.360Z",
    "id": "40626260",
    "ids": [
@@ -1368,60 +1160,89 @@
    "searched_at": "2026-12-28T18:24:59.221Z"
   },
   {
-   "first_seen": "2026-12-29T15:49:21.175Z",
-   "id": "40650604",
+   "first_seen": "2026-12-30T06:43:24.981Z",
+   "id": "40659884",
    "ids": [
-    "40650604",
-    "40650704"
+    "40659884",
+    "40661175"
    ],
-   "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
-   "url": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-29 15:33:47",
+   "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
+   "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-30 04:30:32",
    "story_sources": 2,
-   "score_norm": 62,
+   "score_norm": 61,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
+     "source_id": "in-express-tech",
+     "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-11026444/"
     }
    ],
    "queries": [
-    "Italy Drops Bid",
-    "italy drops bid eu-backed"
+    "2026 ai raced ahead"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2026-12-30T12:49:26.602Z"
+  },
+  {
+   "first_seen": "2026-12-30T04:49:52.953Z",
+   "id": "40659885",
+   "ids": [
+    "40659885",
+    "40653643"
+   ],
+   "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+   "url": "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-30 04:05:41",
+   "story_sources": 2,
+   "score_norm": 59,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Nvidia's grip on AI market loosens as Huang's troubles persist",
+     "url": "https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/"
+    }
+   ],
+   "queries": [
+    "nvidia huang grip ai"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:TZMWeEErqzU",
-     "url": "https://www.youtube.com/watch?v=TZMWeEErqzU",
-     "title": "TIM drops board review of Italy's AI gigafactory bid, sources say",
-     "channel": "GlobeNowEurope",
-     "views": 31,
-     "age_hours": 24,
+     "id": "youtube:GEKf96fcpu8",
+     "url": "https://www.youtube.com/watch?v=GEKf96fcpu8",
+     "title": "Nvidia's Grip on AI Chips Is Slipping #shorts",
+     "channel": "Stocks on the Move",
+     "views": 12,
+     "age_hours": 14,
      "relevance": 0.5,
      "velocity": 1
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:B1WtO-n6Bcg",
-     "url": "https://www.youtube.com/watch?v=B1WtO-n6Bcg",
-     "title": "Italy's AI Center Bid Faces a Deadline #Shorts",
-     "channel": "Simav Media",
-     "views": 0,
-     "age_hours": 23,
-     "relevance": 0.57,
-     "velocity": null
+     "id": "youtube:aINAvpXYC7M",
+     "url": "https://www.youtube.com/watch?v=aINAvpXYC7M",
+     "title": "Nvidia's Grip on AI Market Loosens as Huang's Troubles Persist",
+     "channel": "MVVNewNews",
+     "views": 1,
+     "age_hours": 12,
+     "relevance": 1,
+     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-30T10:20:28.581Z"
+   "searched_at": "2026-12-30T11:09:05.566Z"
   },
   {
    "first_seen": "2026-12-29T06:17:54.506Z",
@@ -1484,6 +1305,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-30T00:47:01.292Z"
+  },
+  {
+   "first_seen": "2026-12-30T10:49:02.654Z",
+   "id": "40659556",
+   "ids": [
+    "40659556",
+    "40663957"
+   ],
+   "title": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips",
+   "url": "https://www.thehindubusinessline.com/info-tech/oracle-borrowing-up-to-16-billion-to-buy-openais-jalapeno-chips/article71871244.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-30 04:05:43",
+   "story_sources": 2,
+   "score_norm": 54,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Oracle borrowing up to $16B to buy OpenAI's Jalapeño chips",
+     "url": "https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/"
+    }
+   ],
+   "queries": [
+    "OpenAI's Jalapeño",
+    "oracle 16 openai jalapeño"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:geS6QSb2sqA",
+     "url": "https://www.youtube.com/shorts/geS6QSb2sqA",
+     "title": "Oracle May Borrow $16 Billion to Buy OpenAI's Chips?! #shorts",
+     "channel": "",
+     "views": 136,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:u5m-vvg4KBw",
+     "url": "https://www.youtube.com/shorts/u5m-vvg4KBw",
+     "title": "OpenAI's $13.5bn problem is now Oracle's problem",
+     "channel": "",
+     "views": 65,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:D71X7SS8lGo",
+     "url": "https://www.youtube.com/watch?v=D71X7SS8lGo",
+     "title": "Why Is Oracle Borrowing $16 Billion?",
+     "channel": "Learn Unfiltered ",
+     "views": 3,
+     "age_hours": 5,
+     "relevance": 1,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:mGm6QFRiOAY",
+     "url": "https://www.youtube.com/shorts/mGm6QFRiOAY",
+     "title": "Oracle Borrows $16B for OpenAI Chips? #Shorts",
+     "channel": "",
+     "views": 17,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:G6v-qwXyDFE",
+     "url": "https://www.youtube.com/shorts/G6v-qwXyDFE",
+     "title": "Oracle Reportedly Lines Up $16 Billion for OpenAI Chips! #OpenAI #Oracle #Jalapeno",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kjTk79_xtKM",
+     "url": "https://www.youtube.com/shorts/kjTk79_xtKM",
+     "title": "Broadcom Is Lending Oracle $15.7 Billion to Buy OpenAI's Jalapeno Chips #Shorts",
+     "channel": "",
+     "views": 2,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-30T10:49:10.421Z"
   },
   {
    "first_seen": "2026-12-29T19:08:32.049Z",
@@ -1832,6 +1757,62 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-28T10:10:34.136Z"
+  },
+  {
+   "first_seen": "2026-12-29T15:49:21.175Z",
+   "id": "40650604",
+   "ids": [
+    "40650604",
+    "40650704"
+   ],
+   "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
+   "url": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2026-12-29 15:33:47",
+   "story_sources": 2,
+   "score_norm": 48,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
+    }
+   ],
+   "queries": [
+    "Italy Drops Bid",
+    "italy drops bid eu-backed"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TZMWeEErqzU",
+     "url": "https://www.youtube.com/watch?v=TZMWeEErqzU",
+     "title": "TIM drops board review of Italy's AI gigafactory bid, sources say",
+     "channel": "GlobeNowEurope",
+     "views": 31,
+     "age_hours": 24,
+     "relevance": 0.5,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:B1WtO-n6Bcg",
+     "url": "https://www.youtube.com/watch?v=B1WtO-n6Bcg",
+     "title": "Italy's AI Center Bid Faces a Deadline #Shorts",
+     "channel": "Simav Media",
+     "views": 0,
+     "age_hours": 23,
+     "relevance": 0.57,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-30T10:20:28.581Z"
   }
  ]
 }
