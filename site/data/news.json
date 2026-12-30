@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T06:43:24.981Z",
+ "generated_at": "2026-12-30T06:52:41.897Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: 2026 ai raced ahead",
+   "source": "youtube: 2 Gemini",
    "ok": true
   },
   {
-   "source": "tiktok: 2026 ai raced ahead",
+   "source": "tiktok: 2 Gemini",
+   "ok": true
+  },
+  {
+   "source": "youtube: google gemini reports theft",
+   "ok": true
+  },
+  {
+   "source": "tiktok: google gemini reports theft",
    "ok": true
   }
  ],
@@ -46,14 +54,88 @@
     }
    ],
    "queries": [
-    "google cries thief attacker"
+    "2 Gemini",
+    "google gemini reports theft"
    ],
-   "videos": [],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MysksTXEXAs",
+     "url": "https://www.youtube.com/watch?v=MysksTXEXAs",
+     "title": "Hacker Steals Google Gemini AI Code",
+     "channel": "Bloomberg Television",
+     "views": 156908,
+     "age_hours": 9,
+     "relevance": 0.67,
+     "velocity": 17434
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nawYK1_mJ4g",
+     "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
+     "title": "Google Gemini JUST got hacked...",
+     "channel": "Wes Roth",
+     "views": 28082,
+     "age_hours": 4,
+     "relevance": 0.5,
+     "velocity": 7021
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:U251-N_GdOI",
+     "url": "https://www.youtube.com/watch?v=U251-N_GdOI",
+     "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
+     "channel": "CNBC Television",
+     "views": 74110,
+     "age_hours": 15,
+     "relevance": 0.71,
+     "velocity": 4941
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ppBk1ALwQg8",
+     "url": "https://www.youtube.com/watch?v=ppBk1ALwQg8",
+     "title": "Google Gemini 4 Carbon and Hydrogen Code Stolen",
+     "channel": "Superintelligence, Explored",
+     "views": 6426,
+     "age_hours": 11,
+     "relevance": 0.5,
+     "velocity": 584
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:g-6dagIB25c",
+     "url": "https://www.youtube.com/watch?v=g-6dagIB25c",
+     "title": "Tuesday's Final Takeaways: Google Gemini Code Theft, U.S. Dollar Soars",
+     "channel": "Schwab Network",
+     "views": 4209,
+     "age_hours": 9,
+     "relevance": 0.57,
+     "velocity": 468
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:oNc7xaDsBuU",
+     "url": "https://www.youtube.com/watch?v=oNc7xaDsBuU",
+     "title": "Hacker Steals Code of Two Google Gemini AI Models",
+     "channel": "NTD News",
+     "views": 371,
+     "age_hours": 10,
+     "relevance": 0.71,
+     "velocity": 37
+    }
+   ],
    "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-30T00:46:54.139Z"
+   "searched_at": "2026-12-30T06:52:50.497Z"
   },
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
