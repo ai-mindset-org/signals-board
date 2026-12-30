@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T07:11:11.196Z",
+ "generated_at": "2026-12-30T08:14:02.648Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Elon Musk",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Elon Musk",
-   "ok": true
-  },
-  {
-   "source": "youtube: elon musk mark zuckerberg",
-   "ok": true
-  },
-  {
-   "source": "tiktok: elon musk mark zuckerberg",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-30T00:46:50.179Z",
@@ -1168,7 +1151,7 @@
    "source_id": "engadget",
    "published_ts": "2026-12-29 18:23:59",
    "story_sources": 2,
-   "score_norm": 53,
+   "score_norm": 54,
    "related_news": [
     {
      "source_id": "hn",
@@ -1502,36 +1485,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-28T10:10:34.136Z"
-  },
-  {
-   "first_seen": "2026-12-27T18:11:10.522Z",
-   "id": "40614413",
-   "ids": [
-    "40614413",
-    "40620198"
-   ],
-   "title": "AI-driven cyberattacks in India cut across sectors in 2026",
-   "url": "https://www.thehindubusinessline.com/info-tech/ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/article71861529.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2026-12-27 08:10:51",
-   "story_sources": 2,
-   "score_norm": 51,
-   "related_news": [
-    {
-     "source_id": "in-yourstory",
-     "title": "AI-driven cyberattacks cut across sectors in 2026",
-     "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026"
-    }
-   ],
-   "queries": [
-    "ai-driven india 2026 cyberattacks"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2026-12-28T06:50:52.322Z"
   }
  ]
 }
