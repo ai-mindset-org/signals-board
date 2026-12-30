@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T22:49:17.004Z",
+ "generated_at": "2026-12-30T23:09:30.818Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,117 +7,158 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: 2027 ai predictions experts",
-   "ok": true
-  },
-  {
-   "source": "tiktok: 2027 ai predictions experts",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
-   "first_seen": "2026-12-30T11:08:58.273Z",
-   "id": "40664158",
+   "first_seen": "2026-12-30T18:12:12.157Z",
+   "id": "40669683",
    "ids": [
-    "40664158",
-    "40657275",
-    "40665790"
+    "40669683",
+    "40664420"
    ],
-   "title": "‘Humans are so stupid’, Meta’s AI chief says in audio leaked to NYT",
-   "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
+   "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
+   "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
    "source_id": "eu-tnw",
-   "published_ts": "2026-12-30 11:39:22",
-   "story_sources": 3,
+   "published_ts": "2026-12-30 17:31:19",
+   "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "x-dailyai",
-     "title": "Meta’s AI chief apologises after calling humans ‘so stupid’",
-     "url": "https://dailyai.com/2026/12/meta-ai-chief-alexandr-wang-apologises-humans-stupid/"
-    },
-    {
-     "source_id": "engadget",
-     "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-     "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/"
+     "source_id": "hn",
+     "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
     }
    ],
    "queries": [
-    "meta nyt humans so"
+    "Opus 5.6",
+    "anthropic opus 5.6 limits"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Igu-DJLzLC0",
-     "url": "https://www.youtube.com/shorts/Igu-DJLzLC0",
-     "title": "At a private retreat, Meta’s AI chief called humans “ret*rds” whom A.I. will supplant — NYT",
-     "channel": "",
-     "views": 92000,
-     "age_hours": null,
-     "relevance": 0.56,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:p8M6jZCqEno",
-     "url": "https://www.youtube.com/watch?v=p8M6jZCqEno",
-     "title": "Meta's AI Chief on a Leaked Tape: \"Humans Are So Stupid\"",
-     "channel": "AI Code",
-     "views": 1919,
-     "age_hours": 9,
-     "relevance": 0.88,
-     "velocity": 213
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:pQcwTk67qeI",
-     "url": "https://www.youtube.com/shorts/pQcwTk67qeI",
-     "title": "Meta AI Chief Leaked Audio: \"Humans Are So Stupid\" #shorts",
-     "channel": "",
-     "views": 1600,
-     "age_hours": null,
-     "relevance": 0.89,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:URBv2BiP2Ug",
-     "url": "https://www.youtube.com/watch?v=URBv2BiP2Ug",
-     "title": "Meta's AI Chief Apologizes After Leaked Remarks About Replacing Workers",
-     "channel": "US Gazette",
-     "views": 649,
-     "age_hours": 16,
+     "id": "youtube:ExeQZhHncKw",
+     "url": "https://www.youtube.com/watch?v=ExeQZhHncKw",
+     "title": "Claude Opus 5.6 is INSANE",
+     "channel": "WeeklyHow",
+     "views": 2240,
+     "age_hours": 4,
      "relevance": 0.5,
-     "velocity": 41
+     "velocity": 560
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:VRI7fhvS_es",
-     "url": "https://www.youtube.com/shorts/VRI7fhvS_es",
-     "title": "Meta AI Chief Alexandr Wang Calls Humans ‘So Stupid’ In Leaked Audio | N18G",
+     "id": "youtube:cazkkaYWuK4",
+     "url": "https://www.youtube.com/shorts/cazkkaYWuK4",
+     "title": "Anthropic Just Launched Opus 5.6",
      "channel": "",
-     "views": 505,
+     "views": 981,
      "age_hours": null,
-     "relevance": 0.89,
+     "relevance": 0.75,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:BgDu9PQRGDc",
-     "url": "https://www.youtube.com/shorts/BgDu9PQRGDc",
-     "title": "Meta’s AI chief apologises after calling humans ‘stupid’ in leaked audio",
+     "id": "youtube:Nwp3BzK0w_o",
+     "url": "https://www.youtube.com/shorts/Nwp3BzK0w_o",
+     "title": "Anthropic Launches Claude Opus and Sonnet 5.6",
      "channel": "",
-     "views": 361,
+     "views": 89,
      "age_hours": null,
-     "relevance": 0.78,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OWO5ypLfWZw",
+     "url": "https://www.youtube.com/shorts/OWO5ypLfWZw",
+     "title": "Claude Opus 5.6: what the numbers say",
+     "channel": "",
+     "views": 56,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HF0LvO-hLik",
+     "url": "https://www.youtube.com/shorts/HF0LvO-hLik",
+     "title": "Why Anthropic Delayed Claude Opus 5.6 #Shorts",
+     "channel": "",
+     "views": 11,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YRF-veWdP0Y",
+     "url": "https://www.youtube.com/shorts/YRF-veWdP0Y",
+     "title": "Anthropic Opus 5.6",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-30T18:12:19.889Z"
+  },
+  {
+   "first_seen": "2026-12-30T21:09:32.351Z",
+   "id": "40671754",
+   "ids": [
+    "40671754",
+    "40672297"
+   ],
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-30 16:40:53",
+   "story_sources": 2,
+   "score_norm": 99,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Anthropic and Alignment",
+     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+    }
+   ],
+   "queries": [
+    "anthropic alignment"
+   ],
+   "videos": [
+    {
+     "platform": "tiktok",
+     "kind": "с борда",
+     "id": "tiktok:7722669653532757279",
+     "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
+     "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
+     "channel": "@nate.b.jones",
+     "views": 95600,
+     "age_hours": 164.11968055555556,
+     "relevance": 1,
+     "velocity": 583
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kV-hIps2-qs",
+     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
+     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
+     "channel": "",
+     "views": 81,
+     "age_hours": null,
+     "relevance": 1,
      "velocity": null
     }
    ],
@@ -125,7 +166,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-30T17:20:00.015Z"
+   "searched_at": "2026-12-30T21:09:36.851Z"
   },
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
@@ -233,165 +274,6 @@
    "searched_at": "2026-12-29T00:30:22.467Z"
   },
   {
-   "first_seen": "2026-12-30T18:12:12.157Z",
-   "id": "40669683",
-   "ids": [
-    "40669683",
-    "40664420"
-   ],
-   "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
-   "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-30 17:31:19",
-   "story_sources": 2,
-   "score_norm": 93,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
-    }
-   ],
-   "queries": [
-    "Opus 5.6",
-    "anthropic opus 5.6 limits"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ExeQZhHncKw",
-     "url": "https://www.youtube.com/watch?v=ExeQZhHncKw",
-     "title": "Claude Opus 5.6 is INSANE",
-     "channel": "WeeklyHow",
-     "views": 2240,
-     "age_hours": 4,
-     "relevance": 0.5,
-     "velocity": 560
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:cazkkaYWuK4",
-     "url": "https://www.youtube.com/shorts/cazkkaYWuK4",
-     "title": "Anthropic Just Launched Opus 5.6",
-     "channel": "",
-     "views": 981,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Nwp3BzK0w_o",
-     "url": "https://www.youtube.com/shorts/Nwp3BzK0w_o",
-     "title": "Anthropic Launches Claude Opus and Sonnet 5.6",
-     "channel": "",
-     "views": 89,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OWO5ypLfWZw",
-     "url": "https://www.youtube.com/shorts/OWO5ypLfWZw",
-     "title": "Claude Opus 5.6: what the numbers say",
-     "channel": "",
-     "views": 56,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HF0LvO-hLik",
-     "url": "https://www.youtube.com/shorts/HF0LvO-hLik",
-     "title": "Why Anthropic Delayed Claude Opus 5.6 #Shorts",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YRF-veWdP0Y",
-     "url": "https://www.youtube.com/shorts/YRF-veWdP0Y",
-     "title": "Anthropic Opus 5.6",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T18:12:19.889Z"
-  },
-  {
-   "first_seen": "2026-12-30T21:09:32.351Z",
-   "id": "40671754",
-   "ids": [
-    "40671754",
-    "40672297"
-   ],
-   "title": "Anthropic and Alignment",
-   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-30 16:40:53",
-   "story_sources": 2,
-   "score_norm": 91,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "Anthropic and Alignment",
-     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
-    }
-   ],
-   "queries": [
-    "anthropic alignment"
-   ],
-   "videos": [
-    {
-     "platform": "tiktok",
-     "kind": "с борда",
-     "id": "tiktok:7722669653532757279",
-     "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
-     "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
-     "channel": "@nate.b.jones",
-     "views": 95600,
-     "age_hours": 164.11968055555556,
-     "relevance": 1,
-     "velocity": 583
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kV-hIps2-qs",
-     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
-     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
-     "channel": "",
-     "views": 81,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-30T21:09:36.851Z"
-  },
-  {
    "first_seen": "2026-12-30T21:36:00.474Z",
    "id": "40672442",
    "ids": [
@@ -403,7 +285,7 @@
    "source_id": "engadget",
    "published_ts": "2026-12-30 18:56:55",
    "story_sources": 2,
-   "score_norm": 85,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "hn",
@@ -537,6 +419,214 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T13:10:19.857Z"
+  },
+  {
+   "first_seen": "2026-12-30T11:08:58.273Z",
+   "id": "40664158",
+   "ids": [
+    "40664158",
+    "40657275",
+    "40665790"
+   ],
+   "title": "‘Humans are so stupid’, Meta’s AI chief says in audio leaked to NYT",
+   "url": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-30 11:39:22",
+   "story_sources": 2,
+   "score_norm": 81,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "Meta’s AI chief apologises after calling humans ‘so stupid’",
+     "url": "https://dailyai.com/2026/12/meta-ai-chief-alexandr-wang-apologises-humans-stupid/"
+    }
+   ],
+   "queries": [
+    "meta nyt humans so"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Igu-DJLzLC0",
+     "url": "https://www.youtube.com/shorts/Igu-DJLzLC0",
+     "title": "At a private retreat, Meta’s AI chief called humans “ret*rds” whom A.I. will supplant — NYT",
+     "channel": "",
+     "views": 92000,
+     "age_hours": null,
+     "relevance": 0.56,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:p8M6jZCqEno",
+     "url": "https://www.youtube.com/watch?v=p8M6jZCqEno",
+     "title": "Meta's AI Chief on a Leaked Tape: \"Humans Are So Stupid\"",
+     "channel": "AI Code",
+     "views": 1919,
+     "age_hours": 9,
+     "relevance": 0.88,
+     "velocity": 213
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:pQcwTk67qeI",
+     "url": "https://www.youtube.com/shorts/pQcwTk67qeI",
+     "title": "Meta AI Chief Leaked Audio: \"Humans Are So Stupid\" #shorts",
+     "channel": "",
+     "views": 1600,
+     "age_hours": null,
+     "relevance": 0.89,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:URBv2BiP2Ug",
+     "url": "https://www.youtube.com/watch?v=URBv2BiP2Ug",
+     "title": "Meta's AI Chief Apologizes After Leaked Remarks About Replacing Workers",
+     "channel": "US Gazette",
+     "views": 649,
+     "age_hours": 16,
+     "relevance": 0.5,
+     "velocity": 41
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:VRI7fhvS_es",
+     "url": "https://www.youtube.com/shorts/VRI7fhvS_es",
+     "title": "Meta AI Chief Alexandr Wang Calls Humans ‘So Stupid’ In Leaked Audio | N18G",
+     "channel": "",
+     "views": 505,
+     "age_hours": null,
+     "relevance": 0.89,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:BgDu9PQRGDc",
+     "url": "https://www.youtube.com/shorts/BgDu9PQRGDc",
+     "title": "Meta’s AI chief apologises after calling humans ‘stupid’ in leaked audio",
+     "channel": "",
+     "views": 361,
+     "age_hours": null,
+     "relevance": 0.78,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-30T17:20:00.015Z"
+  },
+  {
+   "first_seen": "2026-12-30T16:36:17.700Z",
+   "id": "40668362",
+   "ids": [
+    "40668362",
+    "40654922",
+    "40670420"
+   ],
+   "title": "AI predictions for 2027: experts weigh in",
+   "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-30 12:30:00",
+   "story_sources": 2,
+   "score_norm": 79,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Predictions for AI in 2027",
+     "url": "https://x.com/mustafasuleyman/article/2137942334503370810"
+    }
+   ],
+   "queries": [
+    "2027 ai predictions experts"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TmfS7265uGg",
+     "url": "https://www.youtube.com/watch?v=TmfS7265uGg",
+     "title": "I Spoke to 100+ AI Experts, Here are My 2027 Predictions",
+     "channel": "The Beyond Tomorrow Podcast with Julian Issa",
+     "views": 20402,
+     "age_hours": 6,
+     "relevance": 0.8,
+     "velocity": 3400
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:P9rQQnfWXqo",
+     "url": "https://www.youtube.com/watch?v=P9rQQnfWXqo",
+     "title": "AI Predictions: Is 2027 the Last Normal Year?",
+     "channel": "Ava on AI",
+     "views": 12587,
+     "age_hours": 9,
+     "relevance": 0.6,
+     "velocity": 1399
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cM2UtEyvc2g",
+     "url": "https://www.youtube.com/shorts/cM2UtEyvc2g",
+     "title": "AI 2027 Prediction",
+     "channel": "",
+     "views": 48000,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:urT0cFU7PaA",
+     "url": "https://www.youtube.com/watch?v=urT0cFU7PaA",
+     "title": "Americans are FREAKING OUT Over 2027 Predictions! (Cuba War, AI Takeover & Millennial Panic)",
+     "channel": "Yak Motley",
+     "views": 37766,
+     "age_hours": 48,
+     "relevance": 0.6,
+     "velocity": 787
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zZh76ysCgw4",
+     "url": "https://www.youtube.com/watch?v=zZh76ysCgw4",
+     "title": "10 AI Predictions for 2027: You're Not Ready For What's Coming!",
+     "channel": "Tool Thinker AI",
+     "views": 6323,
+     "age_hours": 72,
+     "relevance": 0.6,
+     "velocity": 88
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bcSThZsen3A",
+     "url": "https://www.youtube.com/shorts/bcSThZsen3A",
+     "title": "Claude AI World Predictions For 2027",
+     "channel": "",
+     "views": 2800,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-30T22:49:21.397Z"
   },
   {
    "first_seen": "2026-12-29T10:49:22.794Z",
@@ -698,108 +788,107 @@
    "searched_at": "2026-12-29T09:49:22.599Z"
   },
   {
-   "first_seen": "2026-12-30T16:36:17.700Z",
-   "id": "40668362",
+   "first_seen": "2026-12-30T13:10:09.512Z",
+   "id": "40659622",
    "ids": [
-    "40668362",
-    "40654922",
-    "40670420"
+    "40659622",
+    "40665499"
    ],
-   "title": "AI predictions for 2027: experts weigh in",
-   "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
-   "source_id": "eu-tech-eu",
-   "published_ts": "2026-12-30 12:30:00",
+   "title": "Oracle lines up $16b financing for OpenAI chips: sources",
+   "url": "https://www.techinasia.com/news/oracle-lines-16b-financing-openai-chips-sources",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-30 03:26:19",
    "story_sources": 2,
    "score_norm": 73,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "Predictions for AI in 2027",
-     "url": "https://x.com/mustafasuleyman/article/2137942334503370810"
+     "title": "Oracle lines up $15B from Broadcom for OpenAI chips",
+     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
     }
    ],
    "queries": [
-    "2027 ai predictions experts"
+    "oracle 16b openai lines"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:TmfS7265uGg",
-     "url": "https://www.youtube.com/watch?v=TmfS7265uGg",
-     "title": "I Spoke to 100+ AI Experts, Here are My 2027 Predictions",
-     "channel": "The Beyond Tomorrow Podcast with Julian Issa",
-     "views": 20402,
-     "age_hours": 6,
-     "relevance": 0.8,
-     "velocity": 3400
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:P9rQQnfWXqo",
-     "url": "https://www.youtube.com/watch?v=P9rQQnfWXqo",
-     "title": "AI Predictions: Is 2027 the Last Normal Year?",
-     "channel": "Ava on AI",
-     "views": 12587,
-     "age_hours": 9,
-     "relevance": 0.6,
-     "velocity": 1399
-    },
-    {
-     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:cM2UtEyvc2g",
-     "url": "https://www.youtube.com/shorts/cM2UtEyvc2g",
-     "title": "AI 2027 Prediction",
+     "id": "youtube:mGm6QFRiOAY",
+     "url": "https://www.youtube.com/shorts/mGm6QFRiOAY",
+     "title": "Oracle Borrows $16B for OpenAI Chips? #Shorts",
      "channel": "",
-     "views": 48000,
+     "views": 30,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:urT0cFU7PaA",
-     "url": "https://www.youtube.com/watch?v=urT0cFU7PaA",
-     "title": "Americans are FREAKING OUT Over 2027 Predictions! (Cuba War, AI Takeover & Millennial Panic)",
-     "channel": "Yak Motley",
-     "views": 37766,
-     "age_hours": 48,
-     "relevance": 0.6,
-     "velocity": 787
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zZh76ysCgw4",
-     "url": "https://www.youtube.com/watch?v=zZh76ysCgw4",
-     "title": "10 AI Predictions for 2027: You're Not Ready For What's Coming!",
-     "channel": "Tool Thinker AI",
-     "views": 6323,
-     "age_hours": 72,
-     "relevance": 0.6,
-     "velocity": 88
+     "kind": "shorts",
+     "id": "youtube:1nKmqkAIT_w",
+     "url": "https://www.youtube.com/shorts/1nKmqkAIT_w",
+     "title": "Oracle Borrows $15.7B From Broadcom for OpenAI Chips",
+     "channel": "",
+     "views": 23,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:bcSThZsen3A",
-     "url": "https://www.youtube.com/shorts/bcSThZsen3A",
-     "title": "Claude AI World Predictions For 2027",
+     "id": "youtube:ycgLV28u1-k",
+     "url": "https://www.youtube.com/shorts/ycgLV28u1-k",
+     "title": "Oracle borrows $16B to buy ChatGPT's chips",
      "channel": "",
-     "views": 2800,
+     "views": 8,
      "age_hours": null,
-     "relevance": 0.6,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:G6v-qwXyDFE",
+     "url": "https://www.youtube.com/shorts/G6v-qwXyDFE",
+     "title": "Oracle Reportedly Lines Up $16 Billion for OpenAI Chips! #OpenAI #Oracle #Jalapeno",
+     "channel": "",
+     "views": 7,
+     "age_hours": null,
+     "relevance": 0.63,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:B738USrvJc4",
+     "url": "https://www.youtube.com/shorts/B738USrvJc4",
+     "title": "$16B Loan: Oracle Buys OpenAI's Own Chips #shorts",
+     "channel": "",
+     "views": 4,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:PcmU2r_cFAo",
+     "url": "https://www.youtube.com/shorts/PcmU2r_cFAo",
+     "title": "Oracle Buys OpenAI Chips With Broadcom Loan",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
    "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-30T22:49:21.397Z"
+   "searched_at": "2026-12-30T19:20:15.300Z"
   },
   {
    "first_seen": "2026-12-29T12:14:42.557Z",
@@ -906,99 +995,39 @@
    "searched_at": "2026-12-29T18:26:43.462Z"
   },
   {
-   "first_seen": "2026-12-30T13:10:09.512Z",
-   "id": "40659622",
+   "first_seen": "2026-12-30T06:43:24.981Z",
+   "id": "40659884",
    "ids": [
-    "40659622",
-    "40665499"
+    "40659884",
+    "40661175"
    ],
-   "title": "Oracle lines up $16b financing for OpenAI chips: sources",
-   "url": "https://www.techinasia.com/news/oracle-lines-16b-financing-openai-chips-sources",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-30 03:26:19",
+   "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
+   "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-30 04:30:32",
    "story_sources": 2,
-   "score_norm": 68,
+   "score_norm": 70,
    "related_news": [
     {
-     "source_id": "hn",
-     "title": "Oracle lines up $15B from Broadcom for OpenAI chips",
-     "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html"
+     "source_id": "in-express-tech",
+     "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-11026444/"
     }
    ],
    "queries": [
-    "oracle 16b openai lines"
+    "2026 ai raced ahead"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:mGm6QFRiOAY",
-     "url": "https://www.youtube.com/shorts/mGm6QFRiOAY",
-     "title": "Oracle Borrows $16B for OpenAI Chips? #Shorts",
-     "channel": "",
-     "views": 30,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:1nKmqkAIT_w",
-     "url": "https://www.youtube.com/shorts/1nKmqkAIT_w",
-     "title": "Oracle Borrows $15.7B From Broadcom for OpenAI Chips",
-     "channel": "",
-     "views": 23,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ycgLV28u1-k",
-     "url": "https://www.youtube.com/shorts/ycgLV28u1-k",
-     "title": "Oracle borrows $16B to buy ChatGPT's chips",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:G6v-qwXyDFE",
-     "url": "https://www.youtube.com/shorts/G6v-qwXyDFE",
-     "title": "Oracle Reportedly Lines Up $16 Billion for OpenAI Chips! #OpenAI #Oracle #Jalapeno",
-     "channel": "",
-     "views": 7,
-     "age_hours": null,
-     "relevance": 0.63,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:B738USrvJc4",
-     "url": "https://www.youtube.com/shorts/B738USrvJc4",
-     "title": "$16B Loan: Oracle Buys OpenAI's Own Chips #shorts",
-     "channel": "",
-     "views": 4,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:PcmU2r_cFAo",
-     "url": "https://www.youtube.com/shorts/PcmU2r_cFAo",
-     "title": "Oracle Buys OpenAI Chips With Broadcom Loan",
+     "id": "youtube:iOjEVZh-H2I",
+     "url": "https://www.youtube.com/shorts/iOjEVZh-H2I",
+     "title": "2026 AI Wrapped",
      "channel": "",
      "views": 3,
      "age_hours": null,
-     "relevance": 0.5,
+     "relevance": 0.67,
      "velocity": null
     }
    ],
@@ -1006,7 +1035,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-30T19:20:15.300Z"
+   "searched_at": "2026-12-30T18:49:37.202Z"
   },
   {
    "first_seen": "2026-12-28T13:49:26.569Z",
@@ -1113,6 +1142,112 @@
    "searched_at": "2026-12-29T08:27:21.033Z"
   },
   {
+   "first_seen": "2026-12-30T00:46:50.179Z",
+   "id": "40657505",
+   "ids": [
+    "40657505",
+    "40652106",
+    "40659627",
+    "40659887"
+   ],
+   "title": "Google reports theft of code from 2 Gemini AI models",
+   "url": "https://www.techinasia.com/news/google-reports-theft-code-2-gemini-ai-models",
+   "source_id": "sea-techinasia",
+   "published_ts": "2026-12-30 01:27:21",
+   "story_sources": 2,
+   "score_norm": 67,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
+     "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
+    }
+   ],
+   "queries": [
+    "2 Gemini",
+    "google gemini reports theft"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:MysksTXEXAs",
+     "url": "https://www.youtube.com/watch?v=MysksTXEXAs",
+     "title": "Hacker Steals Google Gemini AI Code",
+     "channel": "Bloomberg Television",
+     "views": 274615,
+     "age_hours": 21,
+     "relevance": 0.67,
+     "velocity": 13077
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:U251-N_GdOI",
+     "url": "https://www.youtube.com/watch?v=U251-N_GdOI",
+     "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
+     "channel": "CNBC Television",
+     "views": 102308,
+     "age_hours": 24,
+     "relevance": 0.71,
+     "velocity": 4263
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7_8ek5-Dqg8",
+     "url": "https://www.youtube.com/watch?v=7_8ek5-Dqg8",
+     "title": "Hackers Steal Code from 2 Google Gemini AI Models: First Confirmed AI Heist Case | Vantage",
+     "channel": "Firstpost",
+     "views": 2089,
+     "age_hours": 2,
+     "relevance": 0.71,
+     "velocity": 1045
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:CqCe8-PVyEw",
+     "url": "https://www.youtube.com/watch?v=CqCe8-PVyEw",
+     "title": "Malicious code found on Grazia website, Gemini AI models stolen by hackers | ABC NEWS",
+     "channel": "ABC News (Australia)",
+     "views": 9558,
+     "age_hours": 11,
+     "relevance": 0.57,
+     "velocity": 869
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:IMSsUjHF7cE",
+     "url": "https://www.youtube.com/watch?v=IMSsUjHF7cE",
+     "title": "Bloomberg News Now: Google Says Hacker Stole Gemini AI Code",
+     "channel": "Bloomberg Podcasts",
+     "views": 4483,
+     "age_hours": 7,
+     "relevance": 0.57,
+     "velocity": 640
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:ppBk1ALwQg8",
+     "url": "https://www.youtube.com/watch?v=ppBk1ALwQg8",
+     "title": "Google Gemini 4 Carbon and Hydrogen Code Stolen",
+     "channel": "Superintelligence, Explored",
+     "views": 8895,
+     "age_hours": 23,
+     "relevance": 0.5,
+     "velocity": 387
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-30T19:20:22.601Z"
+  },
+  {
    "first_seen": "2026-12-28T14:11:12.895Z",
    "id": "40632220",
    "ids": [
@@ -1215,49 +1350,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T02:23:11.479Z"
-  },
-  {
-   "first_seen": "2026-12-30T06:43:24.981Z",
-   "id": "40659884",
-   "ids": [
-    "40659884",
-    "40661175"
-   ],
-   "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
-   "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-30 04:30:32",
-   "story_sources": 2,
-   "score_norm": 64,
-   "related_news": [
-    {
-     "source_id": "in-express-tech",
-     "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
-     "url": "https://indianexpress.com/article/technology/tech-news-technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-11026444/"
-    }
-   ],
-   "queries": [
-    "2026 ai raced ahead"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:iOjEVZh-H2I",
-     "url": "https://www.youtube.com/shorts/iOjEVZh-H2I",
-     "title": "2026 AI Wrapped",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T18:49:37.202Z"
   },
   {
    "first_seen": "2026-12-28T05:49:34.360Z",
@@ -1417,112 +1509,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-30T17:20:03.527Z"
-  },
-  {
-   "first_seen": "2026-12-30T00:46:50.179Z",
-   "id": "40657505",
-   "ids": [
-    "40657505",
-    "40652106",
-    "40659627",
-    "40659887"
-   ],
-   "title": "Google reports theft of code from 2 Gemini AI models",
-   "url": "https://www.techinasia.com/news/google-reports-theft-code-2-gemini-ai-models",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-30 01:27:21",
-   "story_sources": 2,
-   "score_norm": 62,
-   "related_news": [
-    {
-     "source_id": "in-thehindu-tech",
-     "title": "Google reports cyber intrusion, says attacker copied code from two Gemini AI models",
-     "url": "https://www.thehindu.com/sci-tech/technology/google-reports-cyber-intrusion-says-attacker-copied-code-from-two-gemini-ai-models/article71870178.ece"
-    }
-   ],
-   "queries": [
-    "2 Gemini",
-    "google gemini reports theft"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:MysksTXEXAs",
-     "url": "https://www.youtube.com/watch?v=MysksTXEXAs",
-     "title": "Hacker Steals Google Gemini AI Code",
-     "channel": "Bloomberg Television",
-     "views": 274615,
-     "age_hours": 21,
-     "relevance": 0.67,
-     "velocity": 13077
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:U251-N_GdOI",
-     "url": "https://www.youtube.com/watch?v=U251-N_GdOI",
-     "title": "Hackers steal code for two Gemini AI models in cyberattack on Google",
-     "channel": "CNBC Television",
-     "views": 102308,
-     "age_hours": 24,
-     "relevance": 0.71,
-     "velocity": 4263
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:7_8ek5-Dqg8",
-     "url": "https://www.youtube.com/watch?v=7_8ek5-Dqg8",
-     "title": "Hackers Steal Code from 2 Google Gemini AI Models: First Confirmed AI Heist Case | Vantage",
-     "channel": "Firstpost",
-     "views": 2089,
-     "age_hours": 2,
-     "relevance": 0.71,
-     "velocity": 1045
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:CqCe8-PVyEw",
-     "url": "https://www.youtube.com/watch?v=CqCe8-PVyEw",
-     "title": "Malicious code found on Grazia website, Gemini AI models stolen by hackers | ABC NEWS",
-     "channel": "ABC News (Australia)",
-     "views": 9558,
-     "age_hours": 11,
-     "relevance": 0.57,
-     "velocity": 869
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:IMSsUjHF7cE",
-     "url": "https://www.youtube.com/watch?v=IMSsUjHF7cE",
-     "title": "Bloomberg News Now: Google Says Hacker Stole Gemini AI Code",
-     "channel": "Bloomberg Podcasts",
-     "views": 4483,
-     "age_hours": 7,
-     "relevance": 0.57,
-     "velocity": 640
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ppBk1ALwQg8",
-     "url": "https://www.youtube.com/watch?v=ppBk1ALwQg8",
-     "title": "Google Gemini 4 Carbon and Hydrogen Code Stolen",
-     "channel": "Superintelligence, Explored",
-     "views": 8895,
-     "age_hours": 23,
-     "relevance": 0.5,
-     "velocity": 387
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-30T19:20:22.601Z"
   },
   {
    "first_seen": "2026-12-29T06:17:54.506Z",
@@ -1994,49 +1980,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T00:30:25.962Z"
-  },
-  {
-   "first_seen": "2026-12-28T10:10:29.653Z",
-   "id": "40628808",
-   "ids": [
-    "40628808",
-    "40624477"
-   ],
-   "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-   "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-   "source_id": "x-hnrss-org",
-   "published_ts": "2026-12-27 23:05:55",
-   "story_sources": 2,
-   "score_norm": 52,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-     "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
-    }
-   ],
-   "queries": [
-    "anthropic engineer claude should"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:CRShV7gjoE0",
-     "url": "https://www.youtube.com/shorts/CRShV7gjoE0",
-     "title": "Anthropic Engineer: Claude should be allowed to kill",
-     "channel": "",
-     "views": 1400,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-28T10:10:34.136Z"
   },
   {
    "first_seen": "2026-12-29T15:49:21.175Z",
