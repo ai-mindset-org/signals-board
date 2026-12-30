@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:35:30.289Z",
+ "generated_at": "2026-12-30T21:09:32.351Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic alignment",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic alignment",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -130,7 +139,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 17:31:19",
    "story_sources": 2,
-   "score_norm": 95,
+   "score_norm": 94,
    "related_news": [
     {
      "source_id": "hn",
@@ -326,6 +335,61 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T00:30:22.467Z"
+  },
+  {
+   "first_seen": "2026-12-30T21:09:32.351Z",
+   "id": "40671754",
+   "ids": [
+    "40671754",
+    "40672297"
+   ],
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-30 16:40:53",
+   "story_sources": 2,
+   "score_norm": 92,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Anthropic and Alignment",
+     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+    }
+   ],
+   "queries": [
+    "anthropic alignment"
+   ],
+   "videos": [
+    {
+     "platform": "tiktok",
+     "kind": "с борда",
+     "id": "tiktok:7722669653532757279",
+     "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
+     "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
+     "channel": "@nate.b.jones",
+     "views": 95600,
+     "age_hours": 164.11968055555556,
+     "relevance": 1,
+     "velocity": 583
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kV-hIps2-qs",
+     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
+     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
+     "channel": "",
+     "views": 81,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-30T21:09:36.851Z"
   },
   {
    "first_seen": "2026-12-29T13:10:12.348Z",
@@ -859,7 +923,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-30 03:26:19",
    "story_sources": 2,
-   "score_norm": 66,
+   "score_norm": 67,
    "related_news": [
     {
      "source_id": "hn",
@@ -1066,7 +1130,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2026-12-30 04:30:32",
    "story_sources": 2,
-   "score_norm": 63,
+   "score_norm": 64,
    "related_news": [
     {
      "source_id": "in-express-tech",
