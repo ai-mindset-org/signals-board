@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:44:06.986Z",
+ "generated_at": "2026-12-31T06:54:06.202Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,23 +9,127 @@
  },
  "search_report": [
   {
-   "source": "youtube: Opus 5.6",
+   "source": "youtube: How Elon Musk’s SpaceXAI",
    "ok": true
   },
   {
-   "source": "tiktok: Opus 5.6",
+   "source": "tiktok: How Elon Musk’s SpaceXAI",
    "ok": true
   },
   {
-   "source": "youtube: anthropic opus 5.6 limits",
+   "source": "youtube: elon musk spacexai anthropic",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic opus 5.6 limits",
+   "source": "tiktok: elon musk spacexai anthropic",
    "ok": true
   }
  ],
  "stories": [
+  {
+   "first_seen": "2026-12-31T06:54:06.202Z",
+   "id": "40678311",
+   "ids": [
+    "40678311",
+    "40667943"
+   ],
+   "title": "How Elon Musk’s SpaceXAI copied Anthropic’s AI and got caught",
+   "url": "https://indianexpress.com/article/technology/artificial-intelligence/how-elon-musks-spacexai-copied-anthropics-ai-and-got-caught-11027800/",
+   "source_id": "in-express-tech",
+   "published_ts": "2026-12-31 03:44:12",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Elon Musk Copied Anthropic's A.I. and Got Caught",
+     "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+    }
+   ],
+   "queries": [
+    "How Elon Musk’s SpaceXAI",
+    "elon musk spacexai anthropic"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "с борда",
+     "id": "youtube:yOYZ9heWHWs",
+     "url": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+     "title": "Anthropic just got CAUGHT red handed...",
+     "channel": "@WesRoth",
+     "views": 120000,
+     "age_hours": 24.31806027777778,
+     "relevance": 0.6,
+     "velocity": 4935
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:_n4m8cqmYy8",
+     "url": "https://www.youtube.com/watch?v=_n4m8cqmYy8",
+     "title": "How Elon Musk and Nvidia Are Cornering AI Compute",
+     "channel": "Gareth on Tech",
+     "views": 39381,
+     "age_hours": 72,
+     "relevance": 0.5,
+     "velocity": 547
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:7o-pSsMzhaA",
+     "url": "https://www.youtube.com/shorts/7o-pSsMzhaA",
+     "title": "Elon Musk Says AI Will Be 99% of SpaceX’s Value",
+     "channel": "",
+     "views": 5600,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lEAiUYzBizY",
+     "url": "https://www.youtube.com/shorts/lEAiUYzBizY",
+     "title": "🚨 Today's biggest AI news: Elon Musk denies SpaceX used Anthropic AI | #shorts #ai",
+     "channel": "",
+     "views": 19,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QzLsm3mRX1I",
+     "url": "https://www.youtube.com/shorts/QzLsm3mRX1I",
+     "title": "Why Elon Musk Wants to Put AI in Space",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:8gHa_g449BQ",
+     "url": "https://www.youtube.com/shorts/8gHa_g449BQ",
+     "title": "Elon Musk restricted Anthropic AI access at SpaceX and Tesla",
+     "channel": "",
+     "views": 1,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-31T06:54:13.787Z"
+  },
   {
    "first_seen": "2026-12-30T18:12:12.157Z",
    "id": "40669683",
@@ -38,7 +142,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 17:31:19",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 94,
    "related_news": [
     {
      "source_id": "hn",
@@ -117,61 +221,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T06:44:14.367Z"
-  },
-  {
-   "first_seen": "2026-12-30T21:09:32.351Z",
-   "id": "40671754",
-   "ids": [
-    "40671754",
-    "40672297"
-   ],
-   "title": "Anthropic and Alignment",
-   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-30 16:40:53",
-   "story_sources": 2,
-   "score_norm": 99,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "Anthropic and Alignment",
-     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
-    }
-   ],
-   "queries": [
-    "anthropic alignment"
-   ],
-   "videos": [
-    {
-     "platform": "tiktok",
-     "kind": "с борда",
-     "id": "tiktok:7722669653532757279",
-     "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
-     "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
-     "channel": "@nate.b.jones",
-     "views": 95600,
-     "age_hours": 170.1651097222222,
-     "relevance": 1,
-     "velocity": 562
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kV-hIps2-qs",
-     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
-     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
-     "channel": "",
-     "views": 582,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-31T03:12:20.397Z"
   },
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
@@ -279,6 +328,61 @@
    "searched_at": "2026-12-29T00:30:22.467Z"
   },
   {
+   "first_seen": "2026-12-30T21:09:32.351Z",
+   "id": "40671754",
+   "ids": [
+    "40671754",
+    "40672297"
+   ],
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-30 16:40:53",
+   "story_sources": 2,
+   "score_norm": 93,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Anthropic and Alignment",
+     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+    }
+   ],
+   "queries": [
+    "anthropic alignment"
+   ],
+   "videos": [
+    {
+     "platform": "tiktok",
+     "kind": "с борда",
+     "id": "tiktok:7722669653532757279",
+     "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
+     "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
+     "channel": "@nate.b.jones",
+     "views": 95600,
+     "age_hours": 170.1651097222222,
+     "relevance": 1,
+     "velocity": 562
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kV-hIps2-qs",
+     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
+     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
+     "channel": "",
+     "views": 582,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-31T03:12:20.397Z"
+  },
+  {
    "first_seen": "2026-12-30T21:36:00.474Z",
    "id": "40672442",
    "ids": [
@@ -290,7 +394,7 @@
    "source_id": "engadget",
    "published_ts": "2026-12-30 18:56:55",
    "story_sources": 2,
-   "score_norm": 90,
+   "score_norm": 85,
    "related_news": [
     {
      "source_id": "hn",
@@ -380,62 +484,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-31T03:37:10.190Z"
-  },
-  {
-   "first_seen": "2026-12-31T02:27:12.986Z",
-   "id": "40665787",
-   "ids": [
-    "40665787",
-    "40675707"
-   ],
-   "title": "South Korea will put $3.5B into a private company to build frontier AI",
-   "url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-30 12:32:37",
-   "story_sources": 2,
-   "score_norm": 88,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "South Korea approves funding for public-private frontier AI company",
-     "url": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653"
-    }
-   ],
-   "queries": [
-    "South Korea",
-    "south korea 3.5b put"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:zeZzJzJgxGQ",
-     "url": "https://www.youtube.com/shorts/zeZzJzJgxGQ",
-     "title": "South Korea Challenged Iran?",
-     "channel": "",
-     "views": 407000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yVr7C-Lh3aA",
-     "url": "https://www.youtube.com/shorts/yVr7C-Lh3aA",
-     "title": "Hi I’m from South Korea🇰🇷❤️🇵🇰👋 | #shorts",
-     "channel": "",
-     "views": 170000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-31T02:27:20.898Z"
   },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -586,100 +634,52 @@
    "searched_at": "2026-12-29T13:10:19.857Z"
   },
   {
-   "first_seen": "2026-12-30T16:36:17.700Z",
-   "id": "40668362",
+   "first_seen": "2026-12-31T02:27:12.986Z",
+   "id": "40665787",
    "ids": [
-    "40668362",
-    "40654922",
-    "40670420"
+    "40665787",
+    "40675707"
    ],
-   "title": "AI predictions for 2027: experts weigh in",
-   "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
-   "source_id": "eu-tech-eu",
-   "published_ts": "2026-12-30 12:30:00",
+   "title": "South Korea will put $3.5B into a private company to build frontier AI",
+   "url": "https://thenextweb.com/news/south-korea-frontier-ai-company-3-5bn-private-stake",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-30 12:32:37",
    "story_sources": 2,
    "score_norm": 82,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "Predictions for AI in 2027",
-     "url": "https://x.com/mustafasuleyman/article/2137942334503370810"
+     "title": "South Korea approves funding for public-private frontier AI company",
+     "url": "https://www.koreajoongangdaily.com/business/korea-to-invest-35-billion-in-publicprivate-frontier-ai-company/13047653"
     }
    ],
    "queries": [
-    "2027 ai predictions experts"
+    "South Korea",
+    "south korea 3.5b put"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:TmfS7265uGg",
-     "url": "https://www.youtube.com/watch?v=TmfS7265uGg",
-     "title": "I Spoke to 100+ AI Experts, Here are My 2027 Predictions",
-     "channel": "The Beyond Tomorrow Podcast with Julian Issa",
-     "views": 43691,
-     "age_hours": 12,
-     "relevance": 0.8,
-     "velocity": 3641
-    },
-    {
-     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:cM2UtEyvc2g",
-     "url": "https://www.youtube.com/shorts/cM2UtEyvc2g",
-     "title": "AI 2027 Prediction",
+     "id": "youtube:zeZzJzJgxGQ",
+     "url": "https://www.youtube.com/shorts/zeZzJzJgxGQ",
+     "title": "South Korea Challenged Iran?",
      "channel": "",
-     "views": 55000,
+     "views": 407000,
      "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:P9rQQnfWXqo",
-     "url": "https://www.youtube.com/watch?v=P9rQQnfWXqo",
-     "title": "AI Predictions: Is 2027 the Last Normal Year?",
-     "channel": "Ava on AI",
-     "views": 17008,
-     "age_hours": 15,
-     "relevance": 0.6,
-     "velocity": 1134
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:zZh76ysCgw4",
-     "url": "https://www.youtube.com/watch?v=zZh76ysCgw4",
-     "title": "10 AI Predictions for 2027: You're Not Ready For What's Coming!",
-     "channel": "Tool Thinker AI",
-     "views": 6352,
-     "age_hours": 72,
-     "relevance": 0.6,
-     "velocity": 88
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:WC4ncuk46-o",
-     "url": "https://www.youtube.com/shorts/WC4ncuk46-o",
-     "title": "AI’s 2027 Predictions Could Change Everything",
-     "channel": "",
-     "views": 1800,
-     "age_hours": null,
-     "relevance": 0.6,
+     "relevance": 0.5,
      "velocity": null
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:ECjoPpjcVAo",
-     "url": "https://www.youtube.com/shorts/ECjoPpjcVAo",
-     "title": "4 AI predictions for 2027 by IBM",
+     "id": "youtube:yVr7C-Lh3aA",
+     "url": "https://www.youtube.com/shorts/yVr7C-Lh3aA",
+     "title": "Hi I’m from South Korea🇰🇷❤️🇵🇰👋 | #shorts",
      "channel": "",
-     "views": 1800,
+     "views": 170000,
      "age_hours": null,
-     "relevance": 0.75,
+     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -687,7 +687,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-31T04:49:56.514Z"
+   "searched_at": "2026-12-31T02:27:20.898Z"
   },
   {
    "first_seen": "2026-12-29T10:49:22.794Z",
@@ -847,6 +847,110 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T09:49:22.599Z"
+  },
+  {
+   "first_seen": "2026-12-30T16:36:17.700Z",
+   "id": "40668362",
+   "ids": [
+    "40668362",
+    "40654922",
+    "40670420"
+   ],
+   "title": "AI predictions for 2027: experts weigh in",
+   "url": "https://tech.eu/2026/12/30/ai-predictions-for-2027/",
+   "source_id": "eu-tech-eu",
+   "published_ts": "2026-12-30 12:30:00",
+   "story_sources": 2,
+   "score_norm": 77,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "Predictions for AI in 2027",
+     "url": "https://x.com/mustafasuleyman/article/2137942334503370810"
+    }
+   ],
+   "queries": [
+    "2027 ai predictions experts"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TmfS7265uGg",
+     "url": "https://www.youtube.com/watch?v=TmfS7265uGg",
+     "title": "I Spoke to 100+ AI Experts, Here are My 2027 Predictions",
+     "channel": "The Beyond Tomorrow Podcast with Julian Issa",
+     "views": 43691,
+     "age_hours": 12,
+     "relevance": 0.8,
+     "velocity": 3641
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cM2UtEyvc2g",
+     "url": "https://www.youtube.com/shorts/cM2UtEyvc2g",
+     "title": "AI 2027 Prediction",
+     "channel": "",
+     "views": 55000,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:P9rQQnfWXqo",
+     "url": "https://www.youtube.com/watch?v=P9rQQnfWXqo",
+     "title": "AI Predictions: Is 2027 the Last Normal Year?",
+     "channel": "Ava on AI",
+     "views": 17008,
+     "age_hours": 15,
+     "relevance": 0.6,
+     "velocity": 1134
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:zZh76ysCgw4",
+     "url": "https://www.youtube.com/watch?v=zZh76ysCgw4",
+     "title": "10 AI Predictions for 2027: You're Not Ready For What's Coming!",
+     "channel": "Tool Thinker AI",
+     "views": 6352,
+     "age_hours": 72,
+     "relevance": 0.6,
+     "velocity": 88
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:WC4ncuk46-o",
+     "url": "https://www.youtube.com/shorts/WC4ncuk46-o",
+     "title": "AI’s 2027 Predictions Could Change Everything",
+     "channel": "",
+     "views": 1800,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:ECjoPpjcVAo",
+     "url": "https://www.youtube.com/shorts/ECjoPpjcVAo",
+     "title": "4 AI predictions for 2027 by IBM",
+     "channel": "",
+     "views": 1800,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
+   },
+   "searched_at": "2026-12-31T04:49:56.514Z"
   },
   {
    "first_seen": "2026-12-30T13:10:09.512Z",
