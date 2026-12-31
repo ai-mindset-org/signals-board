@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:54:06.202Z",
+ "generated_at": "2026-12-31T08:36:44.513Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: How Elon Musk’s SpaceXAI",
+   "source": "youtube: South Korea",
    "ok": true
   },
   {
-   "source": "tiktok: How Elon Musk’s SpaceXAI",
+   "source": "tiktok: South Korea",
    "ok": true
   },
   {
-   "source": "youtube: elon musk spacexai anthropic",
+   "source": "youtube: south korea 3.5b put",
    "ok": true
   },
   {
-   "source": "tiktok: elon musk spacexai anthropic",
+   "source": "tiktok: south korea 3.5b put",
    "ok": true
   }
  ],
@@ -38,7 +38,7 @@
    "source_id": "in-express-tech",
    "published_ts": "2026-12-31 03:44:12",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 96,
    "related_news": [
     {
      "source_id": "hn",
@@ -129,98 +129,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T06:54:13.787Z"
-  },
-  {
-   "first_seen": "2026-12-30T18:12:12.157Z",
-   "id": "40669683",
-   "ids": [
-    "40669683",
-    "40664420"
-   ],
-   "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
-   "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
-   "source_id": "eu-tnw",
-   "published_ts": "2026-12-30 17:31:19",
-   "story_sources": 2,
-   "score_norm": 94,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
-     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
-    }
-   ],
-   "queries": [
-    "Opus 5.6",
-    "anthropic opus 5.6 limits"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ExeQZhHncKw",
-     "url": "https://www.youtube.com/watch?v=ExeQZhHncKw",
-     "title": "Claude Opus 5.6 is INSANE",
-     "channel": "WeeklyHow",
-     "views": 11298,
-     "age_hours": 16,
-     "relevance": 0.5,
-     "velocity": 706
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:cazkkaYWuK4",
-     "url": "https://www.youtube.com/shorts/cazkkaYWuK4",
-     "title": "Anthropic Just Launched Opus 5.6",
-     "channel": "",
-     "views": 2300,
-     "age_hours": null,
-     "relevance": 0.75,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Nwp3BzK0w_o",
-     "url": "https://www.youtube.com/shorts/Nwp3BzK0w_o",
-     "title": "Anthropic Launches Claude Opus and Sonnet 5.6",
-     "channel": "",
-     "views": 112,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OWO5ypLfWZw",
-     "url": "https://www.youtube.com/shorts/OWO5ypLfWZw",
-     "title": "Claude Opus 5.6: what the numbers say",
-     "channel": "",
-     "views": 57,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:YRF-veWdP0Y",
-     "url": "https://www.youtube.com/shorts/YRF-veWdP0Y",
-     "title": "Anthropic Opus 5.6",
-     "channel": "",
-     "views": 8,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-31T06:44:14.367Z"
   },
   {
    "first_seen": "2026-12-28T12:15:29.340Z",
@@ -339,7 +247,7 @@
    "source_id": "x-thezvi-substack",
    "published_ts": "2026-12-30 16:40:53",
    "story_sources": 2,
-   "score_norm": 93,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "lesswrong-feed",
@@ -383,107 +291,96 @@
    "searched_at": "2026-12-31T03:12:20.397Z"
   },
   {
-   "first_seen": "2026-12-30T21:36:00.474Z",
-   "id": "40672442",
+   "first_seen": "2026-12-30T18:12:12.157Z",
+   "id": "40669683",
    "ids": [
-    "40672442",
-    "40670065"
+    "40669683",
+    "40664420"
    ],
-   "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
-   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-30 18:56:55",
+   "title": "Anthropic limits zero data retention on Opus 5.6, angering some customers",
+   "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+   "source_id": "eu-tnw",
+   "published_ts": "2026-12-30 17:31:19",
    "story_sources": 2,
-   "score_norm": 85,
+   "score_norm": 92,
    "related_news": [
     {
      "source_id": "hn",
-     "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
-     "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+     "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+     "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
     }
    ],
    "queries": [
-    "spacex anthropic grok reportedly"
+    "Opus 5.6",
+    "anthropic opus 5.6 limits"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:rX4j2aLAH10",
-     "url": "https://www.youtube.com/watch?v=rX4j2aLAH10",
-     "title": "SpaceX reportedly used Anthropic AI to train Grok",
-     "channel": "CNBC Television",
-     "views": 8091,
-     "age_hours": 7,
+     "id": "youtube:ExeQZhHncKw",
+     "url": "https://www.youtube.com/watch?v=ExeQZhHncKw",
+     "title": "Claude Opus 5.6 is INSANE",
+     "channel": "WeeklyHow",
+     "views": 11298,
+     "age_hours": 16,
+     "relevance": 0.5,
+     "velocity": 706
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cazkkaYWuK4",
+     "url": "https://www.youtube.com/shorts/cazkkaYWuK4",
+     "title": "Anthropic Just Launched Opus 5.6",
+     "channel": "",
+     "views": 2300,
+     "age_hours": null,
+     "relevance": 0.75,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Nwp3BzK0w_o",
+     "url": "https://www.youtube.com/shorts/Nwp3BzK0w_o",
+     "title": "Anthropic Launches Claude Opus and Sonnet 5.6",
+     "channel": "",
+     "views": 112,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OWO5ypLfWZw",
+     "url": "https://www.youtube.com/shorts/OWO5ypLfWZw",
+     "title": "Claude Opus 5.6: what the numbers say",
+     "channel": "",
+     "views": 57,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:YRF-veWdP0Y",
+     "url": "https://www.youtube.com/shorts/YRF-veWdP0Y",
+     "title": "Anthropic Opus 5.6",
+     "channel": "",
+     "views": 8,
+     "age_hours": null,
      "relevance": 1,
-     "velocity": 1156
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:pN3DPLRGuc4",
-     "url": "https://www.youtube.com/watch?v=pN3DPLRGuc4",
-     "title": "Elon Musk’s Team Reportedly Used Claude to Train Grok. The War for Global Tech Dominance Is On!",
-     "channel": "Thomas Global Markets",
-     "views": 817,
-     "age_hours": 9,
-     "relevance": 0.5,
-     "velocity": 91
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:IIar-Y18iCM",
-     "url": "https://www.youtube.com/watch?v=IIar-Y18iCM",
-     "title": "SpaceX Reportedly Trained Grok on Claude #shorts",
-     "channel": "StockGecko",
-     "views": 192,
-     "age_hours": 5,
-     "relevance": 0.5,
-     "velocity": 38
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:arUwHl2gubY",
-     "url": "https://www.youtube.com/watch?v=arUwHl2gubY",
-     "title": "NYT: SpaceX Used Claude to Train Grok — Musk Fires Back",
-     "channel": "The Money Foundry",
-     "views": 36,
-     "age_hours": 3,
-     "relevance": 0.5,
-     "velocity": 12
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:GqBGsxuOfIg",
-     "url": "https://www.youtube.com/watch?v=GqBGsxuOfIg",
-     "title": "SpaceX Reportedly Used Rival Claude to Help Train Grok",
-     "channel": "AGIwatch",
-     "views": 60,
-     "age_hours": 8,
-     "relevance": 0.63,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mK11v63lT0s",
-     "url": "https://www.youtube.com/watch?v=mK11v63lT0s",
-     "title": "SpaceX Reportedly Used Claude to Train Grok in Secret #shorts",
-     "channel": "DynAImyx",
-     "views": 25,
-     "age_hours": 8,
-     "relevance": 0.63,
-     "velocity": 3
+     "velocity": null
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-31T03:37:10.190Z"
+   "searched_at": "2026-12-31T06:44:14.367Z"
   },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -634,6 +531,109 @@
    "searched_at": "2026-12-29T13:10:19.857Z"
   },
   {
+   "first_seen": "2026-12-30T21:36:00.474Z",
+   "id": "40672442",
+   "ids": [
+    "40672442",
+    "40670065"
+   ],
+   "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+   "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+   "source_id": "engadget",
+   "published_ts": "2026-12-30 18:56:55",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "SpaceX covertly used Anthropic AI to train Grok, New York Times reports",
+     "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+    }
+   ],
+   "queries": [
+    "spacex anthropic grok reportedly"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:rX4j2aLAH10",
+     "url": "https://www.youtube.com/watch?v=rX4j2aLAH10",
+     "title": "SpaceX reportedly used Anthropic AI to train Grok",
+     "channel": "CNBC Television",
+     "views": 8091,
+     "age_hours": 7,
+     "relevance": 1,
+     "velocity": 1156
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:pN3DPLRGuc4",
+     "url": "https://www.youtube.com/watch?v=pN3DPLRGuc4",
+     "title": "Elon Musk’s Team Reportedly Used Claude to Train Grok. The War for Global Tech Dominance Is On!",
+     "channel": "Thomas Global Markets",
+     "views": 817,
+     "age_hours": 9,
+     "relevance": 0.5,
+     "velocity": 91
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:IIar-Y18iCM",
+     "url": "https://www.youtube.com/watch?v=IIar-Y18iCM",
+     "title": "SpaceX Reportedly Trained Grok on Claude #shorts",
+     "channel": "StockGecko",
+     "views": 192,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 38
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:arUwHl2gubY",
+     "url": "https://www.youtube.com/watch?v=arUwHl2gubY",
+     "title": "NYT: SpaceX Used Claude to Train Grok — Musk Fires Back",
+     "channel": "The Money Foundry",
+     "views": 36,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 12
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:GqBGsxuOfIg",
+     "url": "https://www.youtube.com/watch?v=GqBGsxuOfIg",
+     "title": "SpaceX Reportedly Used Rival Claude to Help Train Grok",
+     "channel": "AGIwatch",
+     "views": 60,
+     "age_hours": 8,
+     "relevance": 0.63,
+     "velocity": 8
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:mK11v63lT0s",
+     "url": "https://www.youtube.com/watch?v=mK11v63lT0s",
+     "title": "SpaceX Reportedly Used Claude to Train Grok in Secret #shorts",
+     "channel": "DynAImyx",
+     "views": 25,
+     "age_hours": 8,
+     "relevance": 0.63,
+     "velocity": 3
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-31T03:37:10.190Z"
+  },
+  {
    "first_seen": "2026-12-31T02:27:12.986Z",
    "id": "40665787",
    "ids": [
@@ -645,7 +645,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 12:32:37",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "hn",
@@ -665,7 +665,7 @@
      "url": "https://www.youtube.com/shorts/zeZzJzJgxGQ",
      "title": "South Korea Challenged Iran?",
      "channel": "",
-     "views": 407000,
+     "views": 604000,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -677,7 +677,7 @@
      "url": "https://www.youtube.com/shorts/yVr7C-Lh3aA",
      "title": "Hi I’m from South Korea🇰🇷❤️🇵🇰👋 | #shorts",
      "channel": "",
-     "views": 170000,
+     "views": 172000,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -687,7 +687,7 @@
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-31T02:27:20.898Z"
+   "searched_at": "2026-12-31T08:36:52.260Z"
   },
   {
    "first_seen": "2026-12-29T10:49:22.794Z",
@@ -861,7 +861,7 @@
    "source_id": "eu-tech-eu",
    "published_ts": "2026-12-30 12:30:00",
    "story_sources": 2,
-   "score_norm": 77,
+   "score_norm": 76,
    "related_news": [
     {
      "source_id": "hn",
