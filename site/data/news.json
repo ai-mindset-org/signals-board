@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T13:09:43.907Z",
+ "generated_at": "2026-12-31T15:35:41.452Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: How Elon Musk’s SpaceXAI",
+   "source": "youtube: anthropic alignment",
    "ok": true
   },
   {
-   "source": "tiktok: How Elon Musk’s SpaceXAI",
-   "ok": true
-  },
-  {
-   "source": "youtube: elon musk spacexai anthropic",
-   "ok": true
-  },
-  {
-   "source": "tiktok: elon musk spacexai anthropic",
+   "source": "tiktok: anthropic alignment",
    "ok": true
   }
  ],
@@ -342,16 +334,16 @@
     "40676017"
    ],
    "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-   "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-31 04:17:51",
+   "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875077.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2026-12-31 01:54:56",
    "story_sources": 2,
-   "score_norm": 82,
+   "score_norm": 81,
    "related_news": [
     {
-     "source_id": "in-businessline",
+     "source_id": "in-thehindu-tech",
      "title": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
-     "url": "https://www.thehindubusinessline.com/info-tech/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875077.ece"
+     "url": "https://www.thehindu.com/sci-tech/technology/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/article71875171.ece"
     }
    ],
    "queries": [
@@ -866,6 +858,49 @@
    "searched_at": "2026-12-31T04:49:56.514Z"
   },
   {
+   "first_seen": "2026-12-30T21:09:32.351Z",
+   "id": "40671754",
+   "ids": [
+    "40671754",
+    "40672297"
+   ],
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-30 16:40:53",
+   "story_sources": 2,
+   "score_norm": 74,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Anthropic and Alignment",
+     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+    }
+   ],
+   "queries": [
+    "anthropic alignment"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kV-hIps2-qs",
+     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
+     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
+     "channel": "",
+     "views": 900,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-31T15:35:46.598Z"
+  },
+  {
    "first_seen": "2026-12-31T06:54:06.202Z",
    "id": "40678311",
    "ids": [
@@ -877,7 +912,7 @@
    "source_id": "in-express-tech",
    "published_ts": "2026-12-31 03:44:12",
    "story_sources": 2,
-   "score_norm": 74,
+   "score_norm": 73,
    "related_news": [
     {
      "source_id": "hn",
@@ -944,49 +979,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T13:09:56.281Z"
-  },
-  {
-   "first_seen": "2026-12-30T21:09:32.351Z",
-   "id": "40671754",
-   "ids": [
-    "40671754",
-    "40672297"
-   ],
-   "title": "Anthropic and Alignment",
-   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-30 16:40:53",
-   "story_sources": 2,
-   "score_norm": 73,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "Anthropic and Alignment",
-     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
-    }
-   ],
-   "queries": [
-    "anthropic alignment"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kV-hIps2-qs",
-     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
-     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
-     "channel": "",
-     "views": 772,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-31T09:22:42.705Z"
   },
   {
    "first_seen": "2026-12-30T18:12:12.157Z",
