@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:22:38.490Z",
+ "generated_at": "2026-12-31T09:49:18.135Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: anthropic alignment",
+   "source": "youtube: spacex anthropic grok reportedly",
    "ok": true
   },
   {
-   "source": "tiktok: anthropic alignment",
+   "source": "tiktok: spacex anthropic grok reportedly",
    "ok": true
   }
  ],
@@ -228,6 +228,49 @@
    "searched_at": "2026-12-29T00:30:22.467Z"
   },
   {
+   "first_seen": "2026-12-30T21:09:32.351Z",
+   "id": "40671754",
+   "ids": [
+    "40671754",
+    "40672297"
+   ],
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-30 16:40:53",
+   "story_sources": 2,
+   "score_norm": 91,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Anthropic and Alignment",
+     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+    }
+   ],
+   "queries": [
+    "anthropic alignment"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kV-hIps2-qs",
+     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
+     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
+     "channel": "",
+     "views": 772,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-31T09:22:42.705Z"
+  },
+  {
    "first_seen": "2026-12-30T18:12:12.157Z",
    "id": "40669683",
    "ids": [
@@ -318,49 +361,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T06:44:14.367Z"
-  },
-  {
-   "first_seen": "2026-12-30T21:09:32.351Z",
-   "id": "40671754",
-   "ids": [
-    "40671754",
-    "40672297"
-   ],
-   "title": "Anthropic and Alignment",
-   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-30 16:40:53",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "Anthropic and Alignment",
-     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
-    }
-   ],
-   "queries": [
-    "anthropic alignment"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kV-hIps2-qs",
-     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
-     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
-     "channel": "",
-     "views": 772,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-31T09:22:42.705Z"
   },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -541,10 +541,10 @@
      "url": "https://www.youtube.com/watch?v=rX4j2aLAH10",
      "title": "SpaceX reportedly used Anthropic AI to train Grok",
      "channel": "CNBC Television",
-     "views": 8091,
-     "age_hours": 7,
+     "views": 12883,
+     "age_hours": 13,
      "relevance": 1,
-     "velocity": 1156
+     "velocity": 991
     },
     {
      "platform": "youtube",
@@ -553,10 +553,22 @@
      "url": "https://www.youtube.com/watch?v=pN3DPLRGuc4",
      "title": "Elon Musk’s Team Reportedly Used Claude to Train Grok. The War for Global Tech Dominance Is On!",
      "channel": "Thomas Global Markets",
-     "views": 817,
-     "age_hours": 9,
+     "views": 861,
+     "age_hours": 15,
      "relevance": 0.5,
-     "velocity": 91
+     "velocity": 57
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:5W0IDNUHQ6M",
+     "url": "https://www.youtube.com/watch?v=5W0IDNUHQ6M",
+     "title": "SpaceX allegedly used Anthropic AI models to train Grok",
+     "channel": "Muu Lubu",
+     "views": 162,
+     "age_hours": 3,
+     "relevance": 0.88,
+     "velocity": 54
     },
     {
      "platform": "youtube",
@@ -565,10 +577,10 @@
      "url": "https://www.youtube.com/watch?v=IIar-Y18iCM",
      "title": "SpaceX Reportedly Trained Grok on Claude #shorts",
      "channel": "StockGecko",
-     "views": 192,
-     "age_hours": 5,
+     "views": 272,
+     "age_hours": 12,
      "relevance": 0.5,
-     "velocity": 38
+     "velocity": 23
     },
     {
      "platform": "youtube",
@@ -577,10 +589,10 @@
      "url": "https://www.youtube.com/watch?v=arUwHl2gubY",
      "title": "NYT: SpaceX Used Claude to Train Grok — Musk Fires Back",
      "channel": "The Money Foundry",
-     "views": 36,
-     "age_hours": 3,
+     "views": 94,
+     "age_hours": 9,
      "relevance": 0.5,
-     "velocity": 12
+     "velocity": 10
     },
     {
      "platform": "youtube",
@@ -589,29 +601,17 @@
      "url": "https://www.youtube.com/watch?v=GqBGsxuOfIg",
      "title": "SpaceX Reportedly Used Rival Claude to Help Train Grok",
      "channel": "AGIwatch",
-     "views": 60,
-     "age_hours": 8,
+     "views": 64,
+     "age_hours": 14,
      "relevance": 0.63,
-     "velocity": 8
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:mK11v63lT0s",
-     "url": "https://www.youtube.com/watch?v=mK11v63lT0s",
-     "title": "SpaceX Reportedly Used Claude to Train Grok in Secret #shorts",
-     "channel": "DynAImyx",
-     "views": 25,
-     "age_hours": 8,
-     "relevance": 0.63,
-     "velocity": 3
+     "velocity": 5
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-31T03:37:10.190Z"
+   "searched_at": "2026-12-31T09:49:22.054Z"
   },
   {
    "first_seen": "2026-12-31T02:27:12.986Z",
@@ -625,7 +625,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 12:32:37",
    "story_sources": 2,
-   "score_norm": 80,
+   "score_norm": 81,
    "related_news": [
     {
      "source_id": "hn",
@@ -945,7 +945,7 @@
    "source_id": "eu-tech-eu",
    "published_ts": "2026-12-30 12:30:00",
    "story_sources": 2,
-   "score_norm": 74,
+   "score_norm": 75,
    "related_news": [
     {
      "source_id": "hn",
