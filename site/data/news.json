@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:20:07.067Z",
+ "generated_at": "2026-12-31T00:25:52.090Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: meta nyt humans so",
+   "source": "youtube: Opus 5.6",
    "ok": true
   },
   {
-   "source": "tiktok: meta nyt humans so",
+   "source": "tiktok: Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic opus 5.6 limits",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic opus 5.6 limits",
    "ok": true
   }
  ],
@@ -50,10 +58,10 @@
      "url": "https://www.youtube.com/watch?v=ExeQZhHncKw",
      "title": "Claude Opus 5.6 is INSANE",
      "channel": "WeeklyHow",
-     "views": 2240,
-     "age_hours": 4,
+     "views": 8626,
+     "age_hours": 10,
      "relevance": 0.5,
-     "velocity": 560
+     "velocity": 863
     },
     {
      "platform": "youtube",
@@ -62,7 +70,7 @@
      "url": "https://www.youtube.com/shorts/cazkkaYWuK4",
      "title": "Anthropic Just Launched Opus 5.6",
      "channel": "",
-     "views": 981,
+     "views": 2000,
      "age_hours": null,
      "relevance": 0.75,
      "velocity": null
@@ -74,7 +82,7 @@
      "url": "https://www.youtube.com/shorts/Nwp3BzK0w_o",
      "title": "Anthropic Launches Claude Opus and Sonnet 5.6",
      "channel": "",
-     "views": 89,
+     "views": 106,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -86,7 +94,7 @@
      "url": "https://www.youtube.com/shorts/OWO5ypLfWZw",
      "title": "Claude Opus 5.6: what the numbers say",
      "channel": "",
-     "views": 56,
+     "views": 57,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -120,7 +128,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-30T18:12:19.889Z"
+   "searched_at": "2026-12-31T00:25:59.519Z"
   },
   {
    "first_seen": "2026-12-30T21:09:32.351Z",
@@ -442,7 +450,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 11:39:22",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "x-dailyai",
@@ -546,7 +554,7 @@
    "source_id": "eu-tech-eu",
    "published_ts": "2026-12-30 12:30:00",
    "story_sources": 2,
-   "score_norm": 79,
+   "score_norm": 80,
    "related_news": [
     {
      "source_id": "hn",
@@ -808,7 +816,7 @@
    "source_id": "sea-techinasia",
    "published_ts": "2026-12-30 03:26:19",
    "story_sources": 2,
-   "score_norm": 73,
+   "score_norm": 74,
    "related_news": [
     {
      "source_id": "hn",
@@ -898,6 +906,49 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-30T19:20:15.300Z"
+  },
+  {
+   "first_seen": "2026-12-30T06:43:24.981Z",
+   "id": "40659884",
+   "ids": [
+    "40659884",
+    "40661175"
+   ],
+   "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
+   "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece",
+   "source_id": "in-thehindu-tech",
+   "published_ts": "2026-12-30 04:30:32",
+   "story_sources": 2,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "in-express-tech",
+     "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
+     "url": "https://indianexpress.com/article/technology/tech-news-technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-11026444/"
+    }
+   ],
+   "queries": [
+    "2026 ai raced ahead"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:iOjEVZh-H2I",
+     "url": "https://www.youtube.com/shorts/iOjEVZh-H2I",
+     "title": "2026 AI Wrapped",
+     "channel": "",
+     "views": 3,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-30T18:49:37.202Z"
   },
   {
    "first_seen": "2026-12-29T12:14:42.557Z",
@@ -1002,49 +1053,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T18:26:43.462Z"
-  },
-  {
-   "first_seen": "2026-12-30T06:43:24.981Z",
-   "id": "40659884",
-   "ids": [
-    "40659884",
-    "40661175"
-   ],
-   "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centres",
-   "url": "https://www.thehindu.com/sci-tech/technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centres/article71871208.ece",
-   "source_id": "in-thehindu-tech",
-   "published_ts": "2026-12-30 04:30:32",
-   "story_sources": 2,
-   "score_norm": 70,
-   "related_news": [
-    {
-     "source_id": "in-express-tech",
-     "title": "AI raced ahead in 2026 despite doomsday warnings and opposition to data centers",
-     "url": "https://indianexpress.com/article/technology/tech-news-technology/ai-raced-ahead-in-2026-despite-doomsday-warnings-and-opposition-to-data-centers-11026444/"
-    }
-   ],
-   "queries": [
-    "2026 ai raced ahead"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:iOjEVZh-H2I",
-     "url": "https://www.youtube.com/shorts/iOjEVZh-H2I",
-     "title": "2026 AI Wrapped",
-     "channel": "",
-     "views": 3,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T18:49:37.202Z"
   },
   {
    "first_seen": "2026-12-28T13:49:26.569Z",
