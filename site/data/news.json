@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T03:25:48.537Z",
+ "generated_at": "2026-12-31T03:37:05.887Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: spacex anthropic grok reportedly",
+   "ok": true
+  },
+  {
+   "source": "tiktok: spacex anthropic grok reportedly",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-30T18:12:12.157Z",
@@ -304,10 +313,10 @@
      "url": "https://www.youtube.com/watch?v=rX4j2aLAH10",
      "title": "SpaceX reportedly used Anthropic AI to train Grok",
      "channel": "CNBC Television",
-     "views": 986,
-     "age_hours": 1,
+     "views": 8091,
+     "age_hours": 7,
      "relevance": 1,
-     "velocity": 986
+     "velocity": 1156
     },
     {
      "platform": "youtube",
@@ -316,10 +325,34 @@
      "url": "https://www.youtube.com/watch?v=pN3DPLRGuc4",
      "title": "Elon Musk’s Team Reportedly Used Claude to Train Grok. The War for Global Tech Dominance Is On!",
      "channel": "Thomas Global Markets",
-     "views": 273,
-     "age_hours": 3,
+     "views": 817,
+     "age_hours": 9,
      "relevance": 0.5,
      "velocity": 91
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:IIar-Y18iCM",
+     "url": "https://www.youtube.com/watch?v=IIar-Y18iCM",
+     "title": "SpaceX Reportedly Trained Grok on Claude #shorts",
+     "channel": "StockGecko",
+     "views": 192,
+     "age_hours": 5,
+     "relevance": 0.5,
+     "velocity": 38
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:arUwHl2gubY",
+     "url": "https://www.youtube.com/watch?v=arUwHl2gubY",
+     "title": "NYT: SpaceX Used Claude to Train Grok — Musk Fires Back",
+     "channel": "The Money Foundry",
+     "views": 36,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": 12
     },
     {
      "platform": "youtube",
@@ -328,10 +361,10 @@
      "url": "https://www.youtube.com/watch?v=GqBGsxuOfIg",
      "title": "SpaceX Reportedly Used Rival Claude to Help Train Grok",
      "channel": "AGIwatch",
-     "views": 37,
-     "age_hours": 2,
+     "views": 60,
+     "age_hours": 8,
      "relevance": 0.63,
-     "velocity": 19
+     "velocity": 8
     },
     {
      "platform": "youtube",
@@ -340,41 +373,17 @@
      "url": "https://www.youtube.com/watch?v=mK11v63lT0s",
      "title": "SpaceX Reportedly Used Claude to Train Grok in Secret #shorts",
      "channel": "DynAImyx",
-     "views": 11,
-     "age_hours": 2,
+     "views": 25,
+     "age_hours": 8,
      "relevance": 0.63,
-     "velocity": 6
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:s1vkD69HKu0",
-     "url": "https://www.youtube.com/watch?v=s1vkD69HKu0",
-     "title": "SpaceX Anthropic Grok: Secretly Trained on Claude",
-     "channel": "Daily Dose of AI News",
-     "views": 2,
-     "age_hours": 0.6166666666666667,
-     "relevance": 0.5,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:9yreV_Bbnuk",
-     "url": "https://www.youtube.com/watch?v=9yreV_Bbnuk",
-     "title": "Grok Was Reportedly Trained on Claude's Answers #AI #Grok #Claude",
-     "channel": "AI News Daily",
-     "views": 2,
-     "age_hours": 1,
-     "relevance": 0.5,
-     "velocity": 2
+     "velocity": 3
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2026-12-30T21:36:04.559Z"
+   "searched_at": "2026-12-31T03:37:10.190Z"
   },
   {
    "first_seen": "2026-12-31T02:27:12.986Z",
