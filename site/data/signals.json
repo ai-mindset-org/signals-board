@@ -1,21 +1,15 @@
 {
- "generated_at": "2026-12-30T06:34:19.376Z",
+ "generated_at": "2026-12-31T06:35:19.290Z",
  "window_days": 7,
  "theme": "обучение AI",
  "digest": [
-  "tiktok:7723780767632952607",
-  "youtube:eDYEtCdAZlA",
-  "youtube:DUvM458rSL4",
-  "youtube:Z4VF2JsL-GU"
+  "youtube:X0w_iz7OM_o",
+  "youtube:yOYZ9heWHWs",
+  "youtube:vtEMMdJ3xIk"
  ],
  "formats": {
-  "shapes": [
-   {
-    "name": "вертикальный 9:16",
-    "count": 1
-   }
-  ],
-  "of": 4
+  "shapes": [],
+  "of": 3
  },
  "source_report": [
   {
@@ -25,9 +19,8 @@
   },
   {
    "source": "tiktok/nate.b.jones",
-   "ok": true,
-   "scanned": 13,
-   "fresh": 5
+   "ok": false,
+   "error": "embed HTTP 429"
   },
   {
    "source": "youtube/deeplearningai",
@@ -39,7 +32,7 @@
    "source": "youtube/TwoMinutePapers",
    "ok": true,
    "scanned": 30,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "youtube/aiexplained-official",
@@ -63,7 +56,7 @@
    "source": "youtube/NateBJones",
    "ok": true,
    "scanned": 30,
-   "fresh": 4
+   "fresh": 3
   },
   {
    "source": "youtube/futurepedia_io",
@@ -75,7 +68,7 @@
    "source": "youtube/mattvidpro",
    "ok": true,
    "scanned": 30,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "source": "youtube/WesRoth",
@@ -92,6 +85,236 @@
  ],
  "summary": "За 7 дней на YouTube в теме AI лидируют форматы тревожных заголовков и дайджестов новостей: видео про проблемы контроля моделей OpenAI набрало ≈260000 просмотров, обзор новых моделей (GPT-6.1, Sonnet 5.5, Gemini 4) – ≈153000, а тема исчезающего преимущества крупных игроков в AI – ≈146000. Узкая тема про данные и покупку старых писем Google собрала значительно меньше – ≈12000, что заметно ниже остальных в этой подборке.",
  "signals": [
+  {
+   "id": "youtube:X0w_iz7OM_o",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
+   "title": "What Anthropic Hid Inside Claude Desktop",
+   "posted_at": "2026-12-30T06:34:38.294Z",
+   "popularity": 308000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-55f4354b6c9b.jpg",
+   "first_seen": "2026-12-30T06:34:19.376Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:yOYZ9heWHWs",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
+   "title": "Anthropic just got CAUGHT red handed...",
+   "posted_at": "2026-12-30T06:35:08.769Z",
+   "popularity": 120000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-cb10ef1ee0e8.jpg",
+   "first_seen": "2026-12-30T06:34:19.376Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:vtEMMdJ3xIk",
+   "platform": "youtube",
+   "source": "@futurepedia_io",
+   "person": "futurepedia_io",
+   "url": "https://www.youtube.com/watch?v=vtEMMdJ3xIk",
+   "title": "From Zero to Your First AI Agent in 6 Minutes",
+   "posted_at": "2026-12-28T06:34:55.956Z",
+   "popularity": 65000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-e4ed1f3e5523.jpg",
+   "first_seen": "2026-12-28T06:46:35.006Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:OxGgcS-g3AA",
+   "platform": "youtube",
+   "source": "@matthew_berman",
+   "person": "matthew_berman",
+   "url": "https://www.youtube.com/watch?v=OxGgcS-g3AA",
+   "title": "My AI Predictions for 2027",
+   "posted_at": "2026-12-30T20:32:36.000Z",
+   "popularity": 0,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-5b74352b6a8d.jpg",
+   "first_seen": "2026-12-31T06:35:19.290Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:zoQIBh8mDkA",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
+   "title": "Claude Opus 5.6 vs Sonnet 5.6: Stop Using the Wrong Model!",
+   "posted_at": "2026-12-30T06:34:45.398Z",
+   "popularity": 44000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-87e00fc777bb.jpg",
+   "first_seen": "2026-12-30T06:34:19.376Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:wtEzkMzKj1A",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
+   "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
+   "posted_at": "2026-12-28T06:34:47.128Z",
+   "popularity": 26000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-16c40e00a449.jpg",
+   "first_seen": "2026-12-28T06:46:35.006Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:we5kyHc751I",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=we5kyHc751I",
+   "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
+   "posted_at": "2026-12-24T06:34:48.806Z",
+   "popularity": 62000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-de2411a31fd4.jpg",
+   "first_seen": "2026-12-24T06:34:30.036Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:nawYK1_mJ4g",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
+   "title": "did someone just STEAL Gemini 4...?",
+   "posted_at": "2026-12-30T06:35:07.003Z",
+   "popularity": 68000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-97bd7aa9edf8.jpg",
+   "first_seen": "2026-12-30T06:34:19.376Z",
+   "picked": false
+  },
+  {
+   "id": "youtube:Z4VF2JsL-GU",
+   "platform": "youtube",
+   "source": "@WesRoth",
+   "person": "wesroth",
+   "url": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
+   "title": "Anthropic can't track Claude anymore...",
+   "posted_at": "2026-12-28T06:35:10.485Z",
+   "popularity": 111000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-558f42e5a878.jpg",
+   "first_seen": "2026-12-28T06:46:35.006Z",
+   "picked": true
+  },
+  {
+   "id": "youtube:VH14v0Qa9zM",
+   "platform": "youtube",
+   "source": "@AllAboutAI",
+   "person": "allaboutai",
+   "url": "https://www.youtube.com/watch?v=VH14v0Qa9zM",
+   "title": "30 AI Predictions for 2027: The Point of No Return",
+   "posted_at": "2026-12-25T06:35:15.966Z",
+   "popularity": 4100,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-125621d5073b.jpg",
+   "first_seen": "2026-12-25T06:38:00.635Z",
+   "picked": true
+  },
   {
    "id": "tiktok:7723780767632952607",
    "platform": "tiktok",
@@ -160,29 +383,6 @@
    },
    "media": "data/media/youtube-8e9ebe5ae89d.jpg",
    "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:Z4VF2JsL-GU",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
-   "title": "Anthropic can't track Claude anymore...",
-   "posted_at": "2026-12-28T06:34:07.036Z",
-   "popularity": 109000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-558f42e5a878.jpg",
-   "first_seen": "2026-12-28T06:46:35.006Z",
    "picked": true
   },
   {
@@ -258,168 +458,6 @@
    "picked": false
   },
   {
-   "id": "tiktok:7722669653532757279",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
-   "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
-   "posted_at": "2026-12-24T01:02:26.000Z",
-   "popularity": 95600,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 514400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-7de8b53403aa.jpg",
-   "first_seen": "2026-12-24T06:34:30.036Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:X0w_iz7OM_o",
-   "platform": "youtube",
-   "source": "@matthew_berman",
-   "person": "matthew_berman",
-   "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
-   "title": "What Anthropic Hid Inside Claude Desktop",
-   "posted_at": "2026-12-29T16:33:31.717Z",
-   "popularity": 221000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-55f4354b6c9b.jpg",
-   "first_seen": "2026-12-30T06:34:19.376Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:zoQIBh8mDkA",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
-   "title": "I Tested Sonnet 5.6 vs Opus 5.6: How To Know When to Use Each Model",
-   "posted_at": "2026-12-29T15:33:40.406Z",
-   "popularity": 32000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-87e00fc777bb.jpg",
-   "first_seen": "2026-12-30T06:34:19.376Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:wtEzkMzKj1A",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
-   "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
-   "posted_at": "2026-12-28T06:33:42.252Z",
-   "popularity": 25000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-16c40e00a449.jpg",
-   "first_seen": "2026-12-28T06:46:35.006Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:we5kyHc751I",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=we5kyHc751I",
-   "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
-   "posted_at": "2026-12-24T06:33:43.909Z",
-   "popularity": 61000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-de2411a31fd4.jpg",
-   "first_seen": "2026-12-24T06:34:30.036Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:70YpX7Tc2Hk",
-   "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=70YpX7Tc2Hk",
-   "title": "SaaS Isn't Dead: Claude Code And Codex Still Left $10 Billion A Year For Everybody Else",
-   "posted_at": "2026-12-23T06:33:45.580Z",
-   "popularity": 56000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-4f2fc709f5ed.jpg",
-   "first_seen": "2026-12-24T06:34:30.036Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:vtEMMdJ3xIk",
-   "platform": "youtube",
-   "source": "@futurepedia_io",
-   "person": "futurepedia_io",
-   "url": "https://www.youtube.com/watch?v=vtEMMdJ3xIk",
-   "title": "From Zero to Your First AI Agent in 6 Minutes",
-   "posted_at": "2026-12-28T06:33:50.926Z",
-   "popularity": 54000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-e4ed1f3e5523.jpg",
-   "first_seen": "2026-12-28T06:46:35.006Z",
-   "picked": false
-  },
-  {
    "id": "youtube:QaIkIWzN0Pg",
    "platform": "youtube",
    "source": "@mattvidpro",
@@ -440,75 +478,6 @@
    },
    "media": "data/media/youtube-63de5aa9ce12.jpg",
    "first_seen": "2026-12-23T06:34:11.814Z",
-   "picked": true
-  },
-  {
-   "id": "youtube:nawYK1_mJ4g",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
-   "title": "did someone just STEAL Gemini 4...?",
-   "posted_at": "2026-12-30T02:34:03.747Z",
-   "popularity": 26000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-97bd7aa9edf8.jpg",
-   "first_seen": "2026-12-30T06:34:19.376Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:yOYZ9heWHWs",
-   "platform": "youtube",
-   "source": "@WesRoth",
-   "person": "wesroth",
-   "url": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
-   "title": "Anthropic just got CAUGHT red handed...",
-   "posted_at": "2026-12-29T11:34:05.378Z",
-   "popularity": 108000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-cb10ef1ee0e8.jpg",
-   "first_seen": "2026-12-30T06:34:19.376Z",
-   "picked": false
-  },
-  {
-   "id": "youtube:VH14v0Qa9zM",
-   "platform": "youtube",
-   "source": "@AllAboutAI",
-   "person": "allaboutai",
-   "url": "https://www.youtube.com/watch?v=VH14v0Qa9zM",
-   "title": "30 AI Predictions for 2027: The Point of No Return",
-   "posted_at": "2026-12-25T06:34:16.056Z",
-   "popularity": 4000,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": null
-   },
-   "approx": true,
-   "format": {
-    "kind": "видео",
-    "width": 1280,
-    "height": 720
-   },
-   "media": "data/media/youtube-125621d5073b.jpg",
-   "first_seen": "2026-12-25T06:38:00.635Z",
    "picked": true
   },
   {
