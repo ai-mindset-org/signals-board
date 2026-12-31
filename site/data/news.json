@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T09:11:28.787Z",
+ "generated_at": "2026-12-31T09:22:38.490Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: anthropic alignment",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic alignment",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2026-12-31T06:54:06.202Z",
@@ -219,61 +228,6 @@
    "searched_at": "2026-12-29T00:30:22.467Z"
   },
   {
-   "first_seen": "2026-12-30T21:09:32.351Z",
-   "id": "40671754",
-   "ids": [
-    "40671754",
-    "40672297"
-   ],
-   "title": "Anthropic and Alignment",
-   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
-   "source_id": "x-thezvi-substack",
-   "published_ts": "2026-12-30 16:40:53",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "lesswrong-feed",
-     "title": "Anthropic and Alignment",
-     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
-    }
-   ],
-   "queries": [
-    "anthropic alignment"
-   ],
-   "videos": [
-    {
-     "platform": "tiktok",
-     "kind": "с борда",
-     "id": "tiktok:7722669653532757279",
-     "url": "https://www.tiktok.com/@nate.b.jones/video/7722669653532757279",
-     "title": "Stick with me on this one to get the full picture. #ai #anthropic #alignment #agents #ainews ",
-     "channel": "@nate.b.jones",
-     "views": 95600,
-     "age_hours": 170.1651097222222,
-     "relevance": 1,
-     "velocity": 562
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:kV-hIps2-qs",
-     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
-     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
-     "channel": "",
-     "views": 582,
-     "age_hours": null,
-     "relevance": 1,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-31T03:12:20.397Z"
-  },
-  {
    "first_seen": "2026-12-30T18:12:12.157Z",
    "id": "40669683",
    "ids": [
@@ -285,7 +239,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 17:31:19",
    "story_sources": 2,
-   "score_norm": 90,
+   "score_norm": 91,
    "related_news": [
     {
      "source_id": "hn",
@@ -364,6 +318,49 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T06:44:14.367Z"
+  },
+  {
+   "first_seen": "2026-12-30T21:09:32.351Z",
+   "id": "40671754",
+   "ids": [
+    "40671754",
+    "40672297"
+   ],
+   "title": "Anthropic and Alignment",
+   "url": "https://thezvi.substack.com/p/anthropic-and-alignment",
+   "source_id": "x-thezvi-substack",
+   "published_ts": "2026-12-30 16:40:53",
+   "story_sources": 2,
+   "score_norm": 90,
+   "related_news": [
+    {
+     "source_id": "lesswrong-feed",
+     "title": "Anthropic and Alignment",
+     "url": "https://www.lesswrong.com/posts/sd3AbPxdAaJYyQawv/anthropic-and-alignment"
+    }
+   ],
+   "queries": [
+    "anthropic alignment"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:kV-hIps2-qs",
+     "url": "https://www.youtube.com/shorts/kV-hIps2-qs",
+     "title": "The day Claude won't fix your build #anthropic #aishorts #alignment #claude",
+     "channel": "",
+     "views": 772,
+     "age_hours": null,
+     "relevance": 1,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2026-12-31T09:22:42.705Z"
   },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -525,7 +522,7 @@
    "source_id": "engadget",
    "published_ts": "2026-12-30 18:56:55",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "hn",
