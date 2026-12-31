@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T05:21:26.449Z",
+ "generated_at": "2026-12-31T06:44:06.986Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,11 +9,19 @@
  },
  "search_report": [
   {
-   "source": "youtube: meta nyt humans so",
+   "source": "youtube: Opus 5.6",
    "ok": true
   },
   {
-   "source": "tiktok: meta nyt humans so",
+   "source": "tiktok: Opus 5.6",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic opus 5.6 limits",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic opus 5.6 limits",
    "ok": true
   }
  ],
@@ -50,10 +58,10 @@
      "url": "https://www.youtube.com/watch?v=ExeQZhHncKw",
      "title": "Claude Opus 5.6 is INSANE",
      "channel": "WeeklyHow",
-     "views": 8626,
-     "age_hours": 10,
+     "views": 11298,
+     "age_hours": 16,
      "relevance": 0.5,
-     "velocity": 863
+     "velocity": 706
     },
     {
      "platform": "youtube",
@@ -62,7 +70,7 @@
      "url": "https://www.youtube.com/shorts/cazkkaYWuK4",
      "title": "Anthropic Just Launched Opus 5.6",
      "channel": "",
-     "views": 2000,
+     "views": 2300,
      "age_hours": null,
      "relevance": 0.75,
      "velocity": null
@@ -74,7 +82,7 @@
      "url": "https://www.youtube.com/shorts/Nwp3BzK0w_o",
      "title": "Anthropic Launches Claude Opus and Sonnet 5.6",
      "channel": "",
-     "views": 106,
+     "views": 112,
      "age_hours": null,
      "relevance": 0.5,
      "velocity": null
@@ -94,18 +102,6 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:HF0LvO-hLik",
-     "url": "https://www.youtube.com/shorts/HF0LvO-hLik",
-     "title": "Why Anthropic Delayed Claude Opus 5.6 #Shorts",
-     "channel": "",
-     "views": 11,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
      "id": "youtube:YRF-veWdP0Y",
      "url": "https://www.youtube.com/shorts/YRF-veWdP0Y",
      "title": "Anthropic Opus 5.6",
@@ -117,10 +113,10 @@
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2026-12-31T00:25:59.519Z"
+   "searched_at": "2026-12-31T06:44:14.367Z"
   },
   {
    "first_seen": "2026-12-30T21:09:32.351Z",
@@ -294,7 +290,7 @@
    "source_id": "engadget",
    "published_ts": "2026-12-30 18:56:55",
    "story_sources": 2,
-   "score_norm": 91,
+   "score_norm": 90,
    "related_news": [
     {
      "source_id": "hn",
@@ -397,7 +393,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2026-12-30 12:32:37",
    "story_sources": 2,
-   "score_norm": 87,
+   "score_norm": 88,
    "related_news": [
     {
      "source_id": "hn",
@@ -602,7 +598,7 @@
    "source_id": "eu-tech-eu",
    "published_ts": "2026-12-30 12:30:00",
    "story_sources": 2,
-   "score_norm": 81,
+   "score_norm": 82,
    "related_news": [
     {
      "source_id": "hn",
