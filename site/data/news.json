@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T01:10:51.389Z",
+ "generated_at": "2027-01-01T01:21:25.546Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: microsoft 2027 ai chief",
-   "ok": true
-  },
-  {
-   "source": "tiktok: microsoft 2027 ai chief",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -325,61 +316,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-29T17:09:21.615Z"
-  },
-  {
-   "first_seen": "2026-12-29T03:47:46.754Z",
-   "id": "40642411",
-   "ids": [
-    "40642411",
-    "40632367"
-   ],
-   "title": "Tencent buys $322m in AI chips, services from Enflame",
-   "url": "https://www.techinasia.com/news/tencent-buys-322m-ai-chips-services-enflame",
-   "source_id": "sea-techinasia",
-   "published_ts": "2026-12-29 01:17:42",
-   "story_sources": 2,
-   "score_norm": 78,
-   "related_news": [
-    {
-     "source_id": "eu-tnw",
-     "title": "Tencent spent $322M on Enflame’s AI chips and services in 11 months",
-     "url": "https://thenextweb.com/news/tencent-enflame-ai-chips-322-million-86-percent-sales"
-    }
-   ],
-   "queries": [
-    "tencent 322m enflame buys"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:hBNTvg5UTkM",
-     "url": "https://www.youtube.com/shorts/hBNTvg5UTkM",
-     "title": "TENCENT JUST BOUGHT $322 MILLION OF ENFLAME AI CHIPS, AND ONE CUSTOMER IS 86% OF ITS SALES #Shorts",
-     "channel": "",
-     "views": 21,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qc4zWqmWbdw",
-     "url": "https://www.youtube.com/shorts/qc4zWqmWbdw",
-     "title": "Tencent Just Open-Sourced a 220-Billion-Parameter AI",
-     "channel": "",
-     "views": 20,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-29T09:49:22.599Z"
   },
   {
    "first_seen": "2026-12-30T13:10:09.512Z",
