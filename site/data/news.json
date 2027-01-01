@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:36:28.004Z",
+ "generated_at": "2027-01-01T22:08:52.885Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,53 +7,91 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: 2026 ai predictions",
+   "ok": true
+  },
+  {
+   "source": "tiktok: 2026 ai predictions",
+   "ok": true
+  }
+ ],
  "stories": [
   {
-   "first_seen": "2027-01-01T10:35:44.669Z",
-   "id": "40696088",
+   "first_seen": "2027-01-01T22:08:52.885Z",
+   "id": "40704011",
    "ids": [
-    "40696088",
-    "40695348"
+    "40704011",
+    "40691721",
+    "40690284"
    ],
-   "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
-   "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2027-01-01 09:42:21",
+   "title": "2026 in AI predictions",
+   "url": "https://www.lesswrong.com/posts/deRQdDuuczMpaEuqG/2026-in-ai-predictions",
+   "source_id": "lesswrong-feed",
+   "published_ts": "2027-01-01 21:50:52",
    "story_sources": 2,
    "score_norm": 100,
    "related_news": [
     {
-     "source_id": "x-dailyai",
-     "title": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
-     "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/"
+     "source_id": "hn",
+     "title": "A Review of the 2026 AI Predictions",
+     "url": "https://jonathannen.com/2026-ai-predictions-review/"
+    },
+    {
+     "source_id": "hn",
+     "title": "AI Predictions for 2027",
+     "url": "https://www.ondruska.com/p/5-ai-predictions-for-2027"
     }
    ],
    "queries": [
-    "Anthropic Says It Mistakenly Sent Claude Chat Titles",
-    "anthropic mistakenly sent claude"
+    "2026 ai predictions"
    ],
    "videos": [
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:OqTEHxT2-jU",
-     "url": "https://www.youtube.com/shorts/OqTEHxT2-jU",
-     "title": "Anthropic Shared Claude Chat Titles",
+     "id": "youtube:ckVDI_R_YxI",
+     "url": "https://www.youtube.com/shorts/ckVDI_R_YxI",
+     "title": "My Top 3 AI Picks of 2026 And The Future of AI in 2027",
      "channel": "",
-     "views": 392,
+     "views": 8100,
      "age_hours": null,
-     "relevance": 0.8,
+     "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:fEcM8DMORI0",
+     "url": "https://www.youtube.com/watch?v=fEcM8DMORI0",
+     "title": "A look back at 2026 AI breakthroughs and predictions for 2027",
+     "channel": "CBS News",
+     "views": 10136,
+     "age_hours": 48,
+     "relevance": 1,
+     "velocity": 211
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:XDD_2K6WXk4",
+     "url": "https://www.youtube.com/watch?v=XDD_2K6WXk4",
+     "title": "I Made 8 Bold AI Predictions for 2026. How Many Came True?",
+     "channel": "Every",
+     "views": 3187,
+     "age_hours": 48,
+     "relevance": 1,
+     "velocity": 66
+    },
+    {
+     "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:cjLmXOSWWak",
-     "url": "https://www.youtube.com/shorts/cjLmXOSWWak",
-     "title": "Claude sent your chat titles to another company",
+     "id": "youtube:cWUc9mWKX5Q",
+     "url": "https://www.youtube.com/shorts/cWUc9mWKX5Q",
+     "title": "5 AI moments that defined 2026 (countdown)",
      "channel": "",
-     "views": 267,
+     "views": 1200,
      "age_hours": null,
      "relevance": 0.67,
      "velocity": null
@@ -61,205 +99,33 @@
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:GQ8X9lR8_xY",
-     "url": "https://www.youtube.com/shorts/GQ8X9lR8_xY",
-     "title": "Claude Sent Your Chat Titles Outside for 2.5 Years",
+     "id": "youtube:1zdilGDK9_Y",
+     "url": "https://www.youtube.com/shorts/1zdilGDK9_Y",
+     "title": "2026: The Year AI Went Wild",
      "channel": "",
-     "views": 186,
+     "views": 1100,
      "age_hours": null,
-     "relevance": 0.57,
+     "relevance": 0.67,
      "velocity": null
     },
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:H5hu6PJ9F30",
-     "url": "https://www.youtube.com/shorts/H5hu6PJ9F30",
-     "title": "Anthropic just admitted it accidentally leaked your Claude chat titles #Shorts",
-     "channel": "",
-     "views": 117,
-     "age_hours": null,
-     "relevance": 0.57,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:dpOXsqgjzo8",
-     "url": "https://www.youtube.com/shorts/dpOXsqgjzo8",
-     "title": "Anthropic Sent Your Claude Chat Titles to Another Company",
-     "channel": "",
-     "views": 86,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Cmx_tQFhz3U",
-     "url": "https://www.youtube.com/shorts/Cmx_tQFhz3U",
-     "title": "Anthropic just admitted it sent Claude chat titles to an outside company for about 2.5 years.",
-     "channel": "",
-     "views": 52,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:TiCxLBd2oS4",
+     "url": "https://www.youtube.com/watch?v=TiCxLBd2oS4",
+     "title": "2027 AI & Tech Predictions: What’s Next After a Wild 2026",
+     "channel": "Dan Murphy - TalkTechToMe",
+     "views": 1103,
+     "age_hours": 48,
+     "relevance": 1,
+     "velocity": 23
     }
    ],
    "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+    "code": "covered",
+    "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2027-01-01T16:49:20.931Z"
-  },
-  {
-   "first_seen": "2027-01-01T10:49:21.087Z",
-   "id": "40696383",
-   "ids": [
-    "40696383",
-    "40690055"
-   ],
-   "title": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
-   "url": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
-   "source_id": "eu-tnw",
-   "published_ts": "2027-01-01 10:11:12",
-   "story_sources": 2,
-   "score_norm": 93,
-   "related_news": [
-    {
-     "source_id": "x-thedefiant-io",
-     "title": "OpenAI Says Codex Sent Local Code With Analytics Off",
-     "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off"
-    }
-   ],
-   "queries": [
-    "OpenAI’s Codex",
-    "openai codex app sent"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:HMJ-aezA13s",
-     "url": "https://www.youtube.com/shorts/HMJ-aezA13s",
-     "title": "A June bug made OpenAI's Codex app send code with analytics off",
-     "channel": "",
-     "views": 1300,
-     "age_hours": null,
-     "relevance": 0.6,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:Z9bEjJ6D5Jo",
-     "url": "https://www.youtube.com/shorts/Z9bEjJ6D5Jo",
-     "title": "OPENAI'S CODEX SENT YOUR PRIVATE CODE TO ITS SERVERS — EVEN WITH ANALYTICS OFF?! 😳",
-     "channel": "",
-     "views": 959,
-     "age_hours": null,
-     "relevance": 0.78,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:yBmLop6iKAM",
-     "url": "https://www.youtube.com/shorts/yBmLop6iKAM",
-     "title": "OpenAI Confirms Codex App Bug Sent Local Code Changes With Analytics Off #Shorts",
-     "channel": "",
-     "views": 397,
-     "age_hours": null,
-     "relevance": 0.7,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:xyGHGYZdH1Y",
-     "url": "https://www.youtube.com/shorts/xyGHGYZdH1Y",
-     "title": "OpenAI admits Codex sent your code",
-     "channel": "",
-     "views": 56,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:bJyjmtk4gHQ",
-     "url": "https://www.youtube.com/shorts/bJyjmtk4gHQ",
-     "title": "OpenAI's Coding App Sent People's Code, Even With Analytics Off",
-     "channel": "",
-     "views": 56,
-     "age_hours": null,
-     "relevance": 0.78,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:lF_faDj9tk4",
-     "url": "https://www.youtube.com/shorts/lF_faDj9tk4",
-     "title": "OpenAI says a Codex app bug sent code changes with analytics off",
-     "channel": "",
-     "views": 54,
-     "age_hours": null,
-     "relevance": 0.78,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2027-01-01T17:08:42.746Z"
-  },
-  {
-   "first_seen": "2027-01-01T11:09:09.439Z",
-   "id": "40696615",
-   "ids": [
-    "40696615",
-    "40695560"
-   ],
-   "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
-   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-   "source_id": "in-yourstory",
-   "published_ts": "2027-01-01 09:27:22",
-   "story_sources": 2,
-   "score_norm": 89,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
-     "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
-    }
-   ],
-   "queries": [
-    "Rs 2.5",
-    "adani rs 2.5 100b"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:58tsLYeZUkQ",
-     "url": "https://www.youtube.com/shorts/58tsLYeZUkQ",
-     "title": "Adani's ₹2.5 Lakh Cr Nuclear & $100B AI Bet! All 5 Big Plans for India (2027) #Shorts",
-     "channel": "",
-     "views": 49,
-     "age_hours": null,
-     "relevance": 0.54,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2027-01-01T17:19:47.268Z"
+   "searched_at": "2027-01-01T22:08:56.884Z"
   },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -420,6 +286,110 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T08:36:52.260Z"
+  },
+  {
+   "first_seen": "2027-01-01T10:35:44.669Z",
+   "id": "40696088",
+   "ids": [
+    "40696088",
+    "40695348"
+   ],
+   "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2027-01-01 09:42:21",
+   "story_sources": 2,
+   "score_norm": 79,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+     "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/"
+    }
+   ],
+   "queries": [
+    "Anthropic Says It Mistakenly Sent Claude Chat Titles",
+    "anthropic mistakenly sent claude"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:OqTEHxT2-jU",
+     "url": "https://www.youtube.com/shorts/OqTEHxT2-jU",
+     "title": "Anthropic Shared Claude Chat Titles",
+     "channel": "",
+     "views": 392,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:cjLmXOSWWak",
+     "url": "https://www.youtube.com/shorts/cjLmXOSWWak",
+     "title": "Claude sent your chat titles to another company",
+     "channel": "",
+     "views": 267,
+     "age_hours": null,
+     "relevance": 0.67,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:GQ8X9lR8_xY",
+     "url": "https://www.youtube.com/shorts/GQ8X9lR8_xY",
+     "title": "Claude Sent Your Chat Titles Outside for 2.5 Years",
+     "channel": "",
+     "views": 186,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:H5hu6PJ9F30",
+     "url": "https://www.youtube.com/shorts/H5hu6PJ9F30",
+     "title": "Anthropic just admitted it accidentally leaked your Claude chat titles #Shorts",
+     "channel": "",
+     "views": 117,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:dpOXsqgjzo8",
+     "url": "https://www.youtube.com/shorts/dpOXsqgjzo8",
+     "title": "Anthropic Sent Your Claude Chat Titles to Another Company",
+     "channel": "",
+     "views": 86,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Cmx_tQFhz3U",
+     "url": "https://www.youtube.com/shorts/Cmx_tQFhz3U",
+     "title": "Anthropic just admitted it sent Claude chat titles to an outside company for about 2.5 years.",
+     "channel": "",
+     "views": 52,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2027-01-01T16:49:20.931Z"
   },
   {
    "first_seen": "2026-12-30T13:10:09.512Z",
@@ -633,6 +603,110 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T04:49:56.514Z"
+  },
+  {
+   "first_seen": "2027-01-01T10:49:21.087Z",
+   "id": "40696383",
+   "ids": [
+    "40696383",
+    "40690055"
+   ],
+   "title": "OpenAI’s Codex app sent users’ unfinished code even with analytics off",
+   "url": "https://thenextweb.com/news/openai-codex-bug-code-uploads-analytics-off",
+   "source_id": "eu-tnw",
+   "published_ts": "2027-01-01 10:11:12",
+   "story_sources": 2,
+   "score_norm": 74,
+   "related_news": [
+    {
+     "source_id": "x-thedefiant-io",
+     "title": "OpenAI Says Codex Sent Local Code With Analytics Off",
+     "url": "https://thedefiant.io/frontier/ai/openai-says-codex-sent-local-code-with-analytics-off"
+    }
+   ],
+   "queries": [
+    "OpenAI’s Codex",
+    "openai codex app sent"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:HMJ-aezA13s",
+     "url": "https://www.youtube.com/shorts/HMJ-aezA13s",
+     "title": "A June bug made OpenAI's Codex app send code with analytics off",
+     "channel": "",
+     "views": 1300,
+     "age_hours": null,
+     "relevance": 0.6,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:Z9bEjJ6D5Jo",
+     "url": "https://www.youtube.com/shorts/Z9bEjJ6D5Jo",
+     "title": "OPENAI'S CODEX SENT YOUR PRIVATE CODE TO ITS SERVERS — EVEN WITH ANALYTICS OFF?! 😳",
+     "channel": "",
+     "views": 959,
+     "age_hours": null,
+     "relevance": 0.78,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:yBmLop6iKAM",
+     "url": "https://www.youtube.com/shorts/yBmLop6iKAM",
+     "title": "OpenAI Confirms Codex App Bug Sent Local Code Changes With Analytics Off #Shorts",
+     "channel": "",
+     "views": 397,
+     "age_hours": null,
+     "relevance": 0.7,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:xyGHGYZdH1Y",
+     "url": "https://www.youtube.com/shorts/xyGHGYZdH1Y",
+     "title": "OpenAI admits Codex sent your code",
+     "channel": "",
+     "views": 56,
+     "age_hours": null,
+     "relevance": 0.8,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:bJyjmtk4gHQ",
+     "url": "https://www.youtube.com/shorts/bJyjmtk4gHQ",
+     "title": "OpenAI's Coding App Sent People's Code, Even With Analytics Off",
+     "channel": "",
+     "views": 56,
+     "age_hours": null,
+     "relevance": 0.78,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lF_faDj9tk4",
+     "url": "https://www.youtube.com/shorts/lF_faDj9tk4",
+     "title": "OpenAI says a Codex app bug sent code changes with analytics off",
+     "channel": "",
+     "views": 54,
+     "age_hours": null,
+     "relevance": 0.78,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2027-01-01T17:08:42.746Z"
   },
   {
    "first_seen": "2026-12-31T11:20:06.446Z",
@@ -948,47 +1022,48 @@
    "searched_at": "2026-12-31T00:53:42.233Z"
   },
   {
-   "first_seen": "2027-01-01T18:23:32.208Z",
-   "id": "40692195",
+   "first_seen": "2027-01-01T11:09:09.439Z",
+   "id": "40696615",
    "ids": [
-    "40692195",
-    "40701779"
+    "40696615",
+    "40695560"
    ],
-   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71878943.ece",
-   "source_id": "in-businessline",
-   "published_ts": "2027-01-01 03:44:40",
+   "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
+   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+   "source_id": "in-yourstory",
+   "published_ts": "2027-01-01 09:27:22",
    "story_sources": 2,
    "score_norm": 71,
    "related_news": [
     {
-     "source_id": "in-thehindu-tech",
-     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece"
+     "source_id": "in-businessline",
+     "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
+     "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
     }
    ],
    "queries": [
-    "anthropic audit data practices"
+    "Rs 2.5",
+    "adani rs 2.5 100b"
    ],
    "videos": [
     {
      "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:t_v1bkRg8ag",
-     "url": "https://www.youtube.com/watch?v=t_v1bkRg8ag",
-     "title": "Anthropic to Audit Data Practices After Privacy Incidents",
-     "channel": "Alfi Rex",
-     "views": 1,
-     "age_hours": 2,
-     "relevance": 1,
-     "velocity": 1
+     "kind": "shorts",
+     "id": "youtube:58tsLYeZUkQ",
+     "url": "https://www.youtube.com/shorts/58tsLYeZUkQ",
+     "title": "Adani's ₹2.5 Lakh Cr Nuclear & $100B AI Bet! All 5 Big Plans for India (2027) #Shorts",
+     "channel": "",
+     "views": 49,
+     "age_hours": null,
+     "relevance": 0.54,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2027-01-01T18:23:36.410Z"
+   "searched_at": "2027-01-01T17:19:47.268Z"
   },
   {
    "first_seen": "2026-12-30T00:46:50.179Z",
@@ -1356,6 +1431,49 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2027-01-01T01:10:55.430Z"
+  },
+  {
+   "first_seen": "2027-01-01T18:23:32.208Z",
+   "id": "40692195",
+   "ids": [
+    "40692195",
+    "40701779"
+   ],
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71878943.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2027-01-01 03:44:40",
+   "story_sources": 2,
+   "score_norm": 57,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece"
+    }
+   ],
+   "queries": [
+    "anthropic audit data practices"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:t_v1bkRg8ag",
+     "url": "https://www.youtube.com/watch?v=t_v1bkRg8ag",
+     "title": "Anthropic to Audit Data Practices After Privacy Incidents",
+     "channel": "Alfi Rex",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 1,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2027-01-01T18:23:36.410Z"
   },
   {
    "first_seen": "2026-12-30T10:49:02.654Z",
