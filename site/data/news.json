@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:19:39.956Z",
+ "generated_at": "2027-01-01T18:23:32.208Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Rs 2.5",
+   "source": "youtube: anthropic audit data practices",
    "ok": true
   },
   {
-   "source": "tiktok: Rs 2.5",
-   "ok": true
-  },
-  {
-   "source": "youtube: adani rs 2.5 100b",
-   "ok": true
-  },
-  {
-   "source": "tiktok: adani rs 2.5 100b",
+   "source": "tiktok: anthropic audit data practices",
    "ok": true
   }
  ],
@@ -963,6 +955,49 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-31T00:53:42.233Z"
+  },
+  {
+   "first_seen": "2027-01-01T18:23:32.208Z",
+   "id": "40692195",
+   "ids": [
+    "40692195",
+    "40701779"
+   ],
+   "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+   "url": "https://www.thehindubusinessline.com/info-tech/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71878943.ece",
+   "source_id": "in-businessline",
+   "published_ts": "2027-01-01 03:44:40",
+   "story_sources": 2,
+   "score_norm": 71,
+   "related_news": [
+    {
+     "source_id": "in-thehindu-tech",
+     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+     "url": "https://www.thehindu.com/sci-tech/technology/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents/article71879385.ece"
+    }
+   ],
+   "queries": [
+    "anthropic audit data practices"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:t_v1bkRg8ag",
+     "url": "https://www.youtube.com/watch?v=t_v1bkRg8ag",
+     "title": "Anthropic to Audit Data Practices After Privacy Incidents",
+     "channel": "Alfi Rex",
+     "views": 1,
+     "age_hours": 2,
+     "relevance": 1,
+     "velocity": 1
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2027-01-01T18:23:36.410Z"
   },
   {
    "first_seen": "2026-12-30T00:46:50.179Z",
