@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T18:23:32.208Z",
+ "generated_at": "2027-01-01T18:36:28.004Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,16 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: anthropic audit data practices",
-   "ok": true
-  },
-  {
-   "source": "tiktok: anthropic audit data practices",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2027-01-01T10:35:44.669Z",
@@ -1469,116 +1460,6 @@
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
    "searched_at": "2026-12-30T16:49:43.137Z"
-  },
-  {
-   "first_seen": "2026-12-29T19:08:32.049Z",
-   "id": "40653419",
-   "ids": [
-    "40653419",
-    "40653268",
-    "40653125"
-   ],
-   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
-   "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
-   "source_id": "engadget",
-   "published_ts": "2026-12-29 18:23:59",
-   "story_sources": 2,
-   "score_norm": 54,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
-     "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html"
-    },
-    {
-     "source_id": "hn",
-     "title": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
-     "url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html"
-    }
-   ],
-   "queries": [
-    "Elon Musk",
-    "elon musk mark zuckerberg"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:m1TktKh9_l8",
-     "url": "https://www.youtube.com/shorts/m1TktKh9_l8",
-     "title": "Zuckerberg vs Elon Musk: Joe Rogan’s",
-     "channel": "",
-     "views": 29000,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:ZyYNzzMrD_M",
-     "url": "https://www.youtube.com/shorts/ZyYNzzMrD_M",
-     "title": "Elon Musk vs Zuckerberg vs Sam Altman — Who Wins?",
-     "channel": "",
-     "views": 5300,
-     "age_hours": null,
-     "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:5s2t-kqkp-o",
-     "url": "https://www.youtube.com/shorts/5s2t-kqkp-o",
-     "title": "Melting a giant Mark Zuckerberg",
-     "channel": "",
-     "views": 5100,
-     "age_hours": null,
-     "relevance": 0.5,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:qATVxqddWEc",
-     "url": "https://www.youtube.com/shorts/qATVxqddWEc",
-     "title": "Musk, Altman, Zuckerberg head to Congress over AI safety",
-     "channel": "",
-     "views": 148,
-     "age_hours": null,
-     "relevance": 0.86,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:i0aEeZSwTwk",
-     "url": "https://www.youtube.com/shorts/i0aEeZSwTwk",
-     "title": "What Elon Musk Says About Companies",
-     "channel": "",
-     "views": 40,
-     "age_hours": null,
-     "relevance": 0.67,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:ybrGB_pLNmY",
-     "url": "https://www.youtube.com/watch?v=ybrGB_pLNmY",
-     "title": "Elon Musk vs Mark Zuckerberg: 24 Hours in NYC With $0",
-     "channel": "Technically Adults",
-     "views": 13,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1
-    }
-   ],
-   "verdict": {
-    "code": "covered",
-    "text": "уже залетает – смотреть подачу и делать свой угол"
-   },
-   "searched_at": "2026-12-30T07:11:18.857Z"
   }
  ]
 }
