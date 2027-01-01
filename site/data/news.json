@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:10:15.581Z",
+ "generated_at": "2027-01-01T10:35:44.669Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,8 +7,129 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Anthropic Says It Mistakenly Sent Claude Chat Titles",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Anthropic Says It Mistakenly Sent Claude Chat Titles",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic mistakenly sent claude",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic mistakenly sent claude",
+   "ok": true
+  }
+ ],
  "stories": [
+  {
+   "first_seen": "2027-01-01T10:35:44.669Z",
+   "id": "40696088",
+   "ids": [
+    "40696088",
+    "40695348"
+   ],
+   "title": "Anthropic Says It Mistakenly Sent Claude Chat Titles to Sift",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-says-it-mistakenly-sent-claude-chat-titles-to-sift",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2027-01-01 09:42:21",
+   "story_sources": 2,
+   "score_norm": 100,
+   "related_news": [
+    {
+     "source_id": "x-dailyai",
+     "title": "Anthropic confirms Claude sent chat titles to fraud firm Sift",
+     "url": "https://dailyai.com/2027/01/anthropic-confirms-claude-chat-titles-sift/"
+    }
+   ],
+   "queries": [
+    "Anthropic Says It Mistakenly Sent Claude Chat Titles",
+    "anthropic mistakenly sent claude"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:LBsRiZFzxMg",
+     "url": "https://www.youtube.com/watch?v=LBsRiZFzxMg",
+     "title": "Sift Science in Claude Desktop: Did It Get Your Chat Titles?",
+     "channel": "Refreshing AI Latest",
+     "views": 76,
+     "age_hours": 16,
+     "relevance": 0.57,
+     "velocity": 5
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:QLJX1VT_5e8",
+     "url": "https://www.youtube.com/shorts/QLJX1VT_5e8",
+     "title": "CLAUDE SENT YOUR PRIVATE CHAT TITLES TO A FRAUD TRACKER — ANTHROPIC SILENT?! 😳",
+     "channel": "",
+     "views": 164,
+     "age_hours": null,
+     "relevance": 0.71,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:78-A-r1nBU4",
+     "url": "https://www.youtube.com/shorts/78-A-r1nBU4",
+     "title": "Claude Users Are Now Suing Anthropic",
+     "channel": "",
+     "views": 71,
+     "age_hours": null,
+     "relevance": 0.5,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:yWR78D-9NSk",
+     "url": "https://www.youtube.com/watch?v=yWR78D-9NSk",
+     "title": "UPDATE: Anthropic Mistakenly Sent Claude Chat Titles to an Outside Firm. What's at Risk?",
+     "channel": "Breakout or Fakeout",
+     "views": 3,
+     "age_hours": 4,
+     "relevance": 0.86,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:D9m4Xghii_U",
+     "url": "https://www.youtube.com/shorts/D9m4Xghii_U",
+     "title": "Claude Sent Private Chat Titles to a Third Party — Even Enterprise! #Shorts",
+     "channel": "",
+     "views": 17,
+     "age_hours": null,
+     "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:MF7ANGI5WeM",
+     "url": "https://www.youtube.com/shorts/MF7ANGI5WeM",
+     "title": "Anthropic Claude Sift: Private Chat Titles Sent Out",
+     "channel": "",
+     "views": 12,
+     "age_hours": null,
+     "relevance": 0.86,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2027-01-01T10:35:52.061Z"
+  },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
    "id": "40664158",
