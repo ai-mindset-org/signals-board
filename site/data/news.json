@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T11:09:09.439Z",
+ "generated_at": "2027-01-01T15:35:54.723Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,24 +7,7 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [
-  {
-   "source": "youtube: Rs 2.5",
-   "ok": true
-  },
-  {
-   "source": "tiktok: Rs 2.5",
-   "ok": true
-  },
-  {
-   "source": "youtube: adani rs 2.5 100b",
-   "ok": true
-  },
-  {
-   "source": "tiktok: adani rs 2.5 100b",
-   "ok": true
-  }
- ],
+ "search_report": [],
  "stories": [
   {
    "first_seen": "2027-01-01T10:35:44.669Z",
@@ -142,7 +125,7 @@
    "source_id": "eu-tnw",
    "published_ts": "2027-01-01 10:11:12",
    "story_sources": 2,
-   "score_norm": 94,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "x-thedefiant-io",
@@ -1544,62 +1527,6 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-30T07:11:18.857Z"
-  },
-  {
-   "first_seen": "2026-12-29T15:49:21.175Z",
-   "id": "40650604",
-   "ids": [
-    "40650604",
-    "40650704"
-   ],
-   "title": "Italy Drops Bid for EU-Backed AI Data Center: Bloomberg",
-   "url": "https://thedefiant.io/frontier/infrastructure/italy-drops-bid-for-eu-backed-ai-data-center-bloomberg",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2026-12-29 15:33:47",
-   "story_sources": 2,
-   "score_norm": 48,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "Italy Drops Planned EU AI Data Center Bid Due to Demand Concerns",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-29/italy-drops-planned-eu-ai-data-center-bid-due-to-demand-concerns"
-    }
-   ],
-   "queries": [
-    "Italy Drops Bid",
-    "italy drops bid eu-backed"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:TZMWeEErqzU",
-     "url": "https://www.youtube.com/watch?v=TZMWeEErqzU",
-     "title": "TIM drops board review of Italy's AI gigafactory bid, sources say",
-     "channel": "GlobeNowEurope",
-     "views": 31,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:B1WtO-n6Bcg",
-     "url": "https://www.youtube.com/watch?v=B1WtO-n6Bcg",
-     "title": "Italy's AI Center Bid Faces a Deadline #Shorts",
-     "channel": "Simav Media",
-     "views": 0,
-     "age_hours": 23,
-     "relevance": 0.57,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2026-12-30T10:20:28.581Z"
   }
  ]
 }
