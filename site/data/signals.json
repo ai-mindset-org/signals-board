@@ -1,26 +1,35 @@
 {
- "generated_at": "2026-12-31T06:35:19.290Z",
+ "generated_at": "2027-01-01T06:34:55.777Z",
  "window_days": 7,
  "theme": "обучение AI",
  "digest": [
+  "tiktok:7723780767632952607",
   "youtube:X0w_iz7OM_o",
+  "youtube:wcggb08BiX4",
   "youtube:yOYZ9heWHWs",
-  "youtube:vtEMMdJ3xIk"
+  "tiktok:7725146393228250399"
  ],
  "formats": {
-  "shapes": [],
-  "of": 3
+  "shapes": [
+   {
+    "name": "вертикальный 9:16",
+    "count": 2
+   }
+  ],
+  "of": 5
  },
  "source_report": [
   {
    "source": "tiktok/rileybrown.ai",
-   "ok": false,
-   "error": "embed HTTP 429"
+   "ok": true,
+   "scanned": 13,
+   "fresh": 1
   },
   {
    "source": "tiktok/nate.b.jones",
-   "ok": false,
-   "error": "embed HTTP 429"
+   "ok": true,
+   "scanned": 13,
+   "fresh": 5
   },
   {
    "source": "youtube/deeplearningai",
@@ -32,7 +41,7 @@
    "source": "youtube/TwoMinutePapers",
    "ok": true,
    "scanned": 30,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "source": "youtube/aiexplained-official",
@@ -86,14 +95,38 @@
  "summary": "За 7 дней на YouTube в теме AI лидируют форматы тревожных заголовков и дайджестов новостей: видео про проблемы контроля моделей OpenAI набрало ≈260000 просмотров, обзор новых моделей (GPT-6.1, Sonnet 5.5, Gemini 4) – ≈153000, а тема исчезающего преимущества крупных игроков в AI – ≈146000. Узкая тема про данные и покупку старых писем Google собрала значительно меньше – ≈12000, что заметно ниже остальных в этой подборке.",
  "signals": [
   {
+   "id": "tiktok:7723780767632952607",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7723780767632952607",
+   "title": "A wild downstream bottleneck. #ai #economy #biotech #ainews #learnontiktok ",
+   "posted_at": "2026-12-27T00:54:07.000Z",
+   "popularity": 430800,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 514700
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-013923a2a282.jpg",
+   "first_seen": "2026-12-27T06:31:53.216Z",
+   "picked": true
+  },
+  {
    "id": "youtube:X0w_iz7OM_o",
    "platform": "youtube",
    "source": "@matthew_berman",
    "person": "matthew_berman",
    "url": "https://www.youtube.com/watch?v=X0w_iz7OM_o",
    "title": "What Anthropic Hid Inside Claude Desktop",
-   "posted_at": "2026-12-30T06:34:38.294Z",
-   "popularity": 308000,
+   "posted_at": "2026-12-30T06:34:15.620Z",
+   "popularity": 328000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -109,14 +142,37 @@
    "picked": true
   },
   {
+   "id": "youtube:wcggb08BiX4",
+   "platform": "youtube",
+   "source": "@TwoMinutePapers",
+   "person": "twominutepapers",
+   "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+   "title": "What Anthropic Just Slipped Onto Your Computer",
+   "posted_at": "2026-12-31T10:34:00.715Z",
+   "popularity": 151000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-3bf038df32ce.jpg",
+   "first_seen": "2027-01-01T06:34:55.777Z",
+   "picked": true
+  },
+  {
    "id": "youtube:yOYZ9heWHWs",
    "platform": "youtube",
    "source": "@WesRoth",
    "person": "wesroth",
    "url": "https://www.youtube.com/watch?v=yOYZ9heWHWs",
    "title": "Anthropic just got CAUGHT red handed...",
-   "posted_at": "2026-12-30T06:35:08.769Z",
-   "popularity": 120000,
+   "posted_at": "2026-12-30T06:34:44.877Z",
+   "popularity": 123000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -132,27 +188,124 @@
    "picked": true
   },
   {
-   "id": "youtube:vtEMMdJ3xIk",
-   "platform": "youtube",
-   "source": "@futurepedia_io",
-   "person": "futurepedia_io",
-   "url": "https://www.youtube.com/watch?v=vtEMMdJ3xIk",
-   "title": "From Zero to Your First AI Agent in 6 Minutes",
-   "posted_at": "2026-12-28T06:34:55.956Z",
-   "popularity": 65000,
+   "id": "tiktok:7725146393228250399",
+   "platform": "tiktok",
+   "source": "@rileybrown.ai",
+   "person": "riley brown",
+   "url": "https://www.tiktok.com/@rileybrown.ai/video/7725146393228250399",
+   "title": "#Ad One of my AI agents had my deadlines ready before I woke up. Another ran up a bill while I slept. When hundreds of teams start using AI, how do you tell what’s actually worth running? Smart AI isn",
+   "posted_at": "2026-12-30T17:13:27.000Z",
+   "popularity": 627,
    "popularity_unit": "просмотры",
    "metrics": {
-    "followers": null
+    "followers": 647000
    },
-   "approx": true,
    "format": {
     "kind": "видео",
-    "width": 1280,
-    "height": 720
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
    },
-   "media": "data/media/youtube-e4ed1f3e5523.jpg",
-   "first_seen": "2026-12-28T06:46:35.006Z",
+   "media": "data/media/tiktok-0c401b40bc09.jpg",
+   "first_seen": "2027-01-01T06:34:55.777Z",
    "picked": true
+  },
+  {
+   "id": "tiktok:7725265863800032526",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7725265863800032526",
+   "title": "Blue books is definitely my favorite. #ai #economy #supplychain #ainews #datacenters ",
+   "posted_at": "2026-12-31T00:57:03.000Z",
+   "popularity": 17200,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 514700
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-26cd7178d764.jpg",
+   "first_seen": "2027-01-01T06:34:55.777Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7724897227004497165",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7724897227004497165",
+   "title": "Developers everywhere are livid. #anthropic #claude #privacy #ai #learnontiktok ",
+   "posted_at": "2026-12-30T01:06:33.000Z",
+   "popularity": 113900,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 514700
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-ce7b6edab12a.jpg",
+   "first_seen": "2026-12-30T06:34:19.376Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7724539783237635342",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7724539783237635342",
+   "title": "Let’s be purveyors of magic. #ai #llms #learnontiktok #ainews #openai ",
+   "posted_at": "2026-12-29T01:59:29.000Z",
+   "popularity": 39700,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 514700
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-9d6de339ef3c.jpg",
+   "first_seen": "2026-12-30T06:34:19.376Z",
+   "picked": false
+  },
+  {
+   "id": "tiktok:7724156552218758414",
+   "platform": "tiktok",
+   "source": "@nate.b.jones",
+   "person": "nate b jones",
+   "url": "https://www.tiktok.com/@nate.b.jones/video/7724156552218758414",
+   "title": "The real threat is human misuse #ai #aisafety #anthropic #ainews #cybersecurity ",
+   "posted_at": "2026-12-28T01:12:21.000Z",
+   "popularity": 21300,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": 514700
+   },
+   "format": {
+    "kind": "видео",
+    "width": 720,
+    "height": 1280,
+    "ratio": 0.56,
+    "name": "вертикальный 9:16"
+   },
+   "media": "data/media/tiktok-f1f02333d101.jpg",
+   "first_seen": "2026-12-30T06:34:19.376Z",
+   "picked": false
   },
   {
    "id": "youtube:OxGgcS-g3AA",
@@ -178,14 +331,37 @@
    "picked": false
   },
   {
+   "id": "youtube:wsTKtx5yhV4",
+   "platform": "youtube",
+   "source": "@NateBJones",
+   "person": "nate b jones",
+   "url": "https://www.youtube.com/watch?v=wsTKtx5yhV4",
+   "title": "How To Get Better Work Out Of GPT-6.3 Astra: Put Gemini 4 Neon In Charge",
+   "posted_at": "2026-12-31T15:34:21.615Z",
+   "popularity": 25000,
+   "popularity_unit": "просмотры",
+   "metrics": {
+    "followers": null
+   },
+   "approx": true,
+   "format": {
+    "kind": "видео",
+    "width": 1280,
+    "height": 720
+   },
+   "media": "data/media/youtube-0f48d5d26734.jpg",
+   "first_seen": "2027-01-01T06:34:55.777Z",
+   "picked": false
+  },
+  {
    "id": "youtube:zoQIBh8mDkA",
    "platform": "youtube",
    "source": "@NateBJones",
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=zoQIBh8mDkA",
    "title": "Claude Opus 5.6 vs Sonnet 5.6: Stop Using the Wrong Model!",
-   "posted_at": "2026-12-30T06:34:45.398Z",
-   "popularity": 44000,
+   "posted_at": "2026-12-30T06:34:23.345Z",
+   "popularity": 48000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -207,7 +383,7 @@
    "person": "nate b jones",
    "url": "https://www.youtube.com/watch?v=wtEzkMzKj1A",
    "title": "People Lost $16 Billion To Fraud In 2025. How Do You Protect Your Family In 2027?",
-   "posted_at": "2026-12-28T06:34:47.128Z",
+   "posted_at": "2026-12-28T06:34:25.173Z",
    "popularity": 26000,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -224,14 +400,14 @@
    "picked": true
   },
   {
-   "id": "youtube:we5kyHc751I",
+   "id": "youtube:vtEMMdJ3xIk",
    "platform": "youtube",
-   "source": "@NateBJones",
-   "person": "nate b jones",
-   "url": "https://www.youtube.com/watch?v=we5kyHc751I",
-   "title": "3 AI Skills For 2027 That Can Give You An Edge Over Someone Using The Same Model",
-   "posted_at": "2026-12-24T06:34:48.806Z",
-   "popularity": 62000,
+   "source": "@futurepedia_io",
+   "person": "futurepedia_io",
+   "url": "https://www.youtube.com/watch?v=vtEMMdJ3xIk",
+   "title": "From Zero to Your First AI Agent in 6 Minutes",
+   "posted_at": "2026-12-28T06:34:32.895Z",
+   "popularity": 75000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -242,9 +418,9 @@
     "width": 1280,
     "height": 720
    },
-   "media": "data/media/youtube-de2411a31fd4.jpg",
-   "first_seen": "2026-12-24T06:34:30.036Z",
-   "picked": false
+   "media": "data/media/youtube-e4ed1f3e5523.jpg",
+   "first_seen": "2026-12-28T06:46:35.006Z",
+   "picked": true
   },
   {
    "id": "youtube:nawYK1_mJ4g",
@@ -253,8 +429,8 @@
    "person": "wesroth",
    "url": "https://www.youtube.com/watch?v=nawYK1_mJ4g",
    "title": "did someone just STEAL Gemini 4...?",
-   "posted_at": "2026-12-30T06:35:07.003Z",
-   "popularity": 68000,
+   "posted_at": "2026-12-30T06:34:42.794Z",
+   "popularity": 72000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -276,8 +452,8 @@
    "person": "wesroth",
    "url": "https://www.youtube.com/watch?v=Z4VF2JsL-GU",
    "title": "Anthropic can't track Claude anymore...",
-   "posted_at": "2026-12-28T06:35:10.485Z",
-   "popularity": 111000,
+   "posted_at": "2026-12-28T06:34:46.808Z",
+   "popularity": 112000,
    "popularity_unit": "просмотры",
    "metrics": {
     "followers": null
@@ -299,7 +475,7 @@
    "person": "allaboutai",
    "url": "https://www.youtube.com/watch?v=VH14v0Qa9zM",
    "title": "30 AI Predictions for 2027: The Point of No Return",
-   "posted_at": "2026-12-25T06:35:15.966Z",
+   "posted_at": "2026-12-25T06:34:52.431Z",
    "popularity": 4100,
    "popularity_unit": "просмотры",
    "metrics": {
@@ -313,30 +489,6 @@
    },
    "media": "data/media/youtube-125621d5073b.jpg",
    "first_seen": "2026-12-25T06:38:00.635Z",
-   "picked": true
-  },
-  {
-   "id": "tiktok:7723780767632952607",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7723780767632952607",
-   "title": "A wild downstream bottleneck. #ai #economy #biotech #ainews #learnontiktok ",
-   "posted_at": "2026-12-27T00:54:07.000Z",
-   "popularity": 407600,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 514400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-013923a2a282.jpg",
-   "first_seen": "2026-12-27T06:31:53.216Z",
    "picked": true
   },
   {
@@ -384,78 +536,6 @@
    "media": "data/media/youtube-8e9ebe5ae89d.jpg",
    "first_seen": "2026-12-23T06:34:11.814Z",
    "picked": true
-  },
-  {
-   "id": "tiktok:7724897227004497165",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7724897227004497165",
-   "title": "Developers everywhere are livid. #anthropic #claude #privacy #ai #learnontiktok ",
-   "posted_at": "2026-12-30T01:06:33.000Z",
-   "popularity": 47700,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 514400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-ce7b6edab12a.jpg",
-   "first_seen": "2026-12-30T06:34:19.376Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7724539783237635342",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7724539783237635342",
-   "title": "Let’s be purveyors of magic. #ai #llms #learnontiktok #ainews #openai ",
-   "posted_at": "2026-12-29T01:59:29.000Z",
-   "popularity": 32300,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 514400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-9d6de339ef3c.jpg",
-   "first_seen": "2026-12-30T06:34:19.376Z",
-   "picked": false
-  },
-  {
-   "id": "tiktok:7724156552218758414",
-   "platform": "tiktok",
-   "source": "@nate.b.jones",
-   "person": "nate b jones",
-   "url": "https://www.tiktok.com/@nate.b.jones/video/7724156552218758414",
-   "title": "The real threat is human misuse #ai #aisafety #anthropic #ainews #cybersecurity ",
-   "posted_at": "2026-12-28T01:12:21.000Z",
-   "popularity": 18400,
-   "popularity_unit": "просмотры",
-   "metrics": {
-    "followers": 514400
-   },
-   "format": {
-    "kind": "видео",
-    "width": 720,
-    "height": 1280,
-    "ratio": 0.56,
-    "name": "вертикальный 9:16"
-   },
-   "media": "data/media/tiktok-f1f02333d101.jpg",
-   "first_seen": "2026-12-30T06:34:19.376Z",
-   "picked": false
   },
   {
    "id": "youtube:QaIkIWzN0Pg",
