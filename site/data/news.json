@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T12:35:25.162Z",
+ "generated_at": "2027-01-02T12:49:31.812Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: york 72 ai safety",
+   "ok": true
+  },
+  {
+   "source": "tiktok: york 72 ai safety",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2027-01-02T10:19:54.873Z",
@@ -786,7 +795,7 @@
    "source_id": "in-thehindu-tech",
    "published_ts": "2027-01-02 03:50:21",
    "story_sources": 2,
-   "score_norm": 69,
+   "score_norm": 70,
    "related_news": [
     {
      "source_id": "hn",
@@ -806,9 +815,9 @@
      "title": "New York AI Safety Law Takes Effect With Incident Reports Exempt From Records Requests",
      "channel": "FrontierTechWire",
      "views": 24,
-     "age_hours": 16,
+     "age_hours": 22,
      "relevance": 0.55,
-     "velocity": 2
+     "velocity": 1
     },
     {
      "platform": "youtube",
@@ -817,8 +826,8 @@
      "url": "https://www.youtube.com/watch?v=7j3dGZtTZqw",
      "title": "New AI Law: 72 Hours to Report a Critical Incident #Shorts",
      "channel": "AI Rollout Report",
-     "views": 12,
-     "age_hours": 13,
+     "views": 13,
+     "age_hours": 19,
      "relevance": 0.75,
      "velocity": 1
     },
@@ -829,9 +838,21 @@
      "url": "https://www.youtube.com/watch?v=WtErvgW_bEA",
      "title": "New York’s AI Safety Law Sets a 72-Hour Deadline",
      "channel": "24 News Around the World",
-     "views": 5,
-     "age_hours": 11,
+     "views": 6,
+     "age_hours": 17,
      "relevance": 0.57,
+     "velocity": 0
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:7wsaWnJ8ukM",
+     "url": "https://www.youtube.com/watch?v=7wsaWnJ8ukM",
+     "title": "New York's AI Safety Law Starts Today",
+     "channel": "Pre-Money",
+     "views": 3,
+     "age_hours": 21,
+     "relevance": 0.67,
      "velocity": 0
     },
     {
@@ -842,32 +863,20 @@
      "title": "New York’s new AI law: report “critical incidents” in 72 hours",
      "channel": "Chuck Goetschel",
      "views": 4,
-     "age_hours": 16,
+     "age_hours": 22,
      "relevance": 1,
      "velocity": 0
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:b2xTi5Pld34",
-     "url": "https://www.youtube.com/watch?v=b2xTi5Pld34",
-     "title": "New York's RAISE Act: 72 hours to report an AI safety incident #Shorts",
-     "channel": "Explained With Receipts",
+     "id": "youtube:kK2RU-PoAAs",
+     "url": "https://www.youtube.com/watch?v=kK2RU-PoAAs",
+     "title": "New York's AI Safety Law Starts Today (RAISE Act)",
+     "channel": "Before AGI",
      "views": 6,
-     "age_hours": 24,
-     "relevance": 0.6,
-     "velocity": 0
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:pdx00-XmRkQ",
-     "url": "https://www.youtube.com/watch?v=pdx00-XmRkQ",
-     "title": "New York RAISE Act Takes Effect, OpenAI Anthropic Google Meta Must Report AI Incidents in 72 Hours",
-     "channel": "World News Daily",
-     "views": 3,
-     "age_hours": 16,
-     "relevance": 0.57,
+     "age_hours": 13,
+     "relevance": 0.5,
      "velocity": 0
     }
    ],
@@ -875,7 +884,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2027-01-02T06:40:40.613Z"
+   "searched_at": "2027-01-02T12:49:36.837Z"
   },
   {
    "first_seen": "2026-12-30T21:36:00.474Z",
