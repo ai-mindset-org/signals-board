@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T23:49:22.383Z",
+ "generated_at": "2027-01-02T00:24:17.891Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -9,19 +9,11 @@
  },
  "search_report": [
   {
-   "source": "youtube: Labs Enlist Outside Auditors Under White House Pact",
+   "source": "youtube: anthropic audit data practices",
    "ok": true
   },
   {
-   "source": "tiktok: Labs Enlist Outside Auditors Under White House Pact",
-   "ok": true
-  },
-  {
-   "source": "youtube: labs enlist outside auditors",
-   "ok": true
-  },
-  {
-   "source": "tiktok: labs enlist outside auditors",
+   "source": "tiktok: anthropic audit data practices",
    "ok": true
   }
  ],
@@ -45,11 +37,6 @@
      "source_id": "hn",
      "title": "A Review of the 2026 AI Predictions",
      "url": "https://jonathannen.com/2026-ai-predictions-review/"
-    },
-    {
-     "source_id": "hn",
-     "title": "AI Predictions for 2027",
-     "url": "https://www.ondruska.com/p/5-ai-predictions-for-2027"
     }
    ],
    "queries": [
@@ -815,6 +802,50 @@
    "searched_at": "2026-12-31T15:35:46.598Z"
   },
   {
+   "first_seen": "2027-01-01T11:09:09.439Z",
+   "id": "40696615",
+   "ids": [
+    "40696615",
+    "40695560"
+   ],
+   "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
+   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+   "source_id": "in-yourstory",
+   "published_ts": "2027-01-01 09:27:22",
+   "story_sources": 2,
+   "score_norm": 73,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
+     "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
+    }
+   ],
+   "queries": [
+    "Rs 2.5",
+    "adani rs 2.5 100b"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:58tsLYeZUkQ",
+     "url": "https://www.youtube.com/shorts/58tsLYeZUkQ",
+     "title": "Adani's ₹2.5 Lakh Cr Nuclear & $100B AI Bet! All 5 Big Plans for India (2027) #Shorts",
+     "channel": "",
+     "views": 66,
+     "age_hours": null,
+     "relevance": 0.54,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2027-01-01T23:20:07.241Z"
+  },
+  {
    "first_seen": "2026-12-31T06:54:06.202Z",
    "id": "40678311",
    "ids": [
@@ -1059,50 +1090,6 @@
     "text": "никто ещё не снял – окно снять первыми"
    },
    "searched_at": "2027-01-01T23:49:29.796Z"
-  },
-  {
-   "first_seen": "2027-01-01T11:09:09.439Z",
-   "id": "40696615",
-   "ids": [
-    "40696615",
-    "40695560"
-   ],
-   "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
-   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-   "source_id": "in-yourstory",
-   "published_ts": "2027-01-01 09:27:22",
-   "story_sources": 2,
-   "score_norm": 72,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
-     "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
-    }
-   ],
-   "queries": [
-    "Rs 2.5",
-    "adani rs 2.5 100b"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:58tsLYeZUkQ",
-     "url": "https://www.youtube.com/shorts/58tsLYeZUkQ",
-     "title": "Adani's ₹2.5 Lakh Cr Nuclear & $100B AI Bet! All 5 Big Plans for India (2027) #Shorts",
-     "channel": "",
-     "views": 66,
-     "age_hours": null,
-     "relevance": 0.54,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2027-01-01T23:20:07.241Z"
   },
   {
    "first_seen": "2026-12-30T00:46:50.179Z",
@@ -1498,21 +1485,21 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:t_v1bkRg8ag",
-     "url": "https://www.youtube.com/watch?v=t_v1bkRg8ag",
-     "title": "Anthropic to Audit Data Practices After Privacy Incidents",
-     "channel": "Alfi Rex",
-     "views": 1,
-     "age_hours": 2,
-     "relevance": 1,
-     "velocity": 1
+     "id": "youtube:Kaz2bLUimno",
+     "url": "https://www.youtube.com/watch?v=Kaz2bLUimno",
+     "title": "Anthropic Initiates Comprehensive Data Privacy Audit Following Third-Party Exposure",
+     "channel": "nNewsTech",
+     "views": 0,
+     "age_hours": 3,
+     "relevance": 0.5,
+     "velocity": null
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2027-01-01T18:23:36.410Z"
+   "searched_at": "2027-01-02T00:24:21.974Z"
   },
   {
    "first_seen": "2026-12-30T10:49:02.654Z",
