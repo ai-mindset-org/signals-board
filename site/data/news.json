@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:35:51.981Z",
+ "generated_at": "2027-01-02T04:49:55.744Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Anthropic Says It Mistakenly Sent Claude Chat Titles",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Anthropic Says It Mistakenly Sent Claude Chat Titles",
+   "ok": true
+  },
+  {
+   "source": "youtube: anthropic mistakenly sent claude",
+   "ok": true
+  },
+  {
+   "source": "tiktok: anthropic mistakenly sent claude",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2027-01-01T22:08:52.885Z",
@@ -125,7 +142,7 @@
    "source_id": "x-thedefiant-io",
    "published_ts": "2027-01-01 09:42:21",
    "story_sources": 2,
-   "score_norm": 100,
+   "score_norm": 93,
    "related_news": [
     {
      "source_id": "x-dailyai",
@@ -140,15 +157,15 @@
    "videos": [
     {
      "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:OqTEHxT2-jU",
-     "url": "https://www.youtube.com/shorts/OqTEHxT2-jU",
-     "title": "Anthropic Shared Claude Chat Titles",
-     "channel": "",
-     "views": 550,
-     "age_hours": null,
-     "relevance": 0.8,
-     "velocity": null
+     "kind": "видео",
+     "id": "youtube:Bmz9E1AfSwQ",
+     "url": "https://www.youtube.com/watch?v=Bmz9E1AfSwQ",
+     "title": "Anthropic’s Hidden Spyware in Claude",
+     "channel": "Joe Maddalone",
+     "views": 2952,
+     "age_hours": 14,
+     "relevance": 0.5,
+     "velocity": 211
     },
     {
      "platform": "youtube",
@@ -157,9 +174,21 @@
      "url": "https://www.youtube.com/shorts/W_OjKGtgP9g",
      "title": "Anthropic Claude: CTO Apologizes for Privacy Lapses Over Chat Titles #shorts",
      "channel": "",
-     "views": 389,
+     "views": 468,
      "age_hours": null,
      "relevance": 0.57,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:lor8iWVJe1o",
+     "url": "https://www.youtube.com/shorts/lor8iWVJe1o",
+     "title": "Anthropic admits it sent Claude chat titles to another company",
+     "channel": "",
+     "views": 176,
+     "age_hours": null,
+     "relevance": 0.71,
      "velocity": null
     },
     {
@@ -169,9 +198,21 @@
      "url": "https://www.youtube.com/shorts/Zwu67SQctv0",
      "title": "Anthropic 'unintentionally' sent Claude chat titles to Sift",
      "channel": "",
-     "views": 153,
+     "views": 159,
      "age_hours": null,
      "relevance": 0.86,
+     "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:2K3xPwTpMpo",
+     "url": "https://www.youtube.com/shorts/2K3xPwTpMpo",
+     "title": "Anthropic Unintentionally Leaked Claude Chat Titles For Two Years",
+     "channel": "",
+     "views": 152,
+     "age_hours": null,
+     "relevance": 0.57,
      "velocity": null
     },
     {
@@ -181,33 +222,9 @@
      "url": "https://www.youtube.com/shorts/dpOXsqgjzo8",
      "title": "Anthropic Sent Your Claude Chat Titles to Another Company",
      "channel": "",
-     "views": 122,
+     "views": 133,
      "age_hours": null,
      "relevance": 0.71,
-     "velocity": null
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:kkNMCfyYapg",
-     "url": "https://www.youtube.com/watch?v=kkNMCfyYapg",
-     "title": "Anthropic Shared Claude Chat Titles With Fraud Prevention Firm Sift",
-     "channel": "TheAmericanMaker",
-     "views": 13,
-     "age_hours": 5,
-     "relevance": 0.71,
-     "velocity": 3
-    },
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:6ltx8zLtiT8",
-     "url": "https://www.youtube.com/shorts/6ltx8zLtiT8",
-     "title": "Claude's Chat Titles Went to an Outside Company",
-     "channel": "",
-     "views": 94,
-     "age_hours": null,
-     "relevance": 0.5,
      "velocity": null
     }
    ],
@@ -215,82 +232,7 @@
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2027-01-01T22:49:31.538Z"
-  },
-  {
-   "first_seen": "2027-01-01T23:49:22.383Z",
-   "id": "40693630",
-   "ids": [
-    "40693630",
-    "40704942"
-   ],
-   "title": "AI Labs Enlist Outside Auditors Under White House Pact",
-   "url": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
-   "source_id": "x-thedefiant-io",
-   "published_ts": "2027-01-01 05:12:02",
-   "story_sources": 2,
-   "score_norm": 90,
-   "related_news": [
-    {
-     "source_id": "hn",
-     "title": "AI labs hire outside safety auditors under White House accord",
-     "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
-    }
-   ],
-   "queries": [
-    "Labs Enlist Outside Auditors Under White House Pact",
-    "labs enlist outside auditors"
-   ],
-   "videos": [],
-   "verdict": {
-    "code": "gap",
-    "text": "никто ещё не снял – окно снять первыми"
-   },
-   "searched_at": "2027-01-01T23:49:29.796Z"
-  },
-  {
-   "first_seen": "2027-01-01T11:09:09.439Z",
-   "id": "40696615",
-   "ids": [
-    "40696615",
-    "40695560"
-   ],
-   "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
-   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
-   "source_id": "in-yourstory",
-   "published_ts": "2027-01-01 09:27:22",
-   "story_sources": 2,
-   "score_norm": 89,
-   "related_news": [
-    {
-     "source_id": "in-businessline",
-     "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
-     "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
-    }
-   ],
-   "queries": [
-    "Rs 2.5",
-    "adani rs 2.5 100b"
-   ],
-   "videos": [
-    {
-     "platform": "youtube",
-     "kind": "shorts",
-     "id": "youtube:58tsLYeZUkQ",
-     "url": "https://www.youtube.com/shorts/58tsLYeZUkQ",
-     "title": "Adani's ₹2.5 Lakh Cr Nuclear & $100B AI Bet! All 5 Big Plans for India (2027) #Shorts",
-     "channel": "",
-     "views": 66,
-     "age_hours": null,
-     "relevance": 0.54,
-     "velocity": null
-    }
-   ],
-   "verdict": {
-    "code": "early",
-    "text": "снимают, но мало смотрят – успеваем со своей подачей"
-   },
-   "searched_at": "2027-01-01T23:20:07.241Z"
+   "searched_at": "2027-01-02T04:50:03.236Z"
   },
   {
    "first_seen": "2026-12-30T11:08:58.273Z",
@@ -395,6 +337,81 @@
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
    "searched_at": "2026-12-31T05:21:30.438Z"
+  },
+  {
+   "first_seen": "2027-01-01T23:49:22.383Z",
+   "id": "40693630",
+   "ids": [
+    "40693630",
+    "40704942"
+   ],
+   "title": "AI Labs Enlist Outside Auditors Under White House Pact",
+   "url": "https://thedefiant.io/frontier/ai/ai-labs-enlist-outside-auditors-under-white-house-pact",
+   "source_id": "x-thedefiant-io",
+   "published_ts": "2027-01-01 05:12:02",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "hn",
+     "title": "AI labs hire outside safety auditors under White House accord",
+     "url": "https://www.semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord"
+    }
+   ],
+   "queries": [
+    "Labs Enlist Outside Auditors Under White House Pact",
+    "labs enlist outside auditors"
+   ],
+   "videos": [],
+   "verdict": {
+    "code": "gap",
+    "text": "никто ещё не снял – окно снять первыми"
+   },
+   "searched_at": "2027-01-01T23:49:29.796Z"
+  },
+  {
+   "first_seen": "2027-01-01T11:09:09.439Z",
+   "id": "40696615",
+   "ids": [
+    "40696615",
+    "40695560"
+   ],
+   "title": "Adani bets Rs 2.5 lakh cr on  nuclear power, commits $100B to AI data centres",
+   "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+   "source_id": "in-yourstory",
+   "published_ts": "2027-01-01 09:27:22",
+   "story_sources": 2,
+   "score_norm": 83,
+   "related_news": [
+    {
+     "source_id": "in-businessline",
+     "title": "Adani bets ₹2.5 lakh cr on nuclear power, $100 bn on AI data centres in five-sector push",
+     "url": "https://www.thehindubusinessline.com/companies/adani-bets-25-lakh-cr-on-nuclear-power-100-bn-on-ai-data-centres-in-five-sector-push/article71879652.ece"
+    }
+   ],
+   "queries": [
+    "Rs 2.5",
+    "adani rs 2.5 100b"
+   ],
+   "videos": [
+    {
+     "platform": "youtube",
+     "kind": "shorts",
+     "id": "youtube:58tsLYeZUkQ",
+     "url": "https://www.youtube.com/shorts/58tsLYeZUkQ",
+     "title": "Adani's ₹2.5 Lakh Cr Nuclear & $100B AI Bet! All 5 Big Plans for India (2027) #Shorts",
+     "channel": "",
+     "views": 66,
+     "age_hours": null,
+     "relevance": 0.54,
+     "velocity": null
+    }
+   ],
+   "verdict": {
+    "code": "early",
+    "text": "снимают, но мало смотрят – успеваем со своей подачей"
+   },
+   "searched_at": "2027-01-01T23:20:07.241Z"
   },
   {
    "first_seen": "2026-12-31T02:27:12.986Z",
