@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T11:49:16.499Z",
+ "generated_at": "2027-01-02T12:12:36.179Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,24 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: Incoming House Speaker Jeffries",
+   "ok": true
+  },
+  {
+   "source": "tiktok: Incoming House Speaker Jeffries",
+   "ok": true
+  },
+  {
+   "source": "youtube: incoming house speaker jeffries",
+   "ok": true
+  },
+  {
+   "source": "tiktok: incoming house speaker jeffries",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2027-01-02T10:19:54.873Z",
@@ -1174,26 +1191,62 @@
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:BVDppH6iCGQ",
-     "url": "https://www.youtube.com/watch?v=BVDppH6iCGQ",
-     "title": "Jeffries Calls for Pause on Advanced AI Models Before Taking Speaker's Gavel",
-     "channel": "TAZ Politics Today",
-     "views": 93,
-     "age_hours": 3,
-     "relevance": 0.75,
-     "velocity": 31
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
      "id": "youtube:uzVKGlBkGBM",
      "url": "https://www.youtube.com/watch?v=uzVKGlBkGBM",
      "title": "Speaker-Elect Jeffries Calls for Pause on Advanced AI",
      "channel": "24 News Around the World",
-     "views": 96,
-     "age_hours": 4,
+     "views": 152,
+     "age_hours": 10,
      "relevance": 0.83,
-     "velocity": 24
+     "velocity": 15
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:BVDppH6iCGQ",
+     "url": "https://www.youtube.com/watch?v=BVDppH6iCGQ",
+     "title": "Jeffries Calls for Pause on Advanced AI Models Before Taking Speaker's Gavel",
+     "channel": "TAZ Politics Today",
+     "views": 130,
+     "age_hours": 10,
+     "relevance": 0.75,
+     "velocity": 13
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:feYxW3LGCiQ",
+     "url": "https://www.youtube.com/watch?v=feYxW3LGCiQ",
+     "title": "Hakeem Jeffries Wants an AI Pause as He Becomes House Speaker",
+     "channel": "Tokenized",
+     "views": 8,
+     "age_hours": 4,
+     "relevance": 0.63,
+     "velocity": 2
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:slcUUmvI-XE",
+     "url": "https://www.youtube.com/watch?v=slcUUmvI-XE",
+     "title": "Incoming House Speaker Jeffries Wants Advanced AI Paused: Can He?",
+     "channel": "Daily AI News with Maya & Cole",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.75,
+     "velocity": 1
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:nqcyfB8FuLk",
+     "url": "https://www.youtube.com/watch?v=nqcyfB8FuLk",
+     "title": "Incoming House speaker wants advanced AI paused, FT reports",
+     "channel": "Daily AI News with Maya & Cole",
+     "views": 1,
+     "age_hours": 1,
+     "relevance": 0.63,
+     "velocity": 1
     },
     {
      "platform": "youtube",
@@ -1202,53 +1255,17 @@
      "url": "https://www.youtube.com/watch?v=1Hlkl5c72pM",
      "title": "Next House Speaker wants an AI pause",
      "channel": "Model Tribune",
-     "views": 17,
-     "age_hours": 10,
+     "views": 18,
+     "age_hours": 17,
      "relevance": 0.67,
-     "velocity": 2
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:pzjFv418glY",
-     "url": "https://www.youtube.com/watch?v=pzjFv418glY",
-     "title": "The incoming House Speaker wants to pause advanced AI",
-     "channel": "Emergent Mind",
-     "views": 8,
-     "age_hours": 11,
-     "relevance": 0.86,
      "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:Jgx7ptQMOJU",
-     "url": "https://www.youtube.com/watch?v=Jgx7ptQMOJU",
-     "title": "Next House Speaker Wants to Pause Advanced AI. Can He?",
-     "channel": "The Doom Dial",
-     "views": 6,
-     "age_hours": 5,
-     "relevance": 0.63,
-     "velocity": 1
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:4PHofvypFk4",
-     "url": "https://www.youtube.com/watch?v=4PHofvypFk4",
-     "title": "Incoming U.S. House Speaker Hakeem Jeffries Calls for a Pause in Advanced AI Development",
-     "channel": "The Age of AI",
-     "views": 4,
-     "age_hours": 9,
-     "relevance": 1,
-     "velocity": 0
     }
    ],
    "verdict": {
     "code": "early",
     "text": "снимают, но мало смотрят – успеваем со своей подачей"
    },
-   "searched_at": "2027-01-02T05:49:31.728Z"
+   "searched_at": "2027-01-02T12:12:43.631Z"
   },
   {
    "first_seen": "2027-01-01T11:09:09.439Z",
