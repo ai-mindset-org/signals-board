@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T16:09:51.828Z",
+ "generated_at": "2027-01-02T16:35:02.702Z",
  "source": {
   "name": "clawdigest",
   "endpoint": "/api/trending?hours=24&limit=20&category=ai",
@@ -7,7 +7,16 @@
   "hours": 24,
   "min_sources": 2
  },
- "search_report": [],
+ "search_report": [
+  {
+   "source": "youtube: my predictions 2027 ai",
+   "ok": true
+  },
+  {
+   "source": "tiktok: my predictions 2027 ai",
+   "ok": true
+  }
+ ],
  "stories": [
   {
    "first_seen": "2027-01-02T10:19:54.873Z",
@@ -52,22 +61,10 @@
      "url": "https://www.youtube.com/watch?v=QADfyhHdFjs",
      "title": "AI  Predicts 2027… This Is SCARY!😱",
      "channel": "Tamil Tech - MrTT",
-     "views": 186202,
-     "age_hours": 23,
+     "views": 215816,
+     "age_hours": 24,
      "relevance": 0.5,
-     "velocity": 8096
-    },
-    {
-     "platform": "youtube",
-     "kind": "видео",
-     "id": "youtube:pIHG29aMboU",
-     "url": "https://www.youtube.com/watch?v=pIHG29aMboU",
-     "title": "Elon Musk Says 2027 Will Be Even Wilder. Here’s What’s Coming in AI",
-     "channel": "Vaibhav Sisinty",
-     "views": 432588,
-     "age_hours": 72,
-     "relevance": 0.5,
-     "velocity": 6008
+     "velocity": 8992
     },
     {
      "platform": "youtube",
@@ -76,10 +73,10 @@
      "url": "https://www.youtube.com/watch?v=OT-m1593E20",
      "title": "Nora AI's 2027 Predictions Are Scaring People",
      "channel": "Sling and Stone",
-     "views": 205402,
+     "views": 207200,
      "age_hours": 72,
      "relevance": 0.75,
-     "velocity": 2853
+     "velocity": 2878
     },
     {
      "platform": "youtube",
@@ -88,41 +85,53 @@
      "url": "https://www.youtube.com/watch?v=0hPs3If0KMo",
      "title": "AI Leaders' 2027 Predictions Are CRAZY... Even Microsoft Is SCARED",
      "channel": "AI Revolution",
-     "views": 128672,
+     "views": 129885,
      "age_hours": 48,
      "relevance": 0.75,
-     "velocity": 2681
+     "velocity": 2706
     },
     {
      "platform": "youtube",
      "kind": "видео",
-     "id": "youtube:Q6xjtCMiLPI",
-     "url": "https://www.youtube.com/watch?v=Q6xjtCMiLPI",
-     "title": "What AI Could Do in 2027, Month by Month (Wait for December)",
-     "channel": "The Economic Ninja",
-     "views": 43621,
-     "age_hours": 24,
-     "relevance": 0.5,
-     "velocity": 1818
+     "id": "youtube:P9rQQnfWXqo",
+     "url": "https://www.youtube.com/watch?v=P9rQQnfWXqo",
+     "title": "AI Predictions: Is 2027 the Last Normal Year?",
+     "channel": "Ava on AI",
+     "views": 70733,
+     "age_hours": 72,
+     "relevance": 0.75,
+     "velocity": 982
     },
     {
      "platform": "youtube",
      "kind": "shorts",
-     "id": "youtube:sAKAdxyLWFs",
-     "url": "https://www.youtube.com/shorts/sAKAdxyLWFs",
-     "title": "2027 AI Predictions from a $100M CEO",
+     "id": "youtube:0IM1HldctEg",
+     "url": "https://www.youtube.com/shorts/0IM1HldctEg",
+     "title": "AI News: 2027 predictions, from Elon Musk's superintelligence to talking animals and aliens",
      "channel": "",
-     "views": 64000,
+     "views": 34000,
      "age_hours": null,
      "relevance": 0.75,
      "velocity": null
+    },
+    {
+     "platform": "youtube",
+     "kind": "видео",
+     "id": "youtube:TmfS7265uGg",
+     "url": "https://www.youtube.com/watch?v=TmfS7265uGg",
+     "title": "I Spoke to 100+ AI Experts, Here are My 2027 Predictions",
+     "channel": "The Beyond Tomorrow Podcast with Julian Issa",
+     "views": 67042,
+     "age_hours": 72,
+     "relevance": 1,
+     "velocity": 931
     }
    ],
    "verdict": {
     "code": "covered",
     "text": "уже залетает – смотреть подачу и делать свой угол"
    },
-   "searched_at": "2027-01-02T10:19:58.929Z"
+   "searched_at": "2027-01-02T16:35:07.102Z"
   },
   {
    "first_seen": "2027-01-01T22:08:52.885Z",
